@@ -33,7 +33,8 @@ npm run build
 npm run start:all
 ```
 
-`start:all` runs the dashboard, release worker, and calendar worker together.
+`start:all` runs the dashboard, release worker, calendar worker, fetch audit,
+and daily US/UK market-data refresh worker together.
 The checked-in databases are a snapshot; subsequent fetches write to each
 clone's local database. GitHub does not receive those database updates unless
 they are committed and pushed. LSEG series additionally require a signed-in
@@ -42,9 +43,9 @@ may impose their own access limits.
 
 ## Automatic updates
 
-The local release and calendar workers fetch updates from official providers and persist observations and releases. The main dashboard and release calendar poll the database-backed API every 10 seconds, so an open dashboard picks up newly persisted releases automatically.
+The local release, calendar, and daily market-data workers fetch updates from official providers and persist observations and releases to the configured database. The main dashboard and release calendar poll the database-backed API every 10 seconds, so an open dashboard picks up newly persisted data automatically. Daily US FRED breakevens refresh on weekdays at 22:17 UTC; daily UK Bank of England yield-curve measures refresh on weekdays at 12:30 UTC. Failed jobs retry hourly, and a missed scheduled run is picked up when the worker starts again.
 
-For production calendar and release-time updates, run `npm run start:all` (or run the calendar and release workers alongside `npm run start`). A serverless deployment must call the authenticated `/api/cron/releases` endpoint every minute with `Authorization: Bearer $CRON_SECRET`; its poll is aligned to official release times and retries during the release window. The calendar worker retries only failed source fetchers hourly after a partial or failed run, while keeping the normal full refresh weekly. Running `npm start` by itself serves the web app but does not run the calendar or release workers.
+For production calendar, release-time, and daily market-data updates, run `npm run start:all` (or run the workers alongside `npm run start`). A serverless deployment must call the authenticated `/api/cron/releases` endpoint every minute with `Authorization: Bearer $CRON_SECRET`, `/api/cron/boe-daily-yield-curves` on weekdays after 12:30 UTC, and `/api/cron/fred-daily` on weekdays after 22:17 UTC. The release poll is aligned to official release times and retries during the release window. The calendar worker retries only failed source fetchers hourly after a partial or failed run, while keeping the normal full refresh weekly. Running `npm start` by itself serves the web app but does not run the workers.
 
 The local `dev` and `start:all` supervisors also run a daily fetch audit. After 00:05 local time, it checks the previous local day's `data/fetch-logs.md` entries and Investing.com consensus logs, then retries metric fetches and consensus runs that ended in explicit failure. The Markdown fetch log retains seven days. This catches recorded failures; a fetch job that never ran and produced no log entry still needs an expected-job schedule to be detected.
 

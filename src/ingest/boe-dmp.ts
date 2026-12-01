@@ -489,15 +489,28 @@ export async function fetchBoeAgentsPaySettlement(): Promise<RawPoint[]> {
 async function loadLatestDmpXlsx(): Promise<Buffer> {
   const now = Date.now();
   if (!isFreshReleaseFetch() && cachedXlsx && now - cachedXlsx.at < CACHE_MS) return cachedXlsx.buf;
-  const url = await resolveLatestDmpMonthlyXlsxUrl();
-  const res = await fetch(url, { cache: "no-store", headers: { "User-Agent": "macro-economy-tracker/1.0", Accept: "*/*" } });
-  if (!res.ok) throw new Error(`BoE DMP xlsx ${res.status}`);
-  const buf = Buffer.from(await res.arrayBuffer());
-  cachedXlsx = { url, buf, at: now };
-  return buf;
+  const urls = await resolveLatestDmpMonthlyXlsxUrls();
+  let lastError: unknown;
+  for (const url of urls) {
+    try {
+      const res = await fetch(url, { cache: "no-store", headers: { "User-Agent": "macro-economy-tracker/1.0", Accept: "*/*" } });
+      if (!res.ok) {
+        lastError = new Error(`BoE DMP xlsx ${res.status}: ${url}`);
+        continue;
+      }
+      const buf = Buffer.from(await res.arrayBuffer());
+      const workbook = XLSX.read(buf, { type: "buffer" });
+      if (!workbook.SheetNames.length) throw new Error(`BoE DMP workbook is empty: ${url}`);
+      cachedXlsx = { url, buf, at: now };
+      return buf;
+    } catch (error) {
+      lastError = error;
+    }
+  }
+  throw lastError instanceof Error ? lastError : new Error("BoE DMP workbook could not be downloaded");
 }
 
-async function resolveLatestDmpMonthlyXlsxUrl(): Promise<string> {
+async function resolveLatestDmpMonthlyXlsxUrls(): Promise<string[]> {
   const pages = [
     currentDmpIndex(),
     "https://www.bankofengland.co.uk/decision-maker-panel",
@@ -565,13 +578,21 @@ async function resolveLatestDmpMonthlyXlsxUrl(): Promise<string> {
   });
 
   if (unique.length > 0) {
+    const latest = unique[0]!;
+    const monthName = DMP_MONTHS[latest.month - 1];
+    const officialUrl = monthName
+      ? `https://www.bankofengland.co.uk/-/media/boe/files/decision-maker-panel-survey/${latest.year}/monthly-dmp-data-${monthName}-${latest.year}.xlsx`
+      : null;
     console.log(
-      `[DMP] Latest monthly workbook: ${unique[0]!.year}-${String(
-        unique[0]!.month
-      ).padStart(2, "0")} ${unique[0]!.url}`
+      `[DMP] Latest monthly workbook: ${latest.year}-${String(
+        latest.month
+      ).padStart(2, "0")} ${officialUrl ?? latest.url}`
     );
 
-    return unique[0]!.url;
+    // The Bank workbook keeps the full historical series and all published
+    // measures. The DMP site mirror can omit some columns (including 3-month
+    // wage averages), so use it only if the official download is unavailable.
+    return [...new Set([officialUrl, latest.url].filter((url): url is string => Boolean(url)))];
   }
 
   throw new Error("BoE DMP monthly xlsx URL not found");
@@ -1219,8 +1240,10 @@ function parseDmpGroupedSheet(
 ): RawPoint[] {
   for (let headerRowIndex = 1; headerRowIndex < rows.length; headerRowIndex++) {
     const headerRow = rows[headerRowIndex] ?? [];
-    const dateColumn = headerRow.findIndex((value) => /survey date/.test(normalize(String(value ?? ""))));
-    if (dateColumn < 0) continue;
+    // Recent DMP workbooks omit the "Survey date" label but keep the month
+    // values in the first column. Older versions label that same column.
+    const labeledDateColumn = headerRow.findIndex((value) => /survey date/.test(normalize(String(value ?? ""))));
+    const dateColumn = labeledDateColumn >= 0 ? labeledDateColumn : 0;
 
     const groupRow = rows[headerRowIndex - 1] ?? [];
     const groupColumn = groupRow.findIndex((value) => groupPattern.test(normalize(String(value ?? ""))));

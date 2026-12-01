@@ -56,6 +56,7 @@ next-env.d.ts
 /data/calendar-refresh-state.json.*.tmp
 /data/fetch-logs.md
 /data/daily-fetch-audit-state.json
+/data/daily-market-refresh-state.json*
 # Track the pre-populated database files
 !data/macro.db
 !Economic_calendar/economic_calendar.db

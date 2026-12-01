@@ -14,6 +14,11 @@ const { persistPublishedRevisions } = await import('../src/ingest/published-revi
 const { processFetchedRelease } = await import('../src/ingest/release-processor.ts');
 const { getSeriesHistory } = await import('../src/data/dashboard.ts');
 const db = getClient();
+type MetricHistoryPayload = {
+  history: Array<{ date: string; value: number }>;
+  periodHistory: Array<{ period: string; firstRelease: number | null; revision1: number | null; finalRevision: number | null }>;
+  revisions: Array<{ period: string; value: number }>;
+};
 const results: Array<{name:string; passed:boolean; detail?:string}> = [];
 async function check(name:string, fn:()=>Promise<void>) {
   try { await fn(); results.push({name,passed:true}); }
@@ -121,12 +126,13 @@ await check('HTTP metric endpoint returns final display value and separate relea
   const { NextRequest }=await import('next/server');
   const response=await GET(new NextRequest('http://localhost/api/metrics/us-nfp?limit=5000&releaseHistory=1&revisionPeriod=2090-04-01'),{params:Promise.resolve({id})});
   assert.equal(response.status,200);
-  const payload=await response.json();
-  assert.equal(payload.history.find((r:any)=>r.date==='2090-04-01').value,103);
-  const stages=payload.periodHistory.find((r:any)=>r.period==='2090-04-01');
+  const payload=await response.json() as MetricHistoryPayload;
+  assert.equal(payload.history.find(r=>r.date==='2090-04-01')?.value,103);
+  const stages=payload.periodHistory.find(r=>r.period==='2090-04-01');
+  assert.ok(stages);
   assert.deepEqual([stages.firstRelease,stages.revision1,stages.finalRevision],[100,101,103]);
-  assert.deepEqual(payload.revisions.map((r:any)=>r.value),[100,101,102,103]);
-  assert(payload.revisions.every((r:any)=>r.period==='2090-04-01'));
+  assert.deepEqual(payload.revisions.map(r=>r.value),[100,101,102,103]);
+  assert(payload.revisions.every(r=>r.period==='2090-04-01'));
 });
 await check('overlapping duplicate release writers succeed idempotently',async()=>{
   const outcomes=await Promise.allSettled([release(id,'2096-01-01',20,'2096-02-05'),release(id,'2096-01-01',20,'2096-02-05')]);

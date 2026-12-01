@@ -12,6 +12,21 @@ const ALLOWED_ORIGINS = new Set(["https://www.investing.com", "https://investing
 const token = randomBytes(24).toString("hex");
 let importInProgress = false;
 
+type CaptureRow = { country: string; date: string; event: string; time: string; [key: string]: unknown };
+type ValidCapture = {
+  source: "investing";
+  timezone: "Europe/London";
+  complete: true;
+  range: { from: string; to: string };
+  rows: CaptureRow[];
+  [key: string]: unknown;
+};
+type ImportSummary = { target: unknown; capture: unknown; stats: unknown; missingTargetCount: number };
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+
 function sendJson(res: ServerResponse, status: number, value: unknown) {
   res.writeHead(status, {
     "Content-Type": "application/json; charset=utf-8",
@@ -51,12 +66,15 @@ function authorizedHeader(value: string | undefined): boolean {
   return received.length === expected.length && timingSafeEqual(received, expected);
 }
 
-function validateCapture(capture: any) {
+function validateCapture(value: unknown): { capture: ValidCapture; year: number } {
+  if (!isRecord(value)) throw new Error("Capture must be a JSON object.");
+  const capture = value;
   if (capture?.source !== "investing" || capture?.timezone !== "Europe/London" || capture?.complete !== true) {
     throw new Error("Capture must be complete Investing.com data using Europe/London time.");
   }
-  const from = String(capture?.range?.from || "");
-  const to = String(capture?.range?.to || "");
+  if (!isRecord(capture.range)) throw new Error("Capture must include its annual date range.");
+  const from = String(capture.range.from || "");
+  const to = String(capture.range.to || "");
   if (!/^\d{4}-01-01$/.test(from) || !/^\d{4}-\d{2}-\d{2}$/.test(to) || from.slice(0, 4) !== to.slice(0, 4) || from > to) {
     throw new Error("Expected one annual capture from January 1 through a date in that same year.");
   }
@@ -64,17 +82,18 @@ function validateCapture(capture: any) {
     throw new Error("Capture has no rows.");
   }
   for (const row of capture.rows) {
-    if (row?.country !== "US" || !/^\d{4}-\d{2}-\d{2}$/.test(row.date) || row.date < from || row.date > to) {
+    if (!isRecord(row) || typeof row.date !== "string" || typeof row.country !== "string" ||
+        row.country !== "US" || !/^\d{4}-\d{2}-\d{2}$/.test(row.date) || row.date < from || row.date > to) {
       throw new Error("Capture contains a non-US row or a date outside its declared range.");
     }
-    if (typeof row.event !== "string" || !row.event.trim() || !/^\d{1,2}:\d{2}$/.test(row.time)) {
+    if (typeof row.event !== "string" || !row.event.trim() || typeof row.time !== "string" || !/^\d{1,2}:\d{2}$/.test(row.time)) {
       throw new Error("Capture contains an invalid event name or release time.");
     }
   }
-  return Number(from.slice(0, 4));
+  return { capture: capture as ValidCapture, year: Number(from.slice(0, 4)) };
 }
 
-function runImporter(capturePath: string): Promise<any> {
+function runImporter(capturePath: string): Promise<ImportSummary> {
   const tsxCli = resolve(ROOT, "node_modules/tsx/dist/cli.mjs");
   const importer = resolve(ROOT, "scripts/backfill-investing-history.ts");
   return new Promise((resolvePromise, rejectPromise) => {
@@ -99,7 +118,9 @@ function runImporter(capturePath: string): Promise<any> {
         return;
       }
       try {
-        const result = JSON.parse(stdout);
+        const parsed: unknown = JSON.parse(stdout);
+        if (!isRecord(parsed)) throw new Error("Importer output must be a JSON object.");
+        const result = parsed;
         resolvePromise({
           target: result.target,
           capture: result.capture,
@@ -145,8 +166,7 @@ const server = createServer(async (req, res) => {
 
   importInProgress = true;
   try {
-    const capture = JSON.parse(await readBody(req));
-    const year = validateCapture(capture);
+    const { capture, year } = validateCapture(JSON.parse(await readBody(req)) as unknown);
     const captureDir = resolve(ROOT, "data/investing/console-captures");
     await mkdir(captureDir, { recursive: true });
     const capturePath = resolve(captureDir, `${year}-US-history.json`);

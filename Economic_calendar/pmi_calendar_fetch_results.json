@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T07:22:19.418301+00:00",
+  "generated_at_utc": "2026-12-01T09:24:34.706430+00:00",
   "metrics": [
     {
       "metric_id": "us-ism-manufacturing-pmi",
@@ -75,11 +75,11 @@
       "metric_id": "ea-sp-global-manufacturing-pmi",
       "metric": "S&P Global Eurozone Manufacturing PMI",
       "source": "SP",
-      "next_release": "2026-12-01",
-      "next_release_at": "2026-12-01T09:00:00+00:00",
-      "status": "official_date",
+      "next_release": null,
+      "next_release_at": null,
+      "status": "not_found",
       "official_source": "https://pmi.spglobal.com/Public/Release/ReleaseDates?language=en",
-      "official_evidence": "S&P Global official PMI calendar: 2026-12-01 09:00 UTC — S&P Global Eurozone Manufacturing PMI"
+      "official_evidence": "No future matching release was found on the official calendar."
     },
     {
       "metric_id": "ea-sp-global-services-pmi",

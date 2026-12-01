@@ -468,7 +468,7 @@ async function backfillSingleFile(file: string) {
 
     log(`  ${file}: ${candidatesByKey.size} mapped (metric, period) candidates found`);
 
-    const statements: Array<{ sql: string; args: any[] }> = [];
+    const statements: Array<{ sql: string; args: import("@libsql/core/api").InArgs }> = [];
     const capturedAt = new Date().toISOString();
 
     for (const vintage of vintages) {
@@ -556,8 +556,9 @@ async function main() {
         await page.waitForSelector("table[class*=datatable]", { timeout: 25000 });
         ready = true;
         break;
-      } catch (err: any) {
-        log(`Session init attempt ${attempt} waiting: ${err?.message?.split("\n")[0] || err}. Waiting 15s...`);
+      } catch (err: unknown) {
+        const message = err instanceof Error ? err.message : String(err);
+        log(`Session init attempt ${attempt} waiting: ${message.split("\n")[0] || message}. Waiting 15s...`);
         await sleep(15000);
       }
     }
