@@ -24,6 +24,7 @@
     "dev:next": "next dev --turbopack",
     "dev:all": "tsx scripts/dev-all.ts",
     "release:once": "tsx scripts/release-worker.ts",
+    "fetch:audit": "tsx scripts/daily-fetch-audit-worker.ts",
     "validate:release-pipeline": "tsx scripts/validate-release-pipeline.ts",
     "release:lseg": "tsx scripts/start-lseg.ts",
     "backfill:ea-market": "tsx scripts/backfill-ea-market.ts",
