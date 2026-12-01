@@ -63,7 +63,7 @@ export async function hasElapsedCalendarRelease({ since, now, databasePath = pro
 
 export class CalendarRefreshScheduler {
   running = false;
-  constructor({ statePath = refreshStatePath(), run, now = Date.now, onError = () => {}, isReleaseDue = hasElapsedCalendarRelease, retryIntervalMs = 3_600_000, refreshIntervalMs = DAY_MS }) {
+  constructor({ statePath = refreshStatePath(), run, now = Date.now, onError = () => {}, isReleaseDue = hasElapsedCalendarRelease, retryIntervalMs = 3_600_000, refreshIntervalMs = WEEK_MS }) {
     this.statePath = statePath; this.run = run; this.now = now; this.onError = onError;
     this.isReleaseDue = isReleaseDue; this.retryIntervalMs = retryIntervalMs; this.refreshIntervalMs = refreshIntervalMs;
   }

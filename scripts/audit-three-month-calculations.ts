@@ -2,16 +2,27 @@ import {createClient} from '@libsql/client';
 import {writeFileSync} from 'node:fs';
 import {METRICS} from '../src/catalog/metrics';
 import {buildThreeMonthMethodMap,buildThreeMonthTrend} from '../src/lib/three-month-trend';
+type ObservationPoint = { date: string; value: number; rawValue: number | null };
+type MetricAudit = { id: string; region: string; method: string; label: string; sourceCount: number; derivedCount: number; first: unknown; latest: unknown; mismatches: number; companionId: string | undefined };
+type AuditReport = {
+  generatedAt: string;
+  database: string;
+  duplicateLatestRows: number;
+  metrics: MetricAudit[];
+  mismatches: Array<{ id: string; date: string; actual: number; expected: number }>;
+  unavailable: Array<{ id: string; method: string; sourceCount: number; companionId: string | undefined }>;
+  checkedValues?: number;
+};
 async function main(){
 const c=createClient({url:'file:data/macro.db'});
 const rows=(await c.execute('SELECT id,metric_id,date,value,raw_value FROM observations WHERE is_latest=1 ORDER BY metric_id,date,id')).rows;
-const histories=new Map<string,Map<string,any>>();
+const histories=new Map<string,Map<string,ObservationPoint>>();
 let duplicates=0;
-for(const r of rows){const id=String(r.metric_id); const bucket=histories.get(id)??new Map(); if(bucket.has(String(r.date)))duplicates++;bucket.set(String(r.date),{date:String(r.date),value:Number(r.value),rawValue:r.raw_value==null?null:Number(r.raw_value)});histories.set(id,bucket);}
+for(const r of rows){const id=String(r.metric_id); const bucket=histories.get(id)??new Map<string,ObservationPoint>(); if(bucket.has(String(r.date)))duplicates++;bucket.set(String(r.date),{date:String(r.date),value:Number(r.value),rawValue:r.raw_value==null?null:Number(r.raw_value)});histories.set(id,bucket);}
 const get=(id:string)=>[...(histories.get(id)?.values()??[])];
 const methods=buildThreeMonthMethodMap(METRICS);
 const shift=(s:string,n:number)=>{const [y,m]=s.slice(0,7).split('-').map(Number);return new Date(Date.UTC(y,m-1+n,1)).toISOString().slice(0,7)};
-const report:any={generatedAt:new Date().toISOString(),database:'data/macro.db',duplicateLatestRows:duplicates,metrics:[],mismatches:[],unavailable:[]};
+const report:AuditReport={generatedAt:new Date().toISOString(),database:'data/macro.db',duplicateLatestRows:duplicates,metrics:[],mismatches:[],unavailable:[]};
 let checked=0;
 for(const metric of METRICS){const method=methods.get(metric.id);if(!method||method.method==='not-applicable')continue;
 const history=get(metric.id);const companionId=method.sourceMetricIds.find(x=>x!==metric.id);const companion=companionId?get(companionId):undefined;
@@ -34,7 +45,7 @@ report.metrics.push({id:metric.id,region:metric.region,method:method.method,labe
 }
 report.checkedValues=checked;
 writeFileSync('data/three-month-calculation-audit.json',JSON.stringify(report,null,2));
-console.log(JSON.stringify({checkedValues:checked,metrics:report.metrics.length,mismatches:report.mismatches.length,duplicateLatestRows:duplicates,unavailable:report.unavailable.length,keyReadings:report.metrics.filter((x:any)=>['us-participation','us-atlanta-bie-1y','us-cpi','us-core-pce','us-pce','ea-retail-sales-ex-fuel','uk-cpi-yoy'].includes(x.id))},null,2));
+console.log(JSON.stringify({checkedValues:checked,metrics:report.metrics.length,mismatches:report.mismatches.length,duplicateLatestRows:duplicates,unavailable:report.unavailable.length,keyReadings:report.metrics.filter(x=>['us-participation','us-atlanta-bie-1y','us-cpi','us-core-pce','us-pce','ea-retail-sales-ex-fuel','uk-cpi-yoy'].includes(x.id))},null,2));
 c.close();
 
 }

@@ -2,26 +2,21 @@ import fs from "node:fs";
 import path from "node:path";
 import { spawn } from "node:child_process";
 import { loadEnvConfig } from "@next/env";
+import { acquireRefreshLock } from "./calendar-refresh-scheduler.mjs";
+import {
+  auditCompletedWithoutFailures,
+  parseConsensusFailures,
+  parseDayFailures,
+  retryDelayMs,
+  selectAuditDay,
+  type AuditState,
+  type ConsensusFailure,
+  type ConsensusLog,
+} from "../src/lib/daily-fetch-audit";
 
 const logPath = path.join(process.cwd(), "data", "fetch-logs.md");
 const statePath = path.join(process.cwd(), "data", "daily-fetch-audit-state.json");
 const checkIntervalMs = 60_000;
-const startOfDayDelayMs = 5 * 60_000;
-
-type AuditState = { lastAuditedDay?: string };
-type Failure = { metricId: string; reason: string; source: "ingest" | "release" };
-type ConsensusFailure = { date: string; mode: "forecast" | "actuals" };
-
-function localDayStart(date: Date) {
-  return new Date(date.getFullYear(), date.getMonth(), date.getDate());
-}
-
-function dateKey(date: Date) {
-  const year = date.getFullYear();
-  const month = String(date.getMonth() + 1).padStart(2, "0");
-  const day = String(date.getDate()).padStart(2, "0");
-  return `${year}-${month}-${day}`;
-}
 
 function readState(): AuditState {
   try {
@@ -33,101 +28,24 @@ function readState(): AuditState {
 
 function writeState(state: AuditState) {
   fs.mkdirSync(path.dirname(statePath), { recursive: true });
-  fs.writeFileSync(statePath, `${JSON.stringify(state, null, 2)}\n`, "utf8");
+  const temporaryPath = `${statePath}.${process.pid}.tmp`;
+  fs.writeFileSync(temporaryPath, `${JSON.stringify(state, null, 2)}\n`, "utf8");
+  fs.renameSync(temporaryPath, statePath);
 }
 
-function parseDayFailures(log: string, startMs: number, endMs: number, knownMetricIds: Set<string>) {
-  const ingestFailures = new Map<string, Failure>();
-  const releaseFailures = new Map<string, Failure>();
-  let loggedFailureCount = 0;
-
-  for (const line of log.split(/\r?\n/)) {
-    const entry = line.match(/^- \*\*(\d{4}-\d{2}-\d{2}T[^*]+)\*\* `[^`]*` — (.*)$/);
-    if (!entry) continue;
-    const receivedAt = Date.parse(entry[1]);
-    if (!Number.isFinite(receivedAt) || receivedAt < startMs || receivedAt >= endMs) continue;
-    const message = entry[2];
-
-    const ingestMatch = message.match(/^\[ingest\]\s+([a-z0-9][a-z0-9-]*):\s+(.+)$/i);
-    if (ingestMatch && knownMetricIds.has(ingestMatch[1])) {
-      loggedFailureCount += 1;
-      ingestFailures.set(ingestMatch[1], {
-        metricId: ingestMatch[1],
-        reason: ingestMatch[2],
-        source: "ingest",
-      });
-      continue;
-    }
-
-    const releaseMatch = message.match(/^\[release-worker\]\s+(\{.*\})$/);
-    if (!releaseMatch) continue;
-
-    let event: Record<string, unknown>;
-    try {
-      event = JSON.parse(releaseMatch[1]) as Record<string, unknown>;
-    } catch {
-      continue;
-    }
-    const metricId = typeof event.metricId === "string" ? event.metricId : "";
-    const scheduledAt = typeof event.scheduledAt === "string" ? event.scheduledAt : "unknown";
-    if (!knownMetricIds.has(metricId)) continue;
-
-    const key = `${metricId}|${scheduledAt}`;
-    if (event.event === "attempt_failed" || event.event === "release_window_expired" || event.event === "source_preparation_failed") {
-      loggedFailureCount += 1;
-      releaseFailures.set(key, {
-        metricId,
-        reason: typeof event.error === "string" ? event.error : String(event.event),
-        source: "release",
-      });
-    } else if (event.event === "attempt_updated" || event.event === "attempt_checked_unchanged") {
-      releaseFailures.delete(key);
-    }
-  }
-
-  const failures = new Map<string, Failure>();
-  for (const failure of [...ingestFailures.values(), ...releaseFailures.values()]) {
-    const existing = failures.get(failure.metricId);
-    if (!existing || failure.source === "release") failures.set(failure.metricId, failure);
-  }
-  return { failures: [...failures.values()], loggedFailureCount };
-}
-
-function parseConsensusFailures(startMs: number, endMs: number) {
+function readConsensusLogs(startMs: number, endMs: number): ConsensusLog[] {
   const logDir = path.join(process.cwd(), "data", "investing", "logs");
-  if (!fs.existsSync(logDir)) return [] as ConsensusFailure[];
-
-  const outcomes = new Map<string, { date: string; mode: "forecast" | "actuals"; failed: boolean }>();
+  if (!fs.existsSync(logDir)) return [];
   const files = fs.readdirSync(logDir)
     .filter(name => /^\d{4}-\d{2}-\d{2}\.log$/.test(name))
     .sort();
-  let active: { date: string; mode: "forecast" | "actuals" } | null = null;
-
+  const logs: ConsensusLog[] = [];
   for (const name of files) {
     const fileDay = Date.parse(`${name.slice(0, 10)}T00:00:00.000Z`);
     if (fileDay < startMs - 24 * 60 * 60 * 1000 || fileDay >= endMs + 24 * 60 * 60 * 1000) continue;
-    const contents = fs.readFileSync(path.join(logDir, name), "utf8");
-    for (const line of contents.split(/\r?\n/)) {
-      const match = line.match(/^\[(\d{4}-\d{2}-\d{2}T[^\]]+)\]\s+(.*)$/);
-      if (!match) continue;
-      const at = Date.parse(match[1]);
-      if (!Number.isFinite(at) || at < startMs || at >= endMs) continue;
-      const message = match[2];
-      const header = message.match(/^Date:\s*(\d{4}-\d{2}-\d{2})\s*\|\s*Mode:\s*(forecast|actuals)\b/);
-      if (header) {
-        active = { date: header[1], mode: header[2] as "forecast" | "actuals" };
-        outcomes.set(`${active.date}|${active.mode}`, { ...active, failed: false });
-      } else if (active && /^FAILED after \d+ attempts\b/.test(message)) {
-        outcomes.set(`${active.date}|${active.mode}`, { ...active, failed: true });
-      } else if (active && message.includes('"status": "success"')) {
-        outcomes.set(`${active.date}|${active.mode}`, { ...active, failed: false });
-      }
-    }
+    logs.push({ name, contents: fs.readFileSync(path.join(logDir, name), "utf8") });
   }
-
-  return [...outcomes.values()]
-    .filter(outcome => outcome.failed)
-    .map(({ date, mode }) => ({ date, mode }));
+  return logs;
 }
 
 function rerunConsensus(date: string, mode: ConsensusFailure["mode"]) {
@@ -148,15 +66,22 @@ function rerunConsensus(date: string, mode: ConsensusFailure["mode"]) {
   });
 }
 
-async function auditPreviousDay() {
-  const now = new Date();
-  if (now.getHours() === 0 && now.getTime() - localDayStart(now).getTime() < startOfDayDelayMs) return;
+function scheduleRetry(day: string, state: AuditState, reason = "unresolved repair failures") {
+  const retryCount = state.retryDay === day ? (state.retryCount ?? 0) + 1 : 1;
+  const retryAfter = new Date(Date.now() + retryDelayMs(retryCount)).toISOString();
+  writeState({
+    ...(state.lastAuditedDay ? { lastAuditedDay: state.lastAuditedDay } : {}),
+    retryDay: day,
+    retryCount,
+    retryAfter,
+  });
+  console.error(`[daily-fetch-audit] ${day} has ${reason}; retry ${retryCount} scheduled for ${retryAfter}.`);
+}
 
-  const todayStart = localDayStart(now);
-  const previousStart = new Date(todayStart);
-  previousStart.setDate(previousStart.getDate() - 1);
-  const day = dateKey(previousStart);
-  if (readState().lastAuditedDay === day) return;
+async function auditDay(day: string) {
+  const previousStart = new Date(`${day}T00:00:00`);
+  const todayStart = new Date(previousStart);
+  todayStart.setDate(todayStart.getDate() + 1);
 
   if (!fs.existsSync(logPath)) throw new Error(`Fetch log is missing: ${logPath}`);
   const log = fs.readFileSync(logPath, "utf8");
@@ -168,7 +93,7 @@ async function auditPreviousDay() {
     todayStart.getTime(),
     knownMetricIds,
   );
-  const consensusFailures = parseConsensusFailures(previousStart.getTime(), todayStart.getTime());
+  const consensusFailures = parseConsensusFailures(readConsensusLogs(previousStart.getTime(), todayStart.getTime()), previousStart.getTime(), todayStart.getTime());
 
   console.log(`[daily-fetch-audit] started ${JSON.stringify({ day, loggedFailureCount, metricIds: failures.map(item => item.metricId), consensusFailures })}`);
 
@@ -195,12 +120,36 @@ async function auditPreviousDay() {
   }
 
   console.log(`[daily-fetch-audit] completed ${JSON.stringify({ day, loggedFailureCount, detected: failures, repair: repairSummary, consensusRepairs })}`);
-  writeState({ lastAuditedDay: day });
+  return auditCompletedWithoutFailures(repairSummary.failures, consensusRepairs);
+}
+
+async function auditPreviousDay() {
+  const unlock = await acquireRefreshLock(statePath);
+  if (!unlock) return;
+  try {
+    const now = new Date();
+    const state = readState();
+    const day = selectAuditDay(now, state);
+    if (!day) return;
+
+    try {
+      if (await auditDay(day)) {
+        writeState({ lastAuditedDay: day });
+        return;
+      }
+      scheduleRetry(day, state);
+    } catch (error) {
+      scheduleRetry(day, state, "an audit error");
+      throw error;
+    }
+  } finally {
+    await unlock();
+  }
 }
 
 async function main() {
   loadEnvConfig(process.cwd());
-  console.log("[daily-fetch-audit] Worker started; audits the previous local day after 00:05.");
+  console.log("[daily-fetch-audit] Worker started; audits pending local days after 00:05.");
   let running = false;
   const check = async () => {
     if (running) return;
