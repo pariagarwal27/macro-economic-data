@@ -15,6 +15,31 @@ The home page intentionally contains only the three country choices. Each countr
 - Euro Area: Eurostat.
 - FRED is only retained as a tertiary fallback for mappings that are explicitly verified. US PCE uses BEA as its primary source.
 
+## Fresh clone setup
+
+The integrated SQLite database is stored with Git LFS. Install Git LFS before
+cloning, or run `git lfs pull` in an existing clone. A database file that begins
+with `version https://git-lfs.github.com/spec/v1` is only an LFS pointer.
+
+On Windows with Node.js, Python, Git LFS, and internet access:
+
+```powershell
+git lfs pull
+npm ci
+python -m pip install -r Economic_calendar/requirements.txt
+Copy-Item .env.example .env
+# Add your own API keys and secrets to .env.
+npm run build
+npm run start:all
+```
+
+`start:all` runs the dashboard, release worker, and calendar worker together.
+The checked-in databases are a snapshot; subsequent fetches write to each
+clone's local database. GitHub does not receive those database updates unless
+they are committed and pushed. LSEG series additionally require a signed-in
+LSEG Desktop session, entitlements, and the optional bridge. Official providers
+may impose their own access limits.
+
 ## Automatic updates
 
 The local release and calendar workers fetch updates from official providers and persist observations and releases. The main dashboard and release calendar poll the database-backed API every 10 seconds, so an open dashboard picks up newly persisted releases automatically.
