@@ -27,6 +27,7 @@ Rules:
 from __future__ import annotations
 
 import json
+import os
 import re
 from pathlib import Path
 from collections import defaultdict
@@ -429,9 +430,53 @@ def normalize_record(
 def complete_catalog(records, catalog):
     """Retain one honest schedule record for every actual dashboard metric."""
     by_id = {record["metric_id"]: record for record in records}
+    # Component metrics use the same confirmed publisher publication as the headline.
+    definitions = {metric["id"]: metric for metric in catalog}
+    schedules = {}
+    for metric_id, record in by_id.items():
+        definition = definitions.get(metric_id)
+        if definition and record.get("next_release") and record.get("release_status") != "source_error":
+            key = (definition.get("region"), definition.get("source"), definition.get("release_name"))
+            schedules.setdefault(key, []).append(record)
     result = []
     for metric in catalog:
         record = by_id.get(metric["id"])
+        key = (metric.get("region"), metric.get("source"), metric.get("release_name"))
+        if metric.get("region") == "UK" and metric.get("source") == "ons" and metric.get("frequency") == "monthly" and metric.get("release_name") in {"Jobs and Vacancies", "Economic Inactivity by Reason"}:
+            key = ("UK", "ons", "Labour Market")
+        candidates = schedules.get(key, []) if key[-1] else []
+        if metric["id"] == "uk-employee-jobs":
+            parent = by_id.get("uk-employment-level", {})
+            if parent.get("next_release") and int(parent["next_release"][5:7]) in (3, 6, 9, 12):
+                candidates = [parent]
+        explicit_parent = {
+            "us-initial-claims-4wk-average": "us-initial-claims",
+            "us-continuing-claims-4wk-average": "us-continuing-claims",
+            "ea-goods-hicp-mom": "ea-goods-hicp-yoy",
+            "ea-food-hicp-mom": "ea-food-hicp-yoy",
+            "ea-energy-hicp-mom": "ea-energy-hicp-yoy",
+            "us-dallas-trimmed-mean-pce": "us-pce",
+            "us-dallas-trimmed-mean-pce-mom": "us-pce",
+        }.get(metric["id"])
+        if explicit_parent and by_id.get(explicit_parent, {}).get("next_release"):
+            parent = by_id[explicit_parent]
+            if metric["id"].startswith("us-dallas"):
+                parent = {**parent, "next_release_at": None, "release_deadline_at": None,
+                          "official_source": "https://www.dallasfed.org/research/pce",
+                          "official_evidence": "Dallas Fed states updates follow BEA Personal Income and Outlays release dates. Exact time unconfirmed."}
+            candidates = [parent]
+        ism_parent = {"us-ism-manufacturing-new-orders": "us-ism-manufacturing-pmi",
+                      "us-ism-manufacturing-employment": "us-ism-manufacturing-pmi",
+                      "us-ism-services-employment": "us-ism-services-pmi"}.get(metric["id"])
+        if ism_parent and by_id.get(ism_parent, {}).get("next_release"):
+            candidates = [by_id[ism_parent]]
+        if (record is None or record.get("release_status") == "source_error") and candidates:
+            dates = {candidate.get("next_release") for candidate in candidates}
+            if len(dates) == 1:
+                parent = candidates[0]
+                record = {**parent, "metric_id": metric["id"], "mapped_from_metric": parent["metric_id"],
+                          "official_evidence": str(parent.get("official_evidence") or "") +
+                          " Shared publisher release: " + str(metric.get("release_name"))}
         if record is None:
             record = {"metric_id": metric["id"], "source": metric["source"], "family": None,
                       "next_release": None, "next_release_at": None,
@@ -454,6 +499,10 @@ def main():
 
     all_source_records = []
     source_summary = {}
+    try:
+        skipped_source_files = set(json.loads(os.environ.get("CALENDAR_SKIP_SOURCE_FILES", "[]")))
+    except (TypeError, json.JSONDecodeError):
+        skipped_source_files = set()
 
     # --------------------------------------------------------
     # Load every source
@@ -466,6 +515,17 @@ def main():
         print(
             f"\n[{source_name}]"
         )
+
+        if filename in skipped_source_files:
+            print(f"  Skipping stale output after fetcher failure: {filename}")
+            source_summary[source_name] = {
+                "file": filename,
+                "records_loaded": 0,
+                "records_accepted": 0,
+                "missing_metric_id": 0,
+                "fetcher_failed": True,
+            }
+            continue
 
         if not path.exists():
 
@@ -814,6 +874,8 @@ def main():
         "source_summary": (
             source_summary
         ),
+
+        "skipped_source_files": sorted(skipped_source_files),
 
         "duplicates": {
             metric_id: [

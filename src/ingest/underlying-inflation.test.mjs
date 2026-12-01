@@ -111,7 +111,7 @@ test("release retries request a fresh Atlanta workbook instead of replaying cach
   XLSX.utils.book_append_sheet(workbook, XLSX.utils.aoa_to_sheet([
     ["Date", "Sticky CPI 12-month", "Core Sticky CPI 12-month", "Flexible CPI 12-month"],
     ["2026-09-01", 2.8, 2.8, 6.1],
-  ]), "History");
+  ]), "Data");
   const bytes = XLSX.write(workbook, { type: "buffer", bookType: "xlsx" });
   const originalFetch = globalThis.fetch;
   let calls = 0;
@@ -138,7 +138,7 @@ test("parses Cleveland Fed Median PCE official monthly and 12-month CSV rates", 
 
 test("parses Dallas Fed historical workbook and converts its annualized one-month rate", () => {
   const sheet = XLSX.utils.aoa_to_sheet([["", "", "", "", "Trimmed mean PCE inflation rates"], ["", "", "", "", "All series are at annual rates"], [], ["", "1-month", "6-month", "12-month"], ["Jan-25", 3.0, 2.8, 2.8]]);
-  const bytes = XLSX.write({ SheetNames: ["History"], Sheets: { History: sheet } }, { type: "buffer", bookType: "xlsx" });
+  const bytes = XLSX.write({ SheetNames: ["Data"], Sheets: { Data: sheet } }, { type: "buffer", bookType: "xlsx" });
   assert.deepEqual(parseDallasTrimmedMeanWorkbook(bytes, "yoy"), [{ date: "2025-01-01", value: 2.8 }]);
   assert.ok(Math.abs(parseDallasTrimmedMeanWorkbook(bytes, "mom")[0].value - (Math.pow(1.03, 1 / 12) - 1) * 100) < 1e-9);
 });

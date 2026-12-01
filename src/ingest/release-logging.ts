@@ -1,3 +1,5 @@
+import { sanitizeErrorMessage } from "@/lib/sanitize-error";
+
 // Keep release-day polling responsive while avoiding a tight request loop
 // when an official source has not published the observation yet.
 export const RELEASE_RETRY_COOLDOWN_MS = 5_000;
@@ -16,19 +18,12 @@ export function nextReleaseRetryAt(
   return new Date(Date.parse(attemptStartedAt) + cooldownMs).toISOString();
 }
 
-function redactSecrets(value: string) {
-  return value
-    .replace(/\b(Bearer\s+)[^\s,;]+/gi, "$1[redacted]")
-    .replace(/([?&](?:api[_-]?key|key|token|access_token|client_secret)=)[^&#\s]+/gi, "$1[redacted]")
-    .replace(/("(?:api[_-]?key|token|access_token|client_secret)"\s*:\s*")[^"]+("?)/gi, "$1[redacted]$2");
-}
-
 export function formatReleaseLog(fields: ReleaseLogFields) {
   const safeFields: Record<string, unknown> = {
     ...fields,
     at: fields.at ?? new Date().toISOString(),
   };
-  if (typeof safeFields.error === "string") safeFields.error = redactSecrets(safeFields.error);
+  if (typeof safeFields.error === "string") safeFields.error = sanitizeErrorMessage(safeFields.error);
   return `[release-worker] ${JSON.stringify(safeFields)}`;
 }
 

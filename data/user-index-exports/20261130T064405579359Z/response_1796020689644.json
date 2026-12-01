@@ -1,0 +1,2255 @@
+{
+  "count": 321,
+  "page": 1,
+  "total_pages": 1,
+  "page_size": 1000,
+  "results": [
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2026-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 339.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2026-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 338.896,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2026-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 337.765,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2026-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 336.789,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2026-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 336.065,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2026-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 336.121,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2026-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 335.423,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2026-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 334.165,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2026-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 333.512,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2026-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 332.793,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2025-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 331.86,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2025-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 331.068,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2025-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 330.542,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2025-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 329.793,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2025-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 328.656,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2025-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 327.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2025-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 326.854,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2025-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 326.43,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2025-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 325.659,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2025-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 325.475,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2025-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 324.739,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2024-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 323.296,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2024-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 322.619,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2024-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 321.688,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2024-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 320.835,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2024-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 319.839,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2024-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 318.933,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2024-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 318.343,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2024-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 318.053,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2024-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 317.596,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2024-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 316.762,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2024-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 315.555,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2024-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 314.389,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2023-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 313.23,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2023-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 312.373,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2023-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 311.433,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2023-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 310.616,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2023-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 309.646,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2023-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 308.959,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2023-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 308.291,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2023-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 307.623,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2023-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 306.49,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2023-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 305.123,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2023-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 304.097,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2023-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 302.685,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2022-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 301.433,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2022-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 300.316,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2022-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 299.381,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2022-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 298.281,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2022-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 296.582,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2022-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 295.08,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2022-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 294.009,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2022-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 292.039,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2022-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 290.474,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2022-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 289.044,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2022-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 288.256,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2022-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 286.799,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2021-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 285.221,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2021-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 283.411,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2021-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 281.649,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2021-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 279.727,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2021-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 279.021,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2021-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 278.639,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2021-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 277.608,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2021-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 275.457,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2021-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 273.626,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2021-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 271.453,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2021-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 270.776,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2021-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 270.416,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2020-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 270.341,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2020-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 269.981,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2020-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 269.306,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2020-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 268.933,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2020-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 268.422,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2020-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 267.389,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2020-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 265.849,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2020-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 265.412,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2020-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 265.746,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2020-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 267.054,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2020-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 267.37,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2020-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 266.716,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2019-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 266.02,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2019-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 265.548,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2019-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 264.97,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2019-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 264.388,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2019-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 263.877,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2019-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 263.28,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2019-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 262.739,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2019-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 262.217,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2019-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 261.997,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2019-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 261.567,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2019-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 261.186,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2019-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 260.766,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2018-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 260.063,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2018-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 259.439,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2018-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 258.917,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2018-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 258.368,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2018-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 257.891,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2018-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 257.699,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2018-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 257.399,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2018-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 257.145,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2018-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 256.63,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2018-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 256.271,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2018-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 255.711,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2018-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 255.204,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2017-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 254.344,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2017-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 253.816,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2017-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 253.526,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2017-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 252.812,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2017-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 252.535,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2017-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 251.985,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2017-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 251.746,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2017-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 251.43,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2017-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 251.227,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2017-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 250.944,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2017-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 250.998,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2017-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 250.467,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2016-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 249.92,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2016-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 249.481,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2016-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 249.142,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2016-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 248.842,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2016-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 248.423,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2016-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 247.829,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2016-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 247.54,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2016-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 247.137,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2016-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 246.551,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2016-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 245.913,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2016-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 245.51,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2016-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 244.955,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2015-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 244.547,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2015-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 244.241,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2015-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 243.768,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2015-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 243.316,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2015-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 242.817,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2015-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 242.565,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2015-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 242.064,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2015-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 241.688,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2015-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 241.346,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2015-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 240.755,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2015-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 240.172,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2015-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 239.811,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2014-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 239.584,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2014-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 239.458,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2014-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 239.191,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2014-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 238.786,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2014-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 238.405,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2014-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 238.195,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2014-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 237.837,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2014-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 237.529,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2014-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 237.072,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2014-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 236.625,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2014-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 236.185,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2014-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 235.961,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2013-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 235.759,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2013-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 235.359,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2013-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 234.921,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2013-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 234.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2013-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 234.336,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2013-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 233.88,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2013-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 233.35,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2013-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 232.996,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2013-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 232.832,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2013-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 232.794,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2013-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 232.569,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2013-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 232.229,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2012-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 231.725,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2012-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 231.33,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2012-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 231.024,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2012-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 230.659,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2012-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 230.233,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2012-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 229.97,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2012-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 229.623,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2012-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 229.224,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2012-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 228.905,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2012-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 228.478,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2012-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 228.034,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2012-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 227.877,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2011-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 227.405,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2011-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 226.899,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2011-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 226.506,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2011-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 226.118,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2011-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 225.862,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2011-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 225.218,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2011-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 224.697,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2011-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 224.175,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2011-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 223.727,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2011-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 223.454,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2011-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 223.213,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2011-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 222.803,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2010-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 222.343,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2010-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 222.149,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2010-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 221.83,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2010-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 221.711,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2010-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 221.509,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2010-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 221.363,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2010-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 221.194,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2010-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 220.962,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2010-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 220.822,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2010-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 220.783,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2010-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 220.731,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2010-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 220.633,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2009-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 220.881,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2009-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 220.666,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2009-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 220.501,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2009-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 219.92,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2009-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 219.496,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2009-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 219.263,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2009-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 219.112,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2009-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 218.904,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2009-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 218.706,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2009-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 218.253,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2009-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 217.792,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2009-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 217.346,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2008-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 216.925,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2008-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 216.947,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2008-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 216.788,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2008-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 216.713,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2008-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 216.393,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2008-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 215.965,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2008-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 215.424,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2008-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 214.936,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2008-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 214.56,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2008-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 214.42,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2008-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 213.939,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2008-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 213.771,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2007-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 213.168,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2007-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 212.66,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2007-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 212.077,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2007-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 211.554,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2007-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 211.119,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2007-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 210.773,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2007-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 210.392,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2007-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 210.058,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2007-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 209.747,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2007-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 209.418,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2007-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 209.135,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2007-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 208.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2006-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 208.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2006-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 207.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2006-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 207.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2006-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 207.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2006-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 206.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2006-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 206.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2006-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 205.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2006-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 205.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2006-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 204.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2006-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 204.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2006-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 203.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2006-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 203.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2005-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 202.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2005-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 202.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2005-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 202,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2005-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 201.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2005-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 201.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2005-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 200.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2005-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 200.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2005-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 200.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2005-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 200.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2005-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 200.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2005-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 199.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2005-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 199,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2004-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 198.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2004-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 198.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2004-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 197.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2004-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 197.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2004-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 196.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2004-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 196.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2004-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 196.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2004-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 196.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2004-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 195.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2004-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 195.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2004-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 194.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2004-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 194.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2003-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 194.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2003-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 194,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2003-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 194,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2003-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 193.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2003-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 193.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2003-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 193.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2003-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 193,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2003-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 192.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2003-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 192.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2003-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 192.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2003-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 192.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2003-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 192.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2002-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 192.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2002-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 191.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2002-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 191.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2002-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 191.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2002-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 191.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2002-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 190.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2002-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 190.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2002-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 190,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2002-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 189.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2002-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 189.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2002-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 189.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2002-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 188.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2001-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 188.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2001-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 188.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2001-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 187.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2001-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 187.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2001-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 186.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2001-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 186.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2001-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 186,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2001-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 185.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2001-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 185.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2001-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 184.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2001-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 184.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2001-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 183.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2000-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 183.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2000-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 183.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2000-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 182.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2000-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 182.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2000-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 181.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2000-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 181.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2000-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 181.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2000-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 180.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2000-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 180.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2000-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 180,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2000-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 179.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Core Index SA_1M",
+      "date": "2000-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 179.3,
+      "estimates": null
+    }
+  ]
+}

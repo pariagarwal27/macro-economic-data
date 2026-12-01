@@ -17,8 +17,8 @@ test("weighted contribution history renders month stacks and a separate publishe
 test("unweighted PCE and retail show a headline line without adding component rates", () => {
   const ratesOnly = rows.map(row => ({...row, current:null, effectHistory:undefined, history:row.rateHistory!}));
   const html = renderToStaticMarkup(<ReleaseHistoryChart title="Retail sales" period="2026-09" mode="mom" rows={ratesOnly} headlineHistory={[{period:"2026-09",value:0.8}]} rateLabel="Sales change" />);
-  assert.match(html, /Weighted contributions are unavailable/);
-  assert.match(html, /component rates are not additive/);
+  assert.match(html, /Component rates are not weighted contributions and are not stacked/);
+  assert.match(html, /Published Retail sales MoM/);
   assert.doesNotMatch(html, /class="history-stack"/);
 });
 test("rate-only component history remains inspectable if no headline is available", () => {

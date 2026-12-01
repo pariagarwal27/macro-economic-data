@@ -23,8 +23,10 @@ try {
   assert.equal(await first.tick(), 'refreshed');
   assert.equal(runs, 1);
   assert.equal(await new CalendarRefreshScheduler(options).tick(), 'not-due', 'Restart must retain the last success');
-  const later = new CalendarRefreshScheduler({ ...options, now: () => options.now() + 86_400_001 });
-  assert.equal(await later.tick(), 'refreshed', 'Refresh stale schedules daily, without waiting for next week');
+  const beforeWeeklyRefresh = new CalendarRefreshScheduler({ ...options, now: () => options.now() + 6 * 86_400_000 });
+  assert.equal(await beforeWeeklyRefresh.tick(), 'not-due', 'Wait for the seven-day refresh interval');
+  const later = new CalendarRefreshScheduler({ ...options, now: () => options.now() + 7 * 86_400_000 + 1 });
+  assert.equal(await later.tick(), 'refreshed', 'Refresh stale schedules after seven days');
   const afterRelease = new CalendarRefreshScheduler({ ...options,
     statePath: path.join(root, 'after-release.json'),
     isReleaseDue: async ({ since, now }) => Date.parse(since) < Date.parse('2026-10-07T13:30:00Z') && now >= Date.parse('2026-10-07T13:30:00Z'),

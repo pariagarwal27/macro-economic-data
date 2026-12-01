@@ -24,11 +24,11 @@ import {
   gte,
   inArray,
   lt,
-  sql,
 } from "drizzle-orm";
 import { getActiveLiveMapping, getSourceConfig, isUsCpiLsegOnlyMetric, isUsCpiMetric, shouldMergeHistoricalBackfill } from "../src/ingest/source-registry";
 import { investingToCatalogScale } from "@/catalog/investing-map";
 import { getClient, getDb } from "@/db";
+import { ensureReleaseHistory } from "../src/db/release-history";
 import {
   calendarEvents,
   ingestRuns,
@@ -38,6 +38,7 @@ import {
   sourceHandles,
 } from "@/db/schema";
 import { computeSurprise } from "@/lib/surprise";
+import { sanitizeErrorMessage } from "@/lib/sanitize-error";
 import {
   annualized3mFromIndex,
   annualized3mFromMom,
@@ -59,7 +60,6 @@ import { fetchFredSeries, mapPool } from "../src/ingest/fred";
 import { fetchEurostatPreset } from "../src/ingest/eurostat";
 import { fetchOnsSeries } from "../src/ingest/ons";
 import {
-  fetchEcbSpfHicp1y,
   fetchEcbSpfSeries,
   fetchEcbSpfCalendarYearHistory,
   fetchEcbCesInflation1y,
@@ -72,7 +72,7 @@ import {
   fetchEcbSafeInputCostExpectations,
   fetchEcbSafeWageExpectations,
 } from "../src/ingest/ecb-safe";
-import { fetchBoeInflationExpectations1y, fetchBoeInflationExpectations } from "../src/ingest/boe-inflation-attitudes";
+import { fetchBoeInflationExpectations } from "../src/ingest/boe-inflation-attitudes";
 import {
   fetchBoeDmpWages,
   fetchBoeDmpSeries,
@@ -234,6 +234,7 @@ export async function ensureSchema(): Promise<void> {
   }
   // Existing DBs created before expected_value
   await ensureColumn("releases", "expected_value", "REAL");
+  await ensureReleaseHistory(client);
 }
 
 export async function seedCatalog(opts?: { cleanupOrphans?: boolean; metricIds?: string[] }): Promise<void> {
@@ -288,7 +289,10 @@ export async function seedCatalog(opts?: { cleanupOrphans?: boolean; metricIds?:
   if (opts?.cleanupOrphans !== false) {
     const existing = await db.select({ id: metrics.id }).from(metrics);
     for (const row of existing) {
-      if (!catalogIds.has(row.id)) {
+      if (!catalogIds.has(row.id) && !(await client.execute({
+        sql: "SELECT metric_id FROM metric_period_values WHERE metric_id=? UNION SELECT metric_id FROM imported_release_history_metrics WHERE metric_id=? LIMIT 1",
+        args: [row.id, row.id],
+      })).rows.length) {
         await client.execute({
           sql: "DELETE FROM observations WHERE metric_id = ?",
           args: [row.id],
@@ -803,6 +807,12 @@ async function loadLiveRaw(
       if (points?.length) {
         return { points, note: `Live BLS API ${metric.seriesId}` };
       }
+    }
+    if (metric.source === "census") {
+      return {
+        points: await fetchCensusRetailSeries(metric.id),
+        note: `Live Census MARTS ${metric.seriesId}`,
+      };
     }
     // Catalog native official sources
     if (metric.source === "ons") {
@@ -1350,13 +1360,6 @@ function parseCsvLine(line: string): string[] {
   return out;
 }
 
-const SPF_SERIES_MAP = {
-  SPF_HICP_P12M: "SPF_HICP_P12M",
-  SPF_CORE_P12M: "SPF_CORE_P12M",
-  SPF_HICP_LT: "SPF_HICP_LT",
-  SPF_ASSU_LAB_P12M: "SPF_ASSU_LAB_P12M",
-} as const satisfies Record<string, EcbSpfSeries>;
-
 async function fetchBoeBySeriesId(seriesId: string) {
   if (seriesId === "UK_INFL_COMP_5Y" || seriesId === "UK_INFL_COMP_10Y" || seriesId === "UK_INFL_COMP_5Y5Y") {
     return fetchBoeDailyInflationCompensation(seriesId);
@@ -1494,7 +1497,7 @@ const liveCaches: LiveCaches =
         } catch (err) {
           console.warn(
             `[live] ${metric.id} official fetch failed:`,
-            err instanceof Error ? err.message : err
+            sanitizeErrorMessage(err)
           );
         }
 
@@ -1524,7 +1527,7 @@ const liveCaches: LiveCaches =
         via: primary.via === "primary" ? "live" as const : "fred" as const,
       };
     } catch (err) {
-      const message = err instanceof Error ? err.message : String(err);
+      const message = sanitizeErrorMessage(err);
       console.warn(`[ingest] ${metric.id}: ${message}`);
       return { ok: false as const, metricId: metric.id, error: message };
     }

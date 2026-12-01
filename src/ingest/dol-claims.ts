@@ -3,6 +3,7 @@ import type { RawPoint } from "./transforms";
 import { isFreshReleaseFetch } from "./release-fetch-context.js";
 
 type DolClaims = {
+  publishedAt?: string | null;
   initial: RawPoint[];
   continuing: RawPoint[];
   initialAverage: RawPoint[];
@@ -78,19 +79,14 @@ async function fromFred(): Promise<{
     throw new Error("FRED claims series are missing their latest observations");
   }
   return {
-    initial: [latest(initial.points)!],
-    continuing: [latest(continuing.points)!],
+    initial: initial.points,
+    continuing: continuing.points,
     initialAverage: initialAverage.points,
     continuingAverage: continuingAverage.points,
   };
 }
 
-async function fromPdf(): Promise<{
-  initial: RawPoint[];
-  continuing: RawPoint[];
-  initialAverage: RawPoint[];
-  continuingAverage: RawPoint[];
-}> {
+async function fromPdf(): Promise<DolClaims> {
   // Start the download immediately, while the cold PDF modules load.
   const download = fetch("https://www.dol.gov/ui/data.pdf", {
     cache: "no-store",
@@ -130,7 +126,8 @@ async function fromPdf(): Promise<{
    */
   const initial = extractInitialClaimsRelease(text);
   const continuing = extractContinuingClaimsRelease(text);
-  const averages = extractFourWeekAverages(text, initial?.date, continuing?.date);
+  const table = extractClaimsTable(text);
+  const averages = extractFourWeekAverages(text, table, initial?.date, continuing?.date);
 
   if (!initial) {
     throw new Error("DOL PDF: no initial claims figure");
@@ -139,33 +136,49 @@ async function fromPdf(): Promise<{
     throw new Error("DOL PDF: historical four-week averages table could not be parsed");
   }
 
+  const [initialSection, continuingSection = ""] = text.split(
+    /advance\s+seasonally\s+adjusted\s+insured\s+unemployment\s+rate/i
+  );
   return {
-    initial: [
-      {
-        date: initial.date,
-        value: initial.value,
-      },
-    ],
-
-    continuing: continuing
-      ? [
-          {
-            date: continuing.date,
-            value: continuing.value,
-          },
-        ]
-      : [],
+    publishedAt: bulletinPublishedAt(text),
+    initial: mergeOfficialPoints(table.initial.filter(point => point.date <= initial.date), claimsWithPreviousRevision(initialSection, initial)),
+    continuing: continuing ? mergeOfficialPoints(table.continuing.filter(point => point.date <= continuing.date),
+      claimsWithPreviousRevision(continuingSection.split(/UNADJUSTED\s+DATA/i)[0], continuing)) : [],
     initialAverage: averages.initial,
     continuingAverage: averages.continuing,
   };
 }
 
+function bulletinPublishedAt(text: string): string | null {
+  const header = text.match(/(\d{1,2}):(\d{2})\s*(a\.?m\.?|p\.?m\.?)\s*\((?:Eastern|ET)\)\s*[A-Za-z]+,?\s+([A-Za-z]+\s+\d{1,2},\s*20\d{2})/i);
+  if (!header) return null;
+  const date = parseDolDate(header[4]);
+  if (!date) return null;
+  const easternHourAtNoonUtc = Number(new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/New_York", hourCycle: "h23", hour: "numeric",
+  }).format(new Date(`${date}T12:00:00Z`)));
+  const hour = Number(header[1]) % 12 + (header[3].toLowerCase().startsWith("p") ? 12 : 0);
+  const utc = new Date(`${date}T00:00:00Z`);
+  utc.setUTCHours(hour + 12 - easternHourAtNoonUtc, Number(header[2]));
+  return utc.toISOString();
+}
+
+function claimsWithPreviousRevision(section: string, current: RawPoint): RawPoint[] {
+  const previous = section.match(/previous\s+week(?:'s|’s)\s+level\s+was\s+revised\b[^.;]{0,140}?\bto\s+([0-9,]+)/i);
+  if (!previous) return [current];
+  const value = Number(previous[1].replace(/,/g, ""));
+  if (!Number.isFinite(value) || value < 1000) return [current];
+  const date = new Date(`${current.date}T00:00:00Z`);
+  date.setUTCDate(date.getUTCDate() - 7);
+  return [{ date: date.toISOString().slice(0, 10), value }, current];
+}
+
 function extractFourWeekAverages(
   text: string,
+  table: ReturnType<typeof extractClaimsTable>,
   initialDate?: string,
   continuingDate?: string
 ): { initial: RawPoint[]; continuing: RawPoint[] } {
-  const table = extractAverageTable(text);
   const insuredSectionStart = text.search(/advance\s+seasonally\s+adjusted\s+insured\s+unemployment\s+rate/i);
   const unadjustedSectionStart = text.search(/UNADJUSTED\s+DATA/i);
   const initialSection = insuredSectionStart >= 0 ? text.slice(0, insuredSectionStart) : text;
@@ -174,34 +187,35 @@ function extractFourWeekAverages(
     : "";
 
   return {
-    initial: mergeOfficialAveragePoints(table.initial, extractAveragePoints(initialSection, initialDate)),
-    continuing: mergeOfficialAveragePoints(table.continuing, extractAveragePoints(continuingSection, continuingDate)),
+    initial: mergeOfficialPoints(table.initialAverage.filter(point => !initialDate || point.date <= initialDate),
+      extractAveragePoints(initialSection, initialDate)),
+    continuing: mergeOfficialPoints(table.continuingAverage.filter(point => !continuingDate || point.date <= continuingDate),
+      extractAveragePoints(continuingSection, continuingDate)),
   };
 }
 
-/** DOL's release table contains dated averages in thousands, including its historical revisions. */
-function extractAverageTable(text: string): { initial: RawPoint[]; continuing: RawPoint[] } {
+/** DOL's release table contains dated counts and averages in thousands. */
+function extractClaimsTable(text: string) {
+  const result = { initial: [] as RawPoint[], continuing: [] as RawPoint[],
+    initialAverage: [] as RawPoint[], continuingAverage: [] as RawPoint[] };
   const tableStart = text.search(/Seasonally\s+Adjusted\s+US\s+Weekly\s+UI\s+Claims\s*\(in\s+thousands\)/i);
-  if (tableStart < 0) return { initial: [], continuing: [] };
+  if (tableStart < 0) return result;
 
   const rowsText = text.slice(tableStart);
   const rowPattern = /([A-Z][a-z]+\s+\d{1,2},?\s+20\d{2})\s+([0-9,]+)\s+([+-]?[0-9,]+)\s+([0-9,]+\.\d{2})\s+([0-9,]+)\s+([+-]?[0-9,]+)\s+([0-9,]+\.\d{2})\s+[0-9.]+/g;
-  const initial: RawPoint[] = [];
-  const continuing: RawPoint[] = [];
-
   for (const match of rowsText.matchAll(rowPattern)) {
     const date = parseDolDate(match[1]);
-    const initialAverage = Number(match[4]?.replace(/,/g, ""));
-    const continuingAverage = Number(match[7]?.replace(/,/g, ""));
-    if (!date || !Number.isFinite(initialAverage) || !Number.isFinite(continuingAverage)) continue;
-    initial.push({ date, value: Math.round(initialAverage * 1000) });
-    continuing.push({ date, value: Math.round(continuingAverage * 1000) });
+    if (!date) continue;
+    for (const [key, index] of [["initial", 2], ["initialAverage", 4], ["continuing", 5], ["continuingAverage", 7]] as const) {
+      const value = Number(match[index].replace(/,/g, ""));
+      if (Number.isFinite(value)) result[key].push({ date, value: Math.round(value * 1000) });
+    }
   }
 
-  return { initial, continuing };
+  return result;
 }
 
-function mergeOfficialAveragePoints(tablePoints: RawPoint[], releasePoints: RawPoint[]): RawPoint[] {
+function mergeOfficialPoints(tablePoints: RawPoint[], releasePoints: RawPoint[]): RawPoint[] {
   const byDate = new Map(tablePoints.map((point) => [point.date, point]));
   for (const point of releasePoints) byDate.set(point.date, point);
   return [...byDate.values()].sort((a, b) => a.date.localeCompare(b.date));

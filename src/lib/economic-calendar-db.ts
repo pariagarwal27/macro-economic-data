@@ -1,6 +1,7 @@
 import { createClient } from "@libsql/client";
 import path from "path";
 import fs from "node:fs";
+import { pathToFileURL } from "node:url";
 
 export type ScheduledCalendarRow = {
   metricId: string;
@@ -17,22 +18,34 @@ export type ScheduledCalendarRow = {
   releaseTimeKind?: string | null;
 };
 
-export async function getEconomicCalendarRows(options?: { includeUnscheduled?: boolean; history?: boolean }): Promise<
-  ScheduledCalendarRow[]
-> {
-  const seedPath = path.join(
-    process.cwd(),
-    "Economic_calendar",
-    "economic_calendar.db"
-  );
-  const dbPath = path.resolve(process.env.CALENDAR_DB_PATH ?? seedPath);
+export type CalendarRefreshStatus = {
+  lastAttemptAt: string | null;
+  lastSuccessAt: string | null;
+  status: "running" | "partial" | "success" | "failed" | null;
+  lastError: string | null;
+  failedFetchers: string[];
+  sourceErrorCount: number;
+};
 
+function calendarDatabasePath() {
+  const seedPath = path.join(process.cwd(), "Economic_calendar", "economic_calendar.db");
+  return { seedPath, dbPath: path.resolve(process.env.CALENDAR_DB_PATH ?? seedPath) };
+}
+
+function ensureCalendarDatabase(dbPath: string, seedPath: string) {
   if (dbPath !== seedPath && !fs.existsSync(dbPath)) {
     fs.mkdirSync(path.dirname(dbPath), { recursive: true });
     fs.copyFileSync(seedPath, dbPath, fs.constants.COPYFILE_EXCL);
   }
+}
+
+export async function getEconomicCalendarRows(options?: { includeUnscheduled?: boolean; history?: boolean }): Promise<
+  ScheduledCalendarRow[]
+> {
+  const { seedPath, dbPath } = calendarDatabasePath();
+  ensureCalendarDatabase(dbPath, seedPath);
   const client = createClient({
-    url: `file:${dbPath.replace(/\\/g, "/")}`,
+    url: pathToFileURL(dbPath).href,
   });
 
   try {
@@ -107,6 +120,44 @@ export async function getEconomicCalendarRows(options?: { includeUnscheduled?: b
           ? null
           : String(row.updated_at),
     }));
+  } finally {
+    client.close();
+  }
+}
+
+export async function getEconomicCalendarRefreshStatus(): Promise<CalendarRefreshStatus | null> {
+  const { seedPath, dbPath } = calendarDatabasePath();
+  ensureCalendarDatabase(dbPath, seedPath);
+  const client = createClient({ url: pathToFileURL(dbPath).href });
+  try {
+    const columns = await client.execute("PRAGMA table_info(calendar_refresh_status)");
+    if (!columns.rows.length) return null;
+    const result = await client.execute(`
+      SELECT last_attempt_at, last_success_at, status, last_error,
+             failed_fetchers_json, source_error_count
+      FROM calendar_refresh_status
+      WHERE singleton = 1
+      LIMIT 1
+    `);
+    const row = result.rows[0];
+    if (!row) return null;
+    let failedFetchers: string[] = [];
+    try {
+      const parsed = JSON.parse(String(row.failed_fetchers_json ?? "[]"));
+      if (Array.isArray(parsed)) failedFetchers = parsed.filter((item): item is string => typeof item === "string");
+    } catch { /* A malformed optional warning must not make the calendar unavailable. */ }
+    const rawStatus = String(row.status ?? "");
+    const status = ["running", "partial", "success", "failed"].includes(rawStatus)
+      ? rawStatus as CalendarRefreshStatus["status"]
+      : null;
+    return {
+      lastAttemptAt: row.last_attempt_at == null ? null : String(row.last_attempt_at),
+      lastSuccessAt: row.last_success_at == null ? null : String(row.last_success_at),
+      status,
+      lastError: row.last_error == null ? null : String(row.last_error),
+      failedFetchers,
+      sourceErrorCount: Number(row.source_error_count ?? 0),
+    };
   } finally {
     client.close();
   }

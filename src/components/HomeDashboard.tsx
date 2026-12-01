@@ -8,6 +8,7 @@ import { OverviewChart } from "./OverviewChart";
 import { InflationOverviewChart } from "./InflationOverviewChart";
 import { ExpectationsOverviewChart } from "./ExpectationsOverviewChart";
 import { EconomicCalendarSidebar } from "./EconomicCalendarSidebar";
+import { ReleaseReminderNotifications } from "./ReleaseReminderNotifications";
 import { buildOverviewSeries, latestOverviewInflationMovement, latestOverviewMovement, OVERVIEW_METRICS, OVERVIEW_REGIONS, overviewPeriodLabel, type OverviewIndicator, type OverviewPayload } from "@/lib/overview-data";
 import { formatLiveSourceLabel } from "@/lib/live-source-label";
 import { getClientJsonCache, refreshClientJson } from "@/lib/client-json-cache";
@@ -114,5 +115,10 @@ export function HomeDashboard() {
         }
       }} />
     </aside>
+    <ReleaseReminderNotifications onOpenRelease={metric => {
+      if (metric.region === "US" || metric.region === "UK" || metric.region === "EA") {
+        router.push(`/country/${metric.region.toLowerCase()}?openMetric=${encodeURIComponent(metric.metricId)}`);
+      }
+    }} />
   </div>;
 }

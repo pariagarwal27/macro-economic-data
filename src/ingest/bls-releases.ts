@@ -70,12 +70,14 @@ export function parseBlsEmpsitRelease(html: string) {
 
 export async function fetchBlsCpiRelease(): Promise<{
   cpiMom: RawPoint | null;
+  cpiMomHistory: RawPoint[];
   cpiYoy: RawPoint | null;
   coreMom: RawPoint | null;
   coreYoy: RawPoint | null;
   period: string | null;
 }> {
   const res = await fetch("https://www.bls.gov/news.release/cpi.nr0.htm", {
+    cache: "no-store",
     headers: {
       "User-Agent": "Mozilla/5.0 (compatible; macro-economy-tracker/1.0)",
       Accept: "text/html",
@@ -84,9 +86,7 @@ export async function fetchBlsCpiRelease(): Promise<{
   if (!res.ok) throw new Error(`BLS CPI HTML ${res.status}`);
   const text = (await res.text()).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
 
-  const period = text.match(
-    /\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+(20\d{2})\b/i
-  );
+  const period = text.match(/\bCONSUMER PRICE INDEX\s*[-–—]\s*([A-Za-z]+)\s+(20\d{2})\b/i);
   const date = period ? monthYearToDate(period[1], period[2]) : null;
 
   // MoM: catch rose/fell/increased/decreased/unchanged and apply sign.
@@ -118,9 +118,24 @@ export async function fetchBlsCpiRelease(): Promise<{
       /all items less food and energy index (increased|decreased|rose|fell)\s+(\d+\.\d+)\s*percent over the year/i
     );
 
+  const cpiMom = mom && date ? { date, value: signedPct(mom[1], mom[2]) } : null;
+  const cpiMomHistory = cpiMom ? [cpiMom] : [];
+  const comparison = mom && (mom[1] === "was unchanged" || mom[2]) ? text.slice(mom.index! + mom[0].length).match(
+    /^\s+in\s+[A-Za-z]+,?\s+after\s+(rising|falling|increasing|decreasing)\s+(\d+(?:\.\d+)?)\s+percent\s+in\s+([A-Za-z]+)\b/i
+  ) : null;
+  if (comparison && date) {
+    const previous = new Date(`${date}T00:00:00Z`);
+    previous.setUTCMonth(previous.getUTCMonth() - 1);
+    const previousDate = previous.toISOString().slice(0, 10);
+    if (monthYearToDate(comparison[3], previousDate.slice(0, 4)) === previousDate) {
+      const direction = /falling|decreasing/i.test(comparison[1]) ? -1 : 1;
+      cpiMomHistory.unshift({ date: previousDate, value: direction * Number(comparison[2]) });
+    }
+  }
   return {
     period: date,
-    cpiMom: mom && date ? { date, value: signedPct(mom[1], mom[2]) } : null,
+    cpiMom,
+    cpiMomHistory,
     cpiYoy: yoy && date ? { date, value: signedPct(yoy[1], yoy[2]) } : null,
     coreMom:
       coreMom && date

@@ -1,0 +1,136 @@
+{
+  "input_sha256": "4ef7c1fbced529ffd0c4f90328ddc1debe6096dc74c67ee828b1379c32d2dbc4",
+  "metadata_sha256": "4a5d8730d544570618d5d0fa296d4d61f8c22766a24927c200c724a476d867f0",
+  "config": {
+    "window": "rolling120",
+    "max_depth": 2,
+    "num_leaves": 4,
+    "min_child_samples": 20,
+    "n_estimators": 100,
+    "learning_rate": 0.03
+  },
+  "compact_features": [
+    "current_consensus",
+    "previous_nfp",
+    "previous_surprise",
+    "initial_claims_4week_avg",
+    "initial_claims_4week_change",
+    "continuing_claims_4week_avg",
+    "continuing_claims_4week_change",
+    "jolts_openings_change",
+    "jolts_hires_change",
+    "ism_mfg_employment_latest",
+    "ism_services_employment_latest",
+    "adp_current_change",
+    "adp_current_surprise"
+  ],
+  "candidate_count": 75,
+  "results": {
+    "validation_2021_2023": {
+      "consensus": {
+        "months": 36,
+        "mae": 146.91666666666666,
+        "rmse": 215.0274530276438,
+        "bias": -12.25,
+        "mae_improvement_vs_consensus": 0.0,
+        "paired_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "interval_months": 36,
+        "interval_coverage": 0.7777777777777778,
+        "interval_mean_width": 516.5555555555555
+      },
+      "original_lightgbm": {
+        "months": 36,
+        "mae": 143.18029839656535,
+        "rmse": 216.0627918653677,
+        "bias": 3.284534532961262,
+        "mae_improvement_vs_consensus": 3.7363682701013112,
+        "paired_bootstrap_95": [
+          -5.46446242842928,
+          12.55562974455198
+        ],
+        "interval_months": 36,
+        "interval_coverage": 0.8055555555555556,
+        "interval_mean_width": 547.7892774116585
+      },
+      "compact_lightgbm": {
+        "months": 36,
+        "mae": 147.2824212626078,
+        "rmse": 220.67288615789602,
+        "bias": 8.680920962628026,
+        "mae_improvement_vs_consensus": -0.3657545959411787,
+        "paired_bootstrap_95": [
+          -10.113234400005494,
+          9.395313467571292
+        ],
+        "interval_months": 36,
+        "interval_coverage": 0.7777777777777778,
+        "interval_mean_width": 544.3208315095659
+      },
+      "original_vs_compact_mae_improvement": 4.10212286604249,
+      "original_vs_compact_paired_bootstrap_95": [
+        -1.7491190647328525,
+        9.883897732237733
+      ]
+    },
+    "diagnostic_2024_onward": {
+      "consensus": {
+        "months": 33,
+        "mae": 65.24242424242425,
+        "rmse": 75.9718847517111,
+        "bias": -14.93939393939394,
+        "mae_improvement_vs_consensus": 0.0,
+        "paired_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "interval_months": 33,
+        "interval_coverage": 1.0,
+        "interval_mean_width": 450.90909090909093
+      },
+      "original_lightgbm": {
+        "months": 33,
+        "mae": 66.79490081637857,
+        "rmse": 78.21855830162342,
+        "bias": 10.447401025723183,
+        "mae_improvement_vs_consensus": -1.552476573954343,
+        "paired_bootstrap_95": [
+          -8.46839057149524,
+          5.149209708789825
+        ],
+        "interval_months": 33,
+        "interval_coverage": 0.9393939393939394,
+        "interval_mean_width": 461.677326371502
+      },
+      "compact_lightgbm": {
+        "months": 33,
+        "mae": 74.77164155600718,
+        "rmse": 83.87487915402195,
+        "bias": -1.1402403933148595,
+        "mae_improvement_vs_consensus": -9.52921731358293,
+        "paired_bootstrap_95": [
+          -15.189138762219335,
+          -4.037231483188958
+        ],
+        "interval_months": 33,
+        "interval_coverage": 1.0,
+        "interval_mean_width": 464.9901121496681
+      },
+      "original_vs_compact_mae_improvement": 7.9767407396285845,
+      "original_vs_compact_paired_bootstrap_95": [
+        2.517426611620362,
+        13.298170596684757
+      ]
+    }
+  },
+  "limitations": [
+    "Historical vintage and exact publication time are not certified for all features.",
+    "Consensus snapshots have no independently verified cutoff.",
+    "Existing audit masks are not equivalent to contemporaneous captures.",
+    "Previously examined periods are diagnostic, not a new holdout.",
+    "Reconstructed rolling forecasts and prior-error intervals are conditional on historical inputs.",
+    "Bootstrap intervals are descriptive; no model is promoted."
+  ]
+}

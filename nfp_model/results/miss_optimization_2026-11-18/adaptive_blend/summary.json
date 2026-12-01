@@ -1,0 +1,169 @@
+{
+  "status": "research_only_not_promoted",
+  "source": "C:\\Users\\pari.agarwal\\Downloads\\macro_economic_data_patched\\macro_economic_data - Copy\\nfp_model\\results\\compact_rebuild_2026-11-18-v4\\matched_frozen.csv",
+  "period": {
+    "first_month": "2021-12",
+    "last_month": "2026-09"
+  },
+  "selection": {
+    "rule": "Each origin uses only the prior 24 matched forecasts; after 12 prior rows, search 0.10 blend weights and 0.025 probability thresholds. Keep settings at least as accurate as prior-window majority, then maximize balanced accuracy, miss recall, and total accuracy in that order.",
+    "window_months": 24,
+    "minimum_prior_months": 12,
+    "fallback": "frozen score at 0.50",
+    "candidate_features": [
+      "frozen dashboard score",
+      "chronological balanced-logistic probability"
+    ],
+    "weight_grid": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "threshold_grid": [
+      0.35,
+      0.375,
+      0.4,
+      0.425,
+      0.45,
+      0.475,
+      0.5,
+      0.525,
+      0.55,
+      0.575,
+      0.6,
+      0.625,
+      0.65
+    ]
+  },
+  "metrics": {
+    "matched58": {
+      "adaptive_blend": {
+        "months": 58,
+        "correct": 39,
+        "accuracy_pct": 67.24,
+        "balanced_accuracy_pct": 55.4,
+        "misses_caught": 4,
+        "misses_total": 19,
+        "miss_recall_pct": 21.05,
+        "beats_caught": 35,
+        "beats_total": 39,
+        "beat_recall_pct": 89.74,
+        "confusion": {
+          "correct_miss": 4,
+          "false_beat": 15,
+          "false_miss": 4,
+          "correct_beat": 35
+        }
+      },
+      "frozen_model": {
+        "months": 58,
+        "correct": 38,
+        "accuracy_pct": 65.52,
+        "balanced_accuracy_pct": 54.12,
+        "misses_caught": 4,
+        "misses_total": 19,
+        "miss_recall_pct": 21.05,
+        "beats_caught": 34,
+        "beats_total": 39,
+        "beat_recall_pct": 87.18,
+        "confusion": {
+          "correct_miss": 4,
+          "false_beat": 15,
+          "false_miss": 5,
+          "correct_beat": 34
+        }
+      },
+      "always_beat": {
+        "months": 58,
+        "correct": 39,
+        "accuracy_pct": 67.24,
+        "balanced_accuracy_pct": 50.0,
+        "misses_caught": 0,
+        "misses_total": 19,
+        "miss_recall_pct": 0.0,
+        "beats_caught": 39,
+        "beats_total": 39,
+        "beat_recall_pct": 100.0,
+        "confusion": {
+          "correct_miss": 0,
+          "false_beat": 19,
+          "false_miss": 0,
+          "correct_beat": 39
+        }
+      }
+    },
+    "2024_onward": {
+      "adaptive_blend": {
+        "months": 33,
+        "correct": 21,
+        "accuracy_pct": 63.64,
+        "balanced_accuracy_pct": 57.14,
+        "misses_caught": 2,
+        "misses_total": 14,
+        "miss_recall_pct": 14.29,
+        "beats_caught": 19,
+        "beats_total": 19,
+        "beat_recall_pct": 100.0,
+        "confusion": {
+          "correct_miss": 2,
+          "false_beat": 12,
+          "false_miss": 0,
+          "correct_beat": 19
+        }
+      },
+      "frozen_model": {
+        "months": 33,
+        "correct": 20,
+        "accuracy_pct": 60.61,
+        "balanced_accuracy_pct": 53.57,
+        "misses_caught": 1,
+        "misses_total": 14,
+        "miss_recall_pct": 7.14,
+        "beats_caught": 19,
+        "beats_total": 19,
+        "beat_recall_pct": 100.0,
+        "confusion": {
+          "correct_miss": 1,
+          "false_beat": 13,
+          "false_miss": 0,
+          "correct_beat": 19
+        }
+      },
+      "always_beat": {
+        "months": 33,
+        "correct": 19,
+        "accuracy_pct": 57.58,
+        "balanced_accuracy_pct": 50.0,
+        "misses_caught": 0,
+        "misses_total": 14,
+        "miss_recall_pct": 0.0,
+        "beats_caught": 19,
+        "beats_total": 19,
+        "beat_recall_pct": 100.0,
+        "confusion": {
+          "correct_miss": 0,
+          "false_beat": 14,
+          "false_miss": 0,
+          "correct_beat": 19
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Matched history has only 58 releases and is not an untouched prospective sample.",
+    "Consensus and predictor source vintages are not certified at the historical forecast cutoffs.",
+    "Selection grid and window are exploratory; prospective shadow forecasts are required before promotion."
+  ],
+  "selection_counts": {
+    "past_only_blend_search": 46,
+    "frozen_fallback_insufficient_history": 12
+  }
+}

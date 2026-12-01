@@ -6,6 +6,7 @@ export const runtime = "nodejs";
 
 export async function GET(req: NextRequest) {
   const months = Number(req.nextUrl.searchParams.get("months") ?? "12");
+  if (!Number.isSafeInteger(months) || months < 1) return NextResponse.json({ error: "Invalid months" }, { status: 400 });
   const data = await getDeskMatrixData({
     months: Math.min(Math.max(months, 3), 24),
   });

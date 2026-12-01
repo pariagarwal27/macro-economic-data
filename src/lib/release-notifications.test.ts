@@ -49,7 +49,11 @@ test("old backfills and future or invalid records do not open a card", () => {
 test("a committed release updates the visible history immediately without overwriting a newer vintage", () => {
   const existing = { "us-cpi-yoy": { history:[{date:"2026-08-01",value:3}], displayReleasedAt:"2026-09-01T13:30:00Z" } };
   const updated = mergeReleaseUpdates(existing, [release("us-cpi-yoy", 10)]);
-  assert.deepEqual(updated["us-cpi-yoy"].history.at(-1), {date:"2026-09-01",value:3.2});
+  assert.deepEqual(updated["us-cpi-yoy"].history.at(-1), {
+    date:"2026-09-01", value:3.2, releasedAt:release("us-cpi-yoy", 10).releasedAt,
+  });
   const newer = { "us-cpi-yoy": { history:[{date:"2026-09-01",value:4}], displayReleasedAt:"2026-10-29T13:30:00Z" } };
   assert.equal(mergeReleaseUpdates(newer, [release("us-cpi-yoy", 10)]), newer);
+  const revised = { "us-cpi-yoy": { history:[{date:"2026-09-01",value:4,releasedAt:"2026-10-29T13:30:00Z"}] } };
+  assert.equal(mergeReleaseUpdates(revised, [release("us-cpi-yoy", 10)]), revised);
 });

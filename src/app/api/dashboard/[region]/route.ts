@@ -12,7 +12,9 @@ import { buildThreeMonthMethodMap, buildThreeMonthTrend } from "@/lib/three-mont
 import { compactDashboardPayload } from "@/lib/dashboard-payload";
 import { PCE_EXPENDITURE_LINES } from "@/lib/pce-expenditure";
 import { getBlsCpiRelativeImportance } from "@/lib/bls-cpi-relative-importance";
-import { getLatestNfpForecast, getNextNfpForecastWindow } from "@/ingest/nfp-forecast";
+import { getNextNfpForecastWindow } from "@/ingest/nfp-forecast";
+import { getLatestNfpDirection } from "@/ingest/nfp-direction";
+import { nfpDirectionReadiness } from "@/lib/nfp-direction-live-model";
 
 const THREE_MONTH_METHODS = buildThreeMonthMethodMap(METRICS);
 
@@ -113,10 +115,11 @@ export async function GET(
 
     const payload = compactDashboardPayload(result);
     if (r === "US" && payload["us-nfp"]) {
-      const nfpForecastWindow = await getNextNfpForecastWindow();
+      const nfpDirectionWindow = await getNextNfpForecastWindow();
       Object.assign(payload["us-nfp"], {
-        nfpForecast: nfpForecastWindow ? await getLatestNfpForecast(nfpForecastWindow.targetMonth) : null,
-        nfpForecastWindow,
+        nfpDirection: nfpDirectionWindow ? await getLatestNfpDirection(nfpDirectionWindow.targetMonth) : null,
+        nfpDirectionWindow,
+        nfpDirectionReadiness: nfpDirectionReadiness(),
       });
     }
 

@@ -1,0 +1,2255 @@
+{
+  "count": 321,
+  "page": 1,
+  "total_pages": 1,
+  "page_size": 1000,
+  "results": [
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2026-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 156000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2026-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 102000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2026-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 67000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2026-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 83000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2026-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 147000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2026-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 100000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2026-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 148000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2026-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 25000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2026-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 84000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2025-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 52000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2025-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 82000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2025-10-31T00:00:00",
+      "releasedate": null,
+      "actual": -16000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2025-09-30T00:00:00",
+      "releasedate": null,
+      "actual": -22000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2025-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 91000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2025-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 232000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2025-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 239000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2025-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 134000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2025-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 89000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2025-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 112000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2025-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 206000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2025-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 144000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2024-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 88000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2024-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 42000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2024-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 189000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2024-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 286000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2024-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 372000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2024-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 245000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2024-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 154000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2024-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 63000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2024-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 30000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2024-03-31T00:00:00",
+      "releasedate": null,
+      "actual": -44000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2024-02-29T00:00:00",
+      "releasedate": null,
+      "actual": -37000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2024-01-31T00:00:00",
+      "releasedate": null,
+      "actual": -57000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2023-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 29000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2023-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 143000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2023-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 96000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2023-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 0,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2023-08-31T00:00:00",
+      "releasedate": null,
+      "actual": -249000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2023-07-31T00:00:00",
+      "releasedate": null,
+      "actual": -198000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2023-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 25000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2023-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 209000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2023-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 317000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2023-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 209000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2023-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 216000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2023-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 180000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2022-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 195000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2022-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 106000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2022-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 64000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2022-09-30T00:00:00",
+      "releasedate": null,
+      "actual": -81000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2022-08-31T00:00:00",
+      "releasedate": null,
+      "actual": -128000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2022-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 39000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2022-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 212000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2022-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 286000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2022-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 138000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2022-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 58000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2022-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 72000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2022-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 40000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2021-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 8000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2021-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 82000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2021-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 174000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2021-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 274000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2021-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 281000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2021-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 211000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2021-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 136000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2021-05-31T00:00:00",
+      "releasedate": null,
+      "actual": -12000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2021-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 40000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2021-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 46000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2021-02-28T00:00:00",
+      "releasedate": null,
+      "actual": -14000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2021-01-31T00:00:00",
+      "releasedate": null,
+      "actual": -53000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2020-12-31T00:00:00",
+      "releasedate": null,
+      "actual": -89000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2020-11-30T00:00:00",
+      "releasedate": null,
+      "actual": -133000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2020-10-31T00:00:00",
+      "releasedate": null,
+      "actual": -253000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2020-09-30T00:00:00",
+      "releasedate": null,
+      "actual": -277000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2020-08-31T00:00:00",
+      "releasedate": null,
+      "actual": -218000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2020-07-31T00:00:00",
+      "releasedate": null,
+      "actual": -243000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2020-06-30T00:00:00",
+      "releasedate": null,
+      "actual": -342000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2020-05-31T00:00:00",
+      "releasedate": null,
+      "actual": -472000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2020-04-30T00:00:00",
+      "releasedate": null,
+      "actual": -284000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2020-03-31T00:00:00",
+      "releasedate": null,
+      "actual": -81000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2020-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 176000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2020-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 196000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2019-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 161000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2019-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 130000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2019-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 1000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2019-09-30T00:00:00",
+      "releasedate": null,
+      "actual": -67000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2019-08-31T00:00:00",
+      "releasedate": null,
+      "actual": -7000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2019-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 63000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2019-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 187000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2019-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 86000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2019-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 57000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2019-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 107000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2019-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 184000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2019-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 226000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2018-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 172000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2018-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 136000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2018-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 89000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2018-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 46000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2018-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 17000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2018-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 16000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2018-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 41000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2018-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 128000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2018-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 145000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2018-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 188000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2018-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 48000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2018-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 145000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2017-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 88000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2017-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 107000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2017-10-31T00:00:00",
+      "releasedate": null,
+      "actual": -41000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2017-09-30T00:00:00",
+      "releasedate": null,
+      "actual": -4000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2017-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 94000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2017-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 179000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2017-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 121000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2017-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 151000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2017-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 109000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2017-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 103000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2017-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 54000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2017-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 55000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2016-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 36000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2016-11-30T00:00:00",
+      "releasedate": null,
+      "actual": -1000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2016-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 18000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2016-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 65000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2016-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 101000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2016-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 177000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2016-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 177000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2016-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 159000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2016-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 65000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2016-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 34000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2016-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 44000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2016-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 106000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2015-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 209000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2015-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 294000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2015-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 250000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2015-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 223000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2015-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 162000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2015-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 57000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2015-06-30T00:00:00",
+      "releasedate": null,
+      "actual": -48000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2015-05-31T00:00:00",
+      "releasedate": null,
+      "actual": -67000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2015-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 123000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2015-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 210000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2015-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 270000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2015-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 153000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2014-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 109000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2014-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 62000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2014-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 144000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2014-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 128000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2014-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 45000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2014-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 65000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2014-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 176000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2014-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 253000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2014-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 315000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2014-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 245000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2014-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 195000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2014-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 110000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2013-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 187000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2013-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 280000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2013-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 231000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2013-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 173000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2013-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 170000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2013-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 119000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2013-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 106000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2013-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 53000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2013-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 0,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2013-03-31T00:00:00",
+      "releasedate": null,
+      "actual": -61000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2013-02-28T00:00:00",
+      "releasedate": null,
+      "actual": -27000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2013-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 154000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2012-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 157000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2012-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 78000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2012-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 8000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2012-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 99000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2012-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 221000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2012-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 258000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2012-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 219000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2012-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 190000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2012-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 152000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2012-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 118000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2012-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 62000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2012-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 52000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2011-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 68000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2011-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 33000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2011-10-31T00:00:00",
+      "releasedate": null,
+      "actual": -39000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2011-09-30T00:00:00",
+      "releasedate": null,
+      "actual": -163000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2011-08-31T00:00:00",
+      "releasedate": null,
+      "actual": -166000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2011-07-31T00:00:00",
+      "releasedate": null,
+      "actual": -91000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2011-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 6000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2011-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 24000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2011-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 45000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2011-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 117000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2011-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 158000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2011-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 83000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2010-12-31T00:00:00",
+      "releasedate": null,
+      "actual": -61000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2010-11-30T00:00:00",
+      "releasedate": null,
+      "actual": -55000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2010-10-31T00:00:00",
+      "releasedate": null,
+      "actual": -17000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2010-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 193000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2010-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 195000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2010-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 277000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2010-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 179000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2010-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 120000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2010-04-30T00:00:00",
+      "releasedate": null,
+      "actual": -9000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2010-03-31T00:00:00",
+      "releasedate": null,
+      "actual": -89000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2010-02-28T00:00:00",
+      "releasedate": null,
+      "actual": -68000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2010-01-31T00:00:00",
+      "releasedate": null,
+      "actual": -27000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2009-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 33000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2009-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 16000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2009-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 66000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2009-09-30T00:00:00",
+      "releasedate": null,
+      "actual": -18000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2009-08-31T00:00:00",
+      "releasedate": null,
+      "actual": -79000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2009-07-31T00:00:00",
+      "releasedate": null,
+      "actual": -254000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2009-06-30T00:00:00",
+      "releasedate": null,
+      "actual": -279000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2009-05-31T00:00:00",
+      "releasedate": null,
+      "actual": -274000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2009-04-30T00:00:00",
+      "releasedate": null,
+      "actual": -267000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2009-03-31T00:00:00",
+      "releasedate": null,
+      "actual": -162000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2009-02-28T00:00:00",
+      "releasedate": null,
+      "actual": -127000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2009-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 4000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2008-12-31T00:00:00",
+      "releasedate": null,
+      "actual": -52000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2008-11-30T00:00:00",
+      "releasedate": null,
+      "actual": -56000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2008-10-31T00:00:00",
+      "releasedate": null,
+      "actual": -161000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2008-09-30T00:00:00",
+      "releasedate": null,
+      "actual": -142000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2008-08-31T00:00:00",
+      "releasedate": null,
+      "actual": -137000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2008-07-31T00:00:00",
+      "releasedate": null,
+      "actual": -10000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2008-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 38000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2008-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 73000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2008-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 92000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2008-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 108000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2008-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 149000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2008-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 144000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2007-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 156000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2007-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 151000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2007-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 118000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2007-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 98000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2007-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 62000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2007-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 120000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2007-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 128000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2007-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 139000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2007-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 30000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2007-03-31T00:00:00",
+      "releasedate": null,
+      "actual": -20000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2007-02-28T00:00:00",
+      "releasedate": null,
+      "actual": -29000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2007-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 13000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2006-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 31000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2006-11-30T00:00:00",
+      "releasedate": null,
+      "actual": -20000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2006-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 49000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2006-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 77000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2006-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 161000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2006-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 55000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2006-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 58000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2006-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 75000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2006-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 151000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2006-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 168000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2006-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 108000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2006-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 21000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2005-12-31T00:00:00",
+      "releasedate": null,
+      "actual": -48000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2005-11-30T00:00:00",
+      "releasedate": null,
+      "actual": -26000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2005-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 58000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2005-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 126000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2005-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 126000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2005-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 96000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2005-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 13000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2005-05-31T00:00:00",
+      "releasedate": null,
+      "actual": -14000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2005-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 33000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2005-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 116000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2005-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 167000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2005-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 182000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2004-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 155000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2004-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 147000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2004-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 80000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2004-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 48000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2004-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 14000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2004-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 15000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2004-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 11000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2004-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 28000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2004-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 50000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2004-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 155000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2004-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 143000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2004-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 114000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2003-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 48000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2003-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 67000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2003-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 49000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2003-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 30000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2003-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 29000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2003-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 94000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2003-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 127000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2003-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 141000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2003-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 61000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2003-03-31T00:00:00",
+      "releasedate": null,
+      "actual": -11000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2003-02-28T00:00:00",
+      "releasedate": null,
+      "actual": -1000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2003-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 58000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2002-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 175000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2002-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 110000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2002-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 115000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2002-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 2000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2002-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 61000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2002-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 52000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2002-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 136000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2002-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 107000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2002-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 87000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2002-03-31T00:00:00",
+      "releasedate": null,
+      "actual": -6000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2002-02-28T00:00:00",
+      "releasedate": null,
+      "actual": -6000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2002-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 34000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2001-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 88000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2001-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 68000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2001-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 36000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2001-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 8000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2001-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 20000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2001-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 36000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2001-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 84000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2001-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 81000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2001-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 26000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2001-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 74000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2001-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 102000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2001-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 109000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2000-12-31T00:00:00",
+      "releasedate": null,
+      "actual": -6000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2000-11-30T00:00:00",
+      "releasedate": null,
+      "actual": -49000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2000-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 0,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2000-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 87000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2000-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 123000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2000-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 122000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2000-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 106000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2000-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 133000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2000-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 99000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2000-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 40000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2000-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 39000,
+      "estimates": null
+    },
+    {
+      "qhcode": "UK Employment Change SA_1M",
+      "date": "2000-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 95000,
+      "estimates": null
+    }
+  ]
+}

@@ -52,13 +52,15 @@ export function PpiDrivers({ components, metrics, onComponentOpen, rootMetricId,
       if (!isMainOverview && node.children?.length) walk(node.children, depth + 1);
     });
     walk(primary);
+    const latestPeriod = nodes
+      .flatMap(({ node }) => (metrics[measure === "mom" ? node.momMetricId ?? "" : node.metricId ?? ""]?.history ?? []).map(point => point.date.slice(0, 7)))
+      .sort()
+      .at(-1) ?? null;
     return nodes.map(({ node, depth }): Row => {
       const yoy = metrics[node.metricId ?? ""];
       const mom = metrics[node.momMetricId ?? ""];
       const metric = measure === "mom" ? mom : yoy;
-      const dates = [...new Set((metric?.history ?? []).map(point => point.date.slice(0, 7)))].sort();
-      const period = dates.at(-1) ?? null;
-      return { node, depth, current: rate(metric, period ?? undefined), previous: period ? rate(metric, previousMonth(period)) : null, period };
+      return { node, depth, current: rate(metric, latestPeriod ?? undefined), previous: latestPeriod ? rate(metric, previousMonth(latestPeriod)) : null, period: latestPeriod };
     });
   }, [components, metrics, measure]);
   if (!rows.length) return <div className="drivers-empty">No published Final Demand or Intermediate Demand components are configured.</div>;
@@ -80,7 +82,7 @@ export function PpiDrivers({ components, metrics, onComponentOpen, rootMetricId,
       <div className="drivers-controls"><div className="drivers-toggle" role="group" aria-label="PPI component measure">{(["yoy", "mom"] as const).map(value => <button key={value} type="button" aria-pressed={measure === value} onClick={() => setMeasure(value)}>{value.toUpperCase()}</button>)}</div></div>
     </header>
     <div className="drivers-chart-panel drivers-contribution-panel"><div className="drivers-chart-heading"><h4>{measure === "yoy" ? "Year-over-year" : "Month-over-month"} component rates</h4><div className="drivers-chart-legend"><span><i className="drivers-current-key" />Latest published data · {monthLabel(latestPeriod)}</span><span>Hover a segment for its value</span></div></div>
-      <div className="drivers-chart-table-layout"><SunburstChart data={sunburstData} centerLabel="Published PPI rate" centerValue={headlineValue} period={monthLabel(latestPeriod)} unit="%" showLegend={false} highlightedId={hoveredComponent} onSelect={id => { const node = rowsById.get(id)?.node; if (node?.metricId) onComponentOpen(node.metricId, node.children ?? []); }} note="Slice size compares the magnitude of component inflation rates within each group. PPI component rates are not additive contributions; source weights are not available for this breakdown." />
+      <div className="drivers-chart-table-layout"><SunburstChart data={sunburstData} centerLabel="Published rate" centerValue={headlineValue} period={monthLabel(latestPeriod)} unit="%" showLegend={false} highlightedId={hoveredComponent} onSelect={id => { const node = rowsById.get(id)?.node; if (node?.metricId) onComponentOpen(node.metricId, node.children ?? []); }} note="Slice size compares the magnitude of component inflation rates within each group. PPI component rates are not additive contributions; source weights are not available for this breakdown." />
         <DriversBreakdownTable
           title="Published PPI component rates"
           unit={`${measure.toUpperCase()} · not weighted contributions`}

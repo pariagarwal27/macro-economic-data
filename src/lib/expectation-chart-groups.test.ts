@@ -49,6 +49,7 @@ test("model-based and UK professional expectations use the requested paired axes
   );
 
   assert.deepEqual([...EXPANDED_EXPECTATION_GROUP_IDS], [
+    "ea-inflation-expectations-professional",
     "us-inflation-expectations-market",
     "us-inflation-expectations-model",
   ]);

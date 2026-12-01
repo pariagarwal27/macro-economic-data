@@ -5,7 +5,7 @@ import { COUNTRY_META } from "@/catalog/hierarchy";
 import { HistoryChartViewport } from "@/components/HistoryChartViewport";
 import { ChartTrace } from "@/components/ChartTrace";
 import { filterHistoryByYearRange, filterHistoryToTrailing12Months } from "@/lib/history-range";
-import { OVERVIEW_REGIONS, overviewAxisDigits, overviewAxisDomain, overviewAxisTicks, overviewRegionAxisTicks, type OverviewChartPoint, type OverviewIndicator } from "@/lib/overview-data";
+import { OVERVIEW_REGIONS, overviewAxisDigits, overviewAxisDomain, overviewAxisTicks, overviewRegionAxisTicks, overviewValueAxisTicks, type OverviewChartPoint, type OverviewIndicator } from "@/lib/overview-data";
 
 const CONFIG = {
   inflation: { title: "Inflation", description: "CPI (US, UK) · HICP (Euro Area)", unit: "Year-on-year change (%)" },
@@ -26,12 +26,13 @@ const trendRegions = (indicator: OverviewIndicator) => indicator === "wage" ? ["
 
 export function OverviewChart({ indicator, data, loading }: { indicator: OverviewIndicator; data: OverviewChartPoint[]; loading: boolean }) {
   const config = CONFIG[indicator];
+  const trendUsesRightAxis = indicator === "wage" || indicator === "retail";
   return <figure className={`overview-chart overview-chart-${indicator}`} aria-labelledby={`overview-chart-${indicator}`}>
     <figcaption className="overview-chart-heading">
       <div><h2 id={`overview-chart-${indicator}`}>{config.title}</h2><p>{config.description}</p></div>
       <div className="overview-chart-legend" aria-label="Country legend">
-        {OVERVIEW_REGIONS.map(region => <span key={`${region}-primary`}><i style={{ background: color(region) }} aria-hidden="true" />{COUNTRY_META[region].name}{indicator === "unemployment" ? region === "EA" ? " · Rate (right)" : " · Rate (left)" : indicator === "inflation" ? region === "EA" ? " (HICP · YoY)" : " (CPI · YoY)" : indicator === "wage" ? `${region === "US" ? " (AHE" : region === "UK" ? " (Regular pay" : " (Labour cost index"} · YoY)` : indicator === "retail" ? " · YoY" : ""}</span>)}
-        {indicator !== "gdp" && indicator !== "inflation" && trendRegions(indicator).filter(region => data.some(point => typeof point[`${region}Trend`] === "number")).map(region => <span key={`${region}-trend`}><i className="is-three-month" style={{ borderColor: color(region) }} aria-hidden="true" />{COUNTRY_META[region].name} · {trendLabel(indicator, region)}</span>)}
+        {OVERVIEW_REGIONS.map(region => <span key={`${region}-primary`}><i style={{ background: color(region) }} aria-hidden="true" />{COUNTRY_META[region].name}{indicator === "unemployment" ? region === "EA" ? " · Rate (right)" : " · Rate (left)" : indicator === "inflation" ? region === "EA" ? " (HICP · YoY)" : " (CPI · YoY)" : indicator === "wage" ? `${region === "US" ? " (AHE" : region === "UK" ? " (Regular pay" : " (Labour cost index"} · YoY${trendUsesRightAxis ? " · left" : ""})` : indicator === "retail" ? ` · YoY${trendUsesRightAxis ? " · left" : ""}` : ""}</span>)}
+        {indicator !== "gdp" && indicator !== "inflation" && trendRegions(indicator).filter(region => data.some(point => typeof point[`${region}Trend`] === "number")).map(region => <span key={`${region}-trend`}><i className="is-three-month" style={{ borderColor: color(region) }} aria-hidden="true" />{COUNTRY_META[region].name} · {trendLabel(indicator, region)}{trendUsesRightAxis ? " · right" : ""}</span>)}
       </div>
     </figcaption>
     <div className="overview-chart-unit">{config.unit}</div>
@@ -40,20 +41,21 @@ export function OverviewChart({ indicator, data, loading }: { indicator: Overvie
         const visibleData = isDefaultWindow ? filterHistoryToTrailing12Months(data) : filterHistoryByYearRange(data, fromYear, toYear);
         const hasData = visibleData.some(point => OVERVIEW_REGIONS.some(region => point[region] !== null));
         const yTicks = overviewAxisTicks(visibleData, indicator);
-        const unemploymentLeftTicks = indicator === "unemployment" ? overviewRegionAxisTicks(visibleData, ["US", "UK"]) : yTicks;
-        const unemploymentRightTicks = indicator === "unemployment" ? overviewRegionAxisTicks(visibleData, ["EA"]) : [];
+        const leftTicks = trendUsesRightAxis ? overviewValueAxisTicks(visibleData, OVERVIEW_REGIONS) : indicator === "unemployment" ? overviewRegionAxisTicks(visibleData, ["US", "UK"]) : yTicks;
+        const rightTicks = indicator === "unemployment" ? overviewRegionAxisTicks(visibleData, ["EA"]) : trendUsesRightAxis ? overviewValueAxisTicks(visibleData, trendRegions(indicator).map(region => `${region}Trend`)) : [];
         const axes = <>
           <CartesianGrid vertical={false} stroke="var(--line)" strokeDasharray="0" />
           <XAxis dataKey="label" tick={{ fill: "var(--muted)", fontSize: 10 }} tickLine={false} axisLine={{ stroke: "var(--line)" }} minTickGap={18} />
-          <YAxis yAxisId="left" domain={overviewAxisDomain(unemploymentLeftTicks)} ticks={unemploymentLeftTicks} allowDataOverflow tick={{ fill: "var(--muted)", fontSize: 10 }} tickLine={false} axisLine={false} width={42} tickFormatter={value => `${Number(value).toFixed(Math.max(1, overviewAxisDigits(unemploymentLeftTicks)))}%`} />
-          {indicator === "unemployment" && <YAxis yAxisId="right" orientation="right" domain={overviewAxisDomain(unemploymentRightTicks)} ticks={unemploymentRightTicks} allowDataOverflow tick={{ fill: "var(--muted)", fontSize: 10 }} tickLine={false} axisLine={false} width={42} tickFormatter={value => `${Number(value).toFixed(Math.max(1, overviewAxisDigits(unemploymentRightTicks)))}%`} />}
-          {indicator !== "gdp" && OVERVIEW_REGIONS.map(region => <Area key={`area-${region}`} yAxisId={indicator === "unemployment" && region === "EA" ? "right" : "left"} baseValue={(indicator === "unemployment" && region === "EA" ? unemploymentRightTicks[0] : unemploymentLeftTicks[0]) ?? "dataMin"} dataKey={region} fill={color(region)} fillOpacity={0.12} stroke="none" tooltipType="none" isAnimationActive={false} />)}
+          <YAxis yAxisId="left" domain={overviewAxisDomain(leftTicks)} ticks={leftTicks} allowDataOverflow tick={{ fill: "var(--muted)", fontSize: 10 }} tickLine={false} axisLine={false} width={42} tickFormatter={value => `${Number(value).toFixed(Math.max(1, overviewAxisDigits(leftTicks)))}%`} />
+          {(indicator === "unemployment" || trendUsesRightAxis) && <YAxis yAxisId="right" orientation="right" domain={overviewAxisDomain(rightTicks)} ticks={rightTicks} allowDataOverflow tick={{ fill: "var(--muted)", fontSize: 10 }} tickLine={false} axisLine={false} width={42} tickFormatter={value => `${Number(value).toFixed(Math.max(1, overviewAxisDigits(rightTicks)))}%`} />}
+          {indicator !== "gdp" && OVERVIEW_REGIONS.map(region => <Area key={`area-${region}`} yAxisId={indicator === "unemployment" && region === "EA" ? "right" : "left"} baseValue={(indicator === "unemployment" && region === "EA" ? rightTicks[0] : leftTicks[0]) ?? "dataMin"} dataKey={region} fill={color(region)} fillOpacity={0.12} stroke="none" tooltipType="none" isAnimationActive={false} />)}
           <Tooltip cursor={{ stroke: "var(--line-strong)", strokeWidth: 1, strokeDasharray: "4 3" }} contentStyle={{ background: "var(--panel)", border: "1px solid var(--line)", fontSize: 12, borderRadius: 6 }} labelStyle={{ color: "var(--ink)", fontWeight: 600 }} content={indicator === "gdp" ? undefined : ({ active, payload: tooltipPayload, label }) => {
             if (!active || !tooltipPayload?.length) return null;
             const valueFor = (key: string, region: string) => {
               const value = tooltipPayload.find(entry => entry.dataKey === key)?.value;
               if (typeof value !== "number" || !Number.isFinite(value)) return "—";
-              const digits = indicator === "unemployment" && region === "EA" ? overviewAxisDigits(unemploymentRightTicks) : overviewAxisDigits(unemploymentLeftTicks);
+              const usesRightAxis = indicator === "unemployment" && region === "EA" || trendUsesRightAxis && key.endsWith("Trend");
+              const digits = overviewAxisDigits(usesRightAxis ? rightTicks : leftTicks);
               return `${value.toFixed(Math.max(1, digits))}%`;
             };
             return <div className="inflation-paired-tooltip">
@@ -65,7 +67,7 @@ export function OverviewChart({ indicator, data, loading }: { indicator: Overvie
                 <b>{indicator === "wage" && region === "EA" ? "—" : valueFor(`${region}Trend`, region)}</b>
               </div>)}
             </div>;
-          }} formatter={(value, name) => [`${Number(value).toFixed(Math.max(1, indicator === "unemployment" && name === "Euro Area" ? overviewAxisDigits(unemploymentRightTicks) : overviewAxisDigits(unemploymentLeftTicks)))}%`, name]} filterNull />
+          }} formatter={(value, name) => [`${Number(value).toFixed(Math.max(1, overviewAxisDigits(indicator === "unemployment" && name === "Euro Area" ? rightTicks : leftTicks)))}%`, name]} filterNull />
         </>;
         return <div className="overview-chart-plot">
           {loading ? <div className="overview-chart-empty">Loading published observations…</div> : !hasData ? <div className="overview-chart-empty">No published observations available for this period.</div> : <ResponsiveContainer width="100%" height="100%" minWidth={0}>
@@ -75,7 +77,7 @@ export function OverviewChart({ indicator, data, loading }: { indicator: Overvie
             </BarChart> : <LineChart data={visibleData} margin={{ top: 12, right: 16, bottom: 6, left: 0 }} accessibilityLayer>
               {axes}
               {OVERVIEW_REGIONS.map(region => <Line key={region} yAxisId={indicator === "unemployment" && region === "EA" ? "right" : "left"} dataKey={region} name={`${COUNTRY_META[region].name} · ${primaryLabel(indicator)}`} type="linear" stroke={color(region)} strokeWidth={2.2} dot={{ r: 3, strokeWidth: 0, fill: color(region) }} activeDot={{ r: 5, stroke: "var(--panel)", strokeWidth: 2 }} connectNulls={indicator === "wage" && region === "EA"} isAnimationActive={false} />)}
-              {trendRegions(indicator).filter(region => visibleData.some(point => typeof point[`${region}Trend`] === "number")).map(region => <Line key={`${region}-trend`} yAxisId={indicator === "unemployment" && region === "EA" ? "right" : "left"} dataKey={`${region}Trend`} name={`${COUNTRY_META[region].name} · ${trendLabel(indicator, region)}`} type="linear" stroke={color(region)} strokeWidth={2} strokeDasharray="2 4" dot={{ r: 1.5, strokeWidth: 0, fill: color(region) }} activeDot={{ r: 5, stroke: "var(--panel)", strokeWidth: 2 }} connectNulls={false} isAnimationActive={false} />)}
+              {trendRegions(indicator).filter(region => visibleData.some(point => typeof point[`${region}Trend`] === "number")).map(region => <Line key={`${region}-trend`} yAxisId={trendUsesRightAxis ? "right" : indicator === "unemployment" && region === "EA" ? "right" : "left"} dataKey={`${region}Trend`} name={`${COUNTRY_META[region].name} · ${trendLabel(indicator, region)}`} type="linear" stroke={color(region)} strokeWidth={2} strokeDasharray="2 4" dot={{ r: 1.5, strokeWidth: 0, fill: color(region) }} activeDot={{ r: 5, stroke: "var(--panel)", strokeWidth: 2 }} connectNulls={false} isAnimationActive={false} />)}
             </LineChart>}
           </ResponsiveContainer>}
         </div>;

@@ -52,6 +52,8 @@ test("release data is delivered immediately and sustained updates cannot postpon
     await send(2, "us-core-cpi-yoy");
     await page.clock.runFor(100);
     assert.deepEqual(await page.evaluate(() => (window as unknown as { openings: { metricId: string }[] }).openings.map(item => item.metricId)), ["us-cpi"]);
+    assert.equal(await page.locator(".release-notification.released").count(), 1, "opening a committed release shows a global notification");
+    assert.match(await page.locator(".release-notification.released").innerText(), /CPI.*United States.*new official data is available/);
     await send(3, "us-cpi-shelter");
     await page.clock.runFor(300);
     assert.equal(await page.evaluate(() => (window as unknown as { openings: unknown[] }).openings.length), 1, "later components must not reopen the card");

@@ -13,6 +13,7 @@ export const UK_RETAIL_RELEASE_IDS = [
   'uk-retail-sales-total-ex-fuel', 'uk-retail-sales-mom', 'uk-retail-sales-ex-fuel',
   'uk-retail-sales-total-yoy', 'uk-retail-sales-ex-fuel-yoy',
   'uk-retail-sales-total-3m3m', 'uk-retail-sales-ex-fuel-3m3m',
+  'uk-retail-food-stores', 'uk-retail-automotive-fuel',
 ];
 
 export function retailReleaseCandidates(rows: { metricId: string; nextReleaseDate: string | null; nextReleaseAt: string | null }[], now: Date) {
@@ -34,11 +35,15 @@ export function retailReleaseCandidates(rows: { metricId: string; nextReleaseDat
   return candidates.filter((candidate, index) => candidates.findIndex(other => other.metricId === candidate.metricId) === index);
 }
 
-export function isUkRetailReleasePeriod(scheduledAt: string, periodDate: string) {
+export function expectedUkRetailReleasePeriod(scheduledAt: string) {
   const date = new Date(scheduledAt);
-  if (!Number.isFinite(date.getTime())) return false;
+  if (!Number.isFinite(date.getTime())) return null;
   const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London', year: 'numeric', month: '2-digit' }).formatToParts(date);
   const year = Number(parts.find(part => part.type === 'year')?.value);
   const month = Number(parts.find(part => part.type === 'month')?.value);
-  return periodDate.slice(0,7) === new Date(Date.UTC(year, month - 2, 1)).toISOString().slice(0,7);
+  return new Date(Date.UTC(year, month - 2, 1)).toISOString().slice(0, 10);
+}
+
+export function isUkRetailReleasePeriod(scheduledAt: string, periodDate: string) {
+  return expectedUkRetailReleasePeriod(scheduledAt)?.slice(0, 7) === periodDate.slice(0, 7);
 }

@@ -1,0 +1,277 @@
+{
+  "validation_selected": "small_leaf_10",
+  "results": {
+    "validation_2021_2023": {
+      "original": {
+        "months": 36,
+        "mae": 143.18029839656535,
+        "rmse": 216.0627918653677,
+        "bias": 3.284534532961262,
+        "improvement_vs_consensus": 3.7363682701013112,
+        "improvement_vs_consensus_95": [
+          -5.46446242842928,
+          12.55562974455198
+        ],
+        "improvement_vs_original": 0.0,
+        "improvement_vs_original_95": [
+          0.0,
+          0.0
+        ],
+        "months_beating_consensus": 19,
+        "event_splits_total": null,
+        "splits_by_event": null
+      },
+      "small_leaf_10": {
+        "months": 36,
+        "mae": 142.86271950850875,
+        "rmse": 216.05447766622333,
+        "bias": 5.293273454391647,
+        "improvement_vs_consensus": 4.053947158157931,
+        "improvement_vs_consensus_95": [
+          -5.181212813769073,
+          13.17407377336455
+        ],
+        "improvement_vs_original": 0.31757888805662066,
+        "improvement_vs_original_95": [
+          -4.62461071200472,
+          5.3395919821356745
+        ],
+        "months_beating_consensus": 18,
+        "event_splits_total": null,
+        "splits_by_event": null
+      },
+      "small_leaf_5": {
+        "months": 36,
+        "mae": 147.3851775368519,
+        "rmse": 219.78893405550645,
+        "bias": 5.325699866923453,
+        "improvement_vs_consensus": -0.4685108701852394,
+        "improvement_vs_consensus_95": [
+          -9.539482341534978,
+          8.32214197995657
+        ],
+        "improvement_vs_original": -4.20487914028655,
+        "improvement_vs_original_95": [
+          -8.52673344789676,
+          0.34724743038492967
+        ],
+        "months_beating_consensus": 16,
+        "event_splits_total": null,
+        "splits_by_event": null
+      },
+      "events_leaf_20": {
+        "months": 36,
+        "mae": 144.15634559731762,
+        "rmse": 217.0487481149319,
+        "bias": 2.522519584771499,
+        "improvement_vs_consensus": 2.760321069349023,
+        "improvement_vs_consensus_95": [
+          -6.253399979088996,
+          11.321343916002725
+        ],
+        "improvement_vs_original": -0.9760472007522883,
+        "improvement_vs_original_95": [
+          -1.8554302207432873,
+          -0.24112952772341914
+        ],
+        "months_beating_consensus": 19,
+        "event_splits_total": 89,
+        "splits_by_event": {
+          "large_strike_workers_thousands": 88,
+          "strike_change": 1,
+          "near_coast_hurricane_count": 0
+        }
+      },
+      "events_leaf_10": {
+        "months": 36,
+        "mae": 143.72322261079123,
+        "rmse": 217.58388569703925,
+        "bias": 5.540981881757131,
+        "improvement_vs_consensus": 3.193444055875435,
+        "improvement_vs_consensus_95": [
+          -6.920038264509846,
+          12.641559461420249
+        ],
+        "improvement_vs_original": -0.5429242142258764,
+        "improvement_vs_original_95": [
+          -5.365126250013664,
+          4.401550953427775
+        ],
+        "months_beating_consensus": 18,
+        "event_splits_total": 90,
+        "splits_by_event": {
+          "large_strike_workers_thousands": 58,
+          "strike_change": 32,
+          "near_coast_hurricane_count": 0
+        }
+      },
+      "events_leaf_5": {
+        "months": 36,
+        "mae": 145.49504009656388,
+        "rmse": 217.90334032593495,
+        "bias": 4.177781189579398,
+        "improvement_vs_consensus": 1.42162657010278,
+        "improvement_vs_consensus_95": [
+          -6.465757196076193,
+          9.117908756472064
+        ],
+        "improvement_vs_original": -2.3147416999985313,
+        "improvement_vs_original_95": [
+          -6.411188401593786,
+          1.9816963788043982
+        ],
+        "months_beating_consensus": 17,
+        "event_splits_total": 237,
+        "splits_by_event": {
+          "large_strike_workers_thousands": 76,
+          "strike_change": 26,
+          "near_coast_hurricane_count": 135
+        }
+      }
+    },
+    "diagnostic_2024_2025": {
+      "original": {
+        "months": 24,
+        "mae": 59.74293670157431,
+        "rmse": 70.68509479545213,
+        "bias": 6.243772883841445,
+        "improvement_vs_consensus": -2.7846033682409757,
+        "improvement_vs_consensus_95": [
+          -11.200594795689074,
+          5.148467395559866
+        ],
+        "improvement_vs_original": 0.0,
+        "improvement_vs_original_95": [
+          0.0,
+          0.0
+        ],
+        "months_beating_consensus": 13,
+        "event_splits_total": null,
+        "splits_by_event": null
+      },
+      "small_leaf_10": {
+        "months": 24,
+        "mae": 64.49726712463597,
+        "rmse": 75.2194414079604,
+        "bias": 13.422639922739842,
+        "improvement_vs_consensus": -7.538933791302636,
+        "improvement_vs_consensus_95": [
+          -18.572154758565905,
+          2.8808196994027657
+        ],
+        "improvement_vs_original": -4.754330423061661,
+        "improvement_vs_original_95": [
+          -10.409484044407451,
+          0.2878780074472346
+        ],
+        "months_beating_consensus": 12,
+        "event_splits_total": null,
+        "splits_by_event": null
+      },
+      "small_leaf_5": {
+        "months": 24,
+        "mae": 75.70524151939475,
+        "rmse": 92.73218826857428,
+        "bias": 25.602544709919755,
+        "improvement_vs_consensus": -18.74690818606141,
+        "improvement_vs_consensus_95": [
+          -37.14348709360359,
+          -1.599476034993064
+        ],
+        "improvement_vs_original": -15.962304817820439,
+        "improvement_vs_original_95": [
+          -30.209504715258895,
+          -3.581022570244008
+        ],
+        "months_beating_consensus": 12,
+        "event_splits_total": null,
+        "splits_by_event": null
+      },
+      "events_leaf_20": {
+        "months": 24,
+        "mae": 59.61362587044031,
+        "rmse": 71.38731664911384,
+        "bias": 8.204531426185493,
+        "improvement_vs_consensus": -2.6552925371069755,
+        "improvement_vs_consensus_95": [
+          -11.225903343424168,
+          5.945397788138478
+        ],
+        "improvement_vs_original": 0.1293108311339998,
+        "improvement_vs_original_95": [
+          -2.3311376890435977,
+          2.3681374597372478
+        ],
+        "months_beating_consensus": 11,
+        "event_splits_total": 202,
+        "splits_by_event": {
+          "large_strike_workers_thousands": 23,
+          "strike_change": 179,
+          "near_coast_hurricane_count": 0
+        }
+      },
+      "events_leaf_10": {
+        "months": 24,
+        "mae": 62.09579890817104,
+        "rmse": 72.47022889207538,
+        "bias": 12.79004079424746,
+        "improvement_vs_consensus": -5.137465574837703,
+        "improvement_vs_consensus_95": [
+          -15.69145801003787,
+          4.933440511351071
+        ],
+        "improvement_vs_original": -2.3528622065967277,
+        "improvement_vs_original_95": [
+          -8.490490450923492,
+          3.4578956041388778
+        ],
+        "months_beating_consensus": 13,
+        "event_splits_total": 401,
+        "splits_by_event": {
+          "large_strike_workers_thousands": 64,
+          "strike_change": 267,
+          "near_coast_hurricane_count": 70
+        }
+      },
+      "events_leaf_5": {
+        "months": 24,
+        "mae": 75.98240366141728,
+        "rmse": 98.18157571886056,
+        "bias": 25.192060520218927,
+        "improvement_vs_consensus": -19.024070328083948,
+        "improvement_vs_consensus_95": [
+          -43.18675778929395,
+          1.608471733477495
+        ],
+        "improvement_vs_original": -16.23946695984297,
+        "improvement_vs_original_95": [
+          -36.39186473946875,
+          -0.9856284256007259
+        ],
+        "months_beating_consensus": 11,
+        "event_splits_total": 398,
+        "splits_by_event": {
+          "large_strike_workers_thousands": 66,
+          "strike_change": 214,
+          "near_coast_hurricane_count": 118
+        }
+      }
+    }
+  },
+  "input_sha256": "4ef7c1fbced529ffd0c4f90328ddc1debe6096dc74c67ee828b1379c32d2dbc4",
+  "weather_sha256": "3056cddfab005b9e93522fdad0125109e7bd7a3db6aab7391340e3550ca5b3fd",
+  "strike_sha256": "8b2db6d116b082df55904e0942917956b90860f22a1135bff963957affd39060",
+  "event_features": [
+    "large_strike_workers_thousands",
+    "strike_change",
+    "near_coast_hurricane_count"
+  ],
+  "status": "conditional_retrospective_research",
+  "limitations": [
+    "Event history and historical model inputs are retrospective and not verified at each cutoff.",
+    "The model settings and 2024\u20132025 period have already been inspected; no untouched holdout.",
+    "Hurricane archive ends in 2025; 2026 is excluded rather than treated as no hurricane.",
+    "Hurricane proximity and large-strike counts are imperfect event proxies.",
+    "Model selection and confidence intervals are exploratory; no model is promoted."
+  ]
+}

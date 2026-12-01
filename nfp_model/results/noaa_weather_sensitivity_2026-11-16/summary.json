@@ -1,0 +1,221 @@
+{
+  "results": {
+    "2017_2019": {
+      "original": {
+        "months": 36,
+        "consensus_mae": 53.166666666666664,
+        "original_mae": 54.24198372333919,
+        "mae": 54.24198372333919,
+        "rmse": 68.67312956606587,
+        "bias": -0.1388823558433339,
+        "improvement_vs_consensus": -1.0753170566725194,
+        "improvement_vs_consensus_95": [
+          -5.781016256696786,
+          3.853486254563135
+        ],
+        "improvement_vs_original": 0.0,
+        "improvement_vs_original_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "stations": {
+        "months": 36,
+        "consensus_mae": 53.166666666666664,
+        "original_mae": 54.24198372333919,
+        "mae": 53.76163312325883,
+        "rmse": 66.71642448338828,
+        "bias": -3.277167319290674,
+        "improvement_vs_consensus": -0.5949664565921667,
+        "improvement_vs_consensus_95": [
+          -5.201670138345624,
+          3.7678213540222436
+        ],
+        "improvement_vs_original": 0.48035060008035263,
+        "improvement_vs_original_95": [
+          -4.255840319327036,
+          5.443686828302232
+        ]
+      },
+      "stations_hurricane": {
+        "months": 36,
+        "consensus_mae": 53.166666666666664,
+        "original_mae": 54.24198372333919,
+        "mae": 53.76163312325883,
+        "rmse": 66.71642448338828,
+        "bias": -3.277167319290674,
+        "improvement_vs_consensus": -0.5949664565921667,
+        "improvement_vs_consensus_95": [
+          -5.201670138345624,
+          3.7678213540222436
+        ],
+        "improvement_vs_original": 0.48035060008035263,
+        "improvement_vs_original_95": [
+          -4.255840319327036,
+          5.443686828302232
+        ]
+      }
+    },
+    "2020_2023": {
+      "original": {
+        "months": 48,
+        "consensus_mae": 417.8125,
+        "original_mae": 414.52079564556215,
+        "mae": 414.52079564556215,
+        "rmse": 1488.812372700009,
+        "bias": -253.75997463584977,
+        "improvement_vs_consensus": 3.2917043544378717,
+        "improvement_vs_consensus_95": [
+          -4.122616816084856,
+          10.260991124876965
+        ],
+        "improvement_vs_original": 0.0,
+        "improvement_vs_original_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "stations": {
+        "months": 48,
+        "consensus_mae": 417.8125,
+        "original_mae": 414.52079564556215,
+        "mae": 416.53326340031464,
+        "rmse": 1491.7669473244778,
+        "bias": -254.10567852870943,
+        "improvement_vs_consensus": 1.2792365996853043,
+        "improvement_vs_consensus_95": [
+          -5.721346160908751,
+          7.868034164834447
+        ],
+        "improvement_vs_original": -2.0124677547525667,
+        "improvement_vs_original_95": [
+          -5.801669994040065,
+          1.640906734540726
+        ]
+      },
+      "stations_hurricane": {
+        "months": 48,
+        "consensus_mae": 417.8125,
+        "original_mae": 414.52079564556215,
+        "mae": 416.53326340031464,
+        "rmse": 1491.7669473244778,
+        "bias": -254.10567852870943,
+        "improvement_vs_consensus": 1.2792365996853043,
+        "improvement_vs_consensus_95": [
+          -5.721346160908751,
+          7.868034164834447
+        ],
+        "improvement_vs_original": -2.0124677547525667,
+        "improvement_vs_original_95": [
+          -5.801669994040065,
+          1.640906734540726
+        ]
+      }
+    },
+    "2024_2025": {
+      "original": {
+        "months": 24,
+        "consensus_mae": 56.958333333333336,
+        "original_mae": 59.74293670157431,
+        "mae": 59.74293670157431,
+        "rmse": 70.68509479545213,
+        "bias": 6.243772883841445,
+        "improvement_vs_consensus": -2.7846033682409757,
+        "improvement_vs_consensus_95": [
+          -11.200594795689074,
+          5.148467395559866
+        ],
+        "improvement_vs_original": 0.0,
+        "improvement_vs_original_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "stations": {
+        "months": 24,
+        "consensus_mae": 56.958333333333336,
+        "original_mae": 59.74293670157431,
+        "mae": 62.403834064963974,
+        "rmse": 72.95137542115067,
+        "bias": 13.070962198027226,
+        "improvement_vs_consensus": -5.445500731630639,
+        "improvement_vs_consensus_95": [
+          -14.227570048086204,
+          3.430061810064472
+        ],
+        "improvement_vs_original": -2.6608973633896635,
+        "improvement_vs_original_95": [
+          -6.18000610189885,
+          0.9921575436057124
+        ]
+      },
+      "stations_hurricane": {
+        "months": 24,
+        "consensus_mae": 56.958333333333336,
+        "original_mae": 59.74293670157431,
+        "mae": 62.403834064963974,
+        "rmse": 72.95137542115067,
+        "bias": 13.070962198027226,
+        "improvement_vs_consensus": -5.445500731630639,
+        "improvement_vs_consensus_95": [
+          -14.227570048086204,
+          3.430061810064472
+        ],
+        "improvement_vs_original": -2.6608973633896635,
+        "improvement_vs_original_95": [
+          -6.18000610189885,
+          0.9921575436057124
+        ]
+      }
+    },
+    "2026_station_only": {
+      "original": {
+        "months": 9,
+        "consensus_mae": 87.33333333333333,
+        "original_mae": 85.60013845585667,
+        "mae": 85.60013845585667,
+        "rmse": 95.44371898435334,
+        "bias": 21.657076070741155,
+        "improvement_vs_consensus": 1.7331948774766772,
+        "improvement_vs_consensus_95": [
+          -8.812654037767137,
+          15.051265675994614
+        ],
+        "improvement_vs_original": 0.0,
+        "improvement_vs_original_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "stations": {
+        "months": 9,
+        "consensus_mae": 87.33333333333333,
+        "original_mae": 85.60013845585667,
+        "mae": 81.69434901043172,
+        "rmse": 93.69623099267879,
+        "bias": 24.187778884914014,
+        "improvement_vs_consensus": 5.638984322901605,
+        "improvement_vs_consensus_95": [
+          -4.2257022537551245,
+          17.26687358447688
+        ],
+        "improvement_vs_original": 3.9057894454249276,
+        "improvement_vs_original_95": [
+          -0.35450079795121936,
+          6.755432916715179
+        ]
+      }
+    }
+  },
+  "input_sha256": "4ef7c1fbced529ffd0c4f90328ddc1debe6096dc74c67ee828b1379c32d2dbc4",
+  "weather_sha256": "3056cddfab005b9e93522fdad0125109e7bd7a3db6aab7391340e3550ca5b3fd",
+  "status": "retrospective_conditional_not_verified_point_in_time",
+  "limitations": [
+    "NOAA daily station data and HURDAT2 are retrospectively revised and their historical cutoff vintages are not verified.",
+    "Ten stations are an unweighted convenience sample, not nationally representative; the CPS-like week is a proxy for diverse CES pay periods.",
+    "Hurricane proximity is within 250 km of selected coastal cities; it is not a national landfall or damage measure.",
+    "HURDAT2 archive ends in 2025; 2026 station-only model cannot measure hurricanes.",
+    "Forecast settings and inspected periods were selected in prior work; no untouched holdout.",
+    "Consensus and historical model inputs remain conditional."
+  ]
+}

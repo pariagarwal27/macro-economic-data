@@ -5,6 +5,40 @@ import type { RawPoint } from "./transforms";
 const DATASET_PAGE = "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/realtimeinformationstatisticsreferencetableseasonallyadjusted/current";
 let cachedXlsx: { url:string; buf:Buffer; at:number } | null = null;
 const CACHE_MS = 15*60*1000;
+const BULLETIN = "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/earningsandemploymentfrompayasyouearnrealtimeinformationuk/latest";
+let employmentCache: {at: number; request: Promise<RawPoint[]>} | null = null;
+
+export function findPayeEmploymentChartUrl(html: string): string {
+  const $ = cheerio.load(html);
+  const charts = $(".markdown-chart-container").filter((_, el) =>
+    /payrolled employees,\s*seasonally adjusted,\s*uk/i.test($(el).find("h4").first().text()));
+  if (charts.length !== 1) throw new Error("ONS UK payrolled employment chart not uniquely identified");
+  const href = charts.find('a[data-gtm-type="download-chart-csv"]').attr("href");
+  if (!href) throw new Error("ONS payrolled employment chart CSV link missing");
+  const url = new URL(href, BULLETIN);
+  if (url.origin !== "https://www.ons.gov.uk") throw new Error("Unexpected ONS chart URL");
+  return url.toString();
+}
+
+export function parsePayeEmploymentChart(csv: string): RawPoint[] {
+  const wb = XLSX.read(csv, { type: "string", raw: true });
+  const rows = XLSX.utils.sheet_to_json<unknown[]>(wb.Sheets[wb.SheetNames[0]], { header: 1, raw: true, defval: null });
+  const header = rows.findIndex(row => norm(row[0]) === "date" && norm(row[1]) === "payrolled employees" && norm(row[2]) === "flash estimate");
+  if (header < 0) throw new Error("ONS employment chart columns not found");
+  const months: Record<string, string> = {jan:"01",feb:"02",mar:"03",apr:"04",may:"05",jun:"06",jul:"07",aug:"08",sep:"09",oct:"10",nov:"11",dec:"12"};
+  const points: RawPoint[] = [];
+  for (const row of rows.slice(header + 1)) {
+    const m = String(row[0] ?? "").trim().match(/^([A-Za-z]{3}) (\d{4})$/);
+    if (!m || !months[m[1].toLowerCase()]) continue;
+    const cell = row[1] == null || String(row[1]).trim() === "" ? row[2] : row[1];
+    const value = Number(cell);
+    if (!cell || !Number.isFinite(value) || value <= 0) throw new Error("Invalid ONS payrolled employment value");
+    points.push({ date: `${m[2]}-${months[m[1].toLowerCase()]}-01`, value: value / 1000 });
+  }
+  points.sort(sortPoints);
+  if (points.length < 100 || points.some((p, i) => i > 0 && new Date(p.date).getUTCFullYear() * 12 + new Date(p.date).getUTCMonth() !== new Date(points[i-1].date).getUTCFullYear() * 12 + new Date(points[i-1].date).getUTCMonth() + 1)) throw new Error("ONS payrolled employment history is incomplete");
+  return points;
+}
 
 async function fetchOnspayeEmploymentLevel(): Promise<RawPoint[]> {
   const rows = await extractPaye("employment");
@@ -22,26 +56,24 @@ async function fetchOnspayeEmploymentLevel(): Promise<RawPoint[]> {
 }
 
 export async function fetchOnsPayeEmploymentChange(): Promise<RawPoint[]> {
-  const rows = await extractPaye("employment");
-  return rows.filter(x=>x.change!=null).map(x=>({date:x.date,value:x.change!/1000})).sort(sortPoints);
+  return payeMonthlyChanges(await fetchOnsPayeEmploymentLevel());
+}
+export function payeMonthlyChanges(points: RawPoint[]): RawPoint[] {
+  const sorted = [...points].sort(sortPoints);
+  return sorted.slice(1).map((point, i) => ({ date: point.date, value: Number((point.value - sorted[i].value).toFixed(3)) }));
 }
 export async function fetchOnsPayeEmploymentLevel(): Promise<RawPoint[]> {
-  const rows = await extractPaye("employment");
-
-  return rows
-    .flatMap((x) => {
-      if (typeof x.level !== "number" || !Number.isFinite(x.level)) {
-        return [];
-      }
-
-      return [
-        {
-          date: x.date,
-          value: x.level / 1000,
-        },
-      ];
-    })
-    .sort(sortPoints);
+  if (employmentCache && Date.now() - employmentCache.at < CACHE_MS) return employmentCache.request;
+  const request = (async () => {
+    const page = await fetch(BULLETIN, { cache: "no-store", signal: AbortSignal.timeout(30000) });
+    if (!page.ok) throw new Error(`ONS PAYE bulletin ${page.status}`);
+    const chart = await fetch(findPayeEmploymentChartUrl(await page.text()), { cache: "no-store", signal: AbortSignal.timeout(30000) });
+    if (!chart.ok) throw new Error(`ONS PAYE chart ${chart.status}`);
+    return parsePayeEmploymentChart(await chart.text());
+  })();
+  employmentCache = {at: Date.now(), request};
+  try { return await request; }
+  catch (error) { if (employmentCache?.request === request) employmentCache = null; throw error; }
 }
 
 export async function fetchOnsPayeMedianPayLevel(): Promise<RawPoint[]> {

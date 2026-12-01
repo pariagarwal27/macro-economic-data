@@ -109,17 +109,23 @@ type FreshnessRow = {
   frequency: string;
   latestDate: string | null;
   latestValue: number | null;
-  jul2026: number | null;
-  aug2026: number | null;
+  latestMonthValue: number | null;
+  previousMonthValue: number | null;
   status: "ok" | "lag" | "survey" | "quarterly" | "missing";
   note: string | null;
 };
 
 type FreshnessReport = {
   checkedAt: string;
-  summary: { total: number; julPresent: number; augPresent: number; lagging: number };
+  targetMonths: { latest: string; previous: string };
+  summary: { total: number; latestMonthPresent: number; previousMonthPresent: number; lagging: number };
   rows: FreshnessRow[];
 };
+
+function freshnessMonthLabel(month: string) {
+  return new Intl.DateTimeFormat("en", { month: "short", year: "numeric", timeZone: "UTC" })
+    .format(new Date(`${month}-01T00:00:00Z`));
+}
 
 const STATUS_STYLE: Record<FreshnessRow["status"], string> = {
   ok: "bg-emerald-50 text-emerald-800",
@@ -159,8 +165,8 @@ function FreshnessPanel() {
             Data freshness
           </p>
           <p className="mt-0.5 text-sm text-[var(--ink)]">
-            Jul 2026: <strong>{report.summary.julPresent}</strong>/{report.summary.total} · Aug
-            2026: <strong>{report.summary.augPresent}</strong>/{report.summary.total}
+            {freshnessMonthLabel(report.targetMonths.previous)}: <strong>{report.summary.previousMonthPresent}</strong>/{report.summary.total} · {freshnessMonthLabel(report.targetMonths.latest)}
+            : <strong>{report.summary.latestMonthPresent}</strong>/{report.summary.total}
             {lagging.length > 0 && (
               <span className="ml-2 text-amber-800">· {lagging.length} lagging</span>
             )}
@@ -178,8 +184,8 @@ function FreshnessPanel() {
                   <th className="px-2 py-2 text-left">Metric</th>
                   <th className="px-2 py-2 text-left">Status</th>
                   <th className="px-2 py-2 text-left">Latest</th>
-                  <th className="px-2 py-2 text-right">Jul-26</th>
-                  <th className="px-2 py-2 text-right">Aug-26</th>
+                  <th className="px-2 py-2 text-right">{freshnessMonthLabel(report.targetMonths.previous)}</th>
+                  <th className="px-2 py-2 text-right">{freshnessMonthLabel(report.targetMonths.latest)}</th>
                   <th className="px-2 py-2 text-left">Note</th>
                 </tr>
               </thead>
@@ -211,10 +217,10 @@ function FreshnessPanel() {
                       {row.latestDate ? formatMatrixColumnLabel(row.latestDate) : "—"}
                     </td>
                     <td className="px-2 py-1.5 text-right font-[family-name:var(--font-mono)]">
-                      {row.jul2026 != null ? row.jul2026.toFixed(2) : "·"}
+                      {row.previousMonthValue != null ? row.previousMonthValue.toFixed(2) : "·"}
                     </td>
                     <td className="px-2 py-1.5 text-right font-[family-name:var(--font-mono)]">
-                      {row.aug2026 != null ? row.aug2026.toFixed(2) : "·"}
+                      {row.latestMonthValue != null ? row.latestMonthValue.toFixed(2) : "·"}
                     </td>
                     <td className="px-2 py-1.5 text-[var(--muted)]">{row.note ?? ""}</td>
                   </tr>

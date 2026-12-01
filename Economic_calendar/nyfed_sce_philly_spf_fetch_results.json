@@ -1,10 +1,10 @@
 {
   "source": "Federal Reserve System",
   "calendar_source": "Federal Reserve Bank of New York Economic Indicators Calendar",
-  "fetched_at": "2026-11-13T05:03:48",
+  "fetched_at": "2026-11-30T23:21:09",
   "family_release_dates": {
     "SCE": "2026-12-07",
-    "PHILLY_SPF": "2026-11-17"
+    "PHILLY_SPF": "2027-02-12"
   },
   "metrics": [
     {
@@ -152,100 +152,100 @@
       "metric": "Philadelphia Fed SPF CPI 1-Year",
       "source_id": null,
       "family": "PHILLY_SPF",
-      "next_release_date": "2026-11-17",
-      "next_release_at": "2026-11-17T10:00:00-05:00",
-      "official_source": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-      "official_evidence": "November 17, 2026 — Survey of Professional Forecasters"
+      "next_release_date": "2027-02-12",
+      "next_release_at": "2027-02-12T10:00:00-05:00",
+      "official_source": "https://www.philadelphiafed.org/calendar-of-events?release=survey-of-professional-forecasters",
+      "official_evidence": "First Quarter 2027 Survey of Professional Forecasters 10:00 a.m."
     },
     {
       "metric_id": "us-philly-spf-core-cpi-1y",
       "metric": "Philadelphia Fed SPF Core CPI 1-Year",
       "source_id": null,
       "family": "PHILLY_SPF",
-      "next_release_date": "2026-11-17",
-      "next_release_at": "2026-11-17T10:00:00-05:00",
-      "official_source": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-      "official_evidence": "November 17, 2026 — Survey of Professional Forecasters"
+      "next_release_date": "2027-02-12",
+      "next_release_at": "2027-02-12T10:00:00-05:00",
+      "official_source": "https://www.philadelphiafed.org/calendar-of-events?release=survey-of-professional-forecasters",
+      "official_evidence": "First Quarter 2027 Survey of Professional Forecasters 10:00 a.m."
     },
     {
       "metric_id": "us-philly-spf-pce-1y",
       "metric": "Philadelphia Fed SPF PCE 1-Year",
       "source_id": null,
       "family": "PHILLY_SPF",
-      "next_release_date": "2026-11-17",
-      "next_release_at": "2026-11-17T10:00:00-05:00",
-      "official_source": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-      "official_evidence": "November 17, 2026 — Survey of Professional Forecasters"
+      "next_release_date": "2027-02-12",
+      "next_release_at": "2027-02-12T10:00:00-05:00",
+      "official_source": "https://www.philadelphiafed.org/calendar-of-events?release=survey-of-professional-forecasters",
+      "official_evidence": "First Quarter 2027 Survey of Professional Forecasters 10:00 a.m."
     },
     {
       "metric_id": "us-philly-spf-core-pce-1y",
       "metric": "Philadelphia Fed SPF Core PCE 1-Year",
       "source_id": null,
       "family": "PHILLY_SPF",
-      "next_release_date": "2026-11-17",
-      "next_release_at": "2026-11-17T10:00:00-05:00",
-      "official_source": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-      "official_evidence": "November 17, 2026 — Survey of Professional Forecasters"
+      "next_release_date": "2027-02-12",
+      "next_release_at": "2027-02-12T10:00:00-05:00",
+      "official_source": "https://www.philadelphiafed.org/calendar-of-events?release=survey-of-professional-forecasters",
+      "official_evidence": "First Quarter 2027 Survey of Professional Forecasters 10:00 a.m."
     },
     {
       "metric_id": "us-philly-spf-cpi-5y",
       "metric": "Philadelphia Fed SPF CPI 5-Year",
       "source_id": null,
       "family": "PHILLY_SPF",
-      "next_release_date": "2026-11-17",
-      "next_release_at": "2026-11-17T10:00:00-05:00",
-      "official_source": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-      "official_evidence": "November 17, 2026 — Survey of Professional Forecasters"
+      "next_release_date": "2027-02-12",
+      "next_release_at": "2027-02-12T10:00:00-05:00",
+      "official_source": "https://www.philadelphiafed.org/calendar-of-events?release=survey-of-professional-forecasters",
+      "official_evidence": "First Quarter 2027 Survey of Professional Forecasters 10:00 a.m."
     },
     {
       "metric_id": "us-philly-spf-pce-5y",
       "metric": "Philadelphia Fed SPF PCE 5-Year",
       "source_id": null,
       "family": "PHILLY_SPF",
-      "next_release_date": "2026-11-17",
-      "next_release_at": "2026-11-17T10:00:00-05:00",
-      "official_source": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-      "official_evidence": "November 17, 2026 — Survey of Professional Forecasters"
+      "next_release_date": "2027-02-12",
+      "next_release_at": "2027-02-12T10:00:00-05:00",
+      "official_source": "https://www.philadelphiafed.org/calendar-of-events?release=survey-of-professional-forecasters",
+      "official_evidence": "First Quarter 2027 Survey of Professional Forecasters 10:00 a.m."
     },
     {
       "metric_id": "us-philly-spf-cpi-10y",
       "metric": "Philadelphia Fed SPF CPI 10-Year",
       "source_id": null,
       "family": "PHILLY_SPF",
-      "next_release_date": "2026-11-17",
-      "next_release_at": "2026-11-17T10:00:00-05:00",
-      "official_source": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-      "official_evidence": "November 17, 2026 — Survey of Professional Forecasters"
+      "next_release_date": "2027-02-12",
+      "next_release_at": "2027-02-12T10:00:00-05:00",
+      "official_source": "https://www.philadelphiafed.org/calendar-of-events?release=survey-of-professional-forecasters",
+      "official_evidence": "First Quarter 2027 Survey of Professional Forecasters 10:00 a.m."
     },
     {
       "metric_id": "us-philly-spf-pce-10y",
       "metric": "Philadelphia Fed SPF PCE 10-Year",
       "source_id": null,
       "family": "PHILLY_SPF",
-      "next_release_date": "2026-11-17",
-      "next_release_at": "2026-11-17T10:00:00-05:00",
-      "official_source": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-      "official_evidence": "November 17, 2026 — Survey of Professional Forecasters"
+      "next_release_date": "2027-02-12",
+      "next_release_at": "2027-02-12T10:00:00-05:00",
+      "official_source": "https://www.philadelphiafed.org/calendar-of-events?release=survey-of-professional-forecasters",
+      "official_evidence": "First Quarter 2027 Survey of Professional Forecasters 10:00 a.m."
     },
     {
       "metric_id": "us-philly-spf-5y5y-cpi",
       "metric": "Philadelphia Fed SPF 5Y5Y Forward CPI",
       "source_id": null,
       "family": "PHILLY_SPF",
-      "next_release_date": "2026-11-17",
-      "next_release_at": "2026-11-17T10:00:00-05:00",
-      "official_source": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-      "official_evidence": "November 17, 2026 — Survey of Professional Forecasters"
+      "next_release_date": "2027-02-12",
+      "next_release_at": "2027-02-12T10:00:00-05:00",
+      "official_source": "https://www.philadelphiafed.org/calendar-of-events?release=survey-of-professional-forecasters",
+      "official_evidence": "First Quarter 2027 Survey of Professional Forecasters 10:00 a.m."
     },
     {
       "metric_id": "us-philly-spf-5y5y-pce",
       "metric": "Philadelphia Fed SPF 5Y5Y Forward PCE",
       "source_id": null,
       "family": "PHILLY_SPF",
-      "next_release_date": "2026-11-17",
-      "next_release_at": "2026-11-17T10:00:00-05:00",
-      "official_source": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-      "official_evidence": "November 17, 2026 — Survey of Professional Forecasters"
+      "next_release_date": "2027-02-12",
+      "next_release_at": "2027-02-12T10:00:00-05:00",
+      "official_source": "https://www.philadelphiafed.org/calendar-of-events?release=survey-of-professional-forecasters",
+      "official_evidence": "First Quarter 2027 Survey of Professional Forecasters 10:00 a.m."
     }
   ]
 }

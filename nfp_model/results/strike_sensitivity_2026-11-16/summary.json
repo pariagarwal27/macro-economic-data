@@ -1,0 +1,57 @@
+{
+  "results": {
+    "validation_2021_2023": {
+      "months": 36,
+      "mae": {
+        "consensus": 146.91666666666666,
+        "original": 143.18029839656535,
+        "strike_augmented": 144.2751996026592
+      },
+      "augmented_vs_original_mae_improvement": -1.094901206093846,
+      "augmented_vs_original_95_block_bootstrap": [
+        -1.9160236161089328,
+        -0.4079119071660375
+      ],
+      "augmented_vs_consensus_mae_improvement": 2.6414670640074656,
+      "augmented_vs_consensus_95_block_bootstrap": [
+        -6.419724558223782,
+        11.24774280479761
+      ],
+      "strike_months_nonzero": 34
+    },
+    "diagnostic_2024_onward": {
+      "months": 33,
+      "mae": {
+        "consensus": 65.24242424242425,
+        "original": 66.79490081637857,
+        "strike_augmented": 67.0143315902871
+      },
+      "augmented_vs_original_mae_improvement": -0.21943077390851717,
+      "augmented_vs_original_95_block_bootstrap": [
+        -2.5816201075006227,
+        2.124578142265357
+      ],
+      "augmented_vs_consensus_mae_improvement": -1.7719073478628602,
+      "augmented_vs_consensus_95_block_bootstrap": [
+        -8.901272335075713,
+        5.574478389912733
+      ],
+      "strike_months_nonzero": 22
+    }
+  },
+  "inputs_sha256": "4ef7c1fbced529ffd0c4f90328ddc1debe6096dc74c67ee828b1379c32d2dbc4",
+  "strikes_sha256": "8b2db6d116b082df55904e0942917956b90860f22a1135bff963957affd39060",
+  "features": [
+    "large_strike_workers_thousands",
+    "strike_previous",
+    "strike_change"
+  ],
+  "status": "retrospective_sensitivity_not_point_in_time",
+  "limitations": [
+    "BLS current history may reflect later revisions; preliminary cutoff vintages are unverified.",
+    "Zero means no large strike listed, not proof of no strikes.",
+    "Historical inputs and consensus are not fully certified.",
+    "Previously inspected periods; no causal claim or live promotion.",
+    "No weather feature: a complete cutoff-eligible historical weather dataset was not established."
+  ]
+}

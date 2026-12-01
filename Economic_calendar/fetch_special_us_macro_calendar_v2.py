@@ -178,9 +178,13 @@ def fetch(url: str) -> str:
             "Sec-Fetch-User": "?1",
         },
     )
-    with urlopen(req, timeout=TIMEOUT) as r:
-        enc = r.headers.get_content_charset() or "utf-8"
-        return r.read().decode(enc, errors="replace")
+    try:
+        with urlopen(req, timeout=TIMEOUT) as r:
+            enc = r.headers.get_content_charset() or "utf-8"
+            return r.read().decode(enc, errors="replace")
+    except (OSError, TimeoutError):
+        from official_calendar_http import fetch_official_text
+        return fetch_official_text(url)
 
 
 def visible_text(html: str) -> str:
@@ -224,8 +228,12 @@ def parse_month_day_year(s: str) -> date | None:
 
 def next_date_from_bls_cpi() -> dict:
     from fetch_fred_calendar import parse_bls_schedule
-    html = fetch(URLS["BLS_CPI"])
-    value = parse_bls_schedule(html, "CPI").get("CPI")
+    try:
+        html = fetch(URLS["BLS_CPI"])
+        value = parse_bls_schedule(html, "CPI").get("CPI")
+    except Exception:
+        from fetch_fred_calendar import parse_bls_ical
+        value = parse_bls_ical(fetch("https://www.bls.gov/schedule/news_release/bls.ics")).get("CPI")
     if not value:
         raise RuntimeError("Could not parse future BLS CPI date.")
     value_out = result(date.fromisoformat(value["next_release"]), value["official_source"], value["official_evidence"])

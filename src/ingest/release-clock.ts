@@ -1,16 +1,20 @@
 export const RELEASE_PREPARE_LEAD_MS = 5_000;
-/** A scheduled release can be fetched only during its local release day. */
+/** A scheduled release can be fetched on its publication day and bounded recovery days after it. */
 export function isWithinReleaseFetchWindow(
   scheduledAt: string,
   now = Date.now(),
   allowBeforeReleaseMs = 0,
   timeZone = "UTC",
+  recoveryDays = 0,
 ) {
   const releaseAt = exactReleaseTimestamp(scheduledAt);
   const scheduledDate = releaseAt == null
     ? scheduledAt.match(/^\d{4}-\d{2}-\d{2}$/)?.[0]
     : dateInTimeZone(new Date(releaseAt), timeZone);
-  if (!scheduledDate || dateInTimeZone(new Date(now), timeZone) !== scheduledDate) return false;
+  if (!scheduledDate) return false;
+  const localToday = dateInTimeZone(new Date(now), timeZone);
+  const ageDays = (Date.parse(localToday) - Date.parse(scheduledDate)) / 86_400_000;
+  if (!Number.isFinite(ageDays) || ageDays < 0 || ageDays > recoveryDays) return false;
   return releaseAt == null || now >= releaseAt - allowBeforeReleaseMs;
 }
 
@@ -43,14 +47,37 @@ export async function waitForReleaseInstant(scheduledAt: string, clock = {
   }
 }
 
-export function releaseRetryDelayMs(adapter: string | undefined, scheduledAt: string, now = Date.now()): number {
+export function releaseRetryDelayMs(
+  adapter: string | undefined,
+  scheduledAt: string,
+  now = Date.now(),
+  timeZone = "UTC",
+): number {
   const instant = exactReleaseTimestamp(scheduledAt);
-  if (instant == null || now < instant) return 5_000;
+  if (instant == null) {
+    const scheduledDate = scheduledAt.match(/^\d{4}-\d{2}-\d{2}/)?.[0];
+    if (!scheduledDate) return 5_000;
+    const today = dateInTimeZone(new Date(now), timeZone);
+    const ageDays = (Date.parse(today) - Date.parse(scheduledDate)) / 86_400_000;
+    if (!Number.isFinite(ageDays) || ageDays <= 0) return 5_000;
+    return adapter === "lseg" ? 15 * 60_000 : 30 * 60_000;
+  }
+  if (now < instant) return 5_000;
   const elapsed = now - instant;
-  // Preserve the desktop bridge cadence. Public sources need a short retry
-  // window too: a response arriving just before publication must not cost 5s.
-  // Back off after that window rather than polling rapidly all release day.
-  if (adapter === "lseg") return elapsed < 30_000 ? 1_000 : 5_000;
+  // Preserve fast release-time checks, then back off during bounded recovery
+  // so missed schedules do not turn into days of tight provider polling.
+  if (adapter === "lseg") {
+    if (elapsed < 30_000) return 1_000;
+    if (elapsed <= 300_000) return 5_000;
+    if (elapsed < 30 * 60_000) return 30_000;
+    if (elapsed < 6 * 60 * 60_000) return 2 * 60_000;
+    return 15 * 60_000;
+  }
   if (elapsed < 60_000) return 500;
-  return elapsed < 300_000 ? 1_000 : 5_000;
+  if (elapsed < 300_000) return 1_000;
+  if (elapsed <= 300_000) return 5_000;
+  if (elapsed < 30 * 60_000) return 30_000;
+  if (elapsed < 2 * 60 * 60_000) return 2 * 60_000;
+  if (elapsed < 24 * 60 * 60_000) return 5 * 60_000;
+  return 30 * 60_000;
 }

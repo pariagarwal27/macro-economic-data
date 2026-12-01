@@ -1,3 +1,4 @@
+import { validateReferencePeriod } from "./reference-period";
 import { and, desc, eq } from "drizzle-orm";
 import { getDb } from "@/db";
 import { metrics, observations, releases } from "@/db/schema";
@@ -24,6 +25,10 @@ export type PersistReleaseInput = {
 };
 
 export async function persistRelease(input: PersistReleaseInput) {
+  validateReferencePeriod(input.metricId, input.periodDate);
+  if (!Number.isFinite(input.value) || !Number.isFinite(Date.parse(input.releasedAt))) {
+    throw new Error(`Invalid release value or release date for ${input.metricId}`);
+  }
   const db = getDb();
 
   /*
@@ -41,6 +46,15 @@ export async function persistRelease(input: PersistReleaseInput) {
     throw new Error(
       `Cannot persist release: metric "${input.metricId}" does not exist`
     );
+  }
+
+  const current = await db.select({ releasedAt: observations.releasedAt })
+    .from(observations)
+    .where(and(eq(observations.metricId, input.metricId),
+      eq(observations.date, input.periodDate), eq(observations.isLatest, true)))
+    .limit(1);
+  if (current[0]?.releasedAt && Date.parse(current[0].releasedAt) > Date.parse(input.releasedAt)) {
+    return { updated: false, reason: 'older-than-current-vintage', releaseId: null, observationId: null };
   }
 
   /*
@@ -71,6 +85,8 @@ export async function persistRelease(input: PersistReleaseInput) {
     ? existingReleases.find(row => releaseStageFromNote(row.notes) === input.releaseStage)
     : existingReleases[0];
   const latestExistingRelease = existingReleases[0];
+  const firstPublication = !latestExistingRelease && input.releaseStage !== "final" && input.releaseStage !== "revised";
+  const notes = [firstPublication ? "[first-publication]" : "", input.notes ?? ""].filter(Boolean).join(" ");
   const expectedValue = input.expectedValue ?? latestExistingRelease?.expectedValue ?? null;
   const priorPeriodValue = input.priorPeriodValue ?? latestExistingRelease?.priorPeriodValue ?? null;
   const priorPeriodDate = input.priorPeriodDate ?? latestExistingRelease?.priorPeriodDate ?? null;
@@ -111,7 +127,7 @@ export async function persistRelease(input: PersistReleaseInput) {
    * 4. Mark previous observations for this metric/period
    *    as no longer latest.
    */
-  await db
+  const retirePrevious = db
     .update(observations)
     .set({
       isLatest: false,
@@ -126,7 +142,7 @@ export async function persistRelease(input: PersistReleaseInput) {
   /*
    * 5. Insert the new observation.
    */
-  const insertedObservation = await db
+  const insertObservation = db
     .insert(observations)
     .values({
       metricId: input.metricId,
@@ -148,7 +164,7 @@ export async function persistRelease(input: PersistReleaseInput) {
    *    this creates a new release row rather than destroying
    *    the original release history.
    */
-  const insertedRelease = await db
+  const insertRelease = db
     .insert(releases)
     .values({
       metricId: input.metricId,
@@ -167,7 +183,7 @@ export async function persistRelease(input: PersistReleaseInput) {
       changeVsPriorRelease,
 
       supportingDocUrl: input.supportingDocUrl ?? null,
-      notes: input.releaseStage ? withReleaseStageNote(input.releaseStage, input.notes) : input.notes ?? null,
+      notes: input.releaseStage ? withReleaseStageNote(input.releaseStage, notes) : notes || null,
     })
     .returning({
       id: releases.id,
@@ -176,12 +192,31 @@ export async function persistRelease(input: PersistReleaseInput) {
   /*
    * 7. Update metric ingestion metadata.
    */
-  await db
+  const updateMetric = db
     .update(metrics)
     .set({
       lastIngestedAt: input.releasedAt,
     })
     .where(eq(metrics.id, input.metricId));
+
+  const committed = await (async () => {
+    try {
+      return await db.batch([retirePrevious, insertObservation, insertRelease, updateMetric]);
+    } catch (error) {
+      // A second worker may commit the same publication after our initial read.
+      // The failed batch rolls back; accept only an identical committed publication.
+      if (!String(error).includes('UNIQUE constraint failed: releases.metric_id, releases.period_date, releases.released_at')) throw error;
+      const duplicate = await db.select({ id: releases.id, value: releases.value }).from(releases)
+        .where(and(eq(releases.metricId, input.metricId), eq(releases.periodDate, input.periodDate),
+          eq(releases.releasedAt, input.releasedAt))).limit(1);
+      if (!duplicate[0] || Number(duplicate[0].value) !== Math.round(input.value * 10) / 10) throw error;
+      return null;
+    }
+  })();
+  if (!committed) {
+    return { updated: false, reason: 'already-recorded', observationId: null, releaseId: null };
+  }
+  const [, insertedObservation, insertedRelease] = committed;
 
   return {
     updated: true,

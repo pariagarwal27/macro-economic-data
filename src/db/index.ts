@@ -3,14 +3,15 @@ import { drizzle as drizzleLibsql } from "drizzle-orm/libsql";
 import * as schema from "./schema";
 import path from "path";
 import fs from "fs";
+import { pathToFileURL } from "node:url";
 
 const configuredUrl = process.env.DATABASE_URL;
 const authToken = process.env.DATABASE_AUTH_TOKEN;
 const dataDir = path.join(process.cwd(), "data");
 
-const localPath = path.join(dataDir, "macro.db");
+const localPath = path.join(dataDir, "macro-with-release-history.db");
 
-const url = configuredUrl ?? `file:${localPath.replace(/\\/g, "/")}`;
+const url = configuredUrl ?? pathToFileURL(localPath).href;
 
 let client: Client | null = null;
 

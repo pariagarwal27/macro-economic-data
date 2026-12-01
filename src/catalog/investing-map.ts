@@ -38,13 +38,13 @@ export const INVESTING_EVENT_RULES: InvestingEventRule[] = [
   {
     metricId: "us-core-cpi-yoy",
     currencies: ["USD"],
-    pattern: /\bcore\b.*\bcpi\b.*\byoy\b|\bcpi\b.*\bcore\b.*\byoy\b/,
+    pattern: /\bcore\b.*\b(cpi|consumer price index)\b.*\byoy\b|\b(cpi|consumer price index)\b.*\bcore\b.*\byoy\b/,
     reject: MOM,
   },
   {
     metricId: "us-core-cpi-mom",
     currencies: ["USD"],
-    pattern: /\bcore\b.*\bcpi\b.*\bmom\b|\bcpi\b.*\bcore\b.*\bmom\b/,
+    pattern: /\bcore\b.*\b(cpi|consumer price index)\b.*\bmom\b|\b(cpi|consumer price index)\b.*\bcore\b.*\bmom\b/,
     reject: YOY,
   },
   {
@@ -226,25 +226,25 @@ export const INVESTING_EVENT_RULES: InvestingEventRule[] = [
   {
     metricId: "uk-core-cpi-yoy",
     currencies: ["GBP"],
-    pattern: /\bcore\b.*\bcpi\b.*\byoy\b|\bcpi\b.*\bcore\b.*\byoy\b/,
+    pattern: /\bcore\b.*\b(cpi|consumer price index)\b.*\byoy\b|\b(cpi|consumer price index)\b.*\bcore\b.*\byoy\b/,
     reject: MOM,
   },
   {
     metricId: "uk-core-cpi-mom",
     currencies: ["GBP"],
-    pattern: /\bcore\b.*\bcpi\b.*\bmom\b|\bcpi\b.*\bcore\b.*\bmom\b/,
+    pattern: /\bcore\b.*\b(cpi|consumer price index)\b.*\bmom\b|\b(cpi|consumer price index)\b.*\bcore\b.*\bmom\b/,
     reject: YOY,
   },
   {
     metricId: "uk-cpi-yoy",
     currencies: ["GBP"],
-    pattern: /\bcpi\b.*\byoy\b/,
+    pattern: /\b(cpi|consumer price index)\b.*\byoy\b/,
     reject: /\bcore\b|\bcpih\b|\bmom\b|\bservices\b|\bgoods\b/,
   },
   {
     metricId: "uk-cpi-mom",
     currencies: ["GBP"],
-    pattern: /\bcpi\b.*\bmom\b/,
+    pattern: /\b(cpi|consumer price index)\b.*\bmom\b/,
     reject: /\bcore\b|\bcpih\b|\byoy\b|\bservices\b|\bgoods\b/,
   },
   {
@@ -254,15 +254,21 @@ export const INVESTING_EVENT_RULES: InvestingEventRule[] = [
     reject: /\bmom\b/,
   },
   {
+    metricId: "uk-cpih-mom",
+    currencies: ["GBP"],
+    pattern: /\bcpih\b.*\bmom\b/,
+    reject: /\byoy\b/,
+  },
+  {
     metricId: "uk-services-cpi-yoy",
     currencies: ["GBP"],
-    pattern: /\bservices\b.*\bcpi\b.*\byoy\b|\bcpi\b.*\bservices\b.*\byoy\b/,
+    pattern: /\bservices\b.*\b(cpi|consumer price index|inflation)\b.*\byoy\b|\b(cpi|consumer price index|inflation)\b.*\bservices\b.*\byoy\b/,
     reject: MOM,
   },
   {
     metricId: "uk-services-cpi-mom",
     currencies: ["GBP"],
-    pattern: /\bservices\b.*\bcpi\b.*\bmom\b|\bcpi\b.*\bservices\b.*\bmom\b/,
+    pattern: /\bservices\b.*\b(cpi|consumer price index|inflation)\b.*\bmom\b|\b(cpi|consumer price index|inflation)\b.*\bservices\b.*\bmom\b/,
     reject: YOY,
   },
   {
@@ -307,13 +313,25 @@ export const INVESTING_EVENT_RULES: InvestingEventRule[] = [
     pattern: /\b(ppi|producer price).*\boutput\b.*\byoy\b|\boutput\b.*\b(ppi|producer price).*\byoy\b/,
   },
   {
+    metricId: "uk-ppi-output-mom",
+    currencies: ["GBP"],
+    pattern: /\b(ppi|producer price).*\boutput\b.*\bmom\b|\boutput\b.*\b(ppi|producer price).*\bmom\b/,
+    reject: /\bcore\b/,
+  },
+  {
     metricId: "uk-ppi-input-yoy",
     currencies: ["GBP"],
     pattern: /\b(ppi|producer price).*\binput\b.*\byoy\b|\binput\b.*\b(ppi|producer price).*\byoy\b/,
   },
+  {
+    metricId: "uk-ppi-input-mom",
+    currencies: ["GBP"],
+    pattern: /\b(ppi|producer price).*\binput\b.*\bmom\b|\binput\b.*\b(ppi|producer price).*\bmom\b/,
+  },
   { metricId: "uk-gdp-yoy", currencies: ["GBP"], pattern: /\bgdp\b.*\byoy\b/, reject: /\bqoq\b|\bmom\b|\b3m\b/ },
   { metricId: "uk-gdp-qoq", currencies: ["GBP"], pattern: /\bgdp\b.*\bqoq\b/, reject: YOY },
   { metricId: "uk-gdp-mom", currencies: ["GBP"], pattern: /\b(monthly )?gdp\b.*\bmom\b|\bgdp\b.*\bmonthly\b/, reject: YOY },
+  { metricId: "uk-business-investment-qoq", currencies: ["GBP"], pattern: /\bbusiness investment\b.*\bqoq\b/, reject: YOY },
   {
     metricId: "uk-gdp-3m-yoy",
     currencies: ["GBP"],
@@ -360,25 +378,40 @@ export const INVESTING_EVENT_RULES: InvestingEventRule[] = [
   },
 
   // ─── Euro area / nationals (YoY only for CPI/HICP catalog tips) ─
+  // The calendar often labels the harmonized headline index as "CPI". Keep
+  // core (ex energy and food) distinct from the headline and never treat the
+  // "ex tobacco" series as headline HICP.
   {
     metricId: "ea-core-hicp-yoy",
     currencies: ["EUR"],
     countries: ["EA", "EU", "EZ"],
-    pattern: /\bcore\b.*\b(hicp|cpi)\b.*\byoy\b|\b(hicp|cpi)\b.*\bcore\b.*\byoy\b/,
+    pattern: /\b(hicp|cpi)\b.*\bex\b.*\benergy\b.*\bfood\b.*\byoy\b/,
+  },
+  {
+    metricId: "ea-core-hicp-mom",
+    currencies: ["EUR"],
+    countries: ["EA", "EU", "EZ"],
+    pattern: /\b(hicp|cpi)\b.*\bex\b.*\benergy\b.*\bfood\b.*\bmom\b/,
+  },
+  {
+    metricId: "ea-core-hicp-yoy",
+    currencies: ["EUR"],
+    countries: ["EA", "EU", "EZ"],
+    pattern: /\bcore\b.*\b(hicp|cpi|harmonized index of consumer prices)\b.*\byoy\b|\b(hicp|cpi|harmonized index of consumer prices)\b.*\bcore\b.*\byoy\b/,
     reject: MOM,
   },
   {
     metricId: "ea-core-hicp-mom",
     currencies: ["EUR"],
     countries: ["EA", "EU", "EZ"],
-    pattern: /\bcore\b.*\b(hicp|cpi)\b.*\bmom\b|\b(hicp|cpi)\b.*\bcore\b.*\bmom\b/,
+    pattern: /\bcore\b.*\b(hicp|cpi|harmonized index of consumer prices)\b.*\bmom\b|\b(hicp|cpi|harmonized index of consumer prices)\b.*\bcore\b.*\bmom\b/,
     reject: YOY,
   },
   {
     metricId: "ea-services-hicp-yoy",
     currencies: ["EUR"],
     countries: ["EA", "EU", "EZ"],
-    pattern: /\bservices\b.*\b(hicp|cpi)\b.*\byoy\b|\b(hicp|cpi)\b.*\bservices\b.*\byoy\b/,
+    pattern: /\bservices\b.*\b(hicp|cpi|harmonized index of consumer prices|inflation)\b.*\byoy\b|\b(hicp|cpi|harmonized index of consumer prices|inflation)\b.*\bservices\b.*\byoy\b/,
     reject: MOM,
   },
   {
@@ -406,15 +439,15 @@ export const INVESTING_EVENT_RULES: InvestingEventRule[] = [
     metricId: "ea-hicp-mom",
     currencies: ["EUR"],
     countries: ["EA", "EU", "EZ"],
-    pattern: /\b(hicp|cpi)\b.*\bmom\b/,
-    reject: /\bcore\b|\byoy\b|\bservices\b|\bgoods\b/,
+    pattern: /\b(hicp|cpi|harmonized index of consumer prices)\b.*\bmom\b/,
+    reject: /\bcore\b|\byoy\b|\bservices\b|\bgoods\b|\bex tobacco\b|\bex energy\b/,
   },
   {
     metricId: "ea-hicp-yoy",
     currencies: ["EUR"],
     countries: ["EA", "EU", "EZ"],
-    pattern: /\b(hicp|cpi)\b.*\byoy\b/,
-    reject: /\bcore\b|\bmom\b|\bservices\b|\bgoods\b|\bfood\b|\benergy\b/,
+    pattern: /\b(hicp|cpi|harmonized index of consumer prices)\b.*\byoy\b/,
+    reject: /\bcore\b|\bmom\b|\bservices\b|\bgoods\b|\bfood\b|\benergy\b|\bex tobacco\b|\bn s a\b/,
   },
   {
     metricId: "de-cpi-yoy",
@@ -451,6 +484,13 @@ export const INVESTING_EVENT_RULES: InvestingEventRule[] = [
     pattern: /\b(ppi|producer price)\b.*\byoy\b/,
   },
   {
+    metricId: "ea-ppi-mom",
+    currencies: ["EUR"],
+    countries: ["EA", "EU", "EZ"],
+    pattern: /\b(ppi|producer price)\b.*\bmom\b/,
+    reject: YOY,
+  },
+  {
     metricId: "ea-gdp-yoy",
     currencies: ["EUR"],
     countries: ["EA", "EU", "EZ"],
@@ -468,25 +508,34 @@ export const INVESTING_EVENT_RULES: InvestingEventRule[] = [
     metricId: "ea-industrial-production",
     currencies: ["EUR"],
     countries: ["EA", "EU", "EZ"],
-    pattern: /\bindustrial production\b/,
+    pattern: /\bindustrial production\b.*\byoy\b/,
+    reject: MOM,
   },
   {
     metricId: "ea-retail-sales",
     currencies: ["EUR"],
     countries: ["EA", "EU", "EZ"],
-    pattern: /\bretail sales\b/,
+    pattern: /\bretail sales\b.*\byoy\b/,
+    reject: MOM,
+  },
+  {
+    metricId: "ea-retail-sales-mom",
+    currencies: ["EUR"],
+    countries: ["EA", "EU", "EZ"],
+    pattern: /\bretail sales\b.*\bmom\b/,
+    reject: YOY,
   },
   {
     metricId: "ea-esi",
     currencies: ["EUR"],
     countries: ["EA", "EU", "EZ"],
-    pattern: /\beconomic sentiment\b|\besi\b/,
+    pattern: /\beconomic sentiment\b|\besi\b|business and consumer survey/,
   },
   {
     metricId: "ea-business-confidence",
     currencies: ["EUR"],
     countries: ["EA", "EU", "EZ"],
-    pattern: /\bindustrial confidence\b|business climate|business confidence/,
+    pattern: /\bindustrial confidence\b|industrial sentiment|business climate|business confidence/,
   },
   {
     metricId: "ea-unemployment",
@@ -494,6 +543,20 @@ export const INVESTING_EVENT_RULES: InvestingEventRule[] = [
     countries: ["EA", "EU", "EZ"],
     pattern: /\bunemployment rate\b/,
     reject: /\byouth\b/,
+  },
+  {
+    metricId: "ea-employment-yoy",
+    currencies: ["EUR"],
+    countries: ["EA", "EU", "EZ"],
+    pattern: /\bemployment change\b.*\byoy\b|\bemployment overall\b.*\byoy\b/,
+    reject: QOQ,
+  },
+  {
+    metricId: "ea-employment-qoq",
+    currencies: ["EUR"],
+    countries: ["EA", "EU", "EZ"],
+    pattern: /\bemployment change\b.*\bqoq\b|\bemployment overall\b.*\bqoq\b/,
+    reject: YOY,
   },
   {
     metricId: "de-unemployment",

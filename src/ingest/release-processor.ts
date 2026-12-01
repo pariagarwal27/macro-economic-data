@@ -1,15 +1,18 @@
 import { and, desc, eq, lt } from "drizzle-orm";
-import { getDb } from "@/db";
+import { executeRead, getDb } from "@/db";
 import { metrics, observations, releases } from "@/db/schema";
 import { persistRelease } from "./db-writer";
 import { wasRecordedAfterSchedule } from "./release-schedule-retries";
 import { releaseStageFromNote, VINTAGE_TRACKED_METRICS, type ReleaseStage } from "./release-stages";
 import { METRICS } from "@/catalog/metrics";
 import { expectedPcePeriod, isPceMonthlySeries } from "@/lib/pce-release";
+import { investingForecastToMetricValue } from "./investing-calendar";
 
 export async function processFetchedRelease(input: {
   metricId: string;
   scheduledAt?: string;
+  /** Exact reference period independently established for this scheduled release. */
+  expectedPeriodDate?: string;
   result: {
     periodDate: string;
     value: number;
@@ -27,6 +30,14 @@ export async function processFetchedRelease(input: {
     throw new Error(`Invalid release value for ${input.metricId}`);
   }
 
+  if (input.expectedPeriodDate && input.result.periodDate !== input.expectedPeriodDate) {
+    return { updated: false, reason: "unexpected-release-period", sourcePeriod: input.result.periodDate };
+  }
+  const confirmsScheduledPeriod = Boolean(
+    input.expectedPeriodDate && input.scheduledAt &&
+    wasRecordedAfterSchedule(input.result.releasedAt ?? new Date().toISOString(), input.scheduledAt)
+  );
+
   const definition = METRICS.find(metric => metric.id === input.metricId);
   const expectedPeriod = input.scheduledAt && definition && isPceMonthlySeries(definition)
     ? expectedPcePeriod(input.scheduledAt) : null;
@@ -35,6 +46,19 @@ export async function processFetchedRelease(input: {
   }
 
   const db = getDb();
+  const scheduledAt = input.scheduledAt;
+  const forecast = scheduledAt ? await executeRead({
+    sql: `SELECT forecast FROM calendar_events
+      WHERE metric_id = ? AND forecast IS NOT NULL
+        AND (period_date = ? OR period_date IS NULL)
+        AND (julianday(released_at) = julianday(?)
+             OR (length(?) = 10 AND substr(released_at, 1, 10) = ? AND period_date = ?))
+      ORDER BY period_date IS NULL, imported_at DESC LIMIT 1`,
+    args: [input.metricId, input.result.periodDate, scheduledAt, scheduledAt, scheduledAt, input.result.periodDate],
+  }) : null;
+  const expectedValue = forecast?.rows[0]?.forecast;
+  const calendarConsensus = typeof expectedValue === "number"
+    ? investingForecastToMetricValue(input.metricId, expectedValue) : null;
 
   const metric = await db
     .select({
@@ -67,7 +91,7 @@ export async function processFetchedRelease(input: {
       value: observations.value,
     })
     .from(observations)
-    .where(eq(observations.metricId, input.metricId))
+    .where(and(eq(observations.metricId, input.metricId), eq(observations.isLatest, true)))
     .orderBy(desc(observations.date))
     .limit(1);
 
@@ -79,6 +103,7 @@ export async function processFetchedRelease(input: {
     .from(observations)
     .where(and(
       eq(observations.metricId, input.metricId),
+      eq(observations.isLatest, true),
       lt(observations.date, input.result.periodDate),
     ))
     .orderBy(desc(observations.date))
@@ -97,7 +122,7 @@ export async function processFetchedRelease(input: {
   const inferredStage: ReleaseStage | undefined = input.result.releaseStage ?? (
     previousStage === "flash" || previousStage === "estimate"
       ? "final"
-      : valueChanged ? "revised" : "final"
+      : valueChanged ? "revised" : previousStage ?? undefined
   );
   const releaseStage = VINTAGE_TRACKED_METRICS.has(input.metricId) ? inferredStage : undefined;
 
@@ -209,6 +234,7 @@ export async function processFetchedRelease(input: {
           priorPeriodDate: releasePriorPeriod?.date ?? null,
           supportingDocUrl: metric[0].docsUrl,
           releaseStage,
+          expectedValue: calendarConsensus,
           forceNewRelease: true,
           notes: input.result.note ?? `Official scheduled release confirmed unchanged for ${input.result.periodDate}`,
         });
@@ -226,6 +252,7 @@ export async function processFetchedRelease(input: {
           priorPeriodDate: releasePriorPeriod?.date ?? null,
           supportingDocUrl: metric[0].docsUrl,
           releaseStage,
+          expectedValue: calendarConsensus,
           notes: input.result.note ?? `Official scheduled Eurostat HICP release confirmed unchanged for ${input.result.periodDate}`,
         });
         return confirmed.updated ? confirmed : {
@@ -238,7 +265,7 @@ export async function processFetchedRelease(input: {
         };
       }
     }
-    return {
+    if (!confirmsScheduledPeriod) return {
       updated: false,
       reason: "no-new-release",
       latestDbPeriod: latest[0].date,
@@ -277,6 +304,7 @@ export async function processFetchedRelease(input: {
     priorPeriodDate: releasePriorPeriod?.date ?? null,
     supportingDocUrl: metric[0].docsUrl,
     releaseStage,
+    expectedValue: calendarConsensus,
     notes:
       input.result.note ??
       `Official release detected for ${input.metricId}`,

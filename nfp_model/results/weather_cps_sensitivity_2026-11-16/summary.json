@@ -1,0 +1,67 @@
+{
+  "results": {
+    "2011_2013": {
+      "months": 36,
+      "weather_present": 36,
+      "mae": {
+        "consensus": 47.27777777777778,
+        "original": 55.112475157295876,
+        "weather_augmented": 53.674513138577154
+      },
+      "rmse": {
+        "consensus": 59.00047080791437,
+        "original": 63.50694150616471,
+        "weather_augmented": 62.163930562081205
+      },
+      "weather_vs_original_mae_improvement": 1.4379620187187223,
+      "weather_vs_original_bootstrap_95": [
+        -1.1025944304535233,
+        3.7461510358767325
+      ],
+      "weather_vs_consensus_mae_improvement": -6.396735360799376,
+      "weather_vs_consensus_bootstrap_95": [
+        -15.733752875837641,
+        3.3564355419599052
+      ]
+    },
+    "2014_2016": {
+      "months": 36,
+      "weather_present": 36,
+      "mae": {
+        "consensus": 44.666666666666664,
+        "original": 49.28336609314241,
+        "weather_augmented": 49.74262784916659
+      },
+      "rmse": {
+        "consensus": 56.67156841544679,
+        "original": 60.7271159393962,
+        "weather_augmented": 61.34277870605029
+      },
+      "weather_vs_original_mae_improvement": -0.4592617560241684,
+      "weather_vs_original_bootstrap_95": [
+        -1.0431246434691162,
+        0.1054294167273613
+      ],
+      "weather_vs_consensus_mae_improvement": -5.075961182499913,
+      "weather_vs_consensus_bootstrap_95": [
+        -9.549320752142396,
+        -1.1660467682788065
+      ]
+    }
+  },
+  "inputs_sha256": "4ef7c1fbced529ffd0c4f90328ddc1debe6096dc74c67ee828b1379c32d2dbc4",
+  "weather_sha256": "bd96062077c0917aa7f55351a73295ccec4a766fd01fef2d10ea3cf4a3afa602",
+  "features": [
+    "weather_short_hours_lag1",
+    "weather_absent_lag1"
+  ],
+  "status": "retrospective_conditional_sensitivity",
+  "limitations": [
+    "Weather data come from a 2017 historical BLS table; original vintages are not independently certified.",
+    "CPS weather values are only used after the preceding NFP release; same-month values are excluded.",
+    "CPS reference week differs from establishment-specific CES pay periods and weather absences are not payroll losses.",
+    "History ends in 2016; 2024\u20132026 event months cannot be evaluated.",
+    "Consensus and other historical inputs are not fully certified; intervals are descriptive.",
+    "No model is promoted."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "database_sha256": "4ac438fd53652b170cd6870157c646a8eac70280c451f03fef54a83566f4d06b",
+  "rows": 321,
+  "features": [
+    "current_consensus",
+    "previous_nfp",
+    "previous_surprise",
+    "initial_claims_4week_avg",
+    "initial_claims_4week_change",
+    "continuing_claims_4week_avg",
+    "continuing_claims_4week_change",
+    "jolts_openings_change",
+    "jolts_hires_change",
+    "ism_mfg_employment_latest",
+    "ism_services_employment_latest",
+    "adp_current_change",
+    "adp_current_surprise"
+  ],
+  "audit_hashes": {
+    "C:\\Users\\pari.agarwal\\Downloads\\macro_economic_data_patched\\macro_economic_data - Copy\\nfp_model\\data\\databases\\ces_hours_backfill_audit.csv": "35c5727880f8ef8ea5757451804edb7fd542bfd066b426c5e207d9b469d5919b"
+  },
+  "source": "project historical database and existing audit masks",
+  "status": "conditional_reconstruction",
+  "consensus_verified_at_cutoff": false,
+  "limitations": [
+    "Historical vintage and exact publication time are not certified for all features.",
+    "Consensus snapshots have no independently verified cutoff.",
+    "Existing audit masks are not equivalent to contemporaneous captures.",
+    "Previously examined periods are diagnostic, not a new holdout."
+  ]
+}

@@ -1,0 +1,2255 @@
+{
+  "count": 321,
+  "page": 1,
+  "total_pages": 1,
+  "page_size": 1000,
+  "results": [
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2026-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 348.815,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2026-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 347.262,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2026-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 347.104,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2026-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 346.681,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2026-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 346.391,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2026-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 345.715,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2026-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 345.197,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2026-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 343.51,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2026-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 343.477,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2026-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 342.194,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2025-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 341.619,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2025-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 339.362,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2025-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 339.115,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2025-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 338.285,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2025-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 336.718,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2025-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 336.555,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2025-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 335.489,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2025-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 334.616,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2025-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 334.859,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2025-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 333.45,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2025-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 332.84,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2024-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 331.642,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2024-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 330.809,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2024-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 329.809,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2024-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 329.075,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2024-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 328.057,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2024-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 327.565,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2024-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 327.089,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2024-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 326.306,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2024-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 325.86,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2024-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 325.455,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2024-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 325.257,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2024-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 325.014,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2023-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 323.898,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2023-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 323.296,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2023-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 322.975,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2023-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 321.902,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2023-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 321.444,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2023-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 320.574,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2023-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 319.98,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2023-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 319.515,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2023-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 318.752,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2023-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 318.276,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2023-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 318.127,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2023-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 316.972,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2022-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 315.353,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2022-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 314.067,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2022-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 312.58,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2022-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 310.391,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2022-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 308.423,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2022-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 305.859,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2022-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 302.783,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2022-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 299.751,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2022-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 296.59,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2022-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 294.049,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2022-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 291.415,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2022-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 288.611,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2021-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 286.33,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2021-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 284.68,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2021-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 282.727,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2021-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 280.26,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2021-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 278.062,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2021-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 276.845,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2021-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 275.189,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2021-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 273.142,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2021-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 272.061,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2021-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 271.083,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2021-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 270.798,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2021-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 270.525,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2020-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 270.088,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2020-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 269.066,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2020-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 269.007,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2020-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 268.354,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2020-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 268.271,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2020-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 267.824,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2020-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 268.849,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2020-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 267.464,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2020-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 265.777,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2020-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 262.239,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2020-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 261.567,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2020-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 260.858,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2019-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 260.052,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2019-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 259.624,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2019-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 259.088,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2019-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 258.575,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2019-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 258.046,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2019-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 257.836,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2019-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 257.664,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2019-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 257.523,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2019-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 257.018,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2019-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 257.374,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2019-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 256.998,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2019-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 256.302,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2018-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 255.681,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2018-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 254.732,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2018-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 254.012,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2018-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 254.103,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2018-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 253.677,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2018-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 253.365,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2018-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 252.968,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2018-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 252.634,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2018-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 252.661,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2018-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 252.154,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2018-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 252.038,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2018-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 252.116,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2017-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 251.49,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2017-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 250.996,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2017-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 250.816,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2017-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 250.587,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2017-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 250.21,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2017-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 249.937,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2017-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 249.519,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2017-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 249.711,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2017-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 249.381,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2017-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 249.02,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2017-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 248.513,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2017-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 247.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2016-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 247.53,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2016-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 247.525,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2016-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 247.596,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2016-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 247.528,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2016-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 247.479,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2016-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 247.406,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2016-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 247.42,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2016-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 247.575,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2016-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 247.906,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2016-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 247.699,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2016-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 248.244,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2016-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 247.967,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2015-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 247.761,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2015-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 248.075,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2015-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 248.288,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2015-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 247.984,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2015-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 247.295,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2015-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 246.733,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2015-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 246.511,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2015-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 245.886,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2015-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 245.615,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2015-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 245.685,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2015-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 246.056,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2015-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 245.764,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2014-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 245.84,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2014-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 245.106,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2014-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 244.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2014-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 244.148,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2014-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 243.505,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2014-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 242.883,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2014-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 242.345,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2014-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 242.107,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2014-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 240.995,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2014-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 240.24,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2014-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 239.247,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2014-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 238.417,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2013-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 238.133,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2013-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 237.895,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2013-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 237.693,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2013-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 237.464,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2013-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 237.407,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2013-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 237.133,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2013-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 236.912,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2013-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 236.387,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2013-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 236.574,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2013-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 236.13,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2013-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 235.903,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2013-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 235.86,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2012-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 235.521,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2012-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 235.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2012-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 234.694,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2012-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 234.286,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2012-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 234.108,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2012-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 233.752,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2012-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 233.624,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2012-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 233.127,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2012-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 232.934,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2012-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 232.502,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2012-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 232.103,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2012-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 232.131,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2011-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 231.392,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2011-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 230.976,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2011-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 230.776,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2011-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 230.561,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2011-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 229.577,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2011-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 228.473,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2011-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 227.603,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2011-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 227.045,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2011-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 226.18,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2011-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 225.337,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2011-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 223.734,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2011-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 222.735,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2010-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 221.556,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2010-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 221.315,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2010-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 220.911,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2010-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 220.598,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2010-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 219.879,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2010-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 219.643,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2010-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 219.627,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2010-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 219.651,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2010-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 219.531,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2010-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 219.321,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2010-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 218.898,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2010-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 218.855,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2009-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 218.341,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2009-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 218.055,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2009-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 217.881,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2009-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 217.664,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2009-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 217.738,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2009-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 217.725,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2009-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 218.092,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2009-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 218.053,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2009-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 218.372,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2009-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 218.682,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2009-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 219.058,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2009-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 219.323,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2008-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 219.151,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2008-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 219.079,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2008-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 218.632,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2008-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 217.749,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2008-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 216.53,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2008-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 215.449,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2008-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 213.452,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2008-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 212.204,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2008-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 211.368,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2008-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 209.595,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2008-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 209.183,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2008-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 208.392,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2007-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 207.141,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2007-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 206.789,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2007-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 205.988,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2007-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 205.347,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2007-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 204.418,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2007-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 203.64,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2007-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 202.977,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2007-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 202.157,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2007-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 201.392,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2007-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 200.853,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2007-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 200.126,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2007-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 198.813,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2006-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 197.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2006-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 197.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2006-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 197.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2006-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 196.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2006-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 196.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2006-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 195.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2006-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 195.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2006-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 194.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2006-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 194.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2006-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 194.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2006-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 194.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2006-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 194.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2005-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 193.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2005-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 193,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2005-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 192.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2005-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 191.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2005-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 191.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2005-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 191.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2005-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 191,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2005-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 191,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2005-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 190.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2005-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 189.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2005-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 189.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2005-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 189.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2004-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 188.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2004-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 188.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2004-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 188.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2004-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 187.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2004-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 187.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2004-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 187.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2004-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 186.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2004-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 186.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2004-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 185.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2004-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 184.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2004-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 184.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2004-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 183.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2003-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 184,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2003-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 183.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2003-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 182.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2003-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 181.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2003-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 181.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2003-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 180.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2003-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 180.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2003-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 179.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2003-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 179.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2003-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 179,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2003-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 178.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2003-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 177.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2002-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 177.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2002-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 177.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2002-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 177,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2002-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 177,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2002-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 176.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2002-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 176.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2002-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 176.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2002-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 176.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2002-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 176.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2002-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 176.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2002-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 176.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2002-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 175.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2001-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 175.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2001-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 175.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2001-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 175.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2001-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 174.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2001-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 174.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2001-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 174.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2001-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 173.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2001-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 172.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2001-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 172.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2001-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 172.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2001-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 171.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2001-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 170.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2000-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 170.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2000-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 169.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2000-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 169.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2000-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 169.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2000-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 169.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2000-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 168.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2000-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 168,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2000-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 167.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2000-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 167.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2000-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 167.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2000-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 166.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Food and beverages SA_1M",
+      "date": "2000-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 166.1,
+      "estimates": null
+    }
+  ]
+}

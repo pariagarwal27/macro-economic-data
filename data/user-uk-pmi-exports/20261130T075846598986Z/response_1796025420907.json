@@ -1,0 +1,295 @@
+{
+  "count": 41,
+  "page": 1,
+  "total_pages": 1,
+  "page_size": 1000,
+  "results": [
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2026-10-31T00:00:00",
+      "releasedate": "2026-11-02T09:30:00",
+      "actual": 52.8,
+      "estimates": 52.8
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2026-09-30T00:00:00",
+      "releasedate": "2026-10-01T09:30:00",
+      "actual": 51.9,
+      "estimates": 52
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2026-08-31T00:00:00",
+      "releasedate": "2026-08-21T09:30:00",
+      "actual": 51.5,
+      "estimates": 51.5
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2026-07-31T00:00:00",
+      "releasedate": "2026-07-24T09:30:00",
+      "actual": 52.8,
+      "estimates": 52.7
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2026-06-30T00:00:00",
+      "releasedate": "2026-06-23T09:30:00",
+      "actual": 53.1,
+      "estimates": 53.1
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2026-05-31T00:00:00",
+      "releasedate": "2026-06-01T09:30:00",
+      "actual": 53.9,
+      "estimates": 53.7
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2026-04-30T00:00:00",
+      "releasedate": "2026-05-01T09:30:00",
+      "actual": 53.7,
+      "estimates": 53.3
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2026-03-31T00:00:00",
+      "releasedate": "2026-04-01T09:30:00",
+      "actual": 51,
+      "estimates": 51.4
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2026-02-28T00:00:00",
+      "releasedate": "2026-03-02T09:30:00",
+      "actual": 51.7,
+      "estimates": 52
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2026-01-31T00:00:00",
+      "releasedate": "2026-02-02T09:30:00",
+      "actual": 51.8,
+      "estimates": 51.6
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2025-12-31T00:00:00",
+      "releasedate": "2026-01-02T09:30:00",
+      "actual": 50.6,
+      "estimates": 51.2
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2025-11-30T00:00:00",
+      "releasedate": "2025-12-01T09:30:00",
+      "actual": 50.2,
+      "estimates": 50.2
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2025-10-31T00:00:00",
+      "releasedate": "2025-11-03T09:30:00",
+      "actual": 49.7,
+      "estimates": 49.6
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2025-09-30T00:00:00",
+      "releasedate": "2025-10-01T09:30:00",
+      "actual": 46.2,
+      "estimates": 46.2
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2025-08-31T00:00:00",
+      "releasedate": "2025-09-01T09:30:00",
+      "actual": 47,
+      "estimates": 47.3
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2025-07-31T00:00:00",
+      "releasedate": "2025-08-01T09:30:00",
+      "actual": 48,
+      "estimates": 48.2
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2025-06-30T00:00:00",
+      "releasedate": "2025-07-01T09:30:00",
+      "actual": 47.7,
+      "estimates": 47.7
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2025-05-31T00:00:00",
+      "releasedate": "2025-06-02T09:30:00",
+      "actual": 46.4,
+      "estimates": 45.1
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2025-04-30T00:00:00",
+      "releasedate": "2025-05-01T09:30:00",
+      "actual": 45.4,
+      "estimates": 44
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2025-03-31T00:00:00",
+      "releasedate": "2025-04-01T09:30:00",
+      "actual": 44.9,
+      "estimates": 44.6
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2025-02-28T00:00:00",
+      "releasedate": "2025-03-03T09:30:00",
+      "actual": 46.9,
+      "estimates": 46.4
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2025-01-31T00:00:00",
+      "releasedate": "2025-02-03T09:30:00",
+      "actual": 48.3,
+      "estimates": 48.2
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2024-12-31T00:00:00",
+      "releasedate": "2025-01-02T09:30:00",
+      "actual": 47,
+      "estimates": 47.3
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2024-11-30T00:00:00",
+      "releasedate": "2024-12-02T09:30:00",
+      "actual": 48,
+      "estimates": 48.6
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2024-10-31T00:00:00",
+      "releasedate": "2024-11-01T09:30:00",
+      "actual": 49.9,
+      "estimates": 50.3
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2024-09-30T00:00:00",
+      "releasedate": "2024-10-01T09:30:00",
+      "actual": 51.5,
+      "estimates": 51.5
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2024-08-31T00:00:00",
+      "releasedate": "2024-09-02T09:30:00",
+      "actual": 52.5,
+      "estimates": 52.5
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2024-07-31T00:00:00",
+      "releasedate": "2024-08-01T09:30:00",
+      "actual": 52.1,
+      "estimates": 51.8
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2024-06-30T00:00:00",
+      "releasedate": "2024-07-01T09:30:00",
+      "actual": 50.9,
+      "estimates": 51.4
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2024-05-31T00:00:00",
+      "releasedate": "2024-06-03T09:30:00",
+      "actual": 51.2,
+      "estimates": 51.3
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2024-04-30T00:00:00",
+      "releasedate": "2024-05-01T09:30:00",
+      "actual": 49.1,
+      "estimates": 48.7
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2024-03-31T00:00:00",
+      "releasedate": "2024-04-02T09:30:00",
+      "actual": 50.3,
+      "estimates": 49.9
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2024-02-29T00:00:00",
+      "releasedate": "2024-03-01T09:30:00",
+      "actual": 47.5,
+      "estimates": 47.1
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2024-01-31T00:00:00",
+      "releasedate": "2024-02-01T09:30:00",
+      "actual": 47,
+      "estimates": 47.3
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2023-12-31T00:00:00",
+      "releasedate": "2024-01-02T09:30:00",
+      "actual": 46.2,
+      "estimates": 46.4
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2023-11-30T00:00:00",
+      "releasedate": "2023-12-01T09:30:00",
+      "actual": 47.2,
+      "estimates": 46.7
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2023-10-31T00:00:00",
+      "releasedate": "2023-11-01T09:30:00",
+      "actual": 44.8,
+      "estimates": 45.2
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2023-09-30T00:00:00",
+      "releasedate": "2023-10-02T09:30:00",
+      "actual": 44.3,
+      "estimates": 44.2
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2023-08-31T00:00:00",
+      "releasedate": "2023-09-01T09:30:00",
+      "actual": 43,
+      "estimates": 42.5
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2023-07-31T00:00:00",
+      "releasedate": "2023-08-01T09:30:00",
+      "actual": 45.3,
+      "estimates": 45
+    },
+    {
+      "qhcode": "UK PMI Manufacturing_1M",
+      "date": "2023-06-30T00:00:00",
+      "releasedate": "2023-07-03T09:30:00",
+      "actual": 46.5,
+      "estimates": 46.2
+    }
+  ]
+}

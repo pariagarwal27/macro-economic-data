@@ -1,0 +1,73 @@
+{
+  "target": "first-release NFP strictly above same-month consensus",
+  "label_rule": "beat when first-release actual > consensus; at-or-below otherwise",
+  "selection": "Rolling 120-row fits. Choose LightGBM configuration and fixed probability threshold using only 2021-2023 validation balanced accuracy; Brier score and model simplicity break ties.",
+  "threshold_candidates": [
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65
+  ],
+  "selected_configuration": {
+    "name": "lgbm_depth1_50",
+    "max_depth": 1,
+    "num_leaves": 2,
+    "min_child_samples": 20,
+    "n_estimators": 50,
+    "learning_rate": 0.03
+  },
+  "selected_threshold": 0.65,
+  "validation_2021_2023": {
+    "months": 36,
+    "actual_beat": 25,
+    "actual_at_or_below": 11,
+    "predicted_beat": 4,
+    "accuracy_pct": 41.66666666666667,
+    "balanced_accuracy_pct": 57.99999999999999,
+    "brier_score": 0.23411143152410224,
+    "threshold": 0.65,
+    "confusion": {
+      "correct_at_or_below": 11,
+      "false_beat": 0,
+      "missed_beats": 21,
+      "correct_beats": 4
+    },
+    "majority_baseline_accuracy_pct": 69.44444444444444
+  },
+  "diagnostic_2024_onward": {
+    "months": 33,
+    "actual_beat": 19,
+    "actual_at_or_below": 14,
+    "predicted_beat": 6,
+    "accuracy_pct": 36.36363636363637,
+    "balanced_accuracy_pct": 40.97744360902256,
+    "brier_score": 0.2677645269693296,
+    "threshold": 0.65,
+    "confusion": {
+      "correct_at_or_below": 10,
+      "false_beat": 4,
+      "missed_beats": 17,
+      "correct_beats": 2
+    },
+    "majority_baseline_accuracy_pct": 57.57575757575758
+  },
+  "candidate_count": 56,
+  "final_artifact": {
+    "artifact": "C:\\Users\\pari.agarwal\\Downloads\\macro_economic_data_patched\\macro_economic_data - Copy\\nfp_model\\results\\nfp-direction-classifier-2026-11-17.json",
+    "training_rows": 120,
+    "first_training_month": "2016-10",
+    "last_training_month": "2026-09",
+    "artifact_version": "2026-11-17-direction-lgbm-v1"
+  },
+  "database_sha256": "4ac438fd53652b170cd6870157c646a8eac70280c451f03fef54a83566f4d06b",
+  "status": "conditional research artifact; not promoted",
+  "limitations": [
+    "The 2024-onward diagnostic period has already been inspected and is not an untouched holdout.",
+    "Historical consensus snapshots and all source vintages are not independently verified at each forecast cutoff.",
+    "The limited sample cannot support a promise that every release will be classified correctly.",
+    "This retraining does not satisfy the dashboard's verified point-in-time evidence contract."
+  ]
+}

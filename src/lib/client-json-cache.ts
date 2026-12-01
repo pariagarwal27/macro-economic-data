@@ -64,7 +64,7 @@ export async function refreshClientJson<T>(key: string, url: string, errorMessag
   if (inFlight) return inFlight as Promise<T>;
 
   const request = (async () => {
-    const response = await fetch(url, { cache: "no-store" });
+    const response = await fetch(url, { cache: "no-store", signal: AbortSignal.timeout(30_000) });
     if (!response.ok) throw new Error(errorMessage ?? `Request failed (${response.status})`);
     const payload = await response.json() as T;
     remember(key, payload);

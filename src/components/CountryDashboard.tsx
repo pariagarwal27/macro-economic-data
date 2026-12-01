@@ -22,7 +22,6 @@ import { CalendarDays, ChevronDown, ChevronRight, X } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import clsx from "clsx";
-import octoberNfpForecast from "../../nfp_model/results/lightgbm_failure_fixes_2026-11-06/october_2026_revised_forecast.json";
 import { SPF_HORIZONS } from "@/lib/spf-horizons";
 import {
   DASHBOARD,
@@ -53,6 +52,7 @@ import { formatExpectationValue } from "@/lib/expectation-format";
 import { HistoryChartViewport } from "@/components/HistoryChartViewport";
 import { filterHistoryByYearRange, filterHistoryToTrailing12Months, retainHistoryRangeIdentity } from "@/lib/history-range";
 import { EconomicCalendarSidebar } from "@/components/EconomicCalendarSidebar";
+import { ReleaseReminderNotifications } from "@/components/ReleaseReminderNotifications";
 import { GlobalMetricSearch } from "@/components/GlobalMetricSearch";
 import { getClientJsonCache, persistClientJsonCache, refreshClientJson } from "@/lib/client-json-cache";
 import { dashboardReleaseTarget, mergeReleaseUpdates, type ReleaseUpdate, type ReleaseOpening } from "@/lib/release-notifications";
@@ -112,20 +112,34 @@ type DetailPayload = {
   threeMonth?: { label: string; note: string; frequency?: string; history: Array<{ date: string; value: number }> };
   displayReleasedAt?: string | null;
   upcomingForecast?: { releasedAt: string; value: number } | null;
-  nfpForecast?: {
+  nfpDirectionReadiness?: {
+    shadowAllowed: boolean;
+    productionAllowed: boolean;
+    artifactCompatible: boolean;
+    candidatePromoted: boolean;
+    evidenceContract: string;
+    model: string;
+    modelStatus: string;
+    performanceScope: string;
+    reason: string | null;
+    featureTotal: number;
+  };
+  nfpDirection?: {
+    model: string;
     targetMonth: string;
     releaseAt: string;
     asOf: string;
-    status: "awaiting-consensus" | "experimental";
+    status: "awaiting-consensus" | "experimental" | "insufficient-inputs";
     isFinalDay: boolean;
     modelStatus: string;
     consensus: number | null;
-    predictedSurprise: number;
-    forecast: number | null;
+    probabilityAbove: number | null;
+    directionCall: "beat" | "miss" | null;
+    threshold: number;
     featureCount: number;
     featureTotal: number;
   } | null;
-  nfpForecastWindow?: { releaseAt: string; startsAt: string; targetMonth: string } | null;
+  nfpDirectionWindow?: { releaseAt: string; startsAt: string; targetMonth: string } | null;
   releases?: Array<{
     periodDate: string;
     releasedAt: string;
@@ -344,7 +358,7 @@ function UkWageComparisonChart({ allMetrics, height }: { allMetrics: Record<stri
         <CartesianGrid stroke="var(--line)" strokeDasharray="2 4" vertical />
         <XAxis dataKey="date" tickFormatter={value => aweWindowLabel(String(value))} tickLine={false} axisLine={{ stroke: "var(--line-strong)" }} tickMargin={8} minTickGap={28} interval="preserveStartEnd" tick={{ fill: "var(--muted)", fontSize: 10 }} />
         <YAxis allowDataOverflow width={52} ticks={axisTicks} domain={[axisMin, axisMax]} tickFormatter={value => `${Number(value).toFixed(digits)}%`} tick={{ fill: "var(--muted)", fontSize: 10 }} axisLine={false} tickLine={false} />
-        <Tooltip cursor={{ stroke: "var(--line-strong)", strokeDasharray: "3 3" }} labelFormatter={value => aweWindowLabel(String(value))} formatter={(value, name) => [value == null ? "—" : `${Number(value) > 0 ? "+" : ""}${Number(value).toFixed(digits)}%`, name === "regular" ? "Regular Pay" : "Total Pay"]} contentStyle={{ borderRadius: 8, border: "1px solid var(--line)", background: "var(--panel)", fontSize: 12 }} />
+        <Tooltip cursor={{ stroke: "var(--line-strong)", strokeDasharray: "3 3" }} labelFormatter={value => aweWindowLabel(String(value))} formatter={(value, name) => [value == null ? "—" : `${Number(value) > 0 ? "+" : ""}${Number(value).toFixed(digits)}%`, name]} contentStyle={{ borderRadius: 8, border: "1px solid var(--line)", background: "var(--panel)", fontSize: 12 }} />
         <Line dataKey="regular" name="AWE Regular Pay Growth" type="monotone" stroke="var(--country-series)" strokeWidth={2.6} dot={{ r: 3, fill: "var(--country-series)", strokeWidth: 0 }} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />
         <Line dataKey="total" name="AWE Total Pay Growth" type="monotone" stroke="#a55c3e" strokeWidth={2.6} dot={{ r: 3, fill: "#a55c3e", strokeWidth: 0 }} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />
       </LineChart></ResponsiveContainer>;
@@ -1027,7 +1041,7 @@ function RateChartContent({
   };
   useEffect(() => {
     if (controlledRetailMeasure === undefined) setInternalRetailMeasure(root?.meta.region === "UK" ? "mom" : root?.threeMonth?.history?.length && ["US", "EA"].includes(root?.meta.region ?? "") ? "paired" : "mom");
-  }, [root?.meta.id, controlledRetailMeasure]);
+  }, [root?.meta.id, root?.meta.region, root?.threeMonth?.history?.length, controlledRetailMeasure]);
   // UK PPI publishes its annual and monthly changes as paired series. Keep
   // the MoM counterpart attached even when a lightweight detail spec only
   // carries the YoY metric id.
@@ -1062,7 +1076,7 @@ function RateChartContent({
       showAlternateMonthlyTicks
     />;
   }
-  if (root && isLaborChangeMetric(root.meta.id)) return <LaborChangeChart metric={root} height={height} />;
+  if (root && (isLaborChangeMetric(root.meta.id) || root.meta.id === "ea-job-vacancies")) return <LaborChangeChart metric={root} height={height} />;
 
   const rootHistory = normalizeHistory(root?.history ?? []);
   if (root?.meta.id === "us-ahe") return <AheGrowthChart root={root} mom={allMetrics["us-ahe-mom"]} height={height} />;
@@ -1428,10 +1442,10 @@ function RateChartContent({
           >
             <Area type="monotone" dataKey="value" baseValue={yearTicks[0] ?? "dataMin"} fill="var(--country-series)" fillOpacity={0.24} stroke="none" tooltipType="none" isAnimationActive={false} />
             <CartesianGrid stroke="var(--line)" strokeDasharray="2 4" vertical={false} />
-            <XAxis dataKey="date" tickFormatter={(value) => formatChartDate(value, root?.meta.frequency)} tickLine={false} axisLine={{ stroke: "var(--line-strong)" }} tickMargin={10} height={40} minTickGap={24} interval="preserveStartEnd" padding={{ left: 8, right: 8 }} tick={{ fill: "var(--muted)", fontSize: 10 }} />
+            <XAxis dataKey="date" tickFormatter={(value) => root?.meta.id === "uk-unemployment" ? aweWindowLabel(String(value)) : formatChartDate(value, root?.meta.frequency)} tickLine={false} axisLine={{ stroke: "var(--line-strong)" }} tickMargin={10} height={40} minTickGap={24} interval="preserveStartEnd" padding={{ left: 8, right: 8 }} tick={{ fill: "var(--muted)", fontSize: 10 }} />
             <YAxis yAxisId="main" allowDataOverflow tickLine={false} axisLine={false} width={74} tickFormatter={(value) => formatMetricValue(Number(value), root)} ticks={yearTicks} domain={getNiceTickDomain(yearTicks)} tick={{ fill: "var(--muted)", fontSize: 10 }} />
             {laborTrendAxis && trendTicks.length > 0 && <YAxis yAxisId="trend" orientation="right" allowDataOverflow tickLine={false} axisLine={false} width={74} tickFormatter={(value) => formatMetricValue(Number(value), root)} ticks={trendTicks} domain={getNiceTickDomain(trendTicks)} tick={{ fill: "var(--muted)", fontSize: 10 }} />}
-            <Tooltip cursor={{ stroke: "var(--line-strong)", strokeDasharray: "3 3" }} labelFormatter={(label) => `Date: ${formatChartDate(String(label), root?.meta.frequency, true)}`} formatter={(value) => [formatMetricValue(Number(value), root), "Published rate"]} content={root?.threeMonth?.history?.length && ["US", "UK", "EA"].includes(root.meta.region) ? ({ active, label, payload }) => { if (!active || !payload?.length) return null; const published = payload.find(entry => String(entry.dataKey) === "value")?.value; const average = payload.find(entry => String(entry.dataKey) === "trend")?.value; return <div className="inflation-paired-tooltip"><strong className="inflation-paired-tooltip-period">Date: {formatChartDate(String(label), root.meta.frequency, true)}</strong><div className="inflation-paired-tooltip-head"><span>Indicator</span><span>Published</span><span>{root.threeMonth?.label ?? "3-month average"}</span></div><div className="inflation-paired-tooltip-row"><span><i style={{ background: "var(--country-series)" }} />{root.meta.shortName ?? root.meta.name}</span><b>{published == null ? "—" : formatMetricValue(Number(published), root)}</b><b>{average == null ? "—" : formatMetricValue(Number(average), root)}</b></div></div>} : undefined} contentStyle={{ borderRadius: 8, border: "1px solid var(--line)", background: "var(--panel)", fontSize: 12, boxShadow: "0 4px 14px rgba(0,0,0,.12)" }} />
+            <Tooltip cursor={{ stroke: "var(--line-strong)", strokeDasharray: "3 3" }} labelFormatter={(label) => root?.meta.id === "uk-unemployment" ? `Period: ${aweWindowLabel(String(label))}` : `Date: ${formatChartDate(String(label), root?.meta.frequency, true)}`} formatter={(value) => [formatMetricValue(Number(value), root), "Published rate"]} content={root?.threeMonth?.history?.length && ["US", "UK", "EA"].includes(root.meta.region) ? ({ active, label, payload }) => { if (!active || !payload?.length) return null; const published = payload.find(entry => String(entry.dataKey) === "value")?.value; const average = payload.find(entry => String(entry.dataKey) === "trend")?.value; return <div className="inflation-paired-tooltip"><strong className="inflation-paired-tooltip-period">Date: {formatChartDate(String(label), root.meta.frequency, true)}</strong><div className="inflation-paired-tooltip-head"><span>Indicator</span><span>Published</span><span>{root.threeMonth?.label ?? "3-month average"}</span></div><div className="inflation-paired-tooltip-row"><span><i style={{ background: "var(--country-series)" }} />{root.meta.shortName ?? root.meta.name}</span><b>{published == null ? "—" : formatMetricValue(Number(published), root)}</b><b>{average == null ? "—" : formatMetricValue(Number(average), root)}</b></div></div>} : undefined} contentStyle={{ borderRadius: 8, border: "1px solid var(--line)", background: "var(--panel)", fontSize: 12, boxShadow: "0 4px 14px rgba(0,0,0,.12)" }} />
             {root?.threeMonth?.history?.length && ["US", "UK", "EA"].includes(root.meta.region) ? <Legend verticalAlign="top" align="left" height={24} iconType="line" formatter={(value) => laborTrendAxis ? value === "Published rate" ? "Published value · solid · left axis" : `${String(value)} · dotted · right axis` : value === "Published rate" ? "Published rate · solid" : `${String(value)} · dotted`} /> : null}
           <Line yAxisId="main" type="monotone" dataKey="value" name="Published rate" stroke="var(--country-series)" strokeWidth={2.5} dot={{ r: 3, fill: "var(--country-series)", strokeWidth: 0 }} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />
           {["US", "UK", "EA"].includes(root?.meta.region ?? "") && root?.threeMonth?.history?.length ? <Line yAxisId={laborTrendAxis && trendTicks.length > 0 ? "trend" : "main"} type="monotone" dataKey="trend" name={root.threeMonth.label} stroke="var(--country-series)" strokeWidth={2.5} strokeDasharray="2 5" dot={false} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} /> : null}
@@ -3989,30 +4003,16 @@ function LabourChartStudio({ category, specs, metrics, onOpen, highlightedMetric
   const [traceRun, setTraceRun] = useState(0);
     const [retailMeasure, setRetailMeasure] = useState<"paired" | "mom" | "yoy" | "3m3m">("mom");
     const [showThreeMonth, setShowThreeMonth] = useState(false);
-    useEffect(() => { const selectedMetric = metrics[active?.metricId ?? ""]; const canPair = Boolean(selectedMetric?.threeMonth?.history?.length && ["US", "EA"].includes(selectedMetric.meta.region)); setRetailMeasure(canPair ? "paired" : "mom"); setShowThreeMonth(false); }, [active?.id]);
+    const selectedMetricForPair = metrics[active?.metricId ?? ""];
+    const canPairSelectedMetric = Boolean(selectedMetricForPair?.threeMonth?.history?.length && ["US", "EA"].includes(selectedMetricForPair.meta.region));
+    useEffect(() => { setRetailMeasure(canPairSelectedMetric ? "paired" : "mom"); setShowThreeMonth(false); }, [active?.id, active?.metricId, canPairSelectedMetric]);
   if (!active) return null;
   const metric = metrics[active.metricId];
   const nfpMetric = metrics["us-nfp"];
-  const showNfpForecast = active.id === "us-payrolls-card" || metric?.meta.id === "us-nfp";
+  const showNfpPublishedReadings = active.id === "us-payrolls-card" || metric?.meta.id === "us-nfp";
   const nfpLatest = normalizeHistory(nfpMetric?.history ?? []).at(-1);
   const nfpPrior = normalizeHistory(nfpMetric?.history ?? []).at(-2);
   const nfpFormat = (value: number | null | undefined) => formatLaborChange(value, nfpMetric?.meta ?? { id: "us-nfp", unit: "thousands" });
-  const liveNfpForecast = nfpMetric?.nfpForecast ?? null;
-  const nfpForecastWindow = nfpMetric?.nfpForecastWindow ?? null;
-  const isUpcomingNfpWindow = Boolean(liveNfpForecast || (nfpForecastWindow && Date.now() >= Date.parse(nfpForecastWindow.startsAt)));
-  const displayedForecastMonth = liveNfpForecast?.targetMonth
-    ?? (isUpcomingNfpWindow ? nfpForecastWindow?.targetMonth : null)
-    ?? octoberNfpForecast.target_month;
-  const displayedConsensus = liveNfpForecast?.consensus
-    ?? (isUpcomingNfpWindow ? nfpMetric?.upcomingForecast?.value ?? null : octoberNfpForecast.current_consensus_thousands);
-  const displayedNfpForecast = liveNfpForecast?.forecast
-    ?? (isUpcomingNfpWindow ? null : octoberNfpForecast.forecast_thousands);
-  const nfpMonthLabel = (targetMonth: string) => {
-    const [year, month] = targetMonth.split("-").map(Number);
-    return Number.isFinite(year) && Number.isFinite(month)
-      ? new Date(Date.UTC(year, month - 1, 1)).toLocaleDateString("en-US", { month: "short", year: "numeric", timeZone: "UTC" })
-      : targetMonth;
-  };
   const hasThreeMonth = (metric?.meta.id === "us-adp-change" || !isLaborChangeMetric(metric?.meta.id)) && Boolean(metric?.threeMonth?.history?.length);
   const readings = getCardKpis(active, metric, metrics, "detail");
   const eurostatGdpStageSuffix = (metricId: string | undefined) => {
@@ -4151,7 +4151,7 @@ function LabourChartStudio({ category, specs, metrics, onOpen, highlightedMetric
       </div>
       <aside className={`labour-studio-reading${isRetailSales ? " is-retail-sales-reading" : ""}`}>
         <h4>{isUkWageGrowth ? "Published wage growth" : isEaWageGrowth ? "Published wage readings" : hasThreeMonth ? "Published readings and trend" : "Published readings"}</h4>
-          {showNfpForecast ? <>
+          {showNfpPublishedReadings ? <>
             <span>Latest change{nfpLatest ? ` · ${formatObsDate(nfpLatest.date)}` : ""}</span><strong>{nfpFormat(nfpLatest?.value)}</strong>
             <span>Prior change{nfpPrior ? ` · ${formatObsDate(nfpPrior.date)}` : ""}</span><strong className="labour-studio-secondary">{nfpFormat(nfpPrior?.value)}</strong>
             <dl>
@@ -4222,18 +4222,11 @@ function LabourChartStudio({ category, specs, metrics, onOpen, highlightedMetric
           </>}
 
           {!isRetailSales && <dl>
-          <div><dt>Observation</dt><dd>{observation ? formatObsDate(observation) : "—"}</dd></div>
+          <div><dt>Observation</dt><dd>{observation ? metric?.meta.id === "uk-unemployment" ? aweWindowLabel(observation) : formatObsDate(observation) : "—"}</dd></div>
           <div><dt>Source</dt><dd>{formatLiveSourceLabel(metric?.meta.liveSource)}</dd></div>
           <div><dt>Updated</dt><dd>{metric?.displayReleasedAt ? formatObsDate(metric.displayReleasedAt) : "—"}</dd></div>
           </dl>}
           </>}
-        {showNfpForecast && <section className="nfp-forecast-rows" aria-label="NFP forecast" style={{ display: "grid", gridTemplateColumns: "1fr auto", alignItems: "baseline", columnGap: 12, rowGap: 8, paddingTop: 12, borderTop: "1px solid var(--line)" }}>
-          <h5 style={{ gridColumn: "1 / -1", margin: 0, fontSize: 14 }}>NFP forecast ({nfpMonthLabel(displayedForecastMonth)})</h5>
-          <span>Consensus</span>
-          <strong>{nfpFormat(displayedConsensus)}</strong>
-          <span>{liveNfpForecast?.isFinalDay ? "Final forecast" : "NFP forecast"}</span>
-          <strong>{nfpFormat(displayedNfpForecast)}</strong>
-        </section>}
         <button type="button" className="detail-button" onClick={() => onOpen(active)}>{actionLabel} <ChevronRight size={15} /></button>
       </aside>
     </div>
@@ -4335,7 +4328,7 @@ function InflationComparisonStudio({ region, specs, metrics, highlightedMetricId
     const trend = key.endsWith("__trend");
     const spec = plottedSpecs.find(item => key === item.id || key === `${item.id}__trend`);
     const title = spec ? displayMetricTitle(spec, metrics[spec.metricId]) : key;
-    return trend ? `${title} · ${metrics[spec?.metricId ?? ""]?.threeMonth?.label ?? (region === "US" ? "3m/3m SAAR" : "3-month average")}` : measure === "paired" ? `${title} · YoY` : title;
+    return trend ? `${title} · ${metrics[spec?.metricId ?? ""]?.threeMonth?.label ?? "3m/3m SAAR (estimated)"}` : measure === "paired" ? `${title} · YoY` : title;
   };
   const periods = Array.from(new Set(series.flatMap(item => [...item.values.keys(), ...(measure === "paired" ? item.trendValues.keys() : [])]))).sort();
   const points: Array<{ date: string; period: string; label: string; [key: string]: string | number | null }> = periods.map(key => {
@@ -4383,7 +4376,7 @@ function InflationComparisonStudio({ region, specs, metrics, highlightedMetricId
     const alternateRates = rateHistory(alternateId, alternateMode);
     const alternateRate = alternateRates.findLast(point => point.date.slice(0, 7) === latestRate?.date.slice(0, 7));
     const selectedReading = latestRate?.value ?? (readMeasure !== "3m3m" && (metric?.meta.transform === "level" || metric?.meta.transform === "index") ? readMeasure === "YoY" ? rootRates.yoy : rootRates.mom : readMeasure === "3m3m" ? null : readMeasure === "YoY" ? kpis.leftValue : kpis.showRight ? kpis.rightValue : null);
-    const otherReading = measure === "paired" ? latestTrend?.value ?? null : readMeasure === "3m3m" ? null : alternateRate?.value ?? (metric?.meta.transform === "level" || metric?.meta.transform === "index" ? readMeasure === "YoY" ? rootRates.mom : rootRates.yoy : readMeasure === "YoY" ? kpis.rightValue : kpis.leftValue);
+    const otherReading = measure === "paired" ? region === "US" ? latestTrend?.value ?? null : threeMonthReading : readMeasure === "3m3m" ? null : alternateRate?.value ?? (metric?.meta.transform === "level" || metric?.meta.transform === "index" ? readMeasure === "YoY" ? rootRates.mom : rootRates.yoy : readMeasure === "YoY" ? kpis.rightValue : kpis.leftValue);
     const alternatePayload = alternateId ? metrics[alternateId] : undefined;
     const preferredHasLatest = sourceHistory.some(point => point.date.slice(0, 7) === latestRate?.date.slice(0, 7));
     const fallbackPayload = readMeasure === "YoY" && spec.id === "us-cpi-card" ? metrics["us-cpi-nsa"] ?? metric : readMeasure === "YoY" && spec.id === "us-core-cpi-card" ? metrics["us-cpi-core-nsa"] ?? metric : metric;
@@ -4395,18 +4388,18 @@ function InflationComparisonStudio({ region, specs, metrics, highlightedMetricId
   };
   const modeTabs = <div className="inflation-mode-tabs" role="tablist" aria-label="Inflation views">
     <button type="button" role="tab" aria-selected={view === "comparison"} onClick={() => { setView("comparison"); setMeasure("paired"); setSelectedIds(specs.filter(spec => !spec.id.endsWith("-ppi-card")).slice(0, 1).map(spec => spec.id)); }}>{region === "US" ? "CPI & PCE" : region === "UK" ? "CPI & CPIH" : "HICP"}</button>
-    <button type="button" role="tab" aria-selected={view === "ppi"} onClick={() => { setView("ppi"); setMeasure(region === "UK" || region === "US" ? "paired" : "YoY"); setSelectedIds(((region === "US" || region === "EA") ? ppiSpecs : ppiSpecs.slice(0, 1)).map(spec => spec.id)); }}>PPI</button>
+    <button type="button" role="tab" aria-selected={view === "ppi"} onClick={() => { setView("ppi"); setMeasure("paired"); setSelectedIds(((region === "US" || region === "EA") ? ppiSpecs : ppiSpecs.slice(0, 1)).map(spec => spec.id)); }}>PPI</button>
     {region === "US" && <button type="button" role="tab" aria-selected={view === "underlying"} onClick={() => setView("underlying")}>Underlying inflation</button>}
   </div>;
   if (view === "underlying" && region === "US") return <div className="inflation-studio-shell">{modeTabs}<UnderlyingInflationMeasures metrics={metrics} onOpen={onOpen} /></div>;
   return <div className="inflation-studio-shell">{modeTabs}<div className="inflation-studio">
     <div className="inflation-studio-controls" role="group" aria-label="Inflation indicators">{displaySpecs.map((spec, index) => { const active = selectedIds.includes(spec.id); return <button key={spec.id} type="button" aria-pressed={active} className={clsx("inflation-chip", active && "is-active", highlightedMetricId && specContainsMetric(spec, highlightedMetricId) && "is-release-highlighted")} style={{ "--series-color": colors[index % colors.length] } as React.CSSProperties} onClick={() => setSelectedIds(current => active ? current.filter(id => id !== spec.id) : [...current, spec.id])}><i />{displayMetricTitle(spec, metrics[spec.metricId])}</button>; })}
-       <div className="inflation-measure-toggle" role="group" aria-label="Inflation measure">{([...(view === "ppi" ? (region === "UK" ? ["paired" as const] : region === "US" ? ["paired" as const] : region === "EA" ? ["YoY" as const, "3m3m" as const] : ["YoY" as const]) : ["paired" as const]), "MoM" as const]).map(value => <button key={value} type="button" aria-pressed={measure === value} onClick={() => setMeasure(value)}>{value === "paired" ? (view === "ppi" && region === "UK" ? "YoY + 3m/3m SAAR" : region === "UK" ? "YoY + 3-month average" : region === "EA" ? "YoY + 3-month avg" : "YoY + 3m/3m SAAR") : value === "3m3m" ? "3m/3m SAAR" : value}</button>)}</div>
+       <div className="inflation-measure-toggle" role="group" aria-label="Inflation measure">{([...(view === "ppi" ? (region === "UK" ? ["paired" as const] : region === "US" ? ["paired" as const] : region === "EA" ? ["paired" as const, "3m3m" as const] : ["YoY" as const]) : ["paired" as const]), "MoM" as const]).map(value => <button key={value} type="button" aria-pressed={measure === value} onClick={() => setMeasure(value)}>{value === "paired" ? (region === "US" ? "YoY + 3m/3m SAAR" : "YoY + 3m/3m SAAR (estimated)") : value === "3m3m" ? "3m/3m SAAR (estimated)" : value}</button>)}</div>
     </div>
     <div className="inflation-data-layout">
        <section className="inflation-chart-panel" aria-label="Inflation comparison chart">
-       <div className="inflation-chart-heading"><div className="inflation-chart-title"><h3>{view === "ppi" ? "PPI" : region === "EA" ? "HICP" : "Inflation"} comparison</h3><span>{measure === "paired" ? `YoY and ${view === "ppi" && region === "UK" ? "3m/3m SAAR" : region === "UK" ? "3-month average" : region === "EA" ? "3-month avg YoY" : "3m/3m SAAR"}` : measure === "3m3m" ? (region === "UK" ? "3-month average" : region === "EA" ? view === "ppi" ? "3m/3m SAAR" : "3-month avg YoY" : "3m/3m SAAR") : measure} change · {isDefaultChartRange ? "last 12 months" : chartRange.from === chartRange.to ? chartRange.from : `${chartRange.from}–${chartRange.to}`}</span></div><div className="inflation-chart-legend" aria-label="Chart series">{selected.flatMap(spec => { const color = colors[plottedSpecs.findIndex(item => item.id === spec.id) % colors.length]; return measure === "paired" ? [<span key={spec.id}><i style={{ borderTop: `2px solid ${color}` }} />{seriesTitle(spec.id)}{region === "US" ? " · left axis" : ""}</span>, <span key={`${spec.id}-trend`}><i style={{ borderTop: `2px dotted ${color}` }} />{seriesTitle(`${spec.id}__trend`)}{region === "US" ? " · right axis" : ""}</span>] : [<span key={spec.id}><i style={{ borderTop: `2px solid ${color}` }} />{seriesTitle(measure === "3m3m" ? spec.id + "__trend" : spec.id)}</span>]; })}</div></div>
-        <ChartTrace key={`${view}:${[...selectedIds].sort().join(",")}`} enabled><div className="inflation-plot">{plottedSpecs.length ? <HistoryChartViewport dates={points.map(point => point.period)} frequency="monthly" height={352} label="Inflation comparison" onRangeChange={handleChartRangeChange}>{(plotWidth, fromYear, toYear, isDefaultWindow) => { const yearPoints = isDefaultWindow ? filterHistoryToTrailing12Months(points) : filterHistoryByYearRange(points, fromYear, toYear); const peakBaseline = measure === "YoY" || measure === "paired" ? 2 : 0; const chartPoints = yearPoints.map(point => { const value = peakShadeSpec ? point[peakShadeSpec.id] : null; return { ...point, peakShade: typeof value === "number" && value > peakBaseline ? value : null }; }); const splitUsAxes = region === "US" && measure === "paired"; const primaryValues = yearPoints.flatMap(point => plottedSpecs.map(spec => point[spec.id]).filter((value): value is number => value != null && Number.isFinite(value))); const secondaryValues = yearPoints.flatMap(point => plottedSpecs.map(spec => point[`${spec.id}__trend`]).filter((value): value is number => value != null && Number.isFinite(value))); const pairedTicks = splitUsAxes ? getPairedAxisTicks(primaryValues, secondaryValues, 7, 0.05) : null; const yearTicks = pairedTicks?.primaryTicks ?? getNiceTicks([...primaryValues, ...(measure === "paired" ? secondaryValues : [])]); const trendTicks = pairedTicks?.secondaryTicks ?? []; return <ResponsiveContainer width={plotWidth} height="100%"><LineChart data={chartPoints} margin={{ top: 8, right: 16, bottom: 0, left: 0 }}><CartesianGrid stroke="var(--line)" strokeDasharray="2 4" vertical /><XAxis dataKey="label" tick={{ fill: "var(--muted)", fontSize: 10 }} axisLine={{ stroke: "var(--line-strong)" }} tickLine={false} minTickGap={18} interval="preserveStartEnd" /><YAxis yAxisId="primary" allowDataOverflow unit="%" width={52} ticks={yearTicks} domain={getNiceTickDomain(yearTicks)} tick={{ fill: "var(--muted)", fontSize: 10 }} axisLine={false} tickLine={false} />{splitUsAxes && trendTicks.length > 0 && <YAxis yAxisId="secondary" orientation="right" allowDataOverflow unit="%" width={58} ticks={trendTicks} domain={getNiceTickDomain(trendTicks)} tick={{ fill: "var(--muted)", fontSize: 10 }} axisLine={false} tickLine={false} />}<Tooltip cursor={{ stroke: "var(--line-strong)", strokeWidth: 1, strokeDasharray: "4 3" }} formatter={(value, name) => [Number(value).toFixed(1) + "%", seriesTitle(name ?? "")] } labelFormatter={(label) => String(label)} content={measure === "paired" ? ({ active, label, payload }) => { if (!active || !payload?.length) return null; const grouped = new Map<string, { yoy?: number; trend?: number }>(); for (const entry of payload) { const key = String(entry.dataKey ?? ""); const isTrend = key.endsWith("__trend"); const id = isTrend ? key.slice(0, -7) : key; if (!plottedSpecs.some(spec => spec.id === id) || entry.value == null || !Number.isFinite(Number(entry.value))) continue; const values = grouped.get(id) ?? {}; values[isTrend ? "trend" : "yoy"] = Number(entry.value); grouped.set(id, values); } return <div className="inflation-paired-tooltip"><strong className="inflation-paired-tooltip-period">{String(label)}</strong><div className="inflation-paired-tooltip-head"><span>Indicator</span><span>YoY</span><span>{region === "UK" ? view === "ppi" ? "3m/3m SAAR" : "3-month avg" : "3m/3m SAAR"}</span></div>{[...grouped].map(([id, values]) => <div className="inflation-paired-tooltip-row" key={id}><span><i style={{ background: colors[plottedSpecs.findIndex(spec => spec.id === id) % colors.length] }} />{seriesTitle(id)}</span><b>{values.yoy == null ? "—" : values.yoy.toFixed(1) + "%"}</b><b>{values.trend == null ? "—" : values.trend.toFixed(1) + "%"}</b></div>)}</div>; } : undefined} />{peakShadeSpec && <Area yAxisId="primary" dataKey="peakShade" type="linear" baseValue={peakBaseline} stroke="none" fill={colors[plottedSpecs.findIndex(spec => spec.id === peakShadeSpec.id) % colors.length]} fillOpacity={0.14} tooltipType="none" isAnimationActive={false} />}{plottedSpecs.map(spec => <Area key={`shade-${spec.id}`} yAxisId="primary" dataKey={spec.id} type="linear" baseValue={yearTicks[0] ?? "dataMin"} stroke="none" fill={colors[plottedSpecs.findIndex(item => item.id === spec.id) % colors.length]} fillOpacity={0.07} tooltipType="none" isAnimationActive={false} />)}{plottedSpecs.flatMap(spec => {
+       <div className="inflation-chart-heading"><div className="inflation-chart-title"><h3>{view === "ppi" ? "PPI" : region === "EA" ? "HICP" : "Inflation"} comparison</h3><span>{measure === "paired" ? `YoY and ${region === "US" ? "3m/3m SAAR" : "3m/3m SAAR (estimated)"}` : measure === "3m3m" ? (region === "US" ? "3m/3m SAAR" : "3m/3m SAAR (estimated)") : measure} change · {isDefaultChartRange ? "last 12 months" : chartRange.from === chartRange.to ? chartRange.from : `${chartRange.from}–${chartRange.to}`}</span></div><div className="inflation-chart-legend" aria-label="Chart series">{selected.flatMap(spec => { const color = colors[plottedSpecs.findIndex(item => item.id === spec.id) % colors.length]; return measure === "paired" ? [<span key={spec.id}><i style={{ borderTop: `2px solid ${color}` }} />{seriesTitle(spec.id)}{region === "US" ? " · left axis" : ""}</span>, <span key={`${spec.id}-trend`}><i style={{ borderTop: `2px dotted ${color}` }} />{seriesTitle(`${spec.id}__trend`)}{region === "US" ? " · right axis" : ""}</span>] : [<span key={spec.id}><i style={{ borderTop: `2px solid ${color}` }} />{seriesTitle(measure === "3m3m" ? spec.id + "__trend" : spec.id)}</span>]; })}</div></div>
+        <ChartTrace key={`${view}:${[...selectedIds].sort().join(",")}`} enabled><div className="inflation-plot">{plottedSpecs.length ? <HistoryChartViewport dates={points.map(point => point.period)} frequency="monthly" height={352} label="Inflation comparison" onRangeChange={handleChartRangeChange}>{(plotWidth, fromYear, toYear, isDefaultWindow) => { const yearPoints = isDefaultWindow ? filterHistoryToTrailing12Months(points) : filterHistoryByYearRange(points, fromYear, toYear); const peakBaseline = measure === "YoY" || measure === "paired" ? 2 : 0; const chartPoints = yearPoints.map(point => { const value = peakShadeSpec ? point[peakShadeSpec.id] : null; return { ...point, peakShade: typeof value === "number" && value > peakBaseline ? value : null }; }); const splitUsAxes = region === "US" && measure === "paired"; const primaryValues = yearPoints.flatMap(point => plottedSpecs.map(spec => point[spec.id]).filter((value): value is number => value != null && Number.isFinite(value))); const secondaryValues = yearPoints.flatMap(point => plottedSpecs.map(spec => point[`${spec.id}__trend`]).filter((value): value is number => value != null && Number.isFinite(value))); const pairedTicks = splitUsAxes ? getPairedAxisTicks(primaryValues, secondaryValues, 7, 0.05) : null; const yearTicks = pairedTicks?.primaryTicks ?? getNiceTicks([...primaryValues, ...(measure === "paired" ? secondaryValues : [])]); const trendTicks = pairedTicks?.secondaryTicks ?? []; return <ResponsiveContainer width={plotWidth} height="100%"><LineChart data={chartPoints} margin={{ top: 8, right: 16, bottom: 0, left: 0 }}><CartesianGrid stroke="var(--line)" strokeDasharray="2 4" vertical /><XAxis dataKey="label" tick={{ fill: "var(--muted)", fontSize: 10 }} axisLine={{ stroke: "var(--line-strong)" }} tickLine={false} minTickGap={18} interval="preserveStartEnd" /><YAxis yAxisId="primary" allowDataOverflow unit="%" width={52} ticks={yearTicks} domain={getNiceTickDomain(yearTicks)} tick={{ fill: "var(--muted)", fontSize: 10 }} axisLine={false} tickLine={false} />{splitUsAxes && trendTicks.length > 0 && <YAxis yAxisId="secondary" orientation="right" allowDataOverflow unit="%" width={58} ticks={trendTicks} domain={getNiceTickDomain(trendTicks)} tick={{ fill: "var(--muted)", fontSize: 10 }} axisLine={false} tickLine={false} />}<Tooltip cursor={{ stroke: "var(--line-strong)", strokeWidth: 1, strokeDasharray: "4 3" }} formatter={(value, name) => [Number(value).toFixed(1) + "%", seriesTitle(name ?? "")] } labelFormatter={(label) => String(label)} content={measure === "paired" ? ({ active, label, payload }) => { if (!active || !payload?.length) return null; const grouped = new Map<string, { yoy?: number; trend?: number }>(); for (const entry of payload) { const key = String(entry.dataKey ?? ""); const isTrend = key.endsWith("__trend"); const id = isTrend ? key.slice(0, -7) : key; if (!plottedSpecs.some(spec => spec.id === id) || entry.value == null || !Number.isFinite(Number(entry.value))) continue; const values = grouped.get(id) ?? {}; values[isTrend ? "trend" : "yoy"] = Number(entry.value); grouped.set(id, values); } return <div className="inflation-paired-tooltip"><strong className="inflation-paired-tooltip-period">{String(label)}</strong><div className="inflation-paired-tooltip-head"><span>Indicator</span><span>YoY</span><span>{region === "US" ? "3m/3m SAAR" : "3m/3m SAAR (estimated)"}</span></div>{[...grouped].map(([id, values]) => <div className="inflation-paired-tooltip-row" key={id}><span><i style={{ background: colors[plottedSpecs.findIndex(spec => spec.id === id) % colors.length] }} />{seriesTitle(id)}</span><b>{values.yoy == null ? "—" : values.yoy.toFixed(1) + "%"}</b><b>{values.trend == null ? "—" : values.trend.toFixed(1) + "%"}</b></div>)}</div>; } : undefined} />{peakShadeSpec && <Area yAxisId="primary" dataKey="peakShade" type="linear" baseValue={peakBaseline} stroke="none" fill={colors[plottedSpecs.findIndex(spec => spec.id === peakShadeSpec.id) % colors.length]} fillOpacity={0.14} tooltipType="none" isAnimationActive={false} />}{plottedSpecs.map(spec => <Area key={`shade-${spec.id}`} yAxisId="primary" dataKey={spec.id} type="linear" baseValue={yearTicks[0] ?? "dataMin"} stroke="none" fill={colors[plottedSpecs.findIndex(item => item.id === spec.id) % colors.length]} fillOpacity={0.07} tooltipType="none" isAnimationActive={false} />)}{plottedSpecs.flatMap(spec => {
   const color = colors[plottedSpecs.findIndex(item => item.id === spec.id) % colors.length];
   const trendKey = `${spec.id}__trend`;
   return [
@@ -4415,11 +4408,11 @@ function InflationComparisonStudio({ region, specs, metrics, highlightedMetricId
   ];
 })}</LineChart></ResponsiveContainer>; }}</HistoryChartViewport> : <div className="inflation-no-selection">Select an indicator to plot its published history.</div>}</div></ChartTrace>
       {region === "US" && measure === "paired" && chartRange.from <= 2025 && chartRange.to >= 2025 && plottedSpecs.some(spec => ["us-cpi-card", "us-core-cpi-card"].includes(spec.id)) && <p className="inflation-data-note">BLS did not publish CPI indexes for October 2025 during the federal funding lapse. Since 3m/3m SAAR needs four consecutive seasonally adjusted index values, CPI and Core CPI are blank for October 2025 through January 2026; values resume in February. No estimates are substituted.</p>}
-      {region === "UK" && view === "ppi" && measure === "paired" && <p className="inflation-data-note">The UK PPI 3m/3m SAAR is compounded from three monthly ONS rates. ONS PPI is not seasonally adjusted, so seasonal effects remain in this annualized trend.</p>}
+      {(region === "UK" || region === "EA") && <p className="inflation-data-note">3m/3m SAAR is estimated: the dashboard removes recurring monthly seasonal effects using the preceding five years, then annualises the latest three monthly changes. It is not an official seasonally adjusted series; estimates may change and seasonal effects can remain.</p>}
       </section>
       <section className="inflation-reading-panel" aria-label="Latest inflation readings table">
         <div className="inflation-reading-heading"><h3>{view === "ppi" ? "Latest producer price readings" : "Latest inflation readings"}</h3><span>Published release date and observation period are shown separately.</span></div>
-        <div className="inflation-reading-wrap" role="region" aria-label="Latest inflation readings" tabIndex={0}><table className={clsx("inflation-reading-table", (region === "US" || region === "UK") && "has-three-rates")}><thead><tr><th>Indicator</th>{(region === "US" || region === "UK") ? <><th>YoY</th><th>MoM</th><th>{region === "UK" ? view === "ppi" ? "3m/3m SAAR" : "3-month average" : "3m/3m SAAR"}</th></> : <><th>{measure === "paired" ? "YoY" : measure === "3m3m" ? "3m/3m SAAR" : measure}</th>{measure !== "3m3m" && <th>{measure === "paired" ? (region === "EA" ? "3-month avg YoY" : "3m/3m SAAR") : measure === "YoY" ? "MoM" : "YoY"}</th>}</>}<th>Release date</th><th>Period</th><th>Source</th><th aria-label="Details" /></tr></thead><tbody>{displaySpecs.map((spec, index) => { const reading = readingFor(spec); const active = selectedIds.includes(spec.id); const secondValue = reading.otherReading; const showThreeRates = region === "US" || region === "UK"; return <tr key={spec.id} className={clsx(active && "selected-reading", highlightedMetricId && specContainsMetric(spec, highlightedMetricId) && "is-release-highlighted")} style={{ "--series-color": colors[index % colors.length] } as React.CSSProperties}><th scope="row"><i />{displayMetricTitle(spec, metrics[spec.metricId])}</th>{showThreeRates ? <><td>{spec.groupOnly ? "By component" : reading.fmtRate(reading.yoyReading)}</td><td>{spec.groupOnly ? "By component" : reading.fmtRate(reading.momReading)}</td><td>{spec.groupOnly ? "By component" : reading.fmtRate(reading.threeMonthReading)}</td></> : <><td>{spec.groupOnly ? "By component" : reading.fmtRate(reading.selectedReading)}</td>{measure !== "3m3m" && <td>{spec.groupOnly ? "By component" : reading.hasSecond ? reading.fmtRate(secondValue) : "—"}</td>}</>}<td>{reading.releaseDate}{reading.hasSecond && reading.secondReleaseDate !== reading.releaseDate ? <small className="reading-meta">{measure === "paired" ? (region === "UK" ? "3-month average" : region === "EA" ? "3-month avg YoY" : "3m/3m SAAR") : measure === "YoY" ? "MoM" : "YoY"}: {reading.secondReleaseDate}</small> : null}</td><td>{reading.latestPeriod ? formatObsDate(reading.latestPeriod) : "—"}</td><td>{reading.source}{reading.hasSecond && reading.secondSource !== reading.source ? <small className="reading-meta">{measure === "paired" ? (region === "UK" ? "3-month average" : region === "EA" ? "3-month avg YoY" : "3m/3m SAAR") : measure === "YoY" ? "MoM" : "YoY"}: {reading.secondSource}</small> : null}</td><td><button type="button" aria-label={`View ${displayMetricTitle(spec, metrics[spec.metricId])} details`} onClick={() => onOpen(spec)}><ChevronRight size={15} /></button></td></tr>; })}</tbody></table></div>
+        <div className="inflation-reading-wrap" role="region" aria-label="Latest inflation readings" tabIndex={0}><table className={clsx("inflation-reading-table", (region === "US" || region === "UK") && "has-three-rates")}><thead><tr><th>Indicator</th>{(region === "US" || region === "UK") ? <><th>YoY</th><th>MoM</th><th>{region === "US" ? "3m/3m SAAR" : "3m/3m SAAR (estimated)"}</th></> : <><th>{measure === "paired" ? "YoY" : measure === "3m3m" ? "3m/3m SAAR" : measure}</th>{measure !== "3m3m" && <th>{measure === "paired" ? "3m/3m SAAR (estimated)" : measure === "YoY" ? "MoM" : "YoY"}</th>}</>}<th>Release date</th><th>Period</th><th>Source</th><th aria-label="Details" /></tr></thead><tbody>{displaySpecs.map((spec, index) => { const reading = readingFor(spec); const active = selectedIds.includes(spec.id); const secondValue = reading.otherReading; const showThreeRates = region === "US" || region === "UK"; return <tr key={spec.id} className={clsx(active && "selected-reading", highlightedMetricId && specContainsMetric(spec, highlightedMetricId) && "is-release-highlighted")} style={{ "--series-color": colors[index % colors.length] } as React.CSSProperties}><th scope="row"><i />{displayMetricTitle(spec, metrics[spec.metricId])}</th>{showThreeRates ? <><td>{spec.groupOnly ? "By component" : reading.fmtRate(reading.yoyReading)}</td><td>{spec.groupOnly ? "By component" : reading.fmtRate(reading.momReading)}</td><td>{spec.groupOnly ? "By component" : reading.fmtRate(reading.threeMonthReading)}</td></> : <><td>{spec.groupOnly ? "By component" : reading.fmtRate(reading.selectedReading)}</td>{measure !== "3m3m" && <td>{spec.groupOnly ? "By component" : reading.hasSecond ? reading.fmtRate(secondValue) : "—"}</td>}</>}<td>{reading.releaseDate}{measure !== "paired" && reading.hasSecond && reading.secondReleaseDate !== reading.releaseDate ? <small className="reading-meta">{measure === "YoY" ? "MoM" : "YoY"}: {reading.secondReleaseDate}</small> : null}</td><td>{reading.latestPeriod ? formatObsDate(reading.latestPeriod) : "—"}</td><td>{reading.source}{reading.hasSecond && reading.secondSource !== reading.source ? <small className="reading-meta">{measure === "paired" ? (region === "US" ? "3m/3m SAAR" : "3m/3m SAAR (estimated)") : measure === "YoY" ? "MoM" : "YoY"}: {reading.secondSource}</small> : null}</td><td><button type="button" aria-label={`View ${displayMetricTitle(spec, metrics[spec.metricId])} details`} onClick={() => onOpen(spec)}><ChevronRight size={15} /></button></td></tr>; })}</tbody></table></div>
       </section>
     </div>
   </div></div>;
@@ -5711,12 +5704,13 @@ function DetailDrawer({
   const effectiveSelectedSeriesId = flightDeckRows.some(({ node }) => node.metricId === selectedSeriesId)
     ? selectedSeriesId
     : flightDeckRows[0]?.node.metricId ?? spec.metricId;
+  const firstFlightDeckMetricId = flightDeckRows[0]?.node.metricId ?? spec.metricId;
   const isUSClaimsCard = spec.id === "us-claims-card" || root?.meta.id === "us-initial-claims";
 
   useEffect(() => {
     setOpen(Object.fromEntries(allNodes.filter((node) => node.children?.length).map((node) => [node.id, true])));
-    setSelectedSeriesId(flightDeckRows[0]?.node.metricId ?? spec.metricId);
-  }, [spec.id, spec.metricId, allNodes]);
+    setSelectedSeriesId(firstFlightDeckMetricId);
+  }, [spec.id, spec.metricId, allNodes, firstFlightDeckMetricId]);
 
   const renderNode = (node: UiNode, depth = 0): React.ReactNode => {
     const d = node.metricId ? allMetrics[node.metricId] : undefined;
@@ -6505,13 +6499,13 @@ useEffect(() => {
     const onReleaseNotice = (event: Event) => {
       const notice = (event as CustomEvent<ReleaseNotice>).detail;
       if (!notice) return;
-      const id = `${notice.kind}:${notice.metricId}:${notice.stage ?? "released"}:${Date.now()}`;
+      if (notice.kind !== "released") return;
+      const id = `${notice.kind}:${notice.metricId}:${Date.now()}`;
       setReleaseToasts((current) => [...current.slice(-2), { ...notice, id }]);
       window.setTimeout(() => {
         setReleaseToasts((current) => current.filter((toast) => toast.id !== id));
-      }, notice.kind === "released" ? 9000 : 6500);
+      }, 9000);
 
-      if (notice.kind !== "released") return;
       if (notice.region === "US" || notice.region === "UK" || notice.region === "EA") {
         if (notice.region !== r) {
           router.push(`/country/${notice.region.toLowerCase()}?openMetric=${encodeURIComponent(notice.metricId)}`);
@@ -6965,6 +6959,16 @@ const specs = categorySpecs;
           }} />
         </aside>
       </div>
+
+      <ReleaseReminderNotifications active={active} onOpenRelease={metric => {
+        if (metric.region === "US" || metric.region === "UK" || metric.region === "EA") {
+          if (metric.region !== r) {
+            router.push(`/country/${metric.region.toLowerCase()}?openMetric=${encodeURIComponent(metric.metricId)}`);
+            return;
+          }
+        }
+        openMetric(metric.metricId);
+      }} />
 
       {releaseToasts.length > 0 && (
         <div className="release-notification-stack" aria-live="polite" aria-atomic="false">

@@ -46,7 +46,7 @@ def create_forecast(manifest_path):
     if not registry_path.exists():
         raise ValueError('Run train_corrected_nfp.py to create an evaluated model registry first')
     registry=json.loads(registry_path.read_text())
-    if not registry.get('forecast_allowed',False):
+    if not registry.get('candidate_promoted',False) or not registry.get('forecast_allowed',False):
         raise ValueError('Forecast blocked: no model has passed historical performance and source-evidence promotion gates')
     if registry['active_model']=='revised_no_indeed_pruned':
         # Incumbent is preserved exactly. Its historical provenance remains

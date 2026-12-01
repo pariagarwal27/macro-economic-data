@@ -5,9 +5,10 @@ import { calendarEvents, nfpForecastRuns, observations, releases } from "@/db/sc
 import { mergeNfpStoredHistory } from "@/lib/nfp-stored-history";
 import { getEconomicCalendarRows } from "@/lib/economic-calendar-db";
 import {
+  NFP_MODEL_ID,
+  NFP_MODEL_HASH,
   forecastNfpForRelease,
   isNfpForecastWindow,
-  nfpTargetMonthFromRelease,
   type NfpForecastSnapshot,
   type NfpModelRelease,
   type NfpCalendarEvent,
@@ -38,9 +39,9 @@ const NFP_SOURCE_METRIC_IDS = [
 ] as const;
 
 const NFP_CONSENSUS_METRIC_IDS = ["us-nfp", "us-adp-change"] as const;
-const LIVE_MODEL_ID = "revised_no_indeed_pruned";
+const LIVE_MODEL_ID = NFP_MODEL_ID;
 
-export type StoredNfpForecast = Omit<NfpForecastSnapshot, "inputs" | "sourceReleaseCount"> & {
+export type StoredNfpForecast = Omit<NfpForecastSnapshot, "inputs" | "sourceReleaseCount" | "missingFeatures"> & {
   inputHash: string;
   /** True throughout the New York calendar day before the scheduled release. */
   isFinalDay: boolean;
@@ -91,8 +92,18 @@ export async function getNextNfpForecastWindow(now = new Date()): Promise<NfpFor
   const schedule = (await getEconomicCalendarRows())
     .find(row => row.metricId === "us-nfp" && row.nextReleaseDate);
   if (!schedule) return null;
-  const releaseAt = scheduleReleaseAt(schedule);
-  const targetMonth = releaseAt ? nfpTargetMonthFromRelease(releaseAt) : null;
+  const releaseAt = schedule.nextReleaseAt && Number.isFinite(Date.parse(schedule.nextReleaseAt))
+    ? new Date(schedule.nextReleaseAt).toISOString() : null;
+  if (!releaseAt) return null;
+  const scheduleTime = Date.parse(releaseAt);
+  const db = getDb();
+  const periodEvents = await db.select({ periodDate: calendarEvents.periodDate, releasedAt: calendarEvents.releasedAt,
+    importedAt: calendarEvents.importedAt }).from(calendarEvents).where(and(
+      eq(calendarEvents.metricId, "us-nfp"), eq(calendarEvents.source, "investing"), lte(calendarEvents.importedAt, now.toISOString()),
+    )).orderBy(desc(calendarEvents.importedAt));
+  const targetEvent = periodEvents.find(event => Date.parse(event.releasedAt) === scheduleTime &&
+    typeof event.periodDate === "string" && /^\d{4}-\d{2}(?:-\d{2})?$/.test(event.periodDate));
+  const targetMonth = targetEvent?.periodDate?.slice(0, 7) ?? null;
   if (!releaseAt || !targetMonth || Date.parse(releaseAt) < now.getTime()) return null;
   return {
     releaseAt,
@@ -106,6 +117,9 @@ function stableInputHash(snapshot: NfpForecastSnapshot, releaseRows: NfpModelRel
     targetMonth: snapshot.targetMonth,
     releaseAt: snapshot.releaseAt,
     model: snapshot.model,
+    modelHash: NFP_MODEL_HASH,
+    probabilityBeat: snapshot.probabilityBeat,
+    direction: snapshot.direction,
     status: snapshot.status,
     consensus: snapshot.consensus,
     predictedSurprise: snapshot.predictedSurprise,
@@ -123,16 +137,13 @@ function stableInputHash(snapshot: NfpForecastSnapshot, releaseRows: NfpModelRel
  */
 export async function refreshNfpForecast(now = new Date()) {
   await ensureNfpForecastSchema();
-  const schedule = (await getEconomicCalendarRows())
-    .find(row => row.metricId === "us-nfp" && row.nextReleaseDate);
-  if (!schedule) return { active: false, reason: "No scheduled NFP release found." };
-
-  const releaseAt = scheduleReleaseAt(schedule);
+  const window = await getNextNfpForecastWindow(now);
+  if (!window) return { active: false, reason: "No scheduled NFP release with an explicit target-month mapping is available." };
+  const releaseAt = window.releaseAt;
   if (!releaseAt || !isNfpForecastWindow(releaseAt, now)) {
     return { active: false, reason: "Outside the one-week NFP forecast window.", releaseAt };
   }
-  const targetMonth = nfpTargetMonthFromRelease(releaseAt);
-  if (!targetMonth) return { active: false, reason: "Could not determine the payroll target month.", releaseAt };
+  const targetMonth = window.targetMonth;
 
   const db = getDb();
   const storedReleases = await db
@@ -212,12 +223,17 @@ export async function refreshNfpForecast(now = new Date()) {
       status: snapshot.status,
       modelStatus: snapshot.modelStatus,
       consensusValue: snapshot.consensus,
-      predictedSurprise: snapshot.predictedSurprise,
+      // Legacy NOT NULL column retained for old database compatibility; never exposed as a numeric forecast.
+      predictedSurprise: 0,
       forecastValue: snapshot.forecast,
       featureCount: snapshot.featureCount,
       featureTotal: snapshot.featureTotal,
       inputHash,
       inputsJson: JSON.stringify({
+        missingFeatures: snapshot.missingFeatures,
+        modelHash: NFP_MODEL_HASH,
+        probabilityBeat: snapshot.probabilityBeat,
+        direction: snapshot.direction,
         features: snapshot.inputs,
         sourceReleaseCount: snapshot.sourceReleaseCount,
         sourceMetricIds: NFP_SOURCE_METRIC_IDS,
@@ -256,7 +272,7 @@ export async function getLatestNfpForecast(targetMonth?: string): Promise<Stored
       status: nfpForecastRuns.status,
       modelStatus: nfpForecastRuns.modelStatus,
       consensus: nfpForecastRuns.consensusValue,
-      predictedSurprise: nfpForecastRuns.predictedSurprise,
+      inputsJson: nfpForecastRuns.inputsJson,
       forecast: nfpForecastRuns.forecastValue,
       featureCount: nfpForecastRuns.featureCount,
       featureTotal: nfpForecastRuns.featureTotal,
@@ -264,10 +280,12 @@ export async function getLatestNfpForecast(targetMonth?: string): Promise<Stored
       asOf: nfpForecastRuns.createdAt,
     })
     .from(nfpForecastRuns);
-  const [row] = await (targetMonth ? query.where(eq(nfpForecastRuns.targetMonth, targetMonth)) : query)
+  const [row] = await query.where(and(eq(nfpForecastRuns.modelId, LIVE_MODEL_ID), ...(targetMonth ? [eq(nfpForecastRuns.targetMonth, targetMonth)] : [])))
     .orderBy(desc(nfpForecastRuns.createdAt), desc(nfpForecastRuns.id))
     .limit(1);
   if (!row) return null;
+  const storedInputs = JSON.parse(row.inputsJson);
+  if (storedInputs.modelHash !== NFP_MODEL_HASH) return null;
   const nyDate = (value: string | Date) => new Intl.DateTimeFormat("en-CA", {
     timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit",
   }).format(new Date(value));
@@ -275,5 +293,6 @@ export async function getLatestNfpForecast(targetMonth?: string): Promise<Stored
   const previousDay = new Date(`${releaseDate}T12:00:00Z`);
   previousDay.setUTCDate(previousDay.getUTCDate() - 1);
   const isFinalDay = nyDate(new Date()) === previousDay.toISOString().slice(0, 10);
-  return { ...row, status: row.status as NfpForecastSnapshot["status"], isFinalDay };
+  const { inputsJson: _inputsJson, ...fields } = row;
+  return { ...fields, predictedSurprise: null, forecast: null, probabilityBeat: storedInputs.probabilityBeat ?? null, direction: storedInputs.direction ?? null, status: row.status as NfpForecastSnapshot["status"], isFinalDay };
 }

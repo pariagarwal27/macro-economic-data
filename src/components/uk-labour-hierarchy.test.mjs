@@ -10,9 +10,9 @@ test("UK wage growth uses a matched regular-pay YoY and MoM pair", () => {
   assert.ok(wageCard?.components?.some(({ metricId, momMetricId }) => metricId === "uk-awe-regular-yoy" && momMetricId === "uk-awe-regular-mom"));
 });
 
-test("UK Economic Inactivity is nested under Employment while Growth cards stay visible", () => {
+test("UK Inactivity Rate is nested under Employment while Growth cards stay visible", () => {
   const employment = DASHBOARD.UK.labour.find(({ id }) => id === "uk-employment-card");
-  const inactivity = employment?.components?.find(({ label }) => label === "Economic Inactivity");
+  const inactivity = employment?.components?.find(({ label }) => label === "Inactivity Rate");
 
   assert.equal(inactivity?.metricId, "uk-inactivity-rate");
   assert.ok(inactivity?.children?.some(({ metricId }) => metricId === "uk-inactive-persons"));

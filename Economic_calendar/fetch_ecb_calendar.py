@@ -624,6 +624,25 @@ def fetch_wage_tracker():
     return result
 
 
+def fetch_negotiated_wages():
+    from official_calendar_http import fetch_official_text
+    from bs4 import BeautifulSoup
+    url = "https://www.ecb.europa.eu/press/calendars/statscal/ges/html/stnwag.en.html"
+    text = BeautifulSoup(fetch_official_text(url), "html.parser").get_text(" ", strip=True)
+    pattern = r"(\d{2}/\d{2}/\d{4})\s+(\d{2}:\d{2})\s+(Tentative\s+)?Euro Area Indicator of Negotiated Wage Rates\s+\(Dataset:\s*INW\)"
+    candidates = []
+    for match in re.finditer(pattern, text):
+        day = datetime.strptime(match[1], "%d/%m/%Y").date()
+        stamp = combine_date_time(day, match[2], "Europe/Berlin")
+        if datetime.fromisoformat(stamp) > datetime.now(timezone.utc):
+            candidates.append({"metric_id": "ea-negotiated-wages-yoy", "release_family": "INW", "next_release": day.isoformat(),
+                "next_release_at": stamp, "status": "tentative" if match[3] else "success", "success": True,
+                "source_url": url, "official_evidence": match[0], "release_title": "Negotiated Wage Rates"})
+    if not candidates:
+        raise RuntimeError("No future INW event in the official ECB calendar")
+    return min(candidates, key=lambda item: item["next_release_at"])
+
+
 def fetch_all_family_dates():
     return {
         "WAGE_TRACKER": fetch_wage_tracker(),
@@ -783,6 +802,11 @@ def main():
     results = build_metric_results(
         family_results
     )
+
+    try:
+        results.append(fetch_negotiated_wages())
+    except Exception as error:
+        print(f"INW calendar unavailable: {error}")
 
     save_results(
         results,

@@ -6,9 +6,12 @@ import { withFreshReleaseFetch } from "./release-fetch-context.js";
 // A real, minimal PDF exercises the production parser without network access.
 function claimsPdf(value: number) {
   const lines = [
+    "8:30 a.m. (Eastern) Thursday, November 12, 2026",
     `In the week ending November 7, 2026, the advance figure for seasonally adjusted initial claims was ${value}.`,
+    "The previous week's level was revised up by 1,000 from 198,000 to 199,000.",
     "The advance seasonally adjusted insured unemployment rate was 1.2 percent.",
     "The advance number for seasonally adjusted insured unemployment during the week ending October 31, 2026 was 1697000.",
+    "The previous week's level was revised down by 1,000 from 1,701,000 to 1,700,000.",
     "Seasonally Adjusted US Weekly UI Claims (in thousands)",
     ...Array.from({ length: 10 }, (_, i) => `October ${i + 1}, 2026 200 1 201.00 1697 1 1700.00 1.2`),
   ];
@@ -52,7 +55,10 @@ test("simultaneous release metrics share a PDF and subsequent retries fetch a ne
       withFreshReleaseFetch(() => fetchDolClaims()),
     ]);
     assert.equal(initial.initial.at(-1)?.value, 200_000);
+    assert.equal(initial.publishedAt, "2026-11-12T13:30:00.000Z");
+    assert.deepEqual(initial.initial.at(-2), { date: "2026-10-31", value: 199_000 });
     assert.equal(continuing.continuing.at(-1)?.value, 1_697_000);
+    assert.deepEqual(continuing.continuing.at(-2), { date: "2026-10-24", value: 1_700_000 });
     assert.equal(initial.initialAverage.length, 10);
     assert.equal(requests, 1, "one official document per concurrent release, not one per metric");
     const next = await withFreshReleaseFetch(() => fetchDolClaims());

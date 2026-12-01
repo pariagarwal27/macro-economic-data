@@ -6,6 +6,7 @@ import clsx from "clsx";
 import { formatObsDate, formatValue } from "@/lib/format";
 import { surpriseTone } from "@/lib/surprise";
 import { getClientJsonCache, refreshClientJson } from "@/lib/client-json-cache";
+import { calendarEventKey } from "@/lib/calendar-event-key";
 import {
   dayKey,
   formatDayHeader,
@@ -149,9 +150,9 @@ function MatrixCell({ events }: { events: TapeEvent[] }) {
   }
   return (
     <div className="space-y-2">
-      {events.map((ev) => (
+      {events.map((ev, index) => (
         <div
-          key={`${ev.releasedAt}-${ev.eventName}`}
+          key={calendarEventKey(ev, index)}
           className={clsx(
             "rounded-md border px-2 py-1.5 text-[11px] leading-snug",
             ev.eventKind === "speaker"
@@ -228,7 +229,7 @@ export function ReleaseCalendar() {
     return () => { active = false; };
   }, [region, kind]);
 
-  const events = data?.events ?? [];
+  const events = useMemo(() => data?.events ?? [], [data?.events]);
   const meta = data?.meta;
 
   const byDay = useMemo(() => {

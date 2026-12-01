@@ -3,6 +3,7 @@ import { LIVE_MAP } from "@/catalog/live-map";
 import { UK_RETAIL_RELEASE_IDS } from "@/lib/uk-retail";
 import { PCE_EXPENDITURE_LINES } from "@/lib/pce-expenditure";
 import { EA_MARKET_METRIC_IDS } from "./ea-market-refresh";
+import { UK_LABOUR_COMPONENT_IDS } from "./uk-labour-refresh";
 
 export type AdapterName =
   | "lseg"
@@ -30,6 +31,7 @@ const EXCLUDED_FROM_DASHBOARD_RELEASE_POLLING = new Set([
   "us-durable-goods",
   "us-housing-starts",
   "ea-esi",
+  "uk-unemployment-single-month",
   "us-gdp-now",
 ]);
 
@@ -41,9 +43,12 @@ const OFFICIAL_US_LABOR_METRICS = new Set(METRICS.filter(metric =>
 ).map(metric => metric.id));
 
 const OFFICIAL_UK_ONS_METRICS = new Set([
+  ...UK_LABOUR_COMPONENT_IDS,
   "uk-vacancies", "uk-unemployment", "uk-payrolled-employees-level",
+  "uk-retail-food-stores", "uk-retail-automotive-fuel",
   "uk-payrolled-employees-annual-change", "uk-cpi-yoy", "uk-cpi-mom",
-  "uk-core-cpi-yoy", "uk-core-cpi-mom", "uk-services-cpi-yoy", "uk-services-cpi-mom",
+  "uk-core-cpi-yoy", "uk-core-cpi-mom", "uk-core-cpih-yoy", "uk-core-cpih-mom", "uk-services-cpi-yoy", "uk-services-cpi-mom",
+  ...METRICS.filter(metric => metric.region === "UK" && metric.category === "inflation" && /-cpih?-(?:yoy|mom)$/.test(metric.id)).map(metric => metric.id),
 ]);
 
 const LSEG: MetricSourceConfig[] = [
@@ -92,8 +97,6 @@ const LSEG: MetricSourceConfig[] = [
   ["uk-unemployment","GBUNR=ECI"],["uk-vacancies","GBVAC=ECI"],
   ["uk-payrolled-employees-level","GBPYR=ECI"],["uk-employment-change","GBEMP=ECI"],
   ["uk-retail-sales-mom","GBRSL=ECI"],
-  ["uk-retail-food-stores","aGBRSLSVFS/CA"],
-  ["uk-retail-automotive-fuel","GBRSX=ECI"],
   ["uk-employment-rate","GBILOU=ECI"],["uk-inactivity-rate","aGBEIAPRT/A"],
   // Euro area national HICP metrics use the official Eurostat API mapping in
   // LIVE_MAP. Do not route them through the optional LSEG desktop worker.
@@ -102,7 +105,11 @@ const LSEG: MetricSourceConfig[] = [
   ["ea-esi","EUCONS=ECI"],["de-unemployment","DEUNR=ECI"],
   // Euro area employment uses the official Eurostat LFS employment series.
   ["ea-retail-sales-mom","EURSL=ECI"],
-].filter(([metricId]) => !OFFICIAL_US_LABOR_METRICS.has(metricId) && !OFFICIAL_UK_ONS_METRICS.has(metricId)).map(([metricId, sourceId]) => ({
+].filter(([metricId]) =>
+  !OFFICIAL_US_LABOR_METRICS.has(metricId) &&
+  !OFFICIAL_UK_ONS_METRICS.has(metricId) &&
+  METRICS.find((metric) => metric.id === metricId)?.source !== "census"
+).map(([metricId, sourceId]) => ({
   metricId, source: "LSEG", sourceId, adapter: "lseg",
   releaseStrategy: "scheduled-poll", pollSeconds: 5
 }));
@@ -176,9 +183,10 @@ const UMICH_EXPECTATIONS: MetricSourceConfig[] = [
   notes: "Official University of Michigan Surveys of Consumers source",
 }));
 
-const ISM_EMPLOYMENT: MetricSourceConfig[] = [
+const ISM_COMPONENTS: MetricSourceConfig[] = [
   ["us-ism-manufacturing-employment", "manufacturing"],
   ["us-ism-services-employment", "services"],
+  ["us-ism-manufacturing-new-orders", "manufacturing"],
 ].map(([metricId, sourceId]) => ({
   metricId,
   adapter: "ism",
@@ -186,7 +194,7 @@ const ISM_EMPLOYMENT: MetricSourceConfig[] = [
   sourceId,
   releaseStrategy: "release-day-poll",
   pollSeconds: 30,
-  notes: "Official ISM PMI report employment sub-index",
+  notes: "Official ISM PMI report sub-index",
 }));
 
 export const SOURCE_REGISTRY: MetricSourceConfig[] = [
@@ -198,7 +206,7 @@ export const SOURCE_REGISTRY: MetricSourceConfig[] = [
   ...PCE_BEA,
   ...UMICH_EXPECTATIONS,
   ...CATALOG_FALLBACK,
-  ...ISM_EMPLOYMENT,
+  ...ISM_COMPONENTS,
 ];
 
 export const SOURCE_REGISTRY_MAP = new Map(
@@ -206,12 +214,24 @@ export const SOURCE_REGISTRY_MAP = new Map(
 );
 
 export function getSourceConfig(metricId: string) {
-  if (EXCLUDED_FROM_DASHBOARD_RELEASE_POLLING.has(metricId)) return null;
+  if (isExcludedFromDashboardReleasePolling(metricId)) return null;
+  const metric = METRICS.find((item) => item.id === metricId);
+  // Keep every U.S. retail series on Census MARTS so detail rows refresh from
+  // the same official release as the headline instead of lagging LSEG snapshots.
+  if (metric?.source === "census") return {
+    metricId,
+    adapter: "pipeline" as const,
+    source: "census",
+    sourceId: metric.seriesId,
+    releaseStrategy: "release-day-poll" as const,
+    pollSeconds: 15,
+    notes: "Official Census MARTS retail series; refresh components with the headline release.",
+  };
   // These chart measures are one ONS release family, including the legacy
   // headline MoM alias that otherwise routes to a separate LSEG feed.
   if (UK_RETAIL_RELEASE_IDS.includes(metricId)) {
-    const metric = METRICS.find(item => item.id === metricId)!;
-    return { metricId, adapter: "pipeline" as const, source: "ons", sourceId: metric.seriesId,
+    const ukRetailMetric = METRICS.find(item => item.id === metricId)!;
+    return { metricId, adapter: "pipeline" as const, source: "ons", sourceId: ukRetailMetric.seriesId,
       releaseStrategy: "release-day-poll" as const, pollSeconds: 15 };
   }
   if (isUsCpiMetric(metricId)) {
@@ -229,6 +249,11 @@ export function getSourceConfig(metricId: string) {
   const config = SOURCE_REGISTRY_MAP.get(metricId) ?? null;
   if (isUsCpiLsegOnlyMetric(metricId) && config?.adapter !== "lseg") return null;
   return config;
+}
+
+/** Catalogued references that intentionally do not run in dashboard release polling. */
+export function isExcludedFromDashboardReleasePolling(metricId: string) {
+  return EXCLUDED_FROM_DASHBOARD_RELEASE_POLLING.has(metricId);
 }
 
 /** Detect metrics belonging to the US CPI/Core CPI family. */
@@ -271,6 +296,9 @@ export function getActiveLiveSource(metricId: string): string | null {
 
 /** Return only the live mapping active in the selected runtime. */
 export function getActiveLiveMapping(metricId: string) {
+  // Census retail metrics are fetched by the catalog-native Census adapter;
+  // a future LIVE_MAP entry must not shadow the official retail source.
+  if (METRICS.find((item) => item.id === metricId)?.source === "census") return undefined;
   if (isUsCpiLsegOnlyMetric(metricId)) {
     const config = getSourceConfig(metricId);
     return config?.adapter === "lseg"
@@ -299,7 +327,7 @@ export function assertRegistryIsValid() {
     seen.add(x.metricId);
     if (!catalogIds.has(x.metricId)) extras.push(x.metricId);
   }
-  const missing = [...catalogIds].filter((id) => !seen.has(id) && !isUsCpiMetric(id) && !EXCLUDED_FROM_DASHBOARD_RELEASE_POLLING.has(id));
+  const missing = [...catalogIds].filter((id) => !seen.has(id) && !isUsCpiMetric(id) && !isExcludedFromDashboardReleasePolling(id));
   if (duplicates.length || extras.length || missing.length) {
     throw new Error(
       `Source registry invalid. duplicates=${duplicates.join(",")} extras=${extras.join(",")} missing=${missing.join(",")}`

@@ -1,6 +1,7 @@
 "use client";
 
 import { Fragment, useEffect, useMemo, useState } from "react";
+import { comparisonRegions, countryComparisonChange, countryComparisonIndicators } from "@/lib/weekly-country-comparison";
 
 type Region = "US" | "UK" | "EA";
 type Row = {
@@ -43,6 +44,7 @@ const dateInputValue = (date: Date) => {
 
 export function WeeklyChanges() {
   const [rows, setRows] = useState<Row[]>([]);
+  const [comparisonReadings, setComparisonReadings] = useState<Row[]>([]);
   const [ratePairs, setRatePairs] = useState<{ region: Region; label: string; yoy: Row | null; mom: Row | null }[]>([]);
   const [loading, setLoading] = useState(true);
   const [country, setCountry] = useState("ALL");
@@ -55,8 +57,19 @@ export function WeeklyChanges() {
   useEffect(() => {
     const controller = new AbortController();
     fetch("/api/weekly-changes", { cache: "no-store", signal: controller.signal })
-      .then(async response => { if (!response.ok) throw new Error("Unable to load weekly changes"); return await response.json() as { rows: Row[]; ratePairs: { region: Region; label: string; yoy: Row | null; mom: Row | null }[] }; })
-      .then(data => { setRows(data.rows); setRatePairs(data.ratePairs ?? []); })
+      .then(async response => {
+        if (!response.ok) throw new Error("Unable to load weekly changes");
+        return await response.json() as {
+          rows: Row[];
+          ratePairs: { region: Region; label: string; yoy: Row | null; mom: Row | null }[];
+          comparisonReadings: Row[];
+        };
+      })
+      .then(data => {
+        setRows(data.rows);
+        setRatePairs(data.ratePairs ?? []);
+        setComparisonReadings(data.comparisonReadings ?? []);
+      })
       .catch(error => { if (!controller.signal.aborted) console.error(error); })
       .finally(() => { if (!controller.signal.aborted) setLoading(false); });
     return () => controller.abort();
@@ -121,6 +134,14 @@ export function WeeklyChanges() {
     return { key, label, rows };
   }).filter(group => group.rows.length), [filtered]);
   const selectedFrom = range === "7" ? dateInputValue(new Date(Date.now() - 7 * 86400000)) : range === "30" ? dateInputValue(new Date(Date.now() - 30 * 86400000)) : fromDate;
+  const comparisonColumns = comparisonRegions.filter(region => country === "ALL" || country === region);
+  const comparisonById = new Map(comparisonReadings.filter(row =>
+    (category === "ALL" || category === row.category) && rowWithinDate(row, range, fromDate, toDate)
+  ).map(row => [row.id, row]));
+  const countryComparisonRows = countryComparisonIndicators.map(({ label, metrics }) => ({
+    label,
+    cells: comparisonColumns.map(region => ({ region, row: comparisonById.get(metrics[region] ?? "") })),
+  })).filter(({ cells }) => cells.some(({ row }) => row != null));
   const selectedTo = range === "custom" ? toDate : dateInputValue(new Date());
   const totalChanges = displayChanges.length;
 
@@ -196,7 +217,38 @@ export function WeeklyChanges() {
         })}
       </div>}
     </section>
-    <section className="weekly-heatmap"><div className="weekly-section-heading"><div><h2>Country comparison</h2><p>Latest change by country for each indicator available in more than one region.</p></div></div><div className="weekly-table-wrap"><table><thead><tr><th>Indicator</th>{(["US", "UK", "EA"] as Region[]).map(region => <th key={region}>{regionNames[region]}</th>)}</tr></thead><tbody>{[...new Set(filtered.map(row => row.shortName))].map(name => <tr key={name}><th>{name}</th>{(["US", "UK", "EA"] as Region[]).map(region => { const row = filtered.find(item => item.shortName === name && item.region === region); return <td key={region} data-move={row ? row.change > 0 ? "up" : row.change < 0 ? "down" : "flat" : "empty"}>{row ? fmtChange(row.change, row.unit) : "—"}</td>; })}</tr>)}</tbody></table></div></section>
+    <section className="weekly-heatmap">
+      <div className="weekly-section-heading">
+        <div>
+          <h2>Country comparison</h2>
+          <p>Latest change in the selected date range. Source definitions and release dates can differ by region.</p>
+        </div>
+      </div>
+      {countryComparisonRows.length ? (
+        <div className="weekly-table-wrap">
+          <table>
+            <thead><tr>
+              <th scope="col">Indicator</th>
+              {comparisonColumns.map(region => <th scope="col" key={region}>{regionNames[region]}</th>)}
+            </tr></thead>
+            <tbody>{countryComparisonRows.map(({ label, cells }) => (
+              <tr key={label}>
+                <th scope="row">{label}</th>
+                {cells.map(({ region, row }) => {
+                  if (!row) return <td key={region} data-move="empty">—</td>;
+                  const change = countryComparisonChange(row);
+                  return <td
+                    key={region}
+                    title={row.name}
+                    data-move={change > 0 ? "up" : change < 0 ? "down" : "flat"}
+                  >{fmtChange(change, row.unit)}</td>;
+                })}
+              </tr>
+            ))}</tbody>
+          </table>
+        </div>
+      ) : <p className="weekly-empty">{loading ? "Loading comparison…" : "No comparable readings match these filters."}</p>}
+    </section>
   </section>;
 }
 

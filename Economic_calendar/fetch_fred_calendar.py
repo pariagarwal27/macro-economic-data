@@ -2,6 +2,7 @@
 
 import json
 import os
+import re
 from pathlib import Path
 import requests
 from datetime import date, datetime, timezone
@@ -394,6 +395,10 @@ BLS_SCHEDULE_URLS = {
     "CPI": "https://www.bls.gov/schedule/news_release/cpi.htm",
     "PPI": BLS_PPI_SCHEDULE_URL,
 }
+BLS_HOME_SCHEDULE_URLS = {
+    "CPI": "https://www.bls.gov/cpi/",
+    "PPI": "https://www.bls.gov/ppi/",
+}
 RELEASE_TIME_SOURCES = {
     family: BLS_TIME_SOURCE for family in (
         "CPI", "PPI", "Employment Situation", "JOLTS",
@@ -496,6 +501,79 @@ def parse_bls_ppi_schedule(html, today=None, now=None):
     return parse_bls_schedule(html, "PPI", today=today, now=now)
 
 
+def parse_bls_home_schedule(html, family, today=None, now=None):
+    """Use the official CPI/PPI home page's explicit next-release statement."""
+    if family not in BLS_HOME_SCHEDULE_URLS:
+        return {}
+    if now is None and today is None:
+        now = datetime.now(timezone.utc)
+    today = today or now.astimezone(ZoneInfo(BLS_RELEASE_TIMEZONE)).date()
+    soup = BeautifulSoup(html, "html.parser")
+    heading = next((
+        element for element in soup.find_all(re.compile(r"^h[1-6]$"))
+        if element.get_text(" ", strip=True).casefold() == "next release"
+    ), None)
+    if heading is None:
+        return {}
+
+    date_pattern = re.compile(r"\b([A-Z][a-z]+\s+\d{1,2},\s+\d{4})\b")
+    candidates = []
+    for element in heading.find_all_next():
+        if element.name in {"h1", "h2", "h3", "h4", "h5", "h6"}:
+            break
+        if element.name in {"p", "li"}:
+            candidates.append(element.get_text(" ", strip=True))
+
+    for evidence in candidates:
+        match = date_pattern.search(evidence)
+        if not match:
+            continue
+        try:
+            release_date = datetime.strptime(match.group(1), "%B %d, %Y").date()
+        except ValueError:
+            continue
+        if release_date < today:
+            continue
+        release_time = extract_release_time(evidence)
+        release_at = combine_date_time(release_date, release_time, BLS_RELEASE_TIMEZONE)
+        if now and release_at and datetime.fromisoformat(release_at) <= now:
+            continue
+        return {family: {
+            "next_release": release_date.isoformat(),
+            "next_release_at": release_at,
+            "release_name": RELEASE_NAME_MAP[family],
+            "official_source": BLS_HOME_SCHEDULE_URLS[family],
+            "official_evidence": evidence,
+        }}
+    return {}
+
+
+def parse_bls_ical(text):
+    dates = {}
+    aliases = {"CPI": "Consumer Price Index", "PPI": "Producer Price Index",
+               "JOLTS": "Job Openings and Labor Turnover Survey"}
+    for event in text.split("BEGIN:VEVENT")[1:]:
+        title = re.search(r"(?m)^SUMMARY:(.+)", event)
+        start = re.search(r"(?m)^DTSTART(?:;TZID=([^:]+))?:(\d{8}T\d{6}Z?)", event)
+        if not title or not start:
+            continue
+        value = start.group(2)
+        stamp = datetime.strptime(value.rstrip("Z"), "%Y%m%dT%H%M%S").replace(
+            tzinfo=timezone.utc if value.endswith("Z") else ZoneInfo("America/New_York"))
+        if stamp <= datetime.now(timezone.utc):
+            continue
+        for family in RELEASE_NAME_MAP:
+            expected = aliases.get(family, RELEASE_NAME_MAP[family])
+            if title.group(1).strip().lower() != expected.lower():
+                continue
+            candidate = {"next_release": stamp.date().isoformat(), "next_release_at": stamp.isoformat(),
+                         "release_name": expected, "official_source": "https://www.bls.gov/schedule/news_release/bls.ics",
+                         "official_evidence": title.group(1).strip()}
+            if family not in dates or stamp.isoformat() < dates[family]["next_release_at"]:
+                dates[family] = candidate
+    return dates
+
+
 def fetch_official_family_dates():
     dates = {}
     for family, url in BLS_SCHEDULE_URLS.items():
@@ -506,12 +584,28 @@ def fetch_official_family_dates():
             if not parsed:
                 raise RuntimeError("No future dated release row in the official schedule")
             dates.update(parsed)
-        except Exception as exc:
-            dates[family] = {
-                "next_release": None, "next_release_at": None,
-                "release_name": RELEASE_NAME_MAP[family], "official_source": url,
-                "error": f"Official BLS schedule fetch/parse failed: {exc}",
-            }
+        except Exception as schedule_error:
+            fallback_url = BLS_HOME_SCHEDULE_URLS[family]
+            try:
+                print(f"[BLS] {family} schedule page unavailable; trying its official home page.")
+                response = requests.get(fallback_url, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+                response.raise_for_status()
+                parsed = parse_bls_home_schedule(response.text, family)
+                if not parsed:
+                    raise RuntimeError("No explicit future next-release statement on the official home page")
+                dates.update(parsed)
+            except Exception as fallback_error:
+                print(f"[BLS] {family} primary and fallback schedule pages failed: {schedule_error}; {fallback_error}")
+                dates[family] = {
+                    "next_release": None, "next_release_at": None,
+                    "release_name": RELEASE_NAME_MAP[family], "official_source": url,
+                    "error": f"Official BLS schedule and home-page fetch/parse failed: {schedule_error}; {fallback_error}",
+                }
+    try:
+        from official_calendar_http import fetch_official_text
+        dates.update(parse_bls_ical(fetch_official_text("https://www.bls.gov/schedule/news_release/bls.ics")))
+    except Exception as error:
+        print(f"[BLS] Official iCalendar unavailable: {type(error).__name__}")
     return dates
 
 # ============================================================

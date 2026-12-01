@@ -10,6 +10,10 @@ export type OfficialComponentWeight = {
 const BLS_2026 = "BLS CPI-U relative importance, December 2025 weights used for 2026";
 const ONS_CPI_2026 = "ONS CPI, February–December 2026 weights (ppt converted to percent)";
 const ONS_CPIH_2026 = "ONS CPIH, February–December 2026 weights (ppt converted to percent)";
+const ONS_CORE_2026 = "ONS 2026 published core CPI/CPIH aggregate weights (ppt converted to percent)";
+const ONS_CPI_2025 = "ONS CPI, February–December 2025 weights (ppt converted to percent)";
+const ONS_CPIH_2025 = "ONS CPIH, February–December 2025 weights (ppt converted to percent)";
+const ONS_CORE_2025 = "ONS 2025 published core CPI/CPIH aggregate weights (ppt converted to percent)";
 const EUROSTAT_2026 = "Eurostat euro-area HICP 2026 weights (‰ converted to percent)";
 
 const BLS_URL = "https://www.bls.gov/cpi/tables/relative-importance/2025.htm";
@@ -20,14 +24,18 @@ const BLS_JAN_2025_URL = "https://www.bls.gov/news.release/archives/cpi_02122025
 const BLS_DEC_2025_RELEASE_URL = "https://www.bls.gov/news.release/archives/cpi_01132026.htm";
 const BLS_SEP_2026_RELEASE_URL = "https://www.bls.gov/news.release/cpi.t02.htm";
 const ONS_URL = "https://www.ons.gov.uk/economy/inflationandpriceindices/articles/consumerpriceinflationupdatingweights/2026";
+const ONS_2025_URL = "https://www.ons.gov.uk/economy/inflationandpriceindices/articles/consumerpriceinflationupdatingweights/2025";
 const EUROSTAT_URL = "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/18881.pdf?v=1250650036640850";
 
 const weight = (value: number, basis: string, source: string): OfficialComponentWeight => ({
   value,
   year: 2026,
-  validFrom: basis === ONS_CPI_2026 || basis === ONS_CPIH_2026 ? "2026-02" : "2026-01",
+  validFrom: basis === ONS_CPI_2026 || basis === ONS_CPIH_2026 || basis === ONS_CORE_2026 ? "2026-02" : "2026-01",
   basis,
   source,
+});
+const weightForYear = (value: number, year: number, basis: string, source: string): OfficialComponentWeight => ({
+  value, year, validFrom: `${year}-02`, basis, source,
 });
 
 const officialWeights: Record<string, OfficialComponentWeight> = {
@@ -82,6 +90,10 @@ const officialWeights: Record<string, OfficialComponentWeight> = {
   "uk-education-cpih-yoy": weight(2.7052, ONS_CPIH_2026, ONS_URL),
   "uk-restaurants-hotels-cpih-yoy": weight(10.9504, ONS_CPIH_2026, ONS_URL),
   "uk-miscellaneous-cpih-yoy": weight(7.4954, ONS_CPIH_2026, ONS_URL),
+  // Official ONS special-aggregate weights. Used as denominators to express
+  // matched division weights as shares of each core basket.
+  "uk-core-cpi-yoy": weight(79.48781, ONS_CORE_2026, ONS_URL),
+  "uk-core-cpih-yoy": weight(83.79707, ONS_CORE_2026, ONS_URL),
 
   // Eurostat euro-area HICP 2026 published aggregates.
   "ea-hicp-yoy": weight(100, EUROSTAT_2026, EUROSTAT_URL),
@@ -90,6 +102,29 @@ const officialWeights: Record<string, OfficialComponentWeight> = {
   "ea-services-hicp-yoy": weight(46.823, EUROSTAT_2026, EUROSTAT_URL),
   "ea-energy-hicp-yoy": weight(9.026, EUROSTAT_2026, EUROSTAT_URL),
   "ea-food-hicp-yoy": weight(18.935, EUROSTAT_2026, EUROSTAT_URL),
+};
+
+// ONS 2025 February–December division weights and the published core basket
+// weights. These comparison-year shares are needed for 2026 YoY estimates.
+const ons2025Weights: Record<string, OfficialComponentWeight> = {
+  "uk-clothing-cpi-yoy": weightForYear(6.0063, 2025, ONS_CPI_2025, ONS_2025_URL),
+  "uk-furniture-cpi-yoy": weightForYear(5.8490, 2025, ONS_CPI_2025, ONS_2025_URL),
+  "uk-health-cpi-yoy": weightForYear(2.8389, 2025, ONS_CPI_2025, ONS_2025_URL),
+  "uk-communication-cpi-yoy": weightForYear(2.4427, 2025, ONS_CPI_2025, ONS_2025_URL),
+  "uk-recreation-cpi-yoy": weightForYear(14.8743, 2025, ONS_CPI_2025, ONS_2025_URL),
+  "uk-education-cpi-yoy": weightForYear(3.1821, 2025, ONS_CPI_2025, ONS_2025_URL),
+  "uk-restaurants-hotels-cpi-yoy": weightForYear(13.6709, 2025, ONS_CPI_2025, ONS_2025_URL),
+  "uk-miscellaneous-cpi-yoy": weightForYear(10.0066, 2025, ONS_CPI_2025, ONS_2025_URL),
+  "uk-core-cpi-yoy": weightForYear(78.71987, 2025, ONS_CORE_2025, "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/a9fu/mm23"),
+  "uk-clothing-cpih-yoy": weightForYear(4.8124, 2025, ONS_CPIH_2025, ONS_2025_URL),
+  "uk-furniture-cpih-yoy": weightForYear(4.6864, 2025, ONS_CPIH_2025, ONS_2025_URL),
+  "uk-health-cpih-yoy": weightForYear(2.2746, 2025, ONS_CPIH_2025, ONS_2025_URL),
+  "uk-communication-cpih-yoy": weightForYear(1.9572, 2025, ONS_CPIH_2025, ONS_2025_URL),
+  "uk-recreation-cpih-yoy": weightForYear(11.9177, 2025, ONS_CPIH_2025, ONS_2025_URL),
+  "uk-education-cpih-yoy": weightForYear(2.5496, 2025, ONS_CPIH_2025, ONS_2025_URL),
+  "uk-restaurants-hotels-cpih-yoy": weightForYear(10.9535, 2025, ONS_CPIH_2025, ONS_2025_URL),
+  "uk-miscellaneous-cpih-yoy": weightForYear(8.0176, 2025, ONS_CPIH_2025, ONS_2025_URL),
+  "uk-core-cpih-yoy": weightForYear(82.94972, 2025, ONS_CORE_2025, "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/l5df/mm23"),
 };
 
 // December 2024 relative importance using the 2023 expenditure weights,
@@ -149,6 +184,7 @@ const bls2026Sep: Record<string, number> = {
 
 export function getOfficialComponentWeight(metricId?: string, period?: string): OfficialComponentWeight | null {
   if (!metricId) return null;
+  if (period?.startsWith("2025-") && metricId in ons2025Weights) return ons2025Weights[metricId];
   if (period === "2026-09" && metricId === "us-cpi-other-services") return {
     value: 9.845, year: 2026, validFrom: "2026-01",
     basis: "BLS 2026 annual reference weight: December 2025 relative importance; September 2026 monthly relative importance is not published for this special aggregate",

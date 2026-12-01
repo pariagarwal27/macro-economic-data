@@ -7,6 +7,8 @@ import {
 } from "./ons-paye-rti";
 import { fetchUkLabourMarketBulletinUe } from "./ons-labour-bulletin";
 import { fetchOnsJobOpeningsRate } from "./ons-vacs02";
+import * as XLSX from "xlsx";
+import { load } from "cheerio";
 
 /**
  * ONS public CSV generator — more reliable than the legacy JSON API.
@@ -75,6 +77,7 @@ const SERIES_URI: Record<string, string> = {
   DKC7: "/economy/inflationandpriceindices/timeseries/dkc7/mm23", // CPI ex energy & unprocessed food index
   DKO8: "/economy/inflationandpriceindices/timeseries/dko8/mm23", // CPI core 12m % (ex energy/food/alcohol/tobacco)
   DKC6: "/economy/inflationandpriceindices/timeseries/dkc6/mm23", // CPI core index (for MoM)
+  DKI7: "/economy/inflationandpriceindices/timeseries/dki7/mm23", // CPI core one-month rate (published)
   D7NN: "/economy/inflationandpriceindices/timeseries/d7nn/mm23", // CPI services annual
   D7MV: "/economy/inflationandpriceindices/timeseries/d7mv/mm23", // CPI services monthly
   D7NM: "/economy/inflationandpriceindices/timeseries/d7nm/mm23", // CPI goods annual
@@ -136,9 +139,11 @@ const SERIES_URI: Record<string, string> = {
   DIOP: "/economy/economicoutputandproductivity/output/timeseries/diop/diop",
   K222: "/economy/economicoutputandproductivity/output/timeseries/k222/diop", // IoP total B-E CVMSA
   EAPT: "/businessindustryandtrade/retailindustry/timeseries/eapt/drsi",
+  IEEZ: "/businessindustryandtrade/retailindustry/timeseries/ieez/drsi", // Predominantly food stores volume SA, published MoM change
   EAPV: "/businessindustryandtrade/retailindustry/timeseries/eapv/drsi",
   J5DZ: "/businessindustryandtrade/retailindustry/timeseries/j5dz/drsi",
   JO5A: "/businessindustryandtrade/retailindustry/timeseries/jo5a/drsi",
+  JO6C: "/businessindustryandtrade/retailindustry/timeseries/jo6c/drsi", // Automotive fuel volume SA, published MoM change
   J5EK: "/businessindustryandtrade/retailindustry/timeseries/j5ek/drsi",
   J5EC: "/businessindustryandtrade/retailindustry/timeseries/j5ec/drsi",
   J45W: "/businessindustryandtrade/retailindustry/timeseries/j45w/drsi", // All retail excluding automotive fuel, MoM volume growth
@@ -158,6 +163,7 @@ const SERIES_URI: Record<string, string> = {
   IHYQ: "/economy/grossdomesticproductgdp/timeseries/ihyq/qna", // QoQ %, latest quarterly national accounts
   L59C: "/economy/inflationandpriceindices/timeseries/l59c/mm23", // CPIH monthly rate
   L5LQ: "/economy/inflationandpriceindices/timeseries/l5lq/mm23", // core CPIH annual rate
+  L5N5: "/economy/inflationandpriceindices/timeseries/l5n5/mm23", // core CPIH one-month rate (published)
   L55P: "/economy/inflationandpriceindices/timeseries/l55p/mm23", // CPIH food annual rate
   L55S: "/economy/inflationandpriceindices/timeseries/l55s/mm23", // CPIH housing annual rate
   L5PG: "/economy/inflationandpriceindices/timeseries/l5pg/mm23", // CPIH housing index
@@ -176,18 +182,54 @@ KG7Q: "/economy/grossdomesticproductgdp/timeseries/kg7q/qna",
 };
 
 const ONS_MONTHLY_ONLY_SERIES = new Set([
+  "MGSX", "AP2Y", "KAI9", "KAC3", "MGRZ", "MGSR", "LF2M", "LF2S", "FV28", "LF63", "LF65", "LF67", "LF69", "LFL8", "LF6B", "LF6D",
   "D7JH", "D7JI", "D7JJ", "D7JK", "D7JL", "D7JM", "D7JN", "D7JO", "D7JP", "D7JQ", "D7JR", "D7JS",
   "L59D", "L59E", "L59F", "L59G", "L59H", "L59I", "L59J", "L59K", "L59L", "L59M", "L59N", "L59O",
   "GB7S", "GHIP", "GBA7", "GB7V", "GB7W", "GB7X", "GB7Y", "GB7Z", "GB82", "GB83", "GB84",
   "FSQT", "FSQ2", "FSQ3", "FSQ4", "FSQ5", "FSQ6", "FSQ7", "FSQ8", "FSQ9", "FSP7", "FSP9", "GD74", "GB7R",
-  "J5EC", "J45W", "J5EB", "J45U", "J5EG", "J45R", "ECY2",
+  "J5EC", "J45W", "J5EB", "J45U", "J5EG", "J45R", "IEEZ", "JO6C", "ECY2",
+  "DKI7", "L5N5",
 ]);
 
+export function onsUsesMonthlyObservations(seriesId: string): boolean {
+  return ONS_MONTHLY_ONLY_SERIES.has(seriesId);
+}
+
+// ONS MGSX labels the middle month of each rolling three-month period.
+export function normalizeUkUnemploymentPeriod(date: string): string {
+  const [year, month] = date.split('-').map(Number);
+  return new Date(Date.UTC(year, month, 1)).toISOString().slice(0, 10);
+}
+
 export async function fetchOnsSeries(seriesId: string): Promise<RawPoint[]> {
+  if (seriesId === "X01_16PLUS_SINGLE") return fetchOnsSingleMonthUnemployment();
   if (seriesId === "N4JE") return fetchOnsJobOpeningsRate();
 
   if (seriesId === "PAYE_EMP_LEVEL") {
   return fetchOnsPayeEmploymentLevel();
+}
+
+async function fetchOnsSingleMonthUnemployment(): Promise<RawPoint[]> {
+  const pageUrl = "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/datasets/labourforcesurveysinglemonthestimatesx01";
+  const page = await fetch(pageUrl, { headers: { "User-Agent": "macro-economy-tracker/1.0" } });
+  if (!page.ok) throw new Error(`ONS X01 page HTTP ${page.status}`);
+  const $ = load(await page.text());
+  const href = $("a[href]").toArray().map(element => $(element).attr("href") ?? "").find(value => /x01[^/]*\.xlsx/i.test(decodeURIComponent(value)));
+  if (!href) throw new Error("ONS X01 workbook link not found");
+  const response = await fetch(new URL(href, pageUrl), { headers: { "User-Agent": "macro-economy-tracker/1.0" } });
+  if (!response.ok) throw new Error(`ONS X01 workbook HTTP ${response.status}`);
+  const workbook = XLSX.read(Buffer.from(await response.arrayBuffer()), { type: "buffer", cellDates: true });
+  const sheet = workbook.Sheets["X01 SM Estimates"];
+  if (!sheet) throw new Error("ONS X01 single-month estimates sheet missing");
+  const rows = XLSX.utils.sheet_to_json<unknown[]>(sheet, { header: 1, raw: true });
+  if (!String(rows[2]?.[24] ?? "").includes("16+ Unemployment")) throw new Error("ONS X01 unemployment column changed");
+  const points = rows.slice(7).flatMap(row => {
+    const date = row[24], value = row[27];
+    return date instanceof Date && Number.isFinite(date.getTime()) && typeof value === "number" && Number.isFinite(value)
+      ? [{ date: date.toISOString().slice(0, 10), value }] : [];
+  });
+  if (!points.length) throw new Error("ONS X01 workbook contained no single-month unemployment rates");
+  return points;
 }
 
 if (seriesId === "PAYE_EMP_CHANGE") {
@@ -200,9 +242,9 @@ if (seriesId === "PAYE_EMP_CHANGE") {
   const uri = SERIES_URI[seriesId];
   if (!uri) throw new Error(`No ONS URI mapping for ${seriesId}`);
 
-  const points = await fetchOnsCsvSeries(uri, seriesId, ONS_MONTHLY_ONLY_SERIES.has(seriesId));
+  const points = await fetchOnsCsvSeries(uri, seriesId, onsUsesMonthlyObservations(seriesId));
   if (seriesId === "MGSX") {
-    return mergeUkUnemploymentBulletin(points);
+    return mergeUkUnemploymentBulletin(points.map(point => ({ ...point, date: normalizeUkUnemploymentPeriod(point.date) })));
   }
   return points;
 }

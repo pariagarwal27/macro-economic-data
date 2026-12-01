@@ -1,0 +1,2255 @@
+{
+  "count": 321,
+  "page": 1,
+  "total_pages": 1,
+  "page_size": 1000,
+  "results": [
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2026-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 136.985,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2026-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 136.875,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2026-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 136.457,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2026-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 136.434,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2026-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 136.313,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2026-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 137.069,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2026-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 136.67,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2026-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 135.804,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2026-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 134.419,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2026-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 132.723,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2025-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 132.694,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2025-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 131.915,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2025-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 132.871,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2025-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 131.912,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2025-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 131.253,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2025-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 131.161,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2025-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 130.599,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2025-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 131.156,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2025-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 131.415,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2025-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 130.935,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2025-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 130.16,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2024-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 131.986,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2024-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 131.814,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2024-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 131.706,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2024-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 132.886,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2024-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 131.581,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2024-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 131.448,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2024-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 131.798,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2024-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 131.816,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2024-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 132.098,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2024-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 130.962,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2024-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 130.223,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2024-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 129.554,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2023-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 130.269,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2023-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 130.192,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2023-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 131.257,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2023-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 130.56,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2023-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 131.268,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2023-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 131.265,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2023-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 130.955,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2023-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 130.833,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2023-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 130.436,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2023-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 130.443,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2023-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 130.244,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2023-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 129.414,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2022-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 128.69,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2022-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 128.386,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2022-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.76,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2022-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 127.712,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2022-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.493,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2022-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.344,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2022-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 127.274,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2022-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.53,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2022-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 125.96,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2022-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.456,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2022-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 126.129,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2022-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 125.561,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2021-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 124.887,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2021-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 123.62,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2021-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 122.522,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2021-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 121.124,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2021-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 121.569,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2021-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 121.318,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2021-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 121.171,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2021-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 120.612,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2021-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 119.495,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2021-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 118.481,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2021-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 118.398,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2021-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.233,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2020-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 117.967,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2020-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 117.411,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2020-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 117.158,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2020-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 117.157,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2020-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 116.907,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2020-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 116.576,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2020-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 115.665,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2020-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 114.244,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2020-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 117.065,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2020-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 121.558,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2020-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 122.952,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2020-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 122.477,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2019-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 122.859,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2019-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 123.55,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2019-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 123.489,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2019-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 124.795,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2019-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 124.532,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2019-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 124.731,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2019-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 124.75,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2019-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 123.764,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2019-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 123.901,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2019-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 123.666,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2019-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 124.526,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2019-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 124.466,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2018-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 124.356,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2018-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 125.099,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2018-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.021,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2018-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 125.143,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2018-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 123.451,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2018-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 125.676,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2018-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 126.384,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2018-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.464,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2018-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 127.326,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2018-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.489,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2018-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 125.839,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2018-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 124.855,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2017-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 124.234,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2017-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 125.024,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2017-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 125.961,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2017-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 125.759,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2017-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 125.39,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2017-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 125.368,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2017-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 125.508,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2017-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 125.651,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2017-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 126.301,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2017-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.397,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2017-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 126.058,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2017-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.044,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2016-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.185,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2016-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 126.605,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2016-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.521,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2016-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 125.914,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2016-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.148,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2016-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 125.881,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2016-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 126.276,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2016-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.707,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2016-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 125.782,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2016-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 125.843,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2016-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 125.898,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2016-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 124.999,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2015-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.042,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2015-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 125.724,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2015-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 125.323,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2015-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 126.011,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2015-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.166,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2015-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 125.689,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2015-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 125.51,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2015-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 125.831,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2015-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 126.39,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2015-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.626,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2015-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 125.96,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2015-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.129,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2014-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.637,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2014-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 127.254,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2014-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.761,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2014-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 127.813,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2014-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.357,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2014-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.942,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2014-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 127.982,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2014-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.773,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2014-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 127.475,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2014-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.439,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2014-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 127.279,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2014-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.882,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2013-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 128.577,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2013-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 127.333,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2013-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.988,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2013-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 127.281,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2013-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.412,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2013-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.645,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2013-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 126.995,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2013-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.916,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2013-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 126.905,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2013-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.97,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2013-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 128.134,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2013-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 128.076,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2012-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.289,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2012-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 127.191,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2012-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.291,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2012-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 126.386,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2012-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 125.333,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2012-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 125.935,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2012-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 126.248,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2012-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.663,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2012-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 126.432,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2012-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 125.85,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2012-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 125.075,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2012-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 125.399,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2011-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 124.865,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2011-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 124.762,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2011-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 123.775,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2011-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 123.244,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2011-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 123.551,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2011-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 122.547,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2011-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 121.71,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2011-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 121.146,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2011-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 120.037,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2011-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.739,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2011-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 119.904,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2011-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.82,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2010-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.223,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2010-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 119.027,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2010-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 118.917,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2010-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 119.21,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2010-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 118.96,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2010-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.322,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2010-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 119.623,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2010-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.648,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2010-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 119.646,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2010-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 120.225,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2010-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 120.184,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2010-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.91,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2009-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 120.441,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2009-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 120.007,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2009-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 120.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2009-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 120.779,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2009-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 120.236,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2009-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.984,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2009-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 120.276,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2009-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 120.038,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2009-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 120.182,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2009-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 120.368,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2009-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 119.888,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2009-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 117.967,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2008-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 118.119,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2008-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 118.867,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2008-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 118.799,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2008-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 119.618,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2008-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.736,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2008-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.006,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2008-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 118.501,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2008-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 118.716,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2008-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 118.729,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2008-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 118.399,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2008-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 118.904,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2008-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.438,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2007-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.35,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2007-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 118.737,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2007-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 118.435,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2007-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 118.023,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2007-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 117.901,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2007-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 118.449,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2007-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 118.576,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2007-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.166,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2007-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 119.331,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2007-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.797,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2007-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 120.237,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2007-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.86,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2006-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2006-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 119.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2006-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2006-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 120.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2006-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2006-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 119,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2006-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 120.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2006-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2006-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 119.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2006-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2006-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 117.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2006-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 118.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2005-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 118.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2005-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 119.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2005-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 119,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2005-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 119.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2005-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2005-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 119,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2005-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 119.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2005-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2005-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 119.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2005-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 120.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2005-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 120,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2005-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 120.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2004-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2004-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 120.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2004-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 120.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2004-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 120,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2004-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 120.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2004-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 121,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2004-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 121.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2004-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 120.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2004-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 120.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2004-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 120.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2004-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 120.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2004-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 120.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2003-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 120.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2003-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 120.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2003-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 121.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2003-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 120.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2003-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 120.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2003-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 121.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2003-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 120.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2003-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 120,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2003-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 120.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2003-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 120.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2003-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 121.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2003-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 122.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2002-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 122.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2002-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 123.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2002-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 123,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2002-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 123.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2002-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 124.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2002-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 123.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2002-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 123.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2002-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 124.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2002-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 125.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2002-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 125.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2002-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 124.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2002-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 124.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2001-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 124.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2001-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 125.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2001-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 125.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2001-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 125.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2001-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2001-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2001-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 127.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2001-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2001-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 128.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2001-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 129.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2001-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 129.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2001-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 129.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2000-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 129.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2000-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 129.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2000-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 129.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2000-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 129.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2000-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 128.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2000-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 128.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2000-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 129.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2000-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 129.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2000-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 129.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2000-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 130.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2000-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 130.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Apparel SA_1M",
+      "date": "2000-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 130.7,
+      "estimates": null
+    }
+  ]
+}

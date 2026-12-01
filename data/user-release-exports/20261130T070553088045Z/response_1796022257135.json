@@ -1,0 +1,1002 @@
+{
+  "count": 142,
+  "page": 1,
+  "total_pages": 1,
+  "page_size": 1000,
+  "results": [
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2026-10-31T00:00:00",
+      "releasedate": "2026-10-23T15:00:00",
+      "actual": 3.5,
+      "estimates": 3.5
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2026-09-30T00:00:00",
+      "releasedate": "2026-09-25T15:00:00",
+      "actual": 3.4,
+      "estimates": 3.4
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2026-08-31T00:00:00",
+      "releasedate": "2026-08-28T15:00:00",
+      "actual": 3.3,
+      "estimates": 3.3
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2026-07-31T00:00:00",
+      "releasedate": "2026-07-17T15:00:00",
+      "actual": 3.3,
+      "estimates": 3.3
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2026-06-30T00:00:00",
+      "releasedate": "2026-06-26T15:00:00",
+      "actual": 3.3,
+      "estimates": 3.3
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2026-05-31T00:00:00",
+      "releasedate": "2026-05-22T15:00:00",
+      "actual": 3.9,
+      "estimates": 3.4
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2026-04-30T00:00:00",
+      "releasedate": "2026-04-24T15:00:00",
+      "actual": 3.5,
+      "estimates": 3.4
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2026-03-31T00:00:00",
+      "releasedate": "2026-03-27T15:00:00",
+      "actual": 3.2,
+      "estimates": 3.5
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2026-02-28T00:00:00",
+      "releasedate": "2026-02-20T15:00:00",
+      "actual": 3.3,
+      "estimates": 3.4
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2026-01-31T00:00:00",
+      "releasedate": "2026-01-23T15:00:00",
+      "actual": 3.3,
+      "estimates": 3.4
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2025-12-31T00:00:00",
+      "releasedate": "2025-12-19T15:00:00",
+      "actual": 3.2,
+      "estimates": 3.2
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2025-11-30T00:00:00",
+      "releasedate": "2025-11-21T15:00:00",
+      "actual": 3.4,
+      "estimates": 3.6
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2025-10-31T00:00:00",
+      "releasedate": "2025-10-24T15:00:00",
+      "actual": 3.9,
+      "estimates": 3.7
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2025-09-30T00:00:00",
+      "releasedate": "2025-09-26T15:00:00",
+      "actual": 3.7,
+      "estimates": 3.9
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2025-08-31T00:00:00",
+      "releasedate": "2025-08-29T15:00:00",
+      "actual": 3.5,
+      "estimates": 3.9
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2025-07-31T00:00:00",
+      "releasedate": "2025-08-01T15:00:00",
+      "actual": 3.4,
+      "estimates": 3.6
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2025-06-30T00:00:00",
+      "releasedate": "2025-06-27T15:00:00",
+      "actual": 4,
+      "estimates": 4.1
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2025-05-31T00:00:00",
+      "releasedate": "2025-05-30T15:00:00",
+      "actual": 4.2,
+      "estimates": 4.6
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2025-04-30T00:00:00",
+      "releasedate": "2025-04-25T15:00:00",
+      "actual": 4.4,
+      "estimates": 4.4
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2025-03-31T00:00:00",
+      "releasedate": "2025-03-28T15:00:00",
+      "actual": 4.1,
+      "estimates": 3.9
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2025-02-28T00:00:00",
+      "releasedate": "2025-02-21T15:00:00",
+      "actual": 3.5,
+      "estimates": 3.3
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2025-01-31T00:00:00",
+      "releasedate": "2025-01-24T15:00:00",
+      "actual": 3.2,
+      "estimates": 3.2
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2024-12-31T00:00:00",
+      "releasedate": "2024-12-20T15:00:00",
+      "actual": 3,
+      "estimates": 3.1
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2024-11-30T00:00:00",
+      "releasedate": "2024-11-22T15:00:00",
+      "actual": 3.2,
+      "estimates": 3.1
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2024-10-31T00:00:00",
+      "releasedate": "2024-10-25T15:00:00",
+      "actual": 3,
+      "estimates": 3
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2024-09-30T00:00:00",
+      "releasedate": "2024-09-27T15:00:00",
+      "actual": 3.1,
+      "estimates": 3
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2024-08-31T00:00:00",
+      "releasedate": "2024-08-30T15:00:00",
+      "actual": 3,
+      "estimates": 3
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2024-07-31T00:00:00",
+      "releasedate": "2024-07-26T15:00:00",
+      "actual": 3,
+      "estimates": 2.9
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2024-06-30T00:00:00",
+      "releasedate": "2024-06-28T15:00:00",
+      "actual": 3,
+      "estimates": 3.1
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2024-05-31T00:00:00",
+      "releasedate": "2024-05-24T15:00:00",
+      "actual": 3,
+      "estimates": 3.1
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2024-04-30T00:00:00",
+      "releasedate": "2024-04-26T15:00:00",
+      "actual": 3,
+      "estimates": 3
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2024-03-31T00:00:00",
+      "releasedate": "2024-03-28T15:00:00",
+      "actual": 2.8,
+      "estimates": 2.9
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2024-02-29T00:00:00",
+      "releasedate": "2024-03-01T15:00:00",
+      "actual": 2.9,
+      "estimates": 2.9
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2024-01-31T00:00:00",
+      "releasedate": "2024-02-02T15:00:00",
+      "actual": 2.9,
+      "estimates": 2.8
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2023-12-31T00:00:00",
+      "releasedate": "2023-12-22T15:00:00",
+      "actual": 2.9,
+      "estimates": 2.8
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2023-11-30T00:00:00",
+      "releasedate": "2023-11-22T15:00:00",
+      "actual": 3.2,
+      "estimates": 3.1
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2023-10-31T00:00:00",
+      "releasedate": "2023-10-27T15:00:00",
+      "actual": 3,
+      "estimates": 3
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2023-09-30T00:00:00",
+      "releasedate": "2023-09-29T15:00:00",
+      "actual": 2.8,
+      "estimates": 2.8
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2023-08-31T00:00:00",
+      "releasedate": "2023-08-25T15:00:00",
+      "actual": 3,
+      "estimates": 2.9
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2023-07-31T00:00:00",
+      "releasedate": "2023-07-28T15:00:00",
+      "actual": 3,
+      "estimates": 3
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2023-06-30T00:00:00",
+      "releasedate": "2023-06-30T15:00:00",
+      "actual": 3,
+      "estimates": 3
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2023-05-31T00:00:00",
+      "releasedate": "2023-05-26T15:00:00",
+      "actual": 3.1,
+      "estimates": 3.1
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2023-04-30T00:00:00",
+      "releasedate": "2023-04-28T15:00:00",
+      "actual": 3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2023-03-31T00:00:00",
+      "releasedate": "2023-03-31T15:00:00",
+      "actual": 2.9,
+      "estimates": 2.8
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2023-02-28T00:00:00",
+      "releasedate": "2023-02-24T15:00:00",
+      "actual": 2.9,
+      "estimates": 2.9
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2023-01-31T00:00:00",
+      "releasedate": "2023-01-27T15:00:00",
+      "actual": 2.9,
+      "estimates": 3
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2022-12-31T00:00:00",
+      "releasedate": "2022-12-23T15:00:00",
+      "actual": 2.9,
+      "estimates": 3
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2022-11-30T00:00:00",
+      "releasedate": "2022-11-23T15:00:00",
+      "actual": 3,
+      "estimates": 3
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2022-10-31T00:00:00",
+      "releasedate": "2022-10-28T15:00:00",
+      "actual": 2.9,
+      "estimates": 2.9
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2022-09-30T00:00:00",
+      "releasedate": "2022-09-30T15:00:00",
+      "actual": 2.7,
+      "estimates": 2.8
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2022-08-31T00:00:00",
+      "releasedate": "2022-08-26T15:00:00",
+      "actual": 2.9,
+      "estimates": 3
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2022-07-31T00:00:00",
+      "releasedate": "2022-07-29T15:00:00",
+      "actual": 2.9,
+      "estimates": 2.8
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2022-06-30T00:00:00",
+      "releasedate": "2022-06-24T15:00:00",
+      "actual": 3.1,
+      "estimates": 3.3
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2022-05-31T00:00:00",
+      "releasedate": "2022-05-27T15:00:00",
+      "actual": 3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2022-04-30T00:00:00",
+      "releasedate": "2022-04-29T15:00:00",
+      "actual": 3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2022-03-31T00:00:00",
+      "releasedate": "2022-03-25T15:00:00",
+      "actual": 3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2022-02-28T00:00:00",
+      "releasedate": "2022-02-25T15:00:00",
+      "actual": 3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2022-01-31T00:00:00",
+      "releasedate": "2022-01-28T15:00:00",
+      "actual": 3.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2021-12-31T00:00:00",
+      "releasedate": "2021-12-23T15:00:00",
+      "actual": 2.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2021-11-30T00:00:00",
+      "releasedate": "2021-11-24T15:00:00",
+      "actual": 3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2021-10-31T00:00:00",
+      "releasedate": "2021-10-29T15:00:00",
+      "actual": 2.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2021-09-30T00:00:00",
+      "releasedate": "2021-10-01T15:00:00",
+      "actual": 3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2021-08-31T00:00:00",
+      "releasedate": "2021-08-27T15:00:00",
+      "actual": 2.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2021-07-31T00:00:00",
+      "releasedate": "2021-07-30T15:00:00",
+      "actual": 2.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2021-06-30T00:00:00",
+      "releasedate": "2021-06-25T15:00:00",
+      "actual": 2.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2021-05-31T00:00:00",
+      "releasedate": "2021-05-28T15:00:00",
+      "actual": 3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2021-04-30T00:00:00",
+      "releasedate": "2021-04-30T15:00:00",
+      "actual": 2.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2021-03-31T00:00:00",
+      "releasedate": "2021-03-26T15:00:00",
+      "actual": 2.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2021-02-28T00:00:00",
+      "releasedate": "2021-02-26T15:00:00",
+      "actual": 2.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2021-01-31T00:00:00",
+      "releasedate": "2021-01-29T15:00:00",
+      "actual": 2.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2020-12-31T00:00:00",
+      "releasedate": "2020-12-23T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2020-11-30T00:00:00",
+      "releasedate": "2020-11-25T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2020-10-31T00:00:00",
+      "releasedate": "2020-10-30T15:00:00",
+      "actual": 2.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2020-09-30T00:00:00",
+      "releasedate": "2020-10-02T15:00:00",
+      "actual": 2.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2020-08-31T00:00:00",
+      "releasedate": "2020-08-28T15:00:00",
+      "actual": 2.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2020-07-31T00:00:00",
+      "releasedate": "2020-07-31T15:00:00",
+      "actual": 2.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2020-06-30T00:00:00",
+      "releasedate": "2020-06-26T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2020-05-31T00:00:00",
+      "releasedate": "2020-05-29T15:00:00",
+      "actual": 2.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2020-04-30T00:00:00",
+      "releasedate": "2020-04-24T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2020-03-31T00:00:00",
+      "releasedate": "2020-03-27T15:00:00",
+      "actual": 2.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2020-02-29T00:00:00",
+      "releasedate": "2020-02-28T15:00:00",
+      "actual": 2.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2020-01-31T00:00:00",
+      "releasedate": "2020-01-31T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2019-12-31T00:00:00",
+      "releasedate": "2019-12-20T15:00:00",
+      "actual": 2.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2019-11-30T00:00:00",
+      "releasedate": "2019-11-22T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2019-10-31T00:00:00",
+      "releasedate": "2019-10-25T15:00:00",
+      "actual": 2.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2019-09-30T00:00:00",
+      "releasedate": "2019-09-27T15:00:00",
+      "actual": 2.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2019-08-31T00:00:00",
+      "releasedate": "2019-08-30T15:00:00",
+      "actual": 2.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2019-07-31T00:00:00",
+      "releasedate": "2019-08-02T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2019-06-30T00:00:00",
+      "releasedate": "2019-06-28T15:00:00",
+      "actual": 2.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2019-05-31T00:00:00",
+      "releasedate": "2019-05-31T15:00:00",
+      "actual": 2.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2019-04-30T00:00:00",
+      "releasedate": "2019-04-26T15:00:00",
+      "actual": 2.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2019-03-31T00:00:00",
+      "releasedate": "2019-03-29T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2019-02-28T00:00:00",
+      "releasedate": "2019-03-01T15:00:00",
+      "actual": 2.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2019-01-31T00:00:00",
+      "releasedate": "2019-02-01T15:00:00",
+      "actual": 2.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2018-12-31T00:00:00",
+      "releasedate": "2018-12-21T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2018-11-30T00:00:00",
+      "releasedate": "2018-11-21T15:00:00",
+      "actual": 2.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2018-10-31T00:00:00",
+      "releasedate": "2018-10-26T15:00:00",
+      "actual": 2.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2018-09-30T00:00:00",
+      "releasedate": "2018-09-28T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2018-08-31T00:00:00",
+      "releasedate": "2018-08-31T15:00:00",
+      "actual": 2.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2018-07-31T00:00:00",
+      "releasedate": "2018-07-27T15:00:00",
+      "actual": 2.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2018-06-30T00:00:00",
+      "releasedate": "2018-06-29T15:00:00",
+      "actual": 2.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2018-05-31T00:00:00",
+      "releasedate": "2018-05-25T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2018-04-30T00:00:00",
+      "releasedate": "2018-04-27T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2018-03-31T00:00:00",
+      "releasedate": "2018-03-29T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2018-02-28T00:00:00",
+      "releasedate": "2018-03-02T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2018-01-31T00:00:00",
+      "releasedate": "2018-02-02T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2017-12-31T00:00:00",
+      "releasedate": "2017-12-22T15:00:00",
+      "actual": 2.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2017-11-30T00:00:00",
+      "releasedate": "2017-11-22T15:00:00",
+      "actual": 2.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2017-10-31T00:00:00",
+      "releasedate": "2017-10-27T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2017-09-30T00:00:00",
+      "releasedate": "2017-09-29T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2017-08-31T00:00:00",
+      "releasedate": "2017-09-01T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2017-07-31T00:00:00",
+      "releasedate": "2017-07-28T15:00:00",
+      "actual": 2.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2017-06-30T00:00:00",
+      "releasedate": "2017-06-30T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2017-05-31T00:00:00",
+      "releasedate": "2017-05-26T15:00:00",
+      "actual": 2.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2017-04-30T00:00:00",
+      "releasedate": "2017-04-28T15:00:00",
+      "actual": 2.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2017-03-31T00:00:00",
+      "releasedate": "2017-03-31T15:00:00",
+      "actual": 2.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2017-02-28T00:00:00",
+      "releasedate": "2017-02-24T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2017-01-31T00:00:00",
+      "releasedate": "2017-01-27T15:00:00",
+      "actual": 2.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2016-12-31T00:00:00",
+      "releasedate": "2016-12-23T15:00:00",
+      "actual": 2.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2016-11-30T00:00:00",
+      "releasedate": "2016-11-23T15:00:00",
+      "actual": 2.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2016-10-31T00:00:00",
+      "releasedate": "2016-10-28T15:00:00",
+      "actual": 2.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2016-09-30T00:00:00",
+      "releasedate": "2016-09-30T15:00:00",
+      "actual": 2.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2016-08-31T00:00:00",
+      "releasedate": "2016-08-26T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2016-07-31T00:00:00",
+      "releasedate": "2016-07-29T15:00:00",
+      "actual": 2.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2016-06-30T00:00:00",
+      "releasedate": "2016-06-24T15:00:00",
+      "actual": 2.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2016-05-31T00:00:00",
+      "releasedate": "2016-05-27T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2016-04-30T00:00:00",
+      "releasedate": "2016-04-29T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2016-03-31T00:00:00",
+      "releasedate": "2016-04-01T15:00:00",
+      "actual": 2.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2016-02-29T00:00:00",
+      "releasedate": "2016-02-26T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2016-01-31T00:00:00",
+      "releasedate": "2016-01-29T15:00:00",
+      "actual": 2.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2015-12-31T00:00:00",
+      "releasedate": "2015-12-23T15:00:00",
+      "actual": 2.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2015-11-30T00:00:00",
+      "releasedate": "2015-11-25T15:00:00",
+      "actual": 2.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2015-10-31T00:00:00",
+      "releasedate": "2015-10-30T15:00:00",
+      "actual": 2.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2015-09-30T00:00:00",
+      "releasedate": "2015-09-25T15:00:00",
+      "actual": 2.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2015-08-31T00:00:00",
+      "releasedate": "2015-08-28T15:00:00",
+      "actual": 2.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2015-07-31T00:00:00",
+      "releasedate": "2015-07-31T15:00:00",
+      "actual": 2.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2015-06-30T00:00:00",
+      "releasedate": "2015-06-26T15:00:00",
+      "actual": 2.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2015-05-31T00:00:00",
+      "releasedate": "2015-05-29T15:00:00",
+      "actual": 2.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2015-04-30T00:00:00",
+      "releasedate": "2015-05-01T15:00:00",
+      "actual": 2.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2015-03-31T00:00:00",
+      "releasedate": "2015-03-27T15:00:00",
+      "actual": 2.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2015-02-28T00:00:00",
+      "releasedate": "2015-02-27T15:00:00",
+      "actual": 2.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US University of Michigan 5-10Y Inflation Expectations_1M",
+      "date": "2015-01-31T00:00:00",
+      "releasedate": "2015-01-30T15:00:00",
+      "actual": 2.8,
+      "estimates": null
+    }
+  ]
+}

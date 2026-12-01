@@ -2,7 +2,7 @@ import { getSourceConfig } from "./source-registry";
 import { fetchLsegLatest } from "./adapters/lseg";
 import { fetchPhiladelphiaLatest } from "./philadelphia";
 import { fetchOfficialLatestFromPipeline } from "./pipeline";
-import { fetchIsmEmploymentIndex } from "./ism-employment";
+import { fetchIsmEmploymentIndex, fetchIsmManufacturingNewOrders } from "./ism-employment";
 import { withFreshReleaseFetch } from "./release-fetch-context.js";
 
 type OfficialReleaseResult = {
@@ -38,7 +38,9 @@ async function fetchMetricFromOfficialSourceUncached(
       result = await fetchPhiladelphiaLatest(config.sourceId, signal);
       break;
     case "ism":
-      result = await fetchIsmEmploymentIndex(config.sourceId as "manufacturing" | "services", signal);
+      result = metricId === "us-ism-manufacturing-new-orders"
+        ? await fetchIsmManufacturingNewOrders(signal)
+        : await fetchIsmEmploymentIndex(config.sourceId as "manufacturing" | "services", signal);
       break;
     case "pipeline":
       result = await fetchOfficialLatestFromPipeline(metricId);

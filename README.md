@@ -19,6 +19,8 @@ The home page intentionally contains only the three country choices. Each countr
 
 The local release and calendar workers fetch updates from official providers and persist observations and releases. The main dashboard and release calendar poll the database-backed API every 10 seconds, so an open dashboard picks up newly persisted releases automatically.
 
+For production calendar and release-time updates, run `npm run start:all` (or run the calendar and release workers alongside `npm run start`). A serverless deployment must call the authenticated `/api/cron/releases` endpoint every minute with `Authorization: Bearer $CRON_SECRET`; its poll is aligned to official release times and retries during the release window. The calendar worker retries only failed source fetchers hourly after a partial or failed run, while keeping the normal full refresh weekly. Running `npm start` by itself serves the web app but does not run the calendar or release workers.
+
 For local continuous operation:
 
 ```bash
@@ -61,7 +63,7 @@ Create `.env` from `.env.example` and set `BEA_API_KEY`. A registered `BLS_API_K
 
 ### Automatic release refresh requirements
 
-- The calendar workflow lives at `.github/workflows/weekly_calendar_refresh.yml` and refreshes `Economic_calendar/economic_calendar.db` daily. The local calendar worker also refreshes after known publication times, with a one-hour retry backoff. Optional FRED schedules use the GitHub Actions secret `FRED_API_KEY`; agency calendars are fetched independently.
+- The calendar workflow lives at `.github/workflows/weekly_calendar_refresh.yml` and refreshes `Economic_calendar/economic_calendar.db` weekly. The local calendar worker also refreshes after known publication times, with a one-hour retry backoff. Optional FRED schedules use the GitHub Actions secret `FRED_API_KEY`; agency calendars are fetched independently.
 - If LSEG-backed metrics are enabled, the LSEG Desktop bridge must be reachable at `LSEG_WORKER_URL`. On a local Windows machine, run `npm run release:lseg` or set `LSEG_WORKER_AUTOSTART=1` before `npm run dev`.
 
 The five euro-area market-based inflation-compensation series retain their LSEG

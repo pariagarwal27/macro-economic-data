@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { ChildProcess } from "node:child_process";
+import { sanitizeErrorMessage } from "../src/lib/sanitize-error";
 
 const logPath = path.join(process.cwd(), "data", "fetch-logs.md");
 const retentionMs = 5 * 24 * 60 * 60 * 1000;
@@ -52,13 +53,6 @@ function pruneExpiredLogs() {
   logBytes = Buffer.byteLength(contents);
 }
 
-function redact(line: string) {
-  return line
-    .replace(/\b(Bearer\s+)[^\s,;]+/gi, "$1[redacted]")
-    .replace(/([?&](?:api[_-]?key|key|token|access_token|client_secret)=)[^&#\s]+/gi, "$1[redacted]")
-    .replace(/((?:api[_-]?key|access_token|client_secret|password|token)\s*[=:]\s*)[^\s,;&]+/gi, "$1[redacted]");
-}
-
 export function startFetchLogRetention() {
   ensureLogFile();
   pruneExpiredLogs();
@@ -70,8 +64,9 @@ export function startFetchLogRetention() {
 function appendLine(source: string, line: string) {
   if (!line.trim()) return;
   const timestamp = new Date().toISOString();
-  const clippedLine = line.length > maxLineChars ? `${line.slice(0, maxLineChars)}… [line truncated]` : line;
-  const safeLine = redact(clippedLine).replace(/\|/g, "\\|");
+  const sanitized = sanitizeErrorMessage(line);
+  const clippedLine = sanitized.length > maxLineChars ? `${sanitized.slice(0, maxLineChars)}… [line truncated]` : sanitized;
+  const safeLine = clippedLine.replace(/\|/g, "\\|");
   const entry = `- **${timestamp}** \`${source}\` — ${safeLine}\n`;
   const entryBytes = Buffer.byteLength(entry);
   if (logBytes + entryBytes > maxLogBytes) resetLogFile();
@@ -79,7 +74,7 @@ function appendLine(source: string, line: string) {
   logBytes += entryBytes;
 }
 
-/** Forward child output unchanged to the terminal and mirror each line to Markdown. */
+/** Forward sanitized child output to the terminal and mirror each line to Markdown. */
 export function pipeChildOutput(child: ChildProcess, name: string) {
   for (const channel of ["stdout", "stderr"] as const) {
     const stream = child[channel];
@@ -87,17 +82,26 @@ export function pipeChildOutput(child: ChildProcess, name: string) {
     let pending = "";
     stream.setEncoding("utf8");
     stream.on("data", (chunk: string) => {
-      (channel === "stdout" ? process.stdout : process.stderr).write(chunk);
       const lines = `${pending}${chunk}`.split(/\r?\n/);
       pending = lines.pop() ?? "";
-      for (const line of lines) appendLine(`${name} ${channel}`, line);
+      for (const line of lines) {
+        const safeLine = sanitizeErrorMessage(line);
+        (channel === "stdout" ? process.stdout : process.stderr).write(`${safeLine}\n`);
+        appendLine(`${name} ${channel}`, safeLine);
+      }
       while (pending.length > maxLineChars) {
-        appendLine(`${name} ${channel}`, pending.slice(0, maxLineChars));
+        const safeLine = sanitizeErrorMessage(pending.slice(0, maxLineChars));
+        (channel === "stdout" ? process.stdout : process.stderr).write(safeLine);
+        appendLine(`${name} ${channel}`, safeLine);
         pending = pending.slice(maxLineChars);
       }
     });
     stream.on("end", () => {
-      if (pending) appendLine(`${name} ${channel}`, pending);
+      if (pending) {
+        const safeLine = sanitizeErrorMessage(pending);
+        (channel === "stdout" ? process.stdout : process.stderr).write(safeLine);
+        appendLine(`${name} ${channel}`, safeLine);
+      }
       pending = "";
     });
   }

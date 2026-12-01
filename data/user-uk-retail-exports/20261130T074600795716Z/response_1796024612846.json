@@ -1,0 +1,1415 @@
+{
+  "count": 201,
+  "page": 1,
+  "total_pages": 1,
+  "page_size": 1000,
+  "results": [
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2026-10-31T01:00:00",
+      "releasedate": "2026-11-20T07:00:00",
+      "actual": 0.7,
+      "estimates": 0
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2026-09-30T00:00:00",
+      "releasedate": "2026-10-23T07:00:00",
+      "actual": -0.4,
+      "estimates": -0.1
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2026-08-30T23:00:00",
+      "releasedate": "2026-09-18T06:00:00",
+      "actual": 0.5,
+      "estimates": -0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2026-07-30T23:00:00",
+      "releasedate": "2026-08-21T06:00:00",
+      "actual": -0.5,
+      "estimates": -0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2026-06-30T00:00:00",
+      "releasedate": "2026-07-24T07:00:00",
+      "actual": 1,
+      "estimates": -0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2026-05-31T00:00:00",
+      "releasedate": "2026-06-19T00:00:00",
+      "actual": 1.2,
+      "estimates": 0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2026-04-30T00:00:00",
+      "releasedate": "2026-05-22T00:00:00",
+      "actual": -1.3,
+      "estimates": -0.6
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2026-03-31T00:00:00",
+      "releasedate": "2026-04-24T00:00:00",
+      "actual": 0.7,
+      "estimates": 0
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2026-02-28T00:00:00",
+      "releasedate": "2026-03-27T00:00:00",
+      "actual": -0.4,
+      "estimates": -0.7
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2026-01-31T00:00:00",
+      "releasedate": "2026-02-20T00:00:00",
+      "actual": 1.8,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2025-12-31T00:00:00",
+      "releasedate": "2026-01-23T00:00:00",
+      "actual": 0.4,
+      "estimates": 0
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2025-11-30T00:00:00",
+      "releasedate": "2025-12-19T00:00:00",
+      "actual": -0.1,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2025-10-31T00:00:00",
+      "releasedate": "2025-11-21T00:00:00",
+      "actual": -1.1,
+      "estimates": -0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2025-09-30T00:00:00",
+      "releasedate": "2025-10-24T00:00:00",
+      "actual": 0.5,
+      "estimates": -0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2025-08-31T00:00:00",
+      "releasedate": "2025-09-19T00:00:00",
+      "actual": 0.5,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2025-07-31T00:00:00",
+      "releasedate": "2025-09-05T00:00:00",
+      "actual": 0.6,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2025-06-30T00:00:00",
+      "releasedate": "2025-07-25T00:00:00",
+      "actual": 0.9,
+      "estimates": 1.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2025-05-31T00:00:00",
+      "releasedate": "2025-06-20T00:00:00",
+      "actual": -2.7,
+      "estimates": -0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2025-04-30T00:00:00",
+      "releasedate": "2025-05-23T00:00:00",
+      "actual": 1.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2025-03-31T00:00:00",
+      "releasedate": "2025-04-25T00:00:00",
+      "actual": 0.4,
+      "estimates": -0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2025-02-28T00:00:00",
+      "releasedate": "2025-03-28T00:00:00",
+      "actual": 1,
+      "estimates": -0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2025-01-31T00:00:00",
+      "releasedate": "2025-02-21T00:00:00",
+      "actual": 1.7,
+      "estimates": 0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2024-12-31T00:00:00",
+      "releasedate": "2025-01-17T00:00:00",
+      "actual": -0.3,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2024-11-30T00:00:00",
+      "releasedate": "2024-12-20T00:00:00",
+      "actual": 0.2,
+      "estimates": 0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2024-10-31T00:00:00",
+      "releasedate": "2024-11-22T00:00:00",
+      "actual": -0.7,
+      "estimates": -0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2024-09-30T00:00:00",
+      "releasedate": "2024-10-18T00:00:00",
+      "actual": 0.3,
+      "estimates": -0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2024-08-31T00:00:00",
+      "releasedate": "2024-09-20T00:00:00",
+      "actual": 1,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2024-07-31T00:00:00",
+      "releasedate": "2024-08-16T00:00:00",
+      "actual": 0.5,
+      "estimates": 0.6
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2024-06-30T00:00:00",
+      "releasedate": "2024-07-19T00:00:00",
+      "actual": -1.2,
+      "estimates": -0.6
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2024-05-31T00:00:00",
+      "releasedate": "2024-06-21T00:00:00",
+      "actual": 2.9,
+      "estimates": 1.8
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2024-04-30T00:00:00",
+      "releasedate": "2024-05-24T00:00:00",
+      "actual": -2.3,
+      "estimates": -0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2024-03-31T00:00:00",
+      "releasedate": "2024-04-19T00:00:00",
+      "actual": 0,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2024-02-29T00:00:00",
+      "releasedate": "2024-03-22T00:00:00",
+      "actual": 0,
+      "estimates": -0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2024-01-31T00:00:00",
+      "releasedate": "2024-02-16T00:00:00",
+      "actual": 3.4,
+      "estimates": 1.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2023-12-31T00:00:00",
+      "releasedate": "2024-01-19T00:00:00",
+      "actual": -3.2,
+      "estimates": -0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2023-11-30T00:00:00",
+      "releasedate": "2023-12-22T00:00:00",
+      "actual": 1.3,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2023-10-31T00:00:00",
+      "releasedate": "2023-11-17T00:00:00",
+      "actual": -0.3,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2023-09-30T00:00:00",
+      "releasedate": "2023-10-20T00:00:00",
+      "actual": -0.9,
+      "estimates": -0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2023-08-31T00:00:00",
+      "releasedate": "2023-09-22T00:00:00",
+      "actual": 0.4,
+      "estimates": 0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2023-07-31T00:00:00",
+      "releasedate": "2023-08-18T00:00:00",
+      "actual": -1.2,
+      "estimates": -0.6
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2023-06-30T00:00:00",
+      "releasedate": "2023-07-21T00:00:00",
+      "actual": 0.7,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2023-05-31T00:00:00",
+      "releasedate": "2023-06-23T00:00:00",
+      "actual": 0.3,
+      "estimates": -0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2023-04-30T00:00:00",
+      "releasedate": "2023-05-26T00:00:00",
+      "actual": 0.5,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2023-03-31T00:00:00",
+      "releasedate": "2023-04-21T00:00:00",
+      "actual": -0.9,
+      "estimates": -0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2023-02-28T00:00:00",
+      "releasedate": "2023-03-24T00:00:00",
+      "actual": 1.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2023-01-31T00:00:00",
+      "releasedate": "2023-02-17T00:00:00",
+      "actual": 0.5,
+      "estimates": -0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2022-12-31T00:00:00",
+      "releasedate": "2023-01-20T00:00:00",
+      "actual": -1,
+      "estimates": 0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2022-11-30T00:00:00",
+      "releasedate": "2022-12-16T00:00:00",
+      "actual": -0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2022-10-31T00:00:00",
+      "releasedate": "2022-11-18T00:00:00",
+      "actual": 0.6,
+      "estimates": 0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2022-09-30T00:00:00",
+      "releasedate": "2022-10-21T00:00:00",
+      "actual": -1.4,
+      "estimates": -0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2022-08-31T00:00:00",
+      "releasedate": "2022-09-16T00:00:00",
+      "actual": -1.6,
+      "estimates": -0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2022-07-31T00:00:00",
+      "releasedate": "2022-08-19T00:00:00",
+      "actual": 0.3,
+      "estimates": -0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2022-06-30T00:00:00",
+      "releasedate": "2022-07-22T00:00:00",
+      "actual": -0.1,
+      "estimates": -0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2022-05-31T00:00:00",
+      "releasedate": "2022-06-24T00:00:00",
+      "actual": -0.5,
+      "estimates": -0.7
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2022-04-30T00:00:00",
+      "releasedate": "2022-05-20T00:00:00",
+      "actual": 1.4,
+      "estimates": -0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2022-03-31T00:00:00",
+      "releasedate": "2022-04-22T00:00:00",
+      "actual": -1.4,
+      "estimates": -0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2022-02-28T00:00:00",
+      "releasedate": "2022-03-25T00:00:00",
+      "actual": -0.3,
+      "estimates": 0.7
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2022-01-31T00:00:00",
+      "releasedate": "2022-02-18T00:00:00",
+      "actual": 1.9,
+      "estimates": 1.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2021-12-31T00:00:00",
+      "releasedate": "2022-01-21T00:00:00",
+      "actual": -3.7,
+      "estimates": -0.6
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2021-11-30T00:00:00",
+      "releasedate": "2021-12-17T00:00:00",
+      "actual": 1.4,
+      "estimates": 0.8
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2021-10-31T00:00:00",
+      "releasedate": "2021-11-19T00:00:00",
+      "actual": 0.8,
+      "estimates": 0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2021-09-30T00:00:00",
+      "releasedate": "2021-10-22T00:00:00",
+      "actual": -0.2,
+      "estimates": 0.6
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2021-08-31T00:00:00",
+      "releasedate": "2021-09-17T00:00:00",
+      "actual": -0.9,
+      "estimates": 0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2021-07-31T00:00:00",
+      "releasedate": "2021-08-20T00:00:00",
+      "actual": -2.5,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2021-06-30T00:00:00",
+      "releasedate": "2021-07-23T00:00:00",
+      "actual": 0.5,
+      "estimates": -0.1
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2021-05-31T00:00:00",
+      "releasedate": "2021-06-18T00:00:00",
+      "actual": -1.4,
+      "estimates": 1.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2021-04-30T00:00:00",
+      "releasedate": "2021-05-21T00:00:00",
+      "actual": 9.2,
+      "estimates": 4.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2021-03-31T00:00:00",
+      "releasedate": "2021-04-23T00:00:00",
+      "actual": 5.4,
+      "estimates": 1.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2021-02-28T00:00:00",
+      "releasedate": "2021-03-26T00:00:00",
+      "actual": 2.1,
+      "estimates": 2.1
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2021-01-31T00:00:00",
+      "releasedate": "2021-02-19T00:00:00",
+      "actual": -8.2,
+      "estimates": -3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2020-12-31T00:00:00",
+      "releasedate": "2021-01-22T00:00:00",
+      "actual": 0.3,
+      "estimates": 1.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2020-11-30T00:00:00",
+      "releasedate": "2020-12-18T00:00:00",
+      "actual": -3.8,
+      "estimates": -4.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2020-10-31T00:00:00",
+      "releasedate": "2020-11-20T00:00:00",
+      "actual": 1.2,
+      "estimates": -0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2020-09-30T00:00:00",
+      "releasedate": "2020-10-23T00:00:00",
+      "actual": 1.5,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2020-08-31T00:00:00",
+      "releasedate": "2020-09-18T00:00:00",
+      "actual": 0.8,
+      "estimates": 0.8
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2020-07-31T00:00:00",
+      "releasedate": "2020-08-21T00:00:00",
+      "actual": 3.6,
+      "estimates": 2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2020-06-30T00:00:00",
+      "releasedate": "2020-07-24T00:00:00",
+      "actual": 13.9,
+      "estimates": 8.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2020-05-31T00:00:00",
+      "releasedate": "2020-06-19T00:00:00",
+      "actual": 12,
+      "estimates": 6.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2020-04-30T00:00:00",
+      "releasedate": "2020-05-22T00:00:00",
+      "actual": -18.1,
+      "estimates": -15.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2020-03-31T00:00:00",
+      "releasedate": "2020-04-24T00:00:00",
+      "actual": -5.1,
+      "estimates": -5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2020-02-29T00:00:00",
+      "releasedate": "2020-03-26T00:00:00",
+      "actual": -0.3,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2020-01-31T00:00:00",
+      "releasedate": "2020-02-20T00:00:00",
+      "actual": 0.9,
+      "estimates": 0.7
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2019-12-31T00:00:00",
+      "releasedate": "2020-01-17T00:00:00",
+      "actual": -0.6,
+      "estimates": 0.6
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2019-11-30T00:00:00",
+      "releasedate": "2019-12-19T00:00:00",
+      "actual": -0.6,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2019-10-31T00:00:00",
+      "releasedate": "2019-11-14T00:00:00",
+      "actual": -0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2019-09-30T00:00:00",
+      "releasedate": "2019-10-17T00:00:00",
+      "actual": 0,
+      "estimates": -0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2019-08-31T00:00:00",
+      "releasedate": "2019-09-19T00:00:00",
+      "actual": -0.2,
+      "estimates": 0
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2019-07-31T00:00:00",
+      "releasedate": "2019-08-15T00:00:00",
+      "actual": 0.2,
+      "estimates": -0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2019-06-30T00:00:00",
+      "releasedate": "2019-07-18T00:00:00",
+      "actual": 1,
+      "estimates": -0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2019-05-31T00:00:00",
+      "releasedate": "2019-06-20T00:00:00",
+      "actual": -0.5,
+      "estimates": -0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2019-04-30T00:00:00",
+      "releasedate": "2019-05-24T00:00:00",
+      "actual": 0,
+      "estimates": -0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2019-03-31T00:00:00",
+      "releasedate": "2019-04-18T00:00:00",
+      "actual": 1.1,
+      "estimates": -0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2019-02-28T00:00:00",
+      "releasedate": "2019-03-21T00:00:00",
+      "actual": 0.4,
+      "estimates": -0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2019-01-31T00:00:00",
+      "releasedate": "2019-02-15T00:00:00",
+      "actual": 1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2018-12-31T00:00:00",
+      "releasedate": "2019-01-18T00:00:00",
+      "actual": -0.9,
+      "estimates": -0.8
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2018-11-30T00:00:00",
+      "releasedate": "2018-12-20T00:00:00",
+      "actual": 1.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2018-10-31T00:00:00",
+      "releasedate": "2018-11-15T00:00:00",
+      "actual": -0.5,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2018-09-30T00:00:00",
+      "releasedate": "2018-10-18T00:00:00",
+      "actual": -0.8,
+      "estimates": -0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2018-08-31T00:00:00",
+      "releasedate": "2018-09-20T00:00:00",
+      "actual": 0.3,
+      "estimates": -0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2018-07-31T00:00:00",
+      "releasedate": "2018-08-16T00:00:00",
+      "actual": 0.7,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2018-06-30T00:00:00",
+      "releasedate": "2018-07-19T00:00:00",
+      "actual": -0.5,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2018-05-31T00:00:00",
+      "releasedate": "2018-06-14T00:00:00",
+      "actual": 1.3,
+      "estimates": 0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2018-04-30T00:00:00",
+      "releasedate": "2018-05-24T00:00:00",
+      "actual": 1.6,
+      "estimates": 0.9
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2018-03-31T00:00:00",
+      "releasedate": "2018-04-19T00:00:00",
+      "actual": -1.2,
+      "estimates": -0.6
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2018-02-28T00:00:00",
+      "releasedate": "2018-03-22T00:00:00",
+      "actual": 0.8,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2018-01-31T00:00:00",
+      "releasedate": "2018-02-16T00:00:00",
+      "actual": 0.1,
+      "estimates": 0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2017-12-31T00:00:00",
+      "releasedate": "2018-01-19T00:00:00",
+      "actual": -1.5,
+      "estimates": -1
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2017-11-30T00:00:00",
+      "releasedate": "2017-12-14T00:00:00",
+      "actual": 1.1,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2017-10-31T00:00:00",
+      "releasedate": "2017-11-16T00:00:00",
+      "actual": 0.3,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2017-09-30T00:00:00",
+      "releasedate": "2017-10-19T00:00:00",
+      "actual": -0.8,
+      "estimates": -0.1
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2017-08-31T00:00:00",
+      "releasedate": "2017-09-20T00:00:00",
+      "actual": 1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2017-07-31T00:00:00",
+      "releasedate": "2017-08-17T00:00:00",
+      "actual": 0.3,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2017-06-30T00:00:00",
+      "releasedate": "2017-07-20T00:00:00",
+      "actual": 0.6,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2017-05-31T00:00:00",
+      "releasedate": "2017-06-15T00:00:00",
+      "actual": -1.2,
+      "estimates": -0.8
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2017-04-30T00:00:00",
+      "releasedate": "2017-05-18T00:00:00",
+      "actual": 2.3,
+      "estimates": 1.1
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2017-03-31T00:00:00",
+      "releasedate": "2017-04-21T00:00:00",
+      "actual": -1.8,
+      "estimates": -0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2017-02-28T00:00:00",
+      "releasedate": "2017-03-23T00:00:00",
+      "actual": 1.4,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2017-01-31T00:00:00",
+      "releasedate": "2017-02-17T00:00:00",
+      "actual": -0.3,
+      "estimates": 1
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2016-12-31T00:00:00",
+      "releasedate": "2017-01-20T00:00:00",
+      "actual": -1.9,
+      "estimates": -0.1
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2016-11-30T00:00:00",
+      "releasedate": "2016-12-15T00:00:00",
+      "actual": 0.2,
+      "estimates": 0
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2016-10-31T00:00:00",
+      "releasedate": "2016-11-17T00:00:00",
+      "actual": 1.9,
+      "estimates": 0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2016-09-30T00:00:00",
+      "releasedate": "2016-10-20T00:00:00",
+      "actual": 0,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2016-08-31T00:00:00",
+      "releasedate": "2016-09-15T00:00:00",
+      "actual": -0.2,
+      "estimates": -0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2016-07-31T00:00:00",
+      "releasedate": "2016-08-18T00:00:00",
+      "actual": 1.4,
+      "estimates": 0.1
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2016-06-30T00:00:00",
+      "releasedate": "2016-07-21T00:00:00",
+      "actual": -0.9,
+      "estimates": -0.6
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2016-05-31T00:00:00",
+      "releasedate": "2016-06-16T00:00:00",
+      "actual": 0.9,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2016-04-30T00:00:00",
+      "releasedate": "2016-05-19T00:00:00",
+      "actual": 1.3,
+      "estimates": 0.6
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2016-03-31T00:00:00",
+      "releasedate": "2016-04-21T00:00:00",
+      "actual": -1.3,
+      "estimates": -0.1
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2016-02-29T00:00:00",
+      "releasedate": "2016-03-24T00:00:00",
+      "actual": -0.4,
+      "estimates": -0.7
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2016-01-31T00:00:00",
+      "releasedate": "2016-02-19T00:00:00",
+      "actual": 2.3,
+      "estimates": 0.8
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2015-12-31T00:00:00",
+      "releasedate": "2016-01-22T00:00:00",
+      "actual": -1,
+      "estimates": -0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2015-11-30T00:00:00",
+      "releasedate": "2015-12-17T00:00:00",
+      "actual": 1.7,
+      "estimates": 0.6
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2015-10-31T00:00:00",
+      "releasedate": "2015-11-19T00:00:00",
+      "actual": -0.6,
+      "estimates": -0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2015-09-30T00:00:00",
+      "releasedate": "2015-10-22T00:00:00",
+      "actual": 1.9,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2015-08-31T00:00:00",
+      "releasedate": "2015-09-17T00:00:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2015-07-31T00:00:00",
+      "releasedate": "2015-08-20T00:00:00",
+      "actual": 0.1,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2015-06-30T00:00:00",
+      "releasedate": "2015-07-23T00:00:00",
+      "actual": -0.2,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2015-05-31T00:00:00",
+      "releasedate": "2015-06-18T00:00:00",
+      "actual": 0.2,
+      "estimates": -0.1
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2015-04-30T00:00:00",
+      "releasedate": "2015-05-21T00:00:00",
+      "actual": 1.2,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2015-03-31T00:00:00",
+      "releasedate": "2015-04-23T00:00:00",
+      "actual": -0.5,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2015-02-28T00:00:00",
+      "releasedate": "2015-03-26T00:00:00",
+      "actual": 0.7,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2015-01-31T00:00:00",
+      "releasedate": "2015-02-20T00:00:00",
+      "actual": -0.3,
+      "estimates": -0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2014-12-31T00:00:00",
+      "releasedate": "2015-01-23T00:00:00",
+      "actual": 0.4,
+      "estimates": -0.6
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2014-11-30T00:00:00",
+      "releasedate": "2014-12-18T00:00:00",
+      "actual": 1.6,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2014-10-31T00:00:00",
+      "releasedate": "2014-11-20T00:00:00",
+      "actual": 0.8,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2014-09-30T00:00:00",
+      "releasedate": "2014-10-23T00:00:00",
+      "actual": -0.3,
+      "estimates": -0.1
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2014-08-31T00:00:00",
+      "releasedate": "2014-09-18T00:00:00",
+      "actual": 0.4,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2014-07-31T00:00:00",
+      "releasedate": "2014-08-21T00:00:00",
+      "actual": 0.1,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2014-06-30T00:00:00",
+      "releasedate": "2014-07-24T00:00:00",
+      "actual": 0.1,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2014-05-31T00:00:00",
+      "releasedate": "2014-06-19T00:00:00",
+      "actual": -0.5,
+      "estimates": -0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2014-04-30T00:00:00",
+      "releasedate": "2014-05-21T00:00:00",
+      "actual": 1.3,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2014-03-31T00:00:00",
+      "releasedate": "2014-04-25T00:00:00",
+      "actual": 0.1,
+      "estimates": -0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2014-02-28T00:00:00",
+      "releasedate": "2014-03-27T00:00:00",
+      "actual": 1.7,
+      "estimates": 0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2014-01-31T00:00:00",
+      "releasedate": "2014-02-21T00:00:00",
+      "actual": -1.5,
+      "estimates": -1
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2013-12-31T00:00:00",
+      "releasedate": "2014-01-17T00:00:00",
+      "actual": 2.6,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2013-11-30T00:00:00",
+      "releasedate": "2013-12-19T00:00:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2013-10-31T00:00:00",
+      "releasedate": "2013-11-14T00:00:00",
+      "actual": -0.7,
+      "estimates": 0
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2013-09-30T00:00:00",
+      "releasedate": "2013-10-17T00:00:00",
+      "actual": 0.6,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2013-08-31T00:00:00",
+      "releasedate": "2013-09-19T00:00:00",
+      "actual": -0.9,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2013-07-31T00:00:00",
+      "releasedate": "2013-08-15T00:00:00",
+      "actual": 1.1,
+      "estimates": 0.7
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2013-06-30T00:00:00",
+      "releasedate": "2013-07-18T00:00:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2013-05-31T00:00:00",
+      "releasedate": "2013-06-20T00:00:00",
+      "actual": 2.1,
+      "estimates": 0.8
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2013-04-30T00:00:00",
+      "releasedate": "2013-05-22T00:00:00",
+      "actual": -1.3,
+      "estimates": 0.1
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2013-03-31T00:00:00",
+      "releasedate": "2013-04-18T00:00:00",
+      "actual": -0.7,
+      "estimates": -0.6
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2013-02-28T00:00:00",
+      "releasedate": "2013-03-21T00:00:00",
+      "actual": 2.1,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2013-01-31T00:00:00",
+      "releasedate": "2013-02-15T00:00:00",
+      "actual": -0.6,
+      "estimates": 0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2012-12-31T00:00:00",
+      "releasedate": "2013-01-18T00:00:00",
+      "actual": -0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2012-11-30T00:00:00",
+      "releasedate": "2012-12-20T00:00:00",
+      "actual": 0,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2012-10-31T00:00:00",
+      "releasedate": "2012-11-15T00:00:00",
+      "actual": -0.8,
+      "estimates": -0.1
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2012-09-30T00:00:00",
+      "releasedate": "2012-10-18T00:00:00",
+      "actual": 0.6,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2012-08-31T00:00:00",
+      "releasedate": "2012-09-20T00:00:00",
+      "actual": -0.2,
+      "estimates": -0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2012-07-31T00:00:00",
+      "releasedate": "2012-08-16T00:00:00",
+      "actual": 0.3,
+      "estimates": -0.1
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2012-06-30T00:00:00",
+      "releasedate": "2012-07-19T00:00:00",
+      "actual": 0.1,
+      "estimates": 0.6
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2012-05-31T00:00:00",
+      "releasedate": "2012-06-21T00:00:00",
+      "actual": 1.4,
+      "estimates": 1.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2012-04-30T00:00:00",
+      "releasedate": "2012-05-23T00:00:00",
+      "actual": -2.3,
+      "estimates": -0.8
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2012-03-31T00:00:00",
+      "releasedate": "2012-04-20T00:00:00",
+      "actual": 1.8,
+      "estimates": 0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2012-02-29T00:00:00",
+      "releasedate": "2012-03-22T00:00:00",
+      "actual": -0.8,
+      "estimates": -0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2012-01-31T00:00:00",
+      "releasedate": "2012-02-17T00:00:00",
+      "actual": 0.9,
+      "estimates": -0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2011-12-31T00:00:00",
+      "releasedate": "2012-01-20T00:00:00",
+      "actual": 0.6,
+      "estimates": 0.6
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2011-11-30T00:00:00",
+      "releasedate": "2011-12-15T00:00:00",
+      "actual": -0.4,
+      "estimates": -0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2011-10-31T00:00:00",
+      "releasedate": "2011-11-17T00:00:00",
+      "actual": 0.6,
+      "estimates": -0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2011-09-30T00:00:00",
+      "releasedate": "2011-10-20T00:00:00",
+      "actual": 0.6,
+      "estimates": 0
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2011-08-31T00:00:00",
+      "releasedate": "2011-09-15T00:00:00",
+      "actual": -0.2,
+      "estimates": -0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2011-07-31T00:00:00",
+      "releasedate": "2011-08-18T00:00:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2011-06-30T00:00:00",
+      "releasedate": "2011-07-21T00:00:00",
+      "actual": 0.7,
+      "estimates": 0.6
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2011-05-31T00:00:00",
+      "releasedate": "2011-06-16T00:00:00",
+      "actual": -1.4,
+      "estimates": -0.6
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2011-04-30T00:00:00",
+      "releasedate": "2011-05-19T00:00:00",
+      "actual": 1.1,
+      "estimates": 0.8
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2011-03-31T00:00:00",
+      "releasedate": "2011-04-21T00:00:00",
+      "actual": 0.2,
+      "estimates": -0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2011-02-28T00:00:00",
+      "releasedate": "2011-03-24T00:00:00",
+      "actual": -0.8,
+      "estimates": -0.6
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2011-01-31T00:00:00",
+      "releasedate": "2011-02-18T00:00:00",
+      "actual": 1.9,
+      "estimates": 0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2010-12-31T00:00:00",
+      "releasedate": "2011-01-21T00:00:00",
+      "actual": -0.8,
+      "estimates": -0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2010-11-30T00:00:00",
+      "releasedate": "2010-12-16T00:00:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2010-10-31T00:00:00",
+      "releasedate": "2010-11-18T00:00:00",
+      "actual": 0.5,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2010-09-30T00:00:00",
+      "releasedate": "2010-10-21T00:00:00",
+      "actual": -0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2010-08-31T00:00:00",
+      "releasedate": "2010-09-16T00:00:00",
+      "actual": -0.5,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2010-07-31T00:00:00",
+      "releasedate": "2010-08-19T00:00:00",
+      "actual": 1.1,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2010-06-30T00:00:00",
+      "releasedate": "2010-07-22T00:00:00",
+      "actual": 0.7,
+      "estimates": 0.5
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2010-05-31T00:00:00",
+      "releasedate": "2010-06-17T00:00:00",
+      "actual": 0.6,
+      "estimates": 0.1
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2010-04-30T00:00:00",
+      "releasedate": "2010-05-20T00:00:00",
+      "actual": 0.3,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2010-03-31T00:00:00",
+      "releasedate": "2010-04-22T00:00:00",
+      "actual": 0.4,
+      "estimates": 0.6
+    },
+    {
+      "qhcode": "UK Retail Sales MoM_1M",
+      "date": "2010-02-28T00:00:00",
+      "releasedate": "2010-03-25T00:00:00",
+      "actual": 2.1,
+      "estimates": 0.8
+    }
+  ]
+}

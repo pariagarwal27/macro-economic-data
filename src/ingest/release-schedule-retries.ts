@@ -84,7 +84,7 @@ export function inheritUsPpiReleaseSchedules(rows: readonly ScheduledCalendarRow
     .filter(row => !existing.has(scheduleKey(row)));
 }
 
-/** True only on the scheduled release's local calendar day. */
+/** True during the bounded local-time recovery window after a scheduled release. */
 export function isOnScheduledReleaseDay(metricId: string, scheduledAt: string, now: Date) {
   const timeZone = sourceTimeZone(metricId);
   const dateOnly = scheduledAt.match(/^\d{4}-\d{2}-\d{2}$/)?.[0];
@@ -93,7 +93,10 @@ export function isOnScheduledReleaseDay(metricId: string, scheduledAt: string, n
   const scheduledDate = dateOnly ?? dateInTimeZone(new Date(scheduledMs), timeZone);
   const today = dateInTimeZone(now, timeZone);
   const age = (Date.parse(today) - Date.parse(scheduledDate)) / 86_400_000;
-  return isRecoverableFedMetric(metricId) ? age >= 0 && age <= 7 : today === scheduledDate;
+  const recoveryDays = isRecoverableFedMetric(metricId)
+    ? 7
+    : isRecoverablePublicMetric(metricId) ? 3 : 0;
+  return age >= 0 && age <= recoveryDays;
 }
 
 /** Give separately published measure series the same official release schedule as their paired YoY series. */
@@ -148,4 +151,14 @@ function scheduleKey(row: ScheduledCalendarRow) {
 
 export function isRecoverableFedMetric(id: string) {
   return /^us-(?:(?:core-)?sticky-cpi|flexible-cpi|cleveland-(?:median-cpi|trimmed-cpi|exp-inf-)|atlanta-bie)/.test(id);
+}
+
+/**
+ * Non-Fed releases that can be safely recovered from their official source
+ * for a short period after publication. US labor-release polling is kept to
+ * its scheduled day because its release candidate is not a reusable series
+ * refresh in the same way as the UK/Eurostat monthly source adapters.
+ */
+export function isRecoverablePublicMetric(id: string) {
+  return /^(?:uk-|ea-|de-|fr-|it-|es-)/.test(id);
 }

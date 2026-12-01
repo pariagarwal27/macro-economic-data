@@ -1,0 +1,114 @@
+{
+  "source_sha256": "8c038063f50e85a6d3f14d3c76bf8be46e177cd450405a761d78f81e3f3f9eb2",
+  "features": [
+    "current_consensus",
+    "previous_nfp",
+    "previous_surprise",
+    "initial_claims_4week_avg",
+    "initial_claims_4week_change",
+    "continuing_claims_4week_avg",
+    "continuing_claims_4week_change",
+    "jolts_openings_change",
+    "jolts_hires_change",
+    "ism_mfg_employment_latest",
+    "ism_services_employment_latest",
+    "adp_current_change",
+    "adp_current_surprise"
+  ],
+  "results": {
+    "validation_2021_2023": {
+      "compact_lightgbm": {
+        "months": 36,
+        "mae": 147.2824212626078,
+        "rmse": 220.67288615789602,
+        "bias": 8.680920962628026,
+        "paired_mae_improvement": -0.3657545959411787,
+        "improvement_interval_95": [
+          -10.113234400005494,
+          9.395313467571292
+        ],
+        "interval_months": 36,
+        "interval_coverage": 0.75,
+        "interval_mean_width": 467.1803790930123
+      },
+      "compact_ridge": {
+        "months": 36,
+        "mae": 167.47481073850278,
+        "rmse": 228.30189451598585,
+        "bias": 66.77180794706044,
+        "paired_mae_improvement": -20.558144071836118,
+        "improvement_interval_95": [
+          -47.06669668760141,
+          6.543303371899551
+        ],
+        "interval_months": 36,
+        "interval_coverage": 0.7777777777777778,
+        "interval_mean_width": 574.1350017604983
+      },
+      "consensus": {
+        "months": 36,
+        "mae": 146.91666666666666,
+        "rmse": 215.0274530276438,
+        "bias": -12.25,
+        "paired_mae_improvement": 0.0,
+        "improvement_interval_95": [
+          0.0,
+          0.0
+        ],
+        "interval_months": 36,
+        "interval_coverage": 0.6944444444444444,
+        "interval_mean_width": 457.94444444444446
+      }
+    },
+    "diagnostic_2024_onward": {
+      "compact_lightgbm": {
+        "months": 33,
+        "mae": 74.67139641122624,
+        "rmse": 83.87230935728624,
+        "bias": -1.2404855380957933,
+        "paired_mae_improvement": -9.428972168801995,
+        "improvement_interval_95": [
+          -15.110028942375648,
+          -3.929069020386658
+        ],
+        "interval_months": 33,
+        "interval_coverage": 1.0,
+        "interval_mean_width": 464.9901121496681
+      },
+      "compact_ridge": {
+        "months": 33,
+        "mae": 93.5912349566152,
+        "rmse": 119.27466448152154,
+        "bias": 85.97919799969009,
+        "paired_mae_improvement": -28.34881071419096,
+        "improvement_interval_95": [
+          -52.02799605063089,
+          -3.3858772156841037
+        ],
+        "interval_months": 33,
+        "interval_coverage": 0.9696969696969697,
+        "interval_mean_width": 544.9227610254577
+      },
+      "consensus": {
+        "months": 33,
+        "mae": 65.24242424242425,
+        "rmse": 75.9718847517111,
+        "bias": -14.93939393939394,
+        "paired_mae_improvement": 0.0,
+        "improvement_interval_95": [
+          0.0,
+          0.0
+        ],
+        "interval_months": 33,
+        "interval_coverage": 1.0,
+        "interval_mean_width": 450.90909090909093
+      }
+    }
+  },
+  "limitations": [
+    "Conditional historical inputs; source vintages and consensus cutoff are not fully verified.",
+    "2024 onward has been inspected previously; it is diagnostic.",
+    "Intervals use earlier reconstructed forecast errors and do not guarantee coverage.",
+    "No candidate is promoted."
+  ]
+}

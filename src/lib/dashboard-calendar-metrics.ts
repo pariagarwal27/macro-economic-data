@@ -19,7 +19,12 @@ export function getDashboardCalendarMetrics() {
       for (const id of [spec.metricId, spec.yoyMetricId, spec.momMetricId]) {
         if (id) displayed.add(id);
       }
-      for (const id of spec.chartMetricIds ?? []) displayed.add(id);
+      // Retail chart-only YoY and rolling 3M/3M views are derived/alternate
+      // presentation series, not separate ONS release diary events. Keep the
+      // two published monthly headline measures registered below.
+      if (spec.id !== 'uk-retail-sales-card') {
+        for (const id of spec.chartMetricIds ?? []) displayed.add(id);
+      }
       if (region === 'UK' && spec.title) {
         if (spec.yoyMetricId) titles.set(spec.yoyMetricId, `${spec.title} YoY`);
         if (spec.momMetricId) titles.set(spec.momMetricId, `${spec.title} MoM`);

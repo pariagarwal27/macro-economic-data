@@ -106,6 +106,14 @@ This lock releases automatically on process death, including a restart that
 reuses the same PID. Manual `npm run calendar:refresh` uses the same
 lock and updates the weekly success timestamp.
 
+Provider failures are isolated. When one fetcher fails, the merger skips that
+provider's possibly stale result file, refreshes the other sources, and keeps
+the last confirmed dates for affected metrics. If every fetcher fails, the
+existing calendar snapshot is left untouched and the worker retries after one
+hour. `calendar_refresh_status` records the latest attempt, last completed
+refresh, and partial-source warnings; the calendar footer uses that refresh
+time even when release dates did not change.
+
 Scheduler state lives in `data/calendar-refresh-state.json`. The Render Docker
 configuration sets `CALENDAR_DB_PATH=/app/data/economic_calendar.db`, putting
 both databases and refresh state on the existing persistent disk. The bundled

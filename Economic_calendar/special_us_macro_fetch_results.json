@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-13T05:04:15",
+  "fetched_at": "2026-11-30T23:22:14",
   "metrics": [
     {
       "metric_id": "us-cleveland-median-cpi",
@@ -113,25 +113,25 @@
       "metric_id": "us-cleveland-sofie-1y",
       "metric": "Cleveland Fed SoFIE Expected CPI Inflation 1-Year",
       "family": "CLEVELAND_SOFIE",
-      "next_release_date": "2026-11-16",
+      "next_release_date": "2027-02-22",
       "next_release_at": null,
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
       "official_source": "https://www.clevelandfed.org/indicators-and-data/survey-of-firms-inflation-expectations",
-      "official_evidence": "Official SoFIE next release: 2026-11-16"
+      "official_evidence": "Official SoFIE next release: 2027-02-22"
     },
     {
       "metric_id": "us-cleveland-sofie-5y",
       "metric": "Cleveland Fed SoFIE Expected CPI Inflation 5-Year",
       "family": "CLEVELAND_SOFIE",
-      "next_release_date": "2026-11-16",
+      "next_release_date": "2027-02-22",
       "next_release_at": null,
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
       "official_source": "https://www.clevelandfed.org/indicators-and-data/survey-of-firms-inflation-expectations",
-      "official_evidence": "Official SoFIE next release: 2026-11-16"
+      "official_evidence": "Official SoFIE next release: 2027-02-22"
     },
     {
       "metric_id": "us-atlanta-sticky-cpi",
@@ -185,73 +185,73 @@
       "metric_id": "us-gdpnow",
       "metric": "Atlanta Fed GDPNow",
       "family": "ATLANTA_GDPNOW",
-      "next_release_date": "2026-11-17",
+      "next_release_date": "2026-12-01",
       "next_release_at": null,
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
       "official_source": "https://www.atlantafed.org/research-and-data/data/gdpnow",
-      "official_evidence": "Atlanta Fed GDPNow: next update 2026-11-17"
+      "official_evidence": "Atlanta Fed GDPNow: next update 2026-12-01"
     },
     {
       "metric_id": "us-atlanta-bie-1y",
       "metric": "Atlanta Fed Business Inflation Expectations 1-Year",
       "family": "ATLANTA_BIE",
-      "next_release_date": "2026-11-18",
+      "next_release_date": "2026-12-23",
       "next_release_at": null,
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
       "official_source": "https://www.atlantafed.org/research-and-data/surveys/business-inflation-expectations",
-      "official_evidence": "Atlanta Fed BIE Survey Release Dates section: 2026-11-18"
+      "official_evidence": "Atlanta Fed BIE Survey Release Dates section: 2026-12-23"
     },
     {
       "metric_id": "us-atlanta-bie-unit-cost-1y",
       "metric": "Atlanta Fed BIE Expected Unit-Cost Growth 1-Year",
       "family": "ATLANTA_BIE",
-      "next_release_date": "2026-11-18",
+      "next_release_date": "2026-12-23",
       "next_release_at": null,
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
       "official_source": "https://www.atlantafed.org/research-and-data/surveys/business-inflation-expectations",
-      "official_evidence": "Atlanta Fed BIE Survey Release Dates section: 2026-11-18"
+      "official_evidence": "Atlanta Fed BIE Survey Release Dates section: 2026-12-23"
     },
     {
       "metric_id": "us-umich-inflation-exp-1y",
       "metric": "UMich Expected Inflation 1-Year",
       "family": "UMICH_CONSUMERS",
-      "next_release_date": "2026-11-20",
-      "next_release_at": "2026-11-20T10:00:00-05:00",
+      "next_release_date": "2026-12-04",
+      "next_release_at": "2026-12-04T10:00:00-05:00",
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
-      "official_source": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-      "official_evidence": "University of Michigan Surveys of Consumers: next data release 2026-11-20; November 20, 2026 — Michigan Consumer Survey (Final)"
+      "official_source": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "official_evidence": "University of Michigan Surveys of Consumers: next data release 2026-12-04; December 04, 2026 — Michigan Consumer Survey (Preliminary)"
     },
     {
       "metric_id": "us-umich-inflation-exp-5y",
       "metric": "UMich Expected Inflation 5-Year",
       "family": "UMICH_CONSUMERS",
-      "next_release_date": "2026-11-20",
-      "next_release_at": "2026-11-20T10:00:00-05:00",
+      "next_release_date": "2026-12-04",
+      "next_release_at": "2026-12-04T10:00:00-05:00",
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
-      "official_source": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-      "official_evidence": "University of Michigan Surveys of Consumers: next data release 2026-11-20; November 20, 2026 — Michigan Consumer Survey (Final)"
+      "official_source": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "official_evidence": "University of Michigan Surveys of Consumers: next data release 2026-12-04; December 04, 2026 — Michigan Consumer Survey (Preliminary)"
     },
     {
       "metric_id": "us-umich-sentiment",
       "metric": "University of Michigan Consumer Sentiment",
       "family": "UMICH_CONSUMERS",
-      "next_release_date": "2026-11-20",
-      "next_release_at": "2026-11-20T10:00:00-05:00",
+      "next_release_date": "2026-12-04",
+      "next_release_at": "2026-12-04T10:00:00-05:00",
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
-      "official_source": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-      "official_evidence": "University of Michigan Surveys of Consumers: next data release 2026-11-20; November 20, 2026 — Michigan Consumer Survey (Final)"
+      "official_source": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "official_evidence": "University of Michigan Surveys of Consumers: next data release 2026-12-04; December 04, 2026 — Michigan Consumer Survey (Preliminary)"
     },
     {
       "metric_id": "us-breakeven-1y",
@@ -317,49 +317,49 @@
       "metric_id": "us-industrial-production",
       "metric": "Industrial Production YoY",
       "family": "FED_G17",
-      "next_release_date": "2026-11-17",
-      "next_release_at": "2026-11-17T09:15:00-05:00",
+      "next_release_date": "2026-12-16",
+      "next_release_at": "2026-12-16T09:15:00-05:00",
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
-      "official_source": "https://www.federalreserve.gov/newsevents/2026-november.htm",
-      "official_evidence": "Federal Reserve Board G.17 calendar entry: 2026-11-17"
+      "official_source": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "official_evidence": "Federal Reserve Board G.17 calendar entry: 2026-12-16"
     },
     {
       "metric_id": "us-capacity-utilization",
       "metric": "Capacity Utilization",
       "family": "FED_G17",
-      "next_release_date": "2026-11-17",
-      "next_release_at": "2026-11-17T09:15:00-05:00",
+      "next_release_date": "2026-12-16",
+      "next_release_at": "2026-12-16T09:15:00-05:00",
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
-      "official_source": "https://www.federalreserve.gov/newsevents/2026-november.htm",
-      "official_evidence": "Federal Reserve Board G.17 calendar entry: 2026-11-17"
+      "official_source": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "official_evidence": "Federal Reserve Board G.17 calendar entry: 2026-12-16"
     },
     {
       "metric_id": "us-dallas-business-activity",
       "metric": "Dallas Fed Business Activity Index",
       "family": "DALLAS_BUSINESS_ACTIVITY",
-      "next_release_date": "2026-11-30",
-      "next_release_at": "2026-11-30T10:30:00-05:00",
+      "next_release_date": "2026-12-28",
+      "next_release_at": "2026-12-28T10:30:00-05:00",
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
-      "official_source": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-      "official_evidence": "Dallas Fed Texas Manufacturing Outlook Survey next release date: 2026-11-30; November 30, 2026 — Dallas Fed Manufacturing Survey"
+      "official_source": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "official_evidence": "Dallas Fed Texas Manufacturing Outlook Survey next release date: 2026-12-28; December 28, 2026 — Dallas Fed Manufacturing Survey"
     },
     {
       "metric_id": "us-chicago-cfnai",
       "metric": "Chicago Fed National Activity Index",
       "family": "CHICAGO_CFNAI",
-      "next_release_date": "2026-11-23",
-      "next_release_at": "2026-11-23T08:30:00-05:00",
+      "next_release_date": "2026-12-21",
+      "next_release_at": "2026-12-21T08:30:00-05:00",
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
       "official_source": "https://www.chicagofed.org/research/data/data-release-calendar",
-      "official_evidence": "Chicago Fed CFNAI release calendar: 2026-11-23"
+      "official_evidence": "Chicago Fed CFNAI release calendar: 2026-12-21"
     },
     {
       "metric_id": "us-adp-change",
@@ -389,25 +389,25 @@
       "metric_id": "us-initial-jobless-claims",
       "metric": "Initial Jobless Claims",
       "family": "JOBLESS_CLAIMS",
-      "next_release_date": "2026-11-19",
-      "next_release_at": "2026-11-19T07:30:00-06:00",
+      "next_release_date": "2026-12-03",
+      "next_release_at": "2026-12-03T07:30:00-06:00",
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
       "official_source": "https://fred.stlouisfed.org/releases/calendar?rid=180&view=year&vs=2026-01-01&ve=2026-12-31&ob=rd&od=asc",
-      "official_evidence": "Federal Reserve calendar for DOL Unemployment Insurance Weekly Claims: 2026-11-19 | 7:30 am Unemployment Insurance Weekly Claims Report | All times US Central"
+      "official_evidence": "Federal Reserve calendar for DOL Unemployment Insurance Weekly Claims: 2026-12-03 | 7:30 am Unemployment Insurance Weekly Claims Report | All times US Central"
     },
     {
       "metric_id": "us-continuing-jobless-claims",
       "metric": "Continuing Jobless Claims",
       "family": "JOBLESS_CLAIMS",
-      "next_release_date": "2026-11-19",
-      "next_release_at": "2026-11-19T07:30:00-06:00",
+      "next_release_date": "2026-12-03",
+      "next_release_at": "2026-12-03T07:30:00-06:00",
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
       "official_source": "https://fred.stlouisfed.org/releases/calendar?rid=180&view=year&vs=2026-01-01&ve=2026-12-31&ob=rd&od=asc",
-      "official_evidence": "Federal Reserve calendar for DOL Unemployment Insurance Weekly Claims: 2026-11-19 | 7:30 am Unemployment Insurance Weekly Claims Report | All times US Central"
+      "official_evidence": "Federal Reserve calendar for DOL Unemployment Insurance Weekly Claims: 2026-12-03 | 7:30 am Unemployment Insurance Weekly Claims Report | All times US Central"
     },
     {
       "metric_id": "uk-oecd-cli",
@@ -449,18 +449,18 @@
   "family_release_dates": {
     "CLEVELAND_CPI": "2026-12-10",
     "CLEVELAND_INFLATION_EXPECTATIONS": "2026-12-10",
-    "CLEVELAND_SOFIE": "2026-11-16",
+    "CLEVELAND_SOFIE": "2027-02-22",
     "ATLANTA_CPI": "2026-12-10",
     "ATLANTA_WAGE": null,
-    "ATLANTA_GDPNOW": "2026-11-17",
-    "ATLANTA_BIE": "2026-11-18",
-    "UMICH_CONSUMERS": "2026-11-20",
-    "FED_G17": "2026-11-17",
+    "ATLANTA_GDPNOW": "2026-12-01",
+    "ATLANTA_BIE": "2026-12-23",
+    "UMICH_CONSUMERS": "2026-12-04",
+    "FED_G17": "2026-12-16",
     "FED_BREAKEVENS": null,
-    "DALLAS_BUSINESS_ACTIVITY": "2026-11-30",
-    "CHICAGO_CFNAI": "2026-11-23",
+    "DALLAS_BUSINESS_ACTIVITY": "2026-12-28",
+    "CHICAGO_CFNAI": "2026-12-21",
     "ADP_NER": "2026-12-02",
-    "JOBLESS_CLAIMS": "2026-11-19",
+    "JOBLESS_CLAIMS": "2026-12-03",
     "OECD_CLI_BCI": "2026-12-07",
     "OECD_UNEMPLOYMENT": null
   },

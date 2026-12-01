@@ -1,0 +1,6290 @@
+{
+  "range": {
+    "from": "2016-01-01",
+    "to": "2016-12-31"
+  },
+  "rows": [
+    {
+      "actual": "-160.6K",
+      "country": "EA",
+      "date": "2016-01-04",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-161.0K",
+      "source_event_id": "1611-321364-EuropeanUnion-0",
+      "time": "20:30"
+    },
+    {
+      "actual": "30.0%",
+      "country": "EA",
+      "date": "2016-01-05",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "24.0%",
+      "source_event_id": "1155-321497-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "0.2%",
+      "country": "EA",
+      "date": "2016-01-05",
+      "event": "CPI (YoY) (Dec)",
+      "forecast": "0.3%",
+      "previous": "0.2%",
+      "source_event_id": "68-320729-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.9%",
+      "country": "EA",
+      "date": "2016-01-05",
+      "event": "Core CPI (YoY)",
+      "forecast": "1.0%",
+      "previous": "0.9%",
+      "source_event_id": "317-321509-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.2%",
+      "country": "EA",
+      "date": "2016-01-06",
+      "event": "PPI (MoM) (Dec)",
+      "forecast": "-0.2%",
+      "previous": "-0.3%",
+      "source_event_id": "237-320730-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "-3.2%",
+      "country": "EA",
+      "date": "2016-01-06",
+      "event": "PPI (YoY) (Dec)",
+      "forecast": "-3.1%",
+      "previous": "-3.2%",
+      "source_event_id": "935-320731-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "10.5%",
+      "country": "EA",
+      "date": "2016-01-07",
+      "event": "Unemployment Rate  (Dec)",
+      "forecast": "10.7%",
+      "previous": "10.6%",
+      "source_event_id": "299-320778-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "-3.0",
+      "country": "EA",
+      "date": "2016-01-07",
+      "event": "Selling Price Expectations  (Dec)",
+      "forecast": null,
+      "previous": "-0.7",
+      "source_event_id": "1572-320769-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.40",
+      "country": "EA",
+      "date": "2016-01-07",
+      "event": "Business Climate  (Dec)",
+      "forecast": "0.40",
+      "previous": "0.36",
+      "source_event_id": "918-320770-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "3.6",
+      "country": "EA",
+      "date": "2016-01-07",
+      "event": "Consumer Inflation Expectation  (Dec)",
+      "forecast": null,
+      "previous": "3.7",
+      "source_event_id": "920-320771-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "-2.0",
+      "country": "EA",
+      "date": "2016-01-07",
+      "event": "Industrial Sentiment  (Dec)",
+      "forecast": "-3.0",
+      "previous": "-3.2",
+      "source_event_id": "919-320772-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "-6.0",
+      "country": "EA",
+      "date": "2016-01-07",
+      "event": "Consumer Confidence  (Dec)",
+      "forecast": "-6.0",
+      "previous": "-5.9",
+      "source_event_id": "49-320773-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "106.8",
+      "country": "EA",
+      "date": "2016-01-07",
+      "event": "Business and Consumer Survey  (Dec)",
+      "forecast": "106.1",
+      "previous": "106.1",
+      "source_event_id": "534-320774-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.3%",
+      "country": "EA",
+      "date": "2016-01-07",
+      "event": "Retail Sales (MoM) (Nov)",
+      "forecast": "0.2%",
+      "previous": "-0.2%",
+      "source_event_id": "255-320775-EuropeanUnion-7",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.4%",
+      "country": "EA",
+      "date": "2016-01-07",
+      "event": "Retail Sales (YoY) (Nov)",
+      "forecast": "2.0%",
+      "previous": "2.4%",
+      "source_event_id": "936-320776-EuropeanUnion-8",
+      "time": "10:00"
+    },
+    {
+      "actual": "13.0",
+      "country": "EA",
+      "date": "2016-01-07",
+      "event": "Services Sentiment  (Dec)",
+      "forecast": "13.0",
+      "previous": "12.8",
+      "source_event_id": "1418-320777-EuropeanUnion-9",
+      "time": "10:00"
+    },
+    {
+      "actual": "-160.6K",
+      "country": "EA",
+      "date": "2016-01-08",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-160.6K",
+      "source_event_id": "1611-321726-EuropeanUnion-0",
+      "time": "20:30"
+    },
+    {
+      "actual": "27.2%",
+      "country": "EA",
+      "date": "2016-01-11",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "30.0%",
+      "source_event_id": "1155-321867-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "9.6",
+      "country": "EA",
+      "date": "2016-01-11",
+      "event": "Sentix Investor Confidence  (Jan)",
+      "forecast": "12.2",
+      "previous": "15.7",
+      "source_event_id": "268-320924-EuropeanUnion-1",
+      "time": "09:30"
+    },
+    {
+      "actual": "-0.7%",
+      "country": "EA",
+      "date": "2016-01-13",
+      "event": "Industrial Production (MoM) (Nov)",
+      "forecast": "-0.3%",
+      "previous": "0.8%",
+      "source_event_id": "160-321634-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.1%",
+      "country": "EA",
+      "date": "2016-01-13",
+      "event": "Industrial Production (YoY) (Nov)",
+      "forecast": "1.3%",
+      "previous": "2.0%",
+      "source_event_id": "931-321635-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-01-14",
+      "event": "ECB Publishes Account of Monetary Policy Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1610-321940-EuropeanUnion-0",
+      "time": "12:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-01-14",
+      "event": "Eurogroup Meetings",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1643-321938-EuropeanUnion-1",
+      "time": "14:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-01-15",
+      "event": "EU Finance Ministers Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1648-321901-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "23.6B",
+      "country": "EA",
+      "date": "2016-01-15",
+      "event": "Trade Balance  (Nov)",
+      "forecast": null,
+      "previous": "24.1B",
+      "source_event_id": "287-321638-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-146.5K",
+      "country": "EA",
+      "date": "2016-01-15",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-160.6K",
+      "source_event_id": "1611-321892-EuropeanUnion-2",
+      "time": "20:30"
+    },
+    {
+      "actual": "27.0%",
+      "country": "EA",
+      "date": "2016-01-18",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "27.2%",
+      "source_event_id": "1155-322248-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "26.4B",
+      "country": "EA",
+      "date": "2016-01-19",
+      "event": "Current Account  (Nov)",
+      "forecast": "19.3B",
+      "previous": "25.6B",
+      "source_event_id": "78-321243-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "29.8B",
+      "country": "EA",
+      "date": "2016-01-19",
+      "event": "Current Account n.s.a.  (Nov)",
+      "forecast": null,
+      "previous": "27.5B",
+      "source_event_id": "1054-321244-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "45.2B",
+      "country": "EA",
+      "date": "2016-01-19",
+      "event": "Net Investment Flow  (Nov)",
+      "forecast": null,
+      "previous": "23.4B",
+      "source_event_id": "1381-321245-EuropeanUnion-2",
+      "time": "09:00"
+    },
+    {
+      "actual": "0.2%",
+      "country": "EA",
+      "date": "2016-01-19",
+      "event": "CPI (YoY) (Dec)",
+      "forecast": "0.2%",
+      "previous": "0.2%",
+      "source_event_id": "68-321644-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.9%",
+      "country": "EA",
+      "date": "2016-01-19",
+      "event": "Core CPI (YoY) (Dec)",
+      "forecast": "0.9%",
+      "previous": "0.9%",
+      "source_event_id": "317-321640-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.0%",
+      "country": "EA",
+      "date": "2016-01-19",
+      "event": "CPI (MoM) (Dec)",
+      "forecast": "-0.1%",
+      "previous": "-0.1%",
+      "source_event_id": "928-321643-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "22.7",
+      "country": "EA",
+      "date": "2016-01-19",
+      "event": "ZEW Economic Sentiment",
+      "forecast": "27.9",
+      "previous": "33.9",
+      "source_event_id": "310-322265-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.3%",
+      "country": "EA",
+      "date": "2016-01-19",
+      "event": "Core CPI (MoM) (Dec)",
+      "forecast": null,
+      "previous": "-0.2%",
+      "source_event_id": "922-321639-EuropeanUnion-7",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.0%",
+      "country": "EA",
+      "date": "2016-01-19",
+      "event": "CPI ex Tobacco (MoM) (Dec)",
+      "forecast": null,
+      "previous": "-0.2%",
+      "source_event_id": "938-321641-EuropeanUnion-8",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.2%",
+      "country": "EA",
+      "date": "2016-01-19",
+      "event": "CPI ex Tobacco (YoY) (Dec)",
+      "forecast": null,
+      "previous": "0.1%",
+      "source_event_id": "939-321642-EuropeanUnion-9",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.05%",
+      "country": "EA",
+      "date": "2016-01-21",
+      "event": "ECB Interest Rate Decision  (Jan)",
+      "forecast": "0.05%",
+      "previous": "0.05%",
+      "source_event_id": "164-321336-EuropeanUnion-0",
+      "time": "12:45"
+    },
+    {
+      "actual": "-0.30%",
+      "country": "EA",
+      "date": "2016-01-21",
+      "event": "Deposit Facility Rate",
+      "forecast": "-0.30%",
+      "previous": "-0.30%",
+      "source_event_id": "1655-322285-EuropeanUnion-1",
+      "time": "12:45"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-01-21",
+      "event": "ECB Press Conference",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "396-322283-EuropeanUnion-2",
+      "time": "13:30"
+    },
+    {
+      "actual": "-6.3",
+      "country": "EA",
+      "date": "2016-01-21",
+      "event": "Consumer Confidence  (Jan)",
+      "forecast": "-5.7",
+      "previous": "-5.7",
+      "source_event_id": "49-321614-EuropeanUnion-3",
+      "time": "15:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-01-22",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-322516-EuropeanUnion-0",
+      "time": "07:45"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-01-22",
+      "event": "ECB's Nowotny Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1587-322291-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "-137.0K",
+      "country": "EA",
+      "date": "2016-01-22",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-146.5K",
+      "source_event_id": "1611-322312-EuropeanUnion-2",
+      "time": "20:30"
+    },
+    {
+      "actual": "33.2%",
+      "country": "EA",
+      "date": "2016-01-25",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "27.0%",
+      "source_event_id": "1155-322642-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-01-25",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-322694-EuropeanUnion-1",
+      "time": "18:00"
+    },
+    {
+      "actual": "0.30",
+      "country": "EA",
+      "date": "2016-01-28",
+      "event": "Business Climate  (Jan)",
+      "forecast": "0.40",
+      "previous": "0.40",
+      "source_event_id": "918-321955-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "2.3",
+      "country": "EA",
+      "date": "2016-01-28",
+      "event": "Consumer Inflation Expectation  (Jan)",
+      "forecast": null,
+      "previous": "3.6",
+      "source_event_id": "920-321956-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-4.2",
+      "country": "EA",
+      "date": "2016-01-28",
+      "event": "Selling Price Expectations  (Jan)",
+      "forecast": null,
+      "previous": "-3.2",
+      "source_event_id": "1572-321957-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "-3.0",
+      "country": "EA",
+      "date": "2016-01-28",
+      "event": "Industrial Sentiment  (Jan)",
+      "forecast": "-2.0",
+      "previous": "-2.0",
+      "source_event_id": "919-321958-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "-6.0",
+      "country": "EA",
+      "date": "2016-01-28",
+      "event": "Consumer Confidence  (Jan)",
+      "forecast": "-6.0",
+      "previous": "-5.7",
+      "source_event_id": "49-321959-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "105.0",
+      "country": "EA",
+      "date": "2016-01-28",
+      "event": "Business and Consumer Survey  (Jan)",
+      "forecast": "106.4",
+      "previous": "106.7",
+      "source_event_id": "534-321960-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "12.0",
+      "country": "EA",
+      "date": "2016-01-28",
+      "event": "Services Sentiment  (Jan)",
+      "forecast": "13.0",
+      "previous": "13.0",
+      "source_event_id": "1418-321961-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": "4.7%",
+      "country": "EA",
+      "date": "2016-01-29",
+      "event": "M3 Money Supply (YoY) (Dec)",
+      "forecast": "5.2%",
+      "previous": "5.1%",
+      "source_event_id": "198-321806-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "1.4%",
+      "country": "EA",
+      "date": "2016-01-29",
+      "event": "Private Sector Loans (YoY)",
+      "forecast": "1.5%",
+      "previous": "1.4%",
+      "source_event_id": "382-322720-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "0.4%",
+      "country": "EA",
+      "date": "2016-01-29",
+      "event": "CPI (YoY) (Jan)",
+      "forecast": "0.4%",
+      "previous": "0.2%",
+      "source_event_id": "68-321850-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.0%",
+      "country": "EA",
+      "date": "2016-01-29",
+      "event": "Core CPI (YoY)",
+      "forecast": "0.9%",
+      "previous": "0.9%",
+      "source_event_id": "317-322721-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "-127.2K",
+      "country": "EA",
+      "date": "2016-01-29",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-137.0K",
+      "source_event_id": "1611-322684-EuropeanUnion-4",
+      "time": "20:30"
+    },
+    {
+      "actual": "34.3%",
+      "country": "EA",
+      "date": "2016-02-01",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "33.2%",
+      "source_event_id": "1155-323008-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-02-01",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-322988-EuropeanUnion-1",
+      "time": "16:00"
+    },
+    {
+      "actual": "10.4%",
+      "country": "EA",
+      "date": "2016-02-02",
+      "event": "Unemployment Rate  (Jan)",
+      "forecast": "10.5%",
+      "previous": "10.5%",
+      "source_event_id": "299-322031-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.8%",
+      "country": "EA",
+      "date": "2016-02-02",
+      "event": "PPI (MoM) (Dec)",
+      "forecast": "-0.6%",
+      "previous": "-0.2%",
+      "source_event_id": "237-322029-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-3.0%",
+      "country": "EA",
+      "date": "2016-02-02",
+      "event": "PPI (YoY) (Dec)",
+      "forecast": "-2.8%",
+      "previous": "-3.2%",
+      "source_event_id": "935-322030-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.3%",
+      "country": "EA",
+      "date": "2016-02-03",
+      "event": "Retail Sales (MoM) (Dec)",
+      "forecast": "0.3%",
+      "previous": "-0.3%",
+      "source_event_id": "255-322097-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.4%",
+      "country": "EA",
+      "date": "2016-02-03",
+      "event": "Retail Sales (YoY) (Dec)",
+      "forecast": "1.5%",
+      "previous": "1.6%",
+      "source_event_id": "936-322098-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-02-04",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-323058-EuropeanUnion-0",
+      "time": "08:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-02-04",
+      "event": "ECB Economic Bulletin",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "318-323059-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "-87.1K",
+      "country": "EA",
+      "date": "2016-02-05",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-127.2K",
+      "source_event_id": "1611-323027-EuropeanUnion-0",
+      "time": "20:30"
+    },
+    {
+      "actual": "33.3%",
+      "country": "EA",
+      "date": "2016-02-08",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "34.3%",
+      "source_event_id": "1155-323189-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "6.0",
+      "country": "EA",
+      "date": "2016-02-08",
+      "event": "Sentix Investor Confidence  (Feb)",
+      "forecast": "7.6",
+      "previous": "9.6",
+      "source_event_id": "268-322365-EuropeanUnion-1",
+      "time": "09:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-02-11",
+      "event": "Eurogroup Meetings",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1643-323435-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.3%",
+      "country": "EA",
+      "date": "2016-02-12",
+      "event": "GDP (QoQ) (Q4)",
+      "forecast": "0.3%",
+      "previous": "0.3%",
+      "source_event_id": "120-322564-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.5%",
+      "country": "EA",
+      "date": "2016-02-12",
+      "event": "GDP (YoY) (Q4)",
+      "forecast": "1.5%",
+      "previous": "1.6%",
+      "source_event_id": "925-322565-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-1.0%",
+      "country": "EA",
+      "date": "2016-02-12",
+      "event": "Industrial Production (MoM) (Dec)",
+      "forecast": "0.3%",
+      "previous": "-0.5%",
+      "source_event_id": "160-322566-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-02-12",
+      "event": "EU Finance Ministers Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1648-323436-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "-1.3%",
+      "country": "EA",
+      "date": "2016-02-12",
+      "event": "Industrial Production (YoY) (Dec)",
+      "forecast": "0.8%",
+      "previous": "1.4%",
+      "source_event_id": "931-322568-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "-63.3K",
+      "country": "EA",
+      "date": "2016-02-12",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-87.1K",
+      "source_event_id": "1611-323655-EuropeanUnion-5",
+      "time": "20:30"
+    },
+    {
+      "actual": "33.3%",
+      "country": "EA",
+      "date": "2016-02-15",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "33.3%",
+      "source_event_id": "1155-323758-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "24.3B",
+      "country": "EA",
+      "date": "2016-02-15",
+      "event": "Trade Balance  (Dec)",
+      "forecast": "27.5B",
+      "previous": "23.6B",
+      "source_event_id": "287-322780-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-02-15",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-323776-EuropeanUnion-2",
+      "time": "14:00"
+    },
+    {
+      "actual": "13.6",
+      "country": "EA",
+      "date": "2016-02-16",
+      "event": "ZEW Economic Sentiment",
+      "forecast": "10.3",
+      "previous": "22.7",
+      "source_event_id": "310-323786-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "25.5B",
+      "country": "EA",
+      "date": "2016-02-18",
+      "event": "Current Account  (Dec)",
+      "forecast": "22.3B",
+      "previous": "26.9B",
+      "source_event_id": "78-322882-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "41.4B",
+      "country": "EA",
+      "date": "2016-02-18",
+      "event": "Current Account n.s.a.  (Dec)",
+      "forecast": null,
+      "previous": "30.3B",
+      "source_event_id": "1054-322883-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "85.0B",
+      "country": "EA",
+      "date": "2016-02-18",
+      "event": "Net Investment Flow  (Dec)",
+      "forecast": null,
+      "previous": "29.8B",
+      "source_event_id": "1381-322884-EuropeanUnion-2",
+      "time": "09:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-02-18",
+      "event": "ECB Publishes Account of Monetary Policy Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1610-323797-EuropeanUnion-3",
+      "time": "12:30"
+    },
+    {
+      "actual": "-8.8",
+      "country": "EA",
+      "date": "2016-02-19",
+      "event": "Consumer Confidence  (Feb)",
+      "forecast": "-6.7",
+      "previous": "-6.3",
+      "source_event_id": "49-322963-EuropeanUnion-0",
+      "time": "15:00"
+    },
+    {
+      "actual": "-48.2K",
+      "country": "EA",
+      "date": "2016-02-19",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-63.3K",
+      "source_event_id": "1611-323833-EuropeanUnion-1",
+      "time": "20:30"
+    },
+    {
+      "actual": "34.8%",
+      "country": "EA",
+      "date": "2016-02-22",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "33.3%",
+      "source_event_id": "1155-324183-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "5.0%",
+      "country": "EA",
+      "date": "2016-02-25",
+      "event": "M3 Money Supply (YoY) (Jan)",
+      "forecast": "4.7%",
+      "previous": "4.7%",
+      "source_event_id": "198-323249-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "1.4%",
+      "country": "EA",
+      "date": "2016-02-25",
+      "event": "Private Sector Loans (YoY)",
+      "forecast": "1.5%",
+      "previous": "1.4%",
+      "source_event_id": "382-324247-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "0.3%",
+      "country": "EA",
+      "date": "2016-02-25",
+      "event": "CPI (YoY) (Jan)",
+      "forecast": "0.4%",
+      "previous": "0.4%",
+      "source_event_id": "68-323265-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.0%",
+      "country": "EA",
+      "date": "2016-02-25",
+      "event": "Core CPI (YoY) (Jan)",
+      "forecast": "1.0%",
+      "previous": "1.0%",
+      "source_event_id": "317-323260-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "-1.4%",
+      "country": "EA",
+      "date": "2016-02-25",
+      "event": "CPI (MoM) (Jan)",
+      "forecast": "-1.4%",
+      "previous": "0.0%",
+      "source_event_id": "928-323264-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "-1.7%",
+      "country": "EA",
+      "date": "2016-02-25",
+      "event": "Core CPI (MoM) (Jan)",
+      "forecast": null,
+      "previous": "0.3%",
+      "source_event_id": "922-323261-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "-1.5%",
+      "country": "EA",
+      "date": "2016-02-25",
+      "event": "CPI ex Tobacco (MoM) (Jan)",
+      "forecast": null,
+      "previous": "0.0%",
+      "source_event_id": "938-323262-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.3%",
+      "country": "EA",
+      "date": "2016-02-25",
+      "event": "CPI ex Tobacco (YoY) (Jan)",
+      "forecast": null,
+      "previous": "0.2%",
+      "source_event_id": "939-323263-EuropeanUnion-7",
+      "time": "10:00"
+    },
+    {
+      "actual": "-5.5",
+      "country": "EA",
+      "date": "2016-02-26",
+      "event": "Selling Price Expectations  (Feb)",
+      "forecast": null,
+      "previous": "-4.1",
+      "source_event_id": "1572-323335-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.10",
+      "country": "EA",
+      "date": "2016-02-26",
+      "event": "Business Climate  (Feb)",
+      "forecast": "0.30",
+      "previous": "0.29",
+      "source_event_id": "918-323336-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-4.0",
+      "country": "EA",
+      "date": "2016-02-26",
+      "event": "Industrial Sentiment  (Feb)",
+      "forecast": "-4.0",
+      "previous": "-3.0",
+      "source_event_id": "919-323337-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "3.7",
+      "country": "EA",
+      "date": "2016-02-26",
+      "event": "Consumer Inflation Expectation  (Feb)",
+      "forecast": null,
+      "previous": "2.3",
+      "source_event_id": "920-323338-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "-9.0",
+      "country": "EA",
+      "date": "2016-02-26",
+      "event": "Consumer Confidence  (Feb)",
+      "forecast": "-7.0",
+      "previous": "-6.3",
+      "source_event_id": "49-323339-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "103.8",
+      "country": "EA",
+      "date": "2016-02-26",
+      "event": "Business and Consumer Survey  (Feb)",
+      "forecast": "104.4",
+      "previous": "105.1",
+      "source_event_id": "534-323340-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "11.0",
+      "country": "EA",
+      "date": "2016-02-26",
+      "event": "Services Sentiment  (Feb)",
+      "forecast": "11.0",
+      "previous": "12.0",
+      "source_event_id": "1418-323341-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": "-46.9K",
+      "country": "EA",
+      "date": "2016-02-26",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-48.2K",
+      "source_event_id": "1611-324223-EuropeanUnion-7",
+      "time": "20:30"
+    },
+    {
+      "actual": "33.7%",
+      "country": "EA",
+      "date": "2016-02-29",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "34.8%",
+      "source_event_id": "1155-324511-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "-0.2%",
+      "country": "EA",
+      "date": "2016-02-29",
+      "event": "CPI (YoY) (Feb)",
+      "forecast": "0.1%",
+      "previous": "0.3%",
+      "source_event_id": "68-323449-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.7%",
+      "country": "EA",
+      "date": "2016-02-29",
+      "event": "Core CPI (YoY)",
+      "forecast": "0.9%",
+      "previous": "1.0%",
+      "source_event_id": "317-324560-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "10.3%",
+      "country": "EA",
+      "date": "2016-03-01",
+      "event": "Unemployment Rate  (Jan)",
+      "forecast": "10.4%",
+      "previous": "10.4%",
+      "source_event_id": "299-323537-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "-1.0%",
+      "country": "EA",
+      "date": "2016-03-02",
+      "event": "PPI (MoM) (Jan)",
+      "forecast": "-0.7%",
+      "previous": "-0.8%",
+      "source_event_id": "237-323578-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "-2.9%",
+      "country": "EA",
+      "date": "2016-03-02",
+      "event": "PPI (YoY) (Jan)",
+      "forecast": "-2.9%",
+      "previous": "-3.0%",
+      "source_event_id": "935-323579-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.4%",
+      "country": "EA",
+      "date": "2016-03-03",
+      "event": "Retail Sales (MoM) (Jan)",
+      "forecast": "0.1%",
+      "previous": "0.6%",
+      "source_event_id": "255-323626-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "2.0%",
+      "country": "EA",
+      "date": "2016-03-03",
+      "event": "Retail Sales (YoY) (Jan)",
+      "forecast": "1.3%",
+      "previous": "2.1%",
+      "source_event_id": "936-323627-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-68.5K",
+      "country": "EA",
+      "date": "2016-03-04",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-46.9K",
+      "source_event_id": "1611-324550-EuropeanUnion-0",
+      "time": "20:30"
+    },
+    {
+      "actual": "22.6%",
+      "country": "EA",
+      "date": "2016-03-07",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "33.7%",
+      "source_event_id": "1155-324864-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "5.5",
+      "country": "EA",
+      "date": "2016-03-07",
+      "event": "Sentix Investor Confidence  (Mar)",
+      "forecast": "8.0",
+      "previous": "6.0",
+      "source_event_id": "268-323867-EuropeanUnion-1",
+      "time": "09:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-03-07",
+      "event": "Eurogroup Meetings",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1643-324685-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.3%",
+      "country": "EA",
+      "date": "2016-03-08",
+      "event": "GDP (QoQ) (Q4)",
+      "forecast": "0.3%",
+      "previous": "0.3%",
+      "source_event_id": "120-323935-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.6%",
+      "country": "EA",
+      "date": "2016-03-08",
+      "event": "GDP (YoY) (Q4)",
+      "forecast": "1.5%",
+      "previous": "1.5%",
+      "source_event_id": "925-323936-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-03-08",
+      "event": "EU Finance Ministers Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1648-324686-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.00%",
+      "country": "EA",
+      "date": "2016-03-10",
+      "event": "ECB Interest Rate Decision  (Mar)",
+      "forecast": "0.05%",
+      "previous": "0.05%",
+      "source_event_id": "164-324069-EuropeanUnion-0",
+      "time": "12:45"
+    },
+    {
+      "actual": "-0.40%",
+      "country": "EA",
+      "date": "2016-03-10",
+      "event": "Deposit Facility Rate",
+      "forecast": "-0.40%",
+      "previous": "-0.30%",
+      "source_event_id": "1655-324951-EuropeanUnion-1",
+      "time": "12:45"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-03-10",
+      "event": "ECB Press Conference",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "396-324949-EuropeanUnion-2",
+      "time": "13:30"
+    },
+    {
+      "actual": "-71.9K",
+      "country": "EA",
+      "date": "2016-03-11",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-68.5K",
+      "source_event_id": "1611-324890-EuropeanUnion-0",
+      "time": "20:30"
+    },
+    {
+      "actual": "26.7%",
+      "country": "EA",
+      "date": "2016-03-14",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "22.6%",
+      "source_event_id": "1155-325273-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "2.1%",
+      "country": "EA",
+      "date": "2016-03-14",
+      "event": "Industrial Production (MoM) (Jan)",
+      "forecast": "1.7%",
+      "previous": "-0.5%",
+      "source_event_id": "160-324267-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "2.8%",
+      "country": "EA",
+      "date": "2016-03-14",
+      "event": "Industrial Production (YoY) (Jan)",
+      "forecast": "1.4%",
+      "previous": "-0.1%",
+      "source_event_id": "931-324268-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.2%",
+      "country": "EA",
+      "date": "2016-03-15",
+      "event": "Employment Change (YoY) (Q4)",
+      "forecast": "1.1%",
+      "previous": "1.1%",
+      "source_event_id": "924-324311-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.3%",
+      "country": "EA",
+      "date": "2016-03-15",
+      "event": "Employment Change (QoQ) (Q4)",
+      "forecast": "0.2%",
+      "previous": "0.3%",
+      "source_event_id": "96-324312-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.2%",
+      "country": "EA",
+      "date": "2016-03-17",
+      "event": "CPI (YoY) (Feb)",
+      "forecast": "-0.2%",
+      "previous": "-0.2%",
+      "source_event_id": "68-324605-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "6.2B",
+      "country": "EA",
+      "date": "2016-03-17",
+      "event": "Trade Balance  (Jan)",
+      "forecast": "20.2B",
+      "previous": "24.3B",
+      "source_event_id": "287-324399-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.8%",
+      "country": "EA",
+      "date": "2016-03-17",
+      "event": "Core CPI (YoY) (Feb)",
+      "forecast": "0.7%",
+      "previous": "0.7%",
+      "source_event_id": "317-324602-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.2%",
+      "country": "EA",
+      "date": "2016-03-17",
+      "event": "CPI (MoM) (Feb)",
+      "forecast": "0.1%",
+      "previous": "-1.4%",
+      "source_event_id": "928-324607-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.4%",
+      "country": "EA",
+      "date": "2016-03-17",
+      "event": "Core CPI (MoM) (Feb)",
+      "forecast": null,
+      "previous": "-1.7%",
+      "source_event_id": "922-324603-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.2%",
+      "country": "EA",
+      "date": "2016-03-17",
+      "event": "CPI ex Tobacco (MoM) (Feb)",
+      "forecast": null,
+      "previous": "-1.5%",
+      "source_event_id": "938-324604-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.2%",
+      "country": "EA",
+      "date": "2016-03-17",
+      "event": "CPI ex Tobacco (YoY) (Feb)",
+      "forecast": null,
+      "previous": "0.3%",
+      "source_event_id": "939-324606-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.50%",
+      "country": "EA",
+      "date": "2016-03-18",
+      "event": "Wages in euro zone (YoY) (Q4)",
+      "forecast": null,
+      "previous": "1.50%",
+      "source_event_id": "1577-324469-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.30%",
+      "country": "EA",
+      "date": "2016-03-18",
+      "event": "Labor Cost Index (YoY) (Q4)",
+      "forecast": "1.50%",
+      "previous": "1.10%",
+      "source_event_id": "187-324468-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-77.6K",
+      "country": "EA",
+      "date": "2016-03-18",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-71.9K",
+      "source_event_id": "1611-325576-EuropeanUnion-2",
+      "time": "19:30"
+    },
+    {
+      "actual": "23.2%",
+      "country": "EA",
+      "date": "2016-03-21",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "26.7%",
+      "source_event_id": "1155-325619-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "25.4B",
+      "country": "EA",
+      "date": "2016-03-21",
+      "event": "Current Account  (Jan)",
+      "forecast": "26.3B",
+      "previous": "28.6B",
+      "source_event_id": "78-324616-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "6.3B",
+      "country": "EA",
+      "date": "2016-03-21",
+      "event": "Current Account n.s.a.  (Jan)",
+      "forecast": null,
+      "previous": "44.8B",
+      "source_event_id": "1054-324617-EuropeanUnion-2",
+      "time": "09:00"
+    },
+    {
+      "actual": "45.6B",
+      "country": "EA",
+      "date": "2016-03-21",
+      "event": "Net Investment Flow  (Jan)",
+      "forecast": null,
+      "previous": "89.3B",
+      "source_event_id": "1381-324618-EuropeanUnion-3",
+      "time": "09:00"
+    },
+    {
+      "actual": "-9.7",
+      "country": "EA",
+      "date": "2016-03-21",
+      "event": "Consumer Confidence  (Mar)",
+      "forecast": "-8.5",
+      "previous": "-8.8",
+      "source_event_id": "49-324639-EuropeanUnion-4",
+      "time": "15:00"
+    },
+    {
+      "actual": "10.6",
+      "country": "EA",
+      "date": "2016-03-22",
+      "event": "ZEW Economic Sentiment",
+      "forecast": "8.2",
+      "previous": "13.6",
+      "source_event_id": "310-325677-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-03-24",
+      "event": "ECB Economic Bulletin",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "318-325601-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "7.3B",
+      "country": "EA",
+      "date": "2016-03-24",
+      "event": "ECB LTRO",
+      "forecast": null,
+      "previous": "18.3B",
+      "source_event_id": "1690-339906-EuropeanUnion-1",
+      "time": "10:30"
+    },
+    {
+      "actual": "-66.1K",
+      "country": "EA",
+      "date": "2016-03-25",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-77.6K",
+      "source_event_id": "1611-325647-EuropeanUnion-0",
+      "time": "19:30"
+    },
+    {
+      "actual": "32.1%",
+      "country": "EA",
+      "date": "2016-03-28",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "23.2%",
+      "source_event_id": "1155-325977-EuropeanUnion-0",
+      "time": "08:30"
+    },
+    {
+      "actual": "5.0%",
+      "country": "EA",
+      "date": "2016-03-29",
+      "event": "M3 Money Supply (YoY) (Feb)",
+      "forecast": "5.0%",
+      "previous": "5.0%",
+      "source_event_id": "198-325006-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "1.6%",
+      "country": "EA",
+      "date": "2016-03-29",
+      "event": "Private Sector Loans (YoY)",
+      "forecast": "1.4%",
+      "previous": "1.4%",
+      "source_event_id": "382-325990-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "2.1",
+      "country": "EA",
+      "date": "2016-03-30",
+      "event": "Consumer Inflation Expectation  (Mar)",
+      "forecast": null,
+      "previous": "3.7",
+      "source_event_id": "920-325044-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "-4.4",
+      "country": "EA",
+      "date": "2016-03-30",
+      "event": "Selling Price Expectations  (Mar)",
+      "forecast": null,
+      "previous": "-5.6",
+      "source_event_id": "1572-325045-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.10",
+      "country": "EA",
+      "date": "2016-03-30",
+      "event": "Business Climate  (Mar)",
+      "forecast": "0.10",
+      "previous": "0.10",
+      "source_event_id": "918-325046-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "-4.0",
+      "country": "EA",
+      "date": "2016-03-30",
+      "event": "Industrial Sentiment  (Mar)",
+      "forecast": "-4.0",
+      "previous": "-4.0",
+      "source_event_id": "919-325048-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "103.0",
+      "country": "EA",
+      "date": "2016-03-30",
+      "event": "Business and Consumer Survey  (Mar)",
+      "forecast": "103.8",
+      "previous": "103.9",
+      "source_event_id": "534-325049-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "10.0",
+      "country": "EA",
+      "date": "2016-03-30",
+      "event": "Services Sentiment  (Mar)",
+      "forecast": "11.0",
+      "previous": "11.0",
+      "source_event_id": "1418-325050-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "-10.0",
+      "country": "EA",
+      "date": "2016-03-30",
+      "event": "Consumer Confidence  (Mar)",
+      "forecast": "-10.0",
+      "previous": "-8.8",
+      "source_event_id": "49-325858-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.1%",
+      "country": "EA",
+      "date": "2016-03-31",
+      "event": "CPI (YoY) (Mar)",
+      "forecast": "-0.1%",
+      "previous": "-0.2%",
+      "source_event_id": "68-325126-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.0%",
+      "country": "EA",
+      "date": "2016-03-31",
+      "event": "Core CPI (YoY) (Mar)",
+      "forecast": "0.9%",
+      "previous": "0.8%",
+      "source_event_id": "317-325829-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-63.8K",
+      "country": "EA",
+      "date": "2016-04-01",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-66.1K",
+      "source_event_id": "1611-326044-EuropeanUnion-0",
+      "time": "20:30"
+    },
+    {
+      "actual": "22.7%",
+      "country": "EA",
+      "date": "2016-04-04",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "32.1%",
+      "source_event_id": "1155-326314-EuropeanUnion-0",
+      "time": "08:30"
+    },
+    {
+      "actual": "5.7",
+      "country": "EA",
+      "date": "2016-04-04",
+      "event": "Sentix Investor Confidence  (Apr)",
+      "forecast": "6.4",
+      "previous": "5.5",
+      "source_event_id": "268-325339-EuropeanUnion-1",
+      "time": "09:30"
+    },
+    {
+      "actual": "10.3%",
+      "country": "EA",
+      "date": "2016-04-04",
+      "event": "Unemployment Rate  (Feb)",
+      "forecast": "10.3%",
+      "previous": "10.4%",
+      "source_event_id": "299-326248-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.7%",
+      "country": "EA",
+      "date": "2016-04-04",
+      "event": "PPI (MoM) (Feb)",
+      "forecast": "-0.6%",
+      "previous": "-1.1%",
+      "source_event_id": "237-325341-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "-4.2%",
+      "country": "EA",
+      "date": "2016-04-04",
+      "event": "PPI (YoY) (Feb)",
+      "forecast": "-4.0%",
+      "previous": "-3.0%",
+      "source_event_id": "935-325342-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.2%",
+      "country": "EA",
+      "date": "2016-04-05",
+      "event": "Retail Sales (MoM) (Feb)",
+      "forecast": "0.1%",
+      "previous": "0.3%",
+      "source_event_id": "255-325387-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "2.4%",
+      "country": "EA",
+      "date": "2016-04-05",
+      "event": "Retail Sales (YoY) (Feb)",
+      "forecast": "1.9%",
+      "previous": "2.0%",
+      "source_event_id": "936-325388-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-04-07",
+      "event": "ECB Publishes Account of Monetary Policy Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1610-326354-EuropeanUnion-0",
+      "time": "12:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-04-07",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-326360-EuropeanUnion-1",
+      "time": "15:00"
+    },
+    {
+      "actual": "-53.5K",
+      "country": "EA",
+      "date": "2016-04-08",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-63.8K",
+      "source_event_id": "1611-326382-EuropeanUnion-0",
+      "time": "20:30"
+    },
+    {
+      "actual": "30.5%",
+      "country": "EA",
+      "date": "2016-04-11",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "22.7%",
+      "source_event_id": "1155-326840-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-04-13",
+      "event": "ECB's Nowotny Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1587-326868-EuropeanUnion-0",
+      "time": "09:30"
+    },
+    {
+      "actual": "-0.8%",
+      "country": "EA",
+      "date": "2016-04-13",
+      "event": "Industrial Production (MoM) (Feb)",
+      "forecast": "-0.7%",
+      "previous": "1.9%",
+      "source_event_id": "160-325787-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.8%",
+      "country": "EA",
+      "date": "2016-04-13",
+      "event": "Industrial Production (YoY) (Feb)",
+      "forecast": "1.2%",
+      "previous": "2.9%",
+      "source_event_id": "931-325788-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.0%",
+      "country": "EA",
+      "date": "2016-04-14",
+      "event": "CPI (YoY) (Mar)",
+      "forecast": "-0.1%",
+      "previous": "-0.1%",
+      "source_event_id": "68-325834-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.2%",
+      "country": "EA",
+      "date": "2016-04-14",
+      "event": "CPI (MoM) (Mar)",
+      "forecast": "1.2%",
+      "previous": "0.2%",
+      "source_event_id": "928-325833-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.0%",
+      "country": "EA",
+      "date": "2016-04-14",
+      "event": "Core CPI (YoY) (Mar)",
+      "forecast": "1.0%",
+      "previous": "1.0%",
+      "source_event_id": "317-326406-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.5%",
+      "country": "EA",
+      "date": "2016-04-14",
+      "event": "Core CPI (MoM) (Mar)",
+      "forecast": null,
+      "previous": "0.4%",
+      "source_event_id": "922-325830-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.1%",
+      "country": "EA",
+      "date": "2016-04-14",
+      "event": "CPI ex Tobacco (YoY) (Mar)",
+      "forecast": null,
+      "previous": "-0.2%",
+      "source_event_id": "939-325831-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.3%",
+      "country": "EA",
+      "date": "2016-04-14",
+      "event": "CPI ex Tobacco (MoM) (Mar)",
+      "forecast": null,
+      "previous": "0.2%",
+      "source_event_id": "938-325832-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "19.0B",
+      "country": "EA",
+      "date": "2016-04-15",
+      "event": "Trade Balance  (Feb)",
+      "forecast": null,
+      "previous": "6.2B",
+      "source_event_id": "287-325905-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "-52.1K",
+      "country": "EA",
+      "date": "2016-04-15",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-53.5K",
+      "source_event_id": "1611-326900-EuropeanUnion-1",
+      "time": "20:30"
+    },
+    {
+      "actual": "29.6%",
+      "country": "EA",
+      "date": "2016-04-18",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "30.5%",
+      "source_event_id": "1155-327201-EuropeanUnion-0",
+      "time": "11:00"
+    },
+    {
+      "actual": "19.0B",
+      "country": "EA",
+      "date": "2016-04-19",
+      "event": "Current Account  (Feb)",
+      "forecast": null,
+      "previous": "27.5B",
+      "source_event_id": "78-326105-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "11.1B",
+      "country": "EA",
+      "date": "2016-04-19",
+      "event": "Current Account n.s.a.  (Feb)",
+      "forecast": null,
+      "previous": "8.3B",
+      "source_event_id": "1054-326106-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "121.6B",
+      "country": "EA",
+      "date": "2016-04-19",
+      "event": "Net Investment Flow  (Feb)",
+      "forecast": null,
+      "previous": "50.2B",
+      "source_event_id": "1381-326107-EuropeanUnion-2",
+      "time": "09:00"
+    },
+    {
+      "actual": "21.5",
+      "country": "EA",
+      "date": "2016-04-19",
+      "event": "ZEW Economic Sentiment",
+      "forecast": "8.8",
+      "previous": "10.6",
+      "source_event_id": "310-327136-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-04-20",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-327334-EuropeanUnion-0",
+      "time": "11:00"
+    },
+    {
+      "actual": "0.00%",
+      "country": "EA",
+      "date": "2016-04-21",
+      "event": "ECB Interest Rate Decision  (Apr)",
+      "forecast": "0.00%",
+      "previous": "0.00%",
+      "source_event_id": "164-326202-EuropeanUnion-0",
+      "time": "12:45"
+    },
+    {
+      "actual": "-0.40%",
+      "country": "EA",
+      "date": "2016-04-21",
+      "event": "Deposit Facility Rate",
+      "forecast": "-0.40%",
+      "previous": "-0.40%",
+      "source_event_id": "1655-327148-EuropeanUnion-1",
+      "time": "12:45"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-04-21",
+      "event": "ECB Press Conference",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "396-327147-EuropeanUnion-2",
+      "time": "13:30"
+    },
+    {
+      "actual": "-9.3",
+      "country": "EA",
+      "date": "2016-04-21",
+      "event": "Consumer Confidence  (Apr)",
+      "forecast": "-9.5",
+      "previous": "-9.7",
+      "source_event_id": "49-326210-EuropeanUnion-3",
+      "time": "15:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-04-22",
+      "event": "Eurogroup Meetings",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1643-327162-EuropeanUnion-0",
+      "time": "08:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-04-22",
+      "event": "EU Finance Ministers Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1648-327373-EuropeanUnion-1",
+      "time": "11:00"
+    },
+    {
+      "actual": "-46.9K",
+      "country": "EA",
+      "date": "2016-04-22",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-52.1K",
+      "source_event_id": "1611-327405-EuropeanUnion-2",
+      "time": "20:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-04-23",
+      "event": "EU Finance Ministers Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1648-327374-EuropeanUnion-0",
+      "time": "11:00"
+    },
+    {
+      "actual": "32.9%",
+      "country": "EA",
+      "date": "2016-04-25",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "29.6%",
+      "source_event_id": "1155-327395-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "5.0%",
+      "country": "EA",
+      "date": "2016-04-27",
+      "event": "M3 Money Supply (YoY) (Mar)",
+      "forecast": "5.0%",
+      "previous": "4.9%",
+      "source_event_id": "198-326481-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "1.6%",
+      "country": "EA",
+      "date": "2016-04-27",
+      "event": "Private Sector Loans (YoY)",
+      "forecast": "1.7%",
+      "previous": "1.6%",
+      "source_event_id": "382-327612-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "2.9",
+      "country": "EA",
+      "date": "2016-04-28",
+      "event": "Consumer Inflation Expectation  (Apr)",
+      "forecast": null,
+      "previous": "2.1",
+      "source_event_id": "920-326527-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "-2.4",
+      "country": "EA",
+      "date": "2016-04-28",
+      "event": "Selling Price Expectations  (Apr)",
+      "forecast": null,
+      "previous": "-4.6",
+      "source_event_id": "1572-326528-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.10",
+      "country": "EA",
+      "date": "2016-04-28",
+      "event": "Business Climate  (Apr)",
+      "forecast": "0.10",
+      "previous": "0.10",
+      "source_event_id": "918-326529-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "-3.7",
+      "country": "EA",
+      "date": "2016-04-28",
+      "event": "Industrial Sentiment  (Apr)",
+      "forecast": "-4.0",
+      "previous": "-4.2",
+      "source_event_id": "919-326530-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "-9.3",
+      "country": "EA",
+      "date": "2016-04-28",
+      "event": "Consumer Confidence  (Apr)",
+      "forecast": "-9.0",
+      "previous": "-9.7",
+      "source_event_id": "49-326531-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "103.9",
+      "country": "EA",
+      "date": "2016-04-28",
+      "event": "Business and Consumer Survey  (Apr)",
+      "forecast": "103.4",
+      "previous": "103.0",
+      "source_event_id": "534-326532-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "11.5",
+      "country": "EA",
+      "date": "2016-04-28",
+      "event": "Services Sentiment  (Apr)",
+      "forecast": "10.0",
+      "previous": "9.6",
+      "source_event_id": "1418-326533-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.2%",
+      "country": "EA",
+      "date": "2016-04-29",
+      "event": "CPI (YoY) (Apr)",
+      "forecast": "-0.1%",
+      "previous": "0.0%",
+      "source_event_id": "68-326764-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "10.2%",
+      "country": "EA",
+      "date": "2016-04-29",
+      "event": "Unemployment Rate  (Mar)",
+      "forecast": "10.3%",
+      "previous": "10.4%",
+      "source_event_id": "299-326765-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.6%",
+      "country": "EA",
+      "date": "2016-04-29",
+      "event": "GDP (QoQ) (Q1)",
+      "forecast": "0.4%",
+      "previous": "0.3%",
+      "source_event_id": "120-327527-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.6%",
+      "country": "EA",
+      "date": "2016-04-29",
+      "event": "GDP (YoY) (Q1)",
+      "forecast": "1.4%",
+      "previous": "1.6%",
+      "source_event_id": "925-327528-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.8%",
+      "country": "EA",
+      "date": "2016-04-29",
+      "event": "Core CPI (YoY)",
+      "forecast": "0.9%",
+      "previous": "1.0%",
+      "source_event_id": "317-327621-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "-39.7K",
+      "country": "EA",
+      "date": "2016-04-29",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-46.9K",
+      "source_event_id": "1611-327597-EuropeanUnion-5",
+      "time": "20:30"
+    },
+    {
+      "actual": "30.3%",
+      "country": "EA",
+      "date": "2016-05-02",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "32.9%",
+      "source_event_id": "1155-328164-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-05-02",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-328200-EuropeanUnion-1",
+      "time": "15:00"
+    },
+    {
+      "actual": "0.3%",
+      "country": "EA",
+      "date": "2016-05-03",
+      "event": "PPI (MoM) (Mar)",
+      "forecast": "0.1%",
+      "previous": "-0.7%",
+      "source_event_id": "237-326960-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "-4.2%",
+      "country": "EA",
+      "date": "2016-05-03",
+      "event": "PPI (YoY) (Mar)",
+      "forecast": "-4.3%",
+      "previous": "-4.2%",
+      "source_event_id": "935-326961-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.5%",
+      "country": "EA",
+      "date": "2016-05-04",
+      "event": "Retail Sales (MoM) (Mar)",
+      "forecast": "-0.1%",
+      "previous": "0.3%",
+      "source_event_id": "255-327006-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "2.1%",
+      "country": "EA",
+      "date": "2016-05-04",
+      "event": "Retail Sales (YoY) (Mar)",
+      "forecast": "2.5%",
+      "previous": "2.7%",
+      "source_event_id": "936-327007-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-05-05",
+      "event": "ECB Economic Bulletin",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "318-328241-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "-23.6K",
+      "country": "EA",
+      "date": "2016-05-06",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-39.7K",
+      "source_event_id": "1611-328187-EuropeanUnion-0",
+      "time": "20:30"
+    },
+    {
+      "actual": "39.5%",
+      "country": "EA",
+      "date": "2016-05-09",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "30.3%",
+      "source_event_id": "1155-328496-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "6.2",
+      "country": "EA",
+      "date": "2016-05-09",
+      "event": "Sentix Investor Confidence  (May)",
+      "forecast": "6.1",
+      "previous": "5.7",
+      "source_event_id": "268-327190-EuropeanUnion-1",
+      "time": "09:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-05-09",
+      "event": "Eurogroup Meetings",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1643-328545-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-05-11",
+      "event": "ECB's Nowotny Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1587-328558-EuropeanUnion-0",
+      "time": "17:30"
+    },
+    {
+      "actual": "-0.8%",
+      "country": "EA",
+      "date": "2016-05-12",
+      "event": "Industrial Production (MoM) (Mar)",
+      "forecast": "0.1%",
+      "previous": "-0.8%",
+      "source_event_id": "160-327419-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.2%",
+      "country": "EA",
+      "date": "2016-05-12",
+      "event": "Industrial Production (YoY) (Mar)",
+      "forecast": "1.1%",
+      "previous": "0.8%",
+      "source_event_id": "931-327420-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.5%",
+      "country": "EA",
+      "date": "2016-05-13",
+      "event": "GDP (QoQ) (Q1)",
+      "forecast": "0.6%",
+      "previous": "0.6%",
+      "source_event_id": "120-327513-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.5%",
+      "country": "EA",
+      "date": "2016-05-13",
+      "event": "GDP (YoY) (Q1)",
+      "forecast": "1.6%",
+      "previous": "1.6%",
+      "source_event_id": "925-327514-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-21.9K",
+      "country": "EA",
+      "date": "2016-05-13",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-23.6K",
+      "source_event_id": "1611-328533-EuropeanUnion-2",
+      "time": "20:30"
+    },
+    {
+      "actual": "37.8%",
+      "country": "EA",
+      "date": "2016-05-16",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "39.5%",
+      "source_event_id": "1155-328962-EuropeanUnion-0",
+      "time": "08:30"
+    },
+    {
+      "actual": "28.6B",
+      "country": "EA",
+      "date": "2016-05-17",
+      "event": "Trade Balance  (Mar)",
+      "forecast": "22.5B",
+      "previous": "19.0B",
+      "source_event_id": "287-327705-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.2%",
+      "country": "EA",
+      "date": "2016-05-18",
+      "event": "CPI (YoY) (Apr)",
+      "forecast": "-0.2%",
+      "previous": "-0.2%",
+      "source_event_id": "68-327750-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.7%",
+      "country": "EA",
+      "date": "2016-05-18",
+      "event": "Core CPI (YoY) (Apr)",
+      "forecast": "0.7%",
+      "previous": "0.8%",
+      "source_event_id": "317-327745-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.0%",
+      "country": "EA",
+      "date": "2016-05-18",
+      "event": "CPI (MoM) (Apr)",
+      "forecast": null,
+      "previous": "1.2%",
+      "source_event_id": "928-327749-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.0%",
+      "country": "EA",
+      "date": "2016-05-18",
+      "event": "Core CPI (MoM) (Apr)",
+      "forecast": null,
+      "previous": "1.5%",
+      "source_event_id": "922-327746-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.0%",
+      "country": "EA",
+      "date": "2016-05-18",
+      "event": "CPI ex Tobacco (MoM) (Apr)",
+      "forecast": null,
+      "previous": "1.3%",
+      "source_event_id": "938-327747-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.3%",
+      "country": "EA",
+      "date": "2016-05-18",
+      "event": "CPI ex Tobacco (YoY) (Apr)",
+      "forecast": null,
+      "previous": "-0.1%",
+      "source_event_id": "939-327748-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-05-19",
+      "event": "ECB Publishes Account of Monetary Policy Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1610-329034-EuropeanUnion-0",
+      "time": "12:30"
+    },
+    {
+      "actual": "32.3B",
+      "country": "EA",
+      "date": "2016-05-20",
+      "event": "Current Account n.s.a.  (Mar)",
+      "forecast": null,
+      "previous": "11.2B",
+      "source_event_id": "1054-328106-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "27.3B",
+      "country": "EA",
+      "date": "2016-05-20",
+      "event": "Current Account  (Mar)",
+      "forecast": "19.6B",
+      "previous": "19.2B",
+      "source_event_id": "78-328107-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "21.8B",
+      "country": "EA",
+      "date": "2016-05-20",
+      "event": "Net Investment Flow  (Mar)",
+      "forecast": null,
+      "previous": "110.6B",
+      "source_event_id": "1381-328108-EuropeanUnion-2",
+      "time": "09:00"
+    },
+    {
+      "actual": "-22.6K",
+      "country": "EA",
+      "date": "2016-05-20",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-21.9K",
+      "source_event_id": "1611-328996-EuropeanUnion-3",
+      "time": "20:30"
+    },
+    {
+      "actual": "39.5%",
+      "country": "EA",
+      "date": "2016-05-23",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "37.8%",
+      "source_event_id": "1155-329376-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "-7.0",
+      "country": "EA",
+      "date": "2016-05-23",
+      "event": "Consumer Confidence  (May)",
+      "forecast": "-9.0",
+      "previous": "-9.3",
+      "source_event_id": "49-328292-EuropeanUnion-1",
+      "time": "15:00"
+    },
+    {
+      "actual": "16.8",
+      "country": "EA",
+      "date": "2016-05-24",
+      "event": "ZEW Economic Sentiment",
+      "forecast": "23.4",
+      "previous": "21.5",
+      "source_event_id": "310-329394-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-05-24",
+      "event": "Eurogroup Meetings",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1643-329395-EuropeanUnion-1",
+      "time": "11:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-05-24",
+      "event": "ECB Financial Stability Review",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1865-387030-EuropeanUnion-2",
+      "time": "13:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-05-25",
+      "event": "EU Finance Ministers Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1648-329397-EuropeanUnion-0",
+      "time": "11:00"
+    },
+    {
+      "actual": "-37.9K",
+      "country": "EA",
+      "date": "2016-05-27",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-22.6K",
+      "source_event_id": "1611-329433-EuropeanUnion-0",
+      "time": "20:30"
+    },
+    {
+      "actual": "35.6%",
+      "country": "EA",
+      "date": "2016-05-30",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "39.5%",
+      "source_event_id": "1155-329712-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "3.4",
+      "country": "EA",
+      "date": "2016-05-30",
+      "event": "Consumer Inflation Expectation  (May)",
+      "forecast": null,
+      "previous": "2.9",
+      "source_event_id": "920-328614-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.7",
+      "country": "EA",
+      "date": "2016-05-30",
+      "event": "Selling Price Expectations  (May)",
+      "forecast": null,
+      "previous": "-2.8",
+      "source_event_id": "1572-328615-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.30",
+      "country": "EA",
+      "date": "2016-05-30",
+      "event": "Business Climate  (May)",
+      "forecast": "0.20",
+      "previous": "0.20",
+      "source_event_id": "918-328616-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "-4.0",
+      "country": "EA",
+      "date": "2016-05-30",
+      "event": "Industrial Sentiment  (May)",
+      "forecast": "-4.0",
+      "previous": "-4.0",
+      "source_event_id": "919-328617-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "-7.0",
+      "country": "EA",
+      "date": "2016-05-30",
+      "event": "Consumer Confidence  (May)",
+      "forecast": "-7.0",
+      "previous": "-9.3",
+      "source_event_id": "49-328618-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "104.7",
+      "country": "EA",
+      "date": "2016-05-30",
+      "event": "Business and Consumer Survey  (May)",
+      "forecast": "104.4",
+      "previous": "104.0",
+      "source_event_id": "534-328619-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": "11.0",
+      "country": "EA",
+      "date": "2016-05-30",
+      "event": "Services Sentiment  (May)",
+      "forecast": "11.0",
+      "previous": "12.0",
+      "source_event_id": "1418-328620-EuropeanUnion-7",
+      "time": "10:00"
+    },
+    {
+      "actual": "4.6%",
+      "country": "EA",
+      "date": "2016-05-31",
+      "event": "M3 Money Supply (YoY) (Apr)",
+      "forecast": "5.0%",
+      "previous": "5.0%",
+      "source_event_id": "198-328713-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "1.5%",
+      "country": "EA",
+      "date": "2016-05-31",
+      "event": "Private Sector Loans (YoY)",
+      "forecast": "1.5%",
+      "previous": "1.6%",
+      "source_event_id": "382-329720-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "-0.1%",
+      "country": "EA",
+      "date": "2016-05-31",
+      "event": "CPI (YoY) (May)",
+      "forecast": "-0.1%",
+      "previous": "-0.2%",
+      "source_event_id": "68-328722-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "10.2%",
+      "country": "EA",
+      "date": "2016-05-31",
+      "event": "Unemployment Rate  (Apr)",
+      "forecast": "10.2%",
+      "previous": "10.2%",
+      "source_event_id": "299-328723-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.8%",
+      "country": "EA",
+      "date": "2016-05-31",
+      "event": "Core CPI (YoY) (May)",
+      "forecast": "0.8%",
+      "previous": "0.7%",
+      "source_event_id": "317-329592-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.3%",
+      "country": "EA",
+      "date": "2016-06-02",
+      "event": "PPI (MoM) (Apr)",
+      "forecast": "0.1%",
+      "previous": "0.3%",
+      "source_event_id": "237-328835-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "-4.4%",
+      "country": "EA",
+      "date": "2016-06-02",
+      "event": "PPI (YoY) (Apr)",
+      "forecast": "-4.1%",
+      "previous": "-4.1%",
+      "source_event_id": "935-328836-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.00%",
+      "country": "EA",
+      "date": "2016-06-02",
+      "event": "ECB Interest Rate Decision  (Jun)",
+      "forecast": "0.00%",
+      "previous": "0.00%",
+      "source_event_id": "164-328838-EuropeanUnion-2",
+      "time": "12:45"
+    },
+    {
+      "actual": "-0.40%",
+      "country": "EA",
+      "date": "2016-06-02",
+      "event": "Deposit Facility Rate",
+      "forecast": "-0.40%",
+      "previous": "-0.40%",
+      "source_event_id": "1655-329752-EuropeanUnion-3",
+      "time": "12:45"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-06-02",
+      "event": "ECB Press Conference",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "396-329748-EuropeanUnion-4",
+      "time": "13:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-06-02",
+      "event": "ECB's Nowotny Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1587-329929-EuropeanUnion-5",
+      "time": "15:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-06-02",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-329930-EuropeanUnion-6",
+      "time": "15:00"
+    },
+    {
+      "actual": "0.0%",
+      "country": "EA",
+      "date": "2016-06-03",
+      "event": "Retail Sales (MoM) (Apr)",
+      "forecast": "0.3%",
+      "previous": "-0.6%",
+      "source_event_id": "255-328906-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.4%",
+      "country": "EA",
+      "date": "2016-06-03",
+      "event": "Retail Sales (YoY) (Apr)",
+      "forecast": "1.9%",
+      "previous": "1.8%",
+      "source_event_id": "936-328907-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-37.7K",
+      "country": "EA",
+      "date": "2016-06-03",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-37.9K",
+      "source_event_id": "1611-329821-EuropeanUnion-2",
+      "time": "20:30"
+    },
+    {
+      "actual": "32.5%",
+      "country": "EA",
+      "date": "2016-06-06",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "35.6%",
+      "source_event_id": "1155-330038-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-06-06",
+      "event": "ECB's Nowotny Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1587-330092-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "9.9",
+      "country": "EA",
+      "date": "2016-06-06",
+      "event": "Sentix Investor Confidence  (Jun)",
+      "forecast": "7.0",
+      "previous": "6.2",
+      "source_event_id": "268-329055-EuropeanUnion-2",
+      "time": "09:30"
+    },
+    {
+      "actual": "0.6%",
+      "country": "EA",
+      "date": "2016-06-07",
+      "event": "GDP (QoQ) (Q1)",
+      "forecast": "0.5%",
+      "previous": "0.5%",
+      "source_event_id": "120-329105-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.7%",
+      "country": "EA",
+      "date": "2016-06-07",
+      "event": "GDP (YoY) (Q1)",
+      "forecast": "1.5%",
+      "previous": "1.5%",
+      "source_event_id": "925-329106-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-06-09",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-330114-EuropeanUnion-0",
+      "time": "08:00"
+    },
+    {
+      "actual": "-67.1K",
+      "country": "EA",
+      "date": "2016-06-10",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-37.7K",
+      "source_event_id": "1611-330078-EuropeanUnion-0",
+      "time": "20:30"
+    },
+    {
+      "actual": "22.8%",
+      "country": "EA",
+      "date": "2016-06-13",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "32.5%",
+      "source_event_id": "1155-330238-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "1.1%",
+      "country": "EA",
+      "date": "2016-06-14",
+      "event": "Industrial Production (MoM) (Apr)",
+      "forecast": "0.8%",
+      "previous": "-0.7%",
+      "source_event_id": "160-329515-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.4%",
+      "country": "EA",
+      "date": "2016-06-14",
+      "event": "Employment Change (YoY) (Q1)",
+      "forecast": "1.4%",
+      "previous": "1.2%",
+      "source_event_id": "924-329513-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.3%",
+      "country": "EA",
+      "date": "2016-06-14",
+      "event": "Employment Change (QoQ) (Q1)",
+      "forecast": "0.2%",
+      "previous": "0.3%",
+      "source_event_id": "96-329514-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "2.0%",
+      "country": "EA",
+      "date": "2016-06-14",
+      "event": "Industrial Production (YoY) (Apr)",
+      "forecast": "1.4%",
+      "previous": "0.2%",
+      "source_event_id": "931-329516-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "27.5B",
+      "country": "EA",
+      "date": "2016-06-15",
+      "event": "Trade Balance  (Apr)",
+      "forecast": "26.0B",
+      "previous": "28.6B",
+      "source_event_id": "287-329555-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-06-16",
+      "event": "ECB Economic Bulletin",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "318-330266-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "-0.1%",
+      "country": "EA",
+      "date": "2016-06-16",
+      "event": "CPI (YoY) (May)",
+      "forecast": "-0.1%",
+      "previous": "-0.1%",
+      "source_event_id": "68-329597-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.4%",
+      "country": "EA",
+      "date": "2016-06-16",
+      "event": "CPI (MoM) (May)",
+      "forecast": "0.3%",
+      "previous": "0.0%",
+      "source_event_id": "928-329596-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.8%",
+      "country": "EA",
+      "date": "2016-06-16",
+      "event": "Core CPI (YoY) (May)",
+      "forecast": "0.8%",
+      "previous": "0.8%",
+      "source_event_id": "317-330176-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.2%",
+      "country": "EA",
+      "date": "2016-06-16",
+      "event": "Core CPI (MoM) (May)",
+      "forecast": null,
+      "previous": "0.0%",
+      "source_event_id": "922-329593-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.4%",
+      "country": "EA",
+      "date": "2016-06-16",
+      "event": "CPI ex Tobacco (MoM) (May)",
+      "forecast": null,
+      "previous": "0.0%",
+      "source_event_id": "938-329594-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.2%",
+      "country": "EA",
+      "date": "2016-06-16",
+      "event": "CPI ex Tobacco (YoY) (May)",
+      "forecast": null,
+      "previous": "-0.3%",
+      "source_event_id": "939-329595-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-06-16",
+      "event": "ECB's Nowotny Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1587-330649-EuropeanUnion-7",
+      "time": "10:15"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-06-16",
+      "event": "Eurogroup Meetings",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1643-330267-EuropeanUnion-8",
+      "time": "10:30"
+    },
+    {
+      "actual": "36.2B",
+      "country": "EA",
+      "date": "2016-06-17",
+      "event": "Current Account  (Apr)",
+      "forecast": null,
+      "previous": "26.3B",
+      "source_event_id": "78-329643-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "34.0B",
+      "country": "EA",
+      "date": "2016-06-17",
+      "event": "Current Account n.s.a.  (Apr)",
+      "forecast": null,
+      "previous": "31.3B",
+      "source_event_id": "1054-329644-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "128.8B",
+      "country": "EA",
+      "date": "2016-06-17",
+      "event": "Net Investment Flow  (Apr)",
+      "forecast": null,
+      "previous": "22.5B",
+      "source_event_id": "1381-329645-EuropeanUnion-2",
+      "time": "09:00"
+    },
+    {
+      "actual": "1.80%",
+      "country": "EA",
+      "date": "2016-06-17",
+      "event": "Wages in euro zone (YoY) (Q1)",
+      "forecast": null,
+      "previous": "1.50%",
+      "source_event_id": "1577-329651-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.70%",
+      "country": "EA",
+      "date": "2016-06-17",
+      "event": "Labor Cost Index (YoY) (Q1)",
+      "forecast": null,
+      "previous": "1.30%",
+      "source_event_id": "187-329652-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-06-17",
+      "event": "EU Finance Ministers Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1648-330268-EuropeanUnion-5",
+      "time": "11:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-06-17",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-330594-EuropeanUnion-6",
+      "time": "16:00"
+    },
+    {
+      "actual": "-56.5K",
+      "country": "EA",
+      "date": "2016-06-17",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-67.1K",
+      "source_event_id": "1611-330762-EuropeanUnion-7",
+      "time": "20:30"
+    },
+    {
+      "actual": "35.1%",
+      "country": "EA",
+      "date": "2016-06-20",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "22.8%",
+      "source_event_id": "1155-330670-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "20.2",
+      "country": "EA",
+      "date": "2016-06-21",
+      "event": "ZEW Economic Sentiment",
+      "forecast": "15.3",
+      "previous": "16.8",
+      "source_event_id": "310-330842-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-06-21",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-330845-EuropeanUnion-1",
+      "time": "14:00"
+    },
+    {
+      "actual": "-7.3",
+      "country": "EA",
+      "date": "2016-06-22",
+      "event": "Consumer Confidence  (Jun)",
+      "forecast": "-7.0",
+      "previous": "-7.0",
+      "source_event_id": "49-329913-EuropeanUnion-0",
+      "time": "15:00"
+    },
+    {
+      "actual": "6.7B",
+      "country": "EA",
+      "date": "2016-06-23",
+      "event": "ECB LTRO",
+      "forecast": null,
+      "previous": "7.3B",
+      "source_event_id": "1690-339905-EuropeanUnion-0",
+      "time": "10:30"
+    },
+    {
+      "actual": "399.3B",
+      "country": "EA",
+      "date": "2016-06-24",
+      "event": "ECB LTRO",
+      "forecast": null,
+      "previous": "6.7B",
+      "source_event_id": "1690-339904-EuropeanUnion-0",
+      "time": "10:30"
+    },
+    {
+      "actual": "-61.3K",
+      "country": "EA",
+      "date": "2016-06-24",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-56.5K",
+      "source_event_id": "1611-330813-EuropeanUnion-1",
+      "time": "20:30"
+    },
+    {
+      "actual": "26.8%",
+      "country": "EA",
+      "date": "2016-06-27",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "35.1%",
+      "source_event_id": "1155-330887-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "4.9%",
+      "country": "EA",
+      "date": "2016-06-27",
+      "event": "M3 Money Supply (YoY) (May)",
+      "forecast": "4.8%",
+      "previous": "4.6%",
+      "source_event_id": "198-330130-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "1.6%",
+      "country": "EA",
+      "date": "2016-06-27",
+      "event": "Private Sector Loans (YoY)",
+      "forecast": null,
+      "previous": "1.5%",
+      "source_event_id": "382-331033-EuropeanUnion-2",
+      "time": "09:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-06-28",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-331216-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-06-28",
+      "event": "EU Leaders Summit",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1647-331217-EuropeanUnion-1",
+      "time": "12:00"
+    },
+    {
+      "actual": "0.7",
+      "country": "EA",
+      "date": "2016-06-29",
+      "event": "Selling Price Expectations  (Jun)",
+      "forecast": null,
+      "previous": "-0.7",
+      "source_event_id": "1572-330197-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.20",
+      "country": "EA",
+      "date": "2016-06-29",
+      "event": "Business Climate  (Jun)",
+      "forecast": "0.30",
+      "previous": "0.26",
+      "source_event_id": "918-330198-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "5.1",
+      "country": "EA",
+      "date": "2016-06-29",
+      "event": "Consumer Inflation Expectation  (Jun)",
+      "forecast": null,
+      "previous": "3.4",
+      "source_event_id": "920-330199-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "-3.0",
+      "country": "EA",
+      "date": "2016-06-29",
+      "event": "Industrial Sentiment  (Jun)",
+      "forecast": "-3.0",
+      "previous": "-4.0",
+      "source_event_id": "919-330200-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "-7.0",
+      "country": "EA",
+      "date": "2016-06-29",
+      "event": "Consumer Confidence  (Jun)",
+      "forecast": "-7.0",
+      "previous": "-7.0",
+      "source_event_id": "49-330201-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "104.4",
+      "country": "EA",
+      "date": "2016-06-29",
+      "event": "Business and Consumer Survey  (Jun)",
+      "forecast": "104.7",
+      "previous": "104.6",
+      "source_event_id": "534-330202-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "11.0",
+      "country": "EA",
+      "date": "2016-06-29",
+      "event": "Services Sentiment  (Jun)",
+      "forecast": "11.0",
+      "previous": "11.3",
+      "source_event_id": "1418-330203-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-06-29",
+      "event": "EU Leaders Summit",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1647-331231-EuropeanUnion-7",
+      "time": "12:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-06-29",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-331255-EuropeanUnion-8",
+      "time": "14:30"
+    },
+    {
+      "actual": "0.1%",
+      "country": "EA",
+      "date": "2016-06-30",
+      "event": "CPI (YoY) (Jun)",
+      "forecast": "0.0%",
+      "previous": "-0.1%",
+      "source_event_id": "68-330326-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.9%",
+      "country": "EA",
+      "date": "2016-06-30",
+      "event": "Core CPI (YoY)",
+      "forecast": "0.8%",
+      "previous": "0.8%",
+      "source_event_id": "317-331055-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-07-01",
+      "event": "ECB's Nowotny Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1587-331075-EuropeanUnion-0",
+      "time": "09:30"
+    },
+    {
+      "actual": "10.1%",
+      "country": "EA",
+      "date": "2016-07-01",
+      "event": "Unemployment Rate  (May)",
+      "forecast": "10.1%",
+      "previous": "10.2%",
+      "source_event_id": "299-330440-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-61.9K",
+      "country": "EA",
+      "date": "2016-07-01",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-61.3K",
+      "source_event_id": "1611-331420-EuropeanUnion-2",
+      "time": "20:30"
+    },
+    {
+      "actual": "27.5%",
+      "country": "EA",
+      "date": "2016-07-04",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "26.8%",
+      "source_event_id": "1155-331329-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "1.7",
+      "country": "EA",
+      "date": "2016-07-04",
+      "event": "Sentix Investor Confidence  (Jul)",
+      "forecast": "5.0",
+      "previous": "9.9",
+      "source_event_id": "268-330491-EuropeanUnion-1",
+      "time": "09:30"
+    },
+    {
+      "actual": "0.6%",
+      "country": "EA",
+      "date": "2016-07-04",
+      "event": "PPI (MoM) (May)",
+      "forecast": "0.3%",
+      "previous": "-0.3%",
+      "source_event_id": "237-330494-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "-3.9%",
+      "country": "EA",
+      "date": "2016-07-04",
+      "event": "PPI (YoY) (May)",
+      "forecast": "-4.1%",
+      "previous": "-4.4%",
+      "source_event_id": "935-330495-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.4%",
+      "country": "EA",
+      "date": "2016-07-05",
+      "event": "Retail Sales (MoM) (May)",
+      "forecast": "0.4%",
+      "previous": "0.2%",
+      "source_event_id": "255-330533-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.6%",
+      "country": "EA",
+      "date": "2016-07-05",
+      "event": "Retail Sales (YoY) (May)",
+      "forecast": "1.6%",
+      "previous": "1.4%",
+      "source_event_id": "936-330534-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-07-06",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-331492-EuropeanUnion-0",
+      "time": "08:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-07-07",
+      "event": "ECB Publishes Account of Monetary Policy Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1610-331056-EuropeanUnion-0",
+      "time": "12:30"
+    },
+    {
+      "actual": "-75.3K",
+      "country": "EA",
+      "date": "2016-07-08",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-61.9K",
+      "source_event_id": "1611-331462-EuropeanUnion-0",
+      "time": "20:30"
+    },
+    {
+      "actual": "26.2%",
+      "country": "EA",
+      "date": "2016-07-11",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "27.5%",
+      "source_event_id": "1155-331672-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-07-11",
+      "event": "Eurogroup Meetings",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1643-331698-EuropeanUnion-1",
+      "time": "14:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-07-12",
+      "event": "EU Finance Ministers Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1648-331959-EuropeanUnion-0",
+      "time": "11:00"
+    },
+    {
+      "actual": "-1.2%",
+      "country": "EA",
+      "date": "2016-07-13",
+      "event": "Industrial Production (MoM) (May)",
+      "forecast": "-0.8%",
+      "previous": "1.4%",
+      "source_event_id": "160-330982-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.5%",
+      "country": "EA",
+      "date": "2016-07-13",
+      "event": "Industrial Production (YoY) (May)",
+      "forecast": "1.4%",
+      "previous": "2.2%",
+      "source_event_id": "931-330983-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.1%",
+      "country": "EA",
+      "date": "2016-07-15",
+      "event": "CPI (YoY) (Jun)",
+      "forecast": "0.1%",
+      "previous": "0.1%",
+      "source_event_id": "68-331145-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.9%",
+      "country": "EA",
+      "date": "2016-07-15",
+      "event": "Core CPI (YoY) (Jun)",
+      "forecast": "0.9%",
+      "previous": "0.9%",
+      "source_event_id": "317-331140-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.2%",
+      "country": "EA",
+      "date": "2016-07-15",
+      "event": "CPI (MoM) (Jun)",
+      "forecast": "0.2%",
+      "previous": "0.4%",
+      "source_event_id": "928-331144-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "24.6B",
+      "country": "EA",
+      "date": "2016-07-15",
+      "event": "Trade Balance  (May)",
+      "forecast": "23.0B",
+      "previous": "27.5B",
+      "source_event_id": "287-331146-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.0%",
+      "country": "EA",
+      "date": "2016-07-15",
+      "event": "Core CPI (MoM) (Jun)",
+      "forecast": null,
+      "previous": "0.2%",
+      "source_event_id": "922-331141-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.2%",
+      "country": "EA",
+      "date": "2016-07-15",
+      "event": "CPI ex Tobacco (MoM) (Jun)",
+      "forecast": null,
+      "previous": "0.4%",
+      "source_event_id": "938-331142-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.0%",
+      "country": "EA",
+      "date": "2016-07-15",
+      "event": "CPI ex Tobacco (YoY) (Jun)",
+      "forecast": null,
+      "previous": "-0.2%",
+      "source_event_id": "939-331143-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": "-87.7K",
+      "country": "EA",
+      "date": "2016-07-15",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-75.3K",
+      "source_event_id": "1611-331857-EuropeanUnion-7",
+      "time": "20:30"
+    },
+    {
+      "actual": "29.5%",
+      "country": "EA",
+      "date": "2016-07-18",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "26.2%",
+      "source_event_id": "1155-332045-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "-14.7",
+      "country": "EA",
+      "date": "2016-07-19",
+      "event": "ZEW Economic Sentiment",
+      "forecast": "12.3",
+      "previous": "20.2",
+      "source_event_id": "310-332188-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "30.8B",
+      "country": "EA",
+      "date": "2016-07-20",
+      "event": "Current Account  (May)",
+      "forecast": "24.9B",
+      "previous": "36.4B",
+      "source_event_id": "78-331261-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "15.4B",
+      "country": "EA",
+      "date": "2016-07-20",
+      "event": "Current Account n.s.a.  (May)",
+      "forecast": null,
+      "previous": "36.1B",
+      "source_event_id": "1054-331262-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "46.7B",
+      "country": "EA",
+      "date": "2016-07-20",
+      "event": "Net Investment Flow  (May)",
+      "forecast": null,
+      "previous": "129.0B",
+      "source_event_id": "1381-331263-EuropeanUnion-2",
+      "time": "09:00"
+    },
+    {
+      "actual": "-7.9",
+      "country": "EA",
+      "date": "2016-07-20",
+      "event": "Consumer Confidence  (Jul)",
+      "forecast": "-8.0",
+      "previous": "-7.2",
+      "source_event_id": "49-331277-EuropeanUnion-3",
+      "time": "15:00"
+    },
+    {
+      "actual": "0.00%",
+      "country": "EA",
+      "date": "2016-07-21",
+      "event": "ECB Interest Rate Decision  (Jul)",
+      "forecast": "0.00%",
+      "previous": "0.00%",
+      "source_event_id": "164-331314-EuropeanUnion-0",
+      "time": "12:45"
+    },
+    {
+      "actual": "-0.40%",
+      "country": "EA",
+      "date": "2016-07-21",
+      "event": "Deposit Facility Rate",
+      "forecast": "-0.40%",
+      "previous": "-0.40%",
+      "source_event_id": "1655-332199-EuropeanUnion-1",
+      "time": "12:45"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-07-21",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-332070-EuropeanUnion-2",
+      "time": "13:30"
+    },
+    {
+      "actual": "-99.9K",
+      "country": "EA",
+      "date": "2016-07-22",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-87.7K",
+      "source_event_id": "1611-332175-EuropeanUnion-0",
+      "time": "20:30"
+    },
+    {
+      "actual": "30.2%",
+      "country": "EA",
+      "date": "2016-07-25",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "29.5%",
+      "source_event_id": "1155-332406-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "5.0%",
+      "country": "EA",
+      "date": "2016-07-27",
+      "event": "M3 Money Supply (YoY) (Jun)",
+      "forecast": "5.0%",
+      "previous": "4.9%",
+      "source_event_id": "198-331599-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "1.7%",
+      "country": "EA",
+      "date": "2016-07-27",
+      "event": "Private Sector Loans (YoY)",
+      "forecast": "1.7%",
+      "previous": "1.6%",
+      "source_event_id": "382-332428-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "0.2",
+      "country": "EA",
+      "date": "2016-07-28",
+      "event": "Selling Price Expectations  (Jul)",
+      "forecast": null,
+      "previous": "0.6",
+      "source_event_id": "1572-331637-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.40",
+      "country": "EA",
+      "date": "2016-07-28",
+      "event": "Business Climate  (Jul)",
+      "forecast": "0.20",
+      "previous": "0.22",
+      "source_event_id": "918-331638-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-2.0",
+      "country": "EA",
+      "date": "2016-07-28",
+      "event": "Industrial Sentiment  (Jul)",
+      "forecast": "-3.0",
+      "previous": "-2.8",
+      "source_event_id": "919-331639-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "3.7",
+      "country": "EA",
+      "date": "2016-07-28",
+      "event": "Consumer Inflation Expectation  (Jul)",
+      "forecast": null,
+      "previous": "5.1",
+      "source_event_id": "920-331640-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "-8.0",
+      "country": "EA",
+      "date": "2016-07-28",
+      "event": "Consumer Confidence  (Jul)",
+      "forecast": "-8.0",
+      "previous": "-7.0",
+      "source_event_id": "49-331641-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "104.6",
+      "country": "EA",
+      "date": "2016-07-28",
+      "event": "Business and Consumer Survey  (Jul)",
+      "forecast": "103.7",
+      "previous": "104.4",
+      "source_event_id": "534-331642-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "11.0",
+      "country": "EA",
+      "date": "2016-07-28",
+      "event": "Services Sentiment  (Jul)",
+      "forecast": "10.0",
+      "previous": "11.0",
+      "source_event_id": "1418-331643-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.2%",
+      "country": "EA",
+      "date": "2016-07-29",
+      "event": "CPI (YoY) (Jul)",
+      "forecast": "0.1%",
+      "previous": "0.1%",
+      "source_event_id": "68-331785-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "10.1%",
+      "country": "EA",
+      "date": "2016-07-29",
+      "event": "Unemployment Rate  (Jun)",
+      "forecast": "10.1%",
+      "previous": "10.1%",
+      "source_event_id": "299-331786-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.9%",
+      "country": "EA",
+      "date": "2016-07-29",
+      "event": "Core CPI (YoY)",
+      "forecast": "0.9%",
+      "previous": "0.9%",
+      "source_event_id": "317-332448-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.3%",
+      "country": "EA",
+      "date": "2016-07-29",
+      "event": "GDP (QoQ)",
+      "forecast": "0.3%",
+      "previous": "0.6%",
+      "source_event_id": "120-332449-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.6%",
+      "country": "EA",
+      "date": "2016-07-29",
+      "event": "GDP (YoY) (Q2)",
+      "forecast": "1.5%",
+      "previous": "1.7%",
+      "source_event_id": "925-332450-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "-112.6K",
+      "country": "EA",
+      "date": "2016-07-29",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-99.9K",
+      "source_event_id": "1611-332580-EuropeanUnion-5",
+      "time": "20:30"
+    },
+    {
+      "actual": "20.3%",
+      "country": "EA",
+      "date": "2016-08-01",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "30.2%",
+      "source_event_id": "1155-332743-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "0.7%",
+      "country": "EA",
+      "date": "2016-08-02",
+      "event": "PPI (MoM) (Jun)",
+      "forecast": "0.4%",
+      "previous": "0.6%",
+      "source_event_id": "237-331948-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "-3.1%",
+      "country": "EA",
+      "date": "2016-08-02",
+      "event": "PPI (YoY) (Jun)",
+      "forecast": "-3.5%",
+      "previous": "-3.8%",
+      "source_event_id": "935-331949-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.0%",
+      "country": "EA",
+      "date": "2016-08-03",
+      "event": "Retail Sales (MoM) (Jun)",
+      "forecast": "0.1%",
+      "previous": "0.4%",
+      "source_event_id": "255-332000-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.6%",
+      "country": "EA",
+      "date": "2016-08-03",
+      "event": "Retail Sales (YoY) (Jun)",
+      "forecast": "1.7%",
+      "previous": "1.6%",
+      "source_event_id": "936-332001-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-08-04",
+      "event": "ECB Economic Bulletin",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "318-332782-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "-104.1K",
+      "country": "EA",
+      "date": "2016-08-05",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-112.6K",
+      "source_event_id": "1611-332926-EuropeanUnion-0",
+      "time": "20:30"
+    },
+    {
+      "actual": "30.8%",
+      "country": "EA",
+      "date": "2016-08-08",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "20.3%",
+      "source_event_id": "1155-333111-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "4.2",
+      "country": "EA",
+      "date": "2016-08-08",
+      "event": "Sentix Investor Confidence  (Aug)",
+      "forecast": "3.0",
+      "previous": "1.7",
+      "source_event_id": "268-332244-EuropeanUnion-1",
+      "time": "09:30"
+    },
+    {
+      "actual": "0.3%",
+      "country": "EA",
+      "date": "2016-08-12",
+      "event": "GDP (QoQ) (Q2)",
+      "forecast": "0.3%",
+      "previous": "0.3%",
+      "source_event_id": "120-332527-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.6%",
+      "country": "EA",
+      "date": "2016-08-12",
+      "event": "GDP (YoY) (Q2)",
+      "forecast": "1.6%",
+      "previous": "1.6%",
+      "source_event_id": "925-332528-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.6%",
+      "country": "EA",
+      "date": "2016-08-12",
+      "event": "Industrial Production (MoM) (Jun)",
+      "forecast": "0.5%",
+      "previous": "-1.2%",
+      "source_event_id": "160-332529-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.4%",
+      "country": "EA",
+      "date": "2016-08-12",
+      "event": "Industrial Production (YoY) (Jun)",
+      "forecast": "0.7%",
+      "previous": "0.3%",
+      "source_event_id": "931-332530-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "-98.4K",
+      "country": "EA",
+      "date": "2016-08-12",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-104.1K",
+      "source_event_id": "1611-333238-EuropeanUnion-4",
+      "time": "20:30"
+    },
+    {
+      "actual": "28.8%",
+      "country": "EA",
+      "date": "2016-08-15",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "30.8%",
+      "source_event_id": "1155-333326-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "29.2B",
+      "country": "EA",
+      "date": "2016-08-16",
+      "event": "Trade Balance  (Jun)",
+      "forecast": "25.8B",
+      "previous": "24.6B",
+      "source_event_id": "287-332665-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "4.6",
+      "country": "EA",
+      "date": "2016-08-16",
+      "event": "ZEW Economic Sentiment",
+      "forecast": "-6.3",
+      "previous": "-14.7",
+      "source_event_id": "310-333488-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "37.6B",
+      "country": "EA",
+      "date": "2016-08-18",
+      "event": "Current Account n.s.a.  (Jun)",
+      "forecast": null,
+      "previous": "16.5B",
+      "source_event_id": "1054-332722-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "28.2B",
+      "country": "EA",
+      "date": "2016-08-18",
+      "event": "Current Account  (Jun)",
+      "forecast": "27.3B",
+      "previous": "31.8B",
+      "source_event_id": "78-332723-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "21.4B",
+      "country": "EA",
+      "date": "2016-08-18",
+      "event": "Net Investment Flow  (Jun)",
+      "forecast": null,
+      "previous": "46.2B",
+      "source_event_id": "1381-332724-EuropeanUnion-2",
+      "time": "09:00"
+    },
+    {
+      "actual": "0.2%",
+      "country": "EA",
+      "date": "2016-08-18",
+      "event": "CPI (YoY) (Jul)",
+      "forecast": "0.2%",
+      "previous": "0.2%",
+      "source_event_id": "68-332735-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.9%",
+      "country": "EA",
+      "date": "2016-08-18",
+      "event": "Core CPI (YoY) (Jul)",
+      "forecast": "0.9%",
+      "previous": "0.9%",
+      "source_event_id": "317-332730-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.6%",
+      "country": "EA",
+      "date": "2016-08-18",
+      "event": "CPI (MoM) (Jul)",
+      "forecast": "-0.5%",
+      "previous": "0.2%",
+      "source_event_id": "928-332732-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.7%",
+      "country": "EA",
+      "date": "2016-08-18",
+      "event": "Core CPI (MoM) (Jul)",
+      "forecast": null,
+      "previous": "0.0%",
+      "source_event_id": "922-332731-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.6%",
+      "country": "EA",
+      "date": "2016-08-18",
+      "event": "CPI ex Tobacco (MoM) (Jul)",
+      "forecast": null,
+      "previous": "0.2%",
+      "source_event_id": "938-332733-EuropeanUnion-7",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.1%",
+      "country": "EA",
+      "date": "2016-08-18",
+      "event": "CPI ex Tobacco (YoY) (Jul)",
+      "forecast": null,
+      "previous": "0.0%",
+      "source_event_id": "939-332734-EuropeanUnion-8",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-08-18",
+      "event": "ECB Publishes Account of Monetary Policy Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1610-333498-EuropeanUnion-9",
+      "time": "12:30"
+    },
+    {
+      "actual": "-92.5K",
+      "country": "EA",
+      "date": "2016-08-19",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-98.4K",
+      "source_event_id": "1611-333613-EuropeanUnion-0",
+      "time": "20:30"
+    },
+    {
+      "actual": "23.9%",
+      "country": "EA",
+      "date": "2016-08-22",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "28.8%",
+      "source_event_id": "1155-333794-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "-8.5",
+      "country": "EA",
+      "date": "2016-08-23",
+      "event": "Consumer Confidence  (Aug)",
+      "forecast": "-7.6",
+      "previous": "-7.9",
+      "source_event_id": "49-333032-EuropeanUnion-0",
+      "time": "15:00"
+    },
+    {
+      "actual": "4.8%",
+      "country": "EA",
+      "date": "2016-08-26",
+      "event": "M3 Money Supply (YoY) (Jul)",
+      "forecast": "4.9%",
+      "previous": "5.0%",
+      "source_event_id": "198-333191-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "1.8%",
+      "country": "EA",
+      "date": "2016-08-26",
+      "event": "Private Sector Loans (YoY)",
+      "forecast": "1.8%",
+      "previous": "1.8%",
+      "source_event_id": "382-333883-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "-76.7K",
+      "country": "EA",
+      "date": "2016-08-26",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-92.5K",
+      "source_event_id": "1611-334026-EuropeanUnion-2",
+      "time": "20:30"
+    },
+    {
+      "actual": "32.7%",
+      "country": "EA",
+      "date": "2016-08-29",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "23.9%",
+      "source_event_id": "1155-334171-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "-0.8",
+      "country": "EA",
+      "date": "2016-08-30",
+      "event": "Selling Price Expectations  (Aug)",
+      "forecast": null,
+      "previous": "0.2",
+      "source_event_id": "1572-333308-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "3.3",
+      "country": "EA",
+      "date": "2016-08-30",
+      "event": "Consumer Inflation Expectation  (Aug)",
+      "forecast": null,
+      "previous": "3.7",
+      "source_event_id": "920-333309-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.00",
+      "country": "EA",
+      "date": "2016-08-30",
+      "event": "Business Climate  (Aug)",
+      "forecast": "0.40",
+      "previous": "0.40",
+      "source_event_id": "918-333310-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "-4.0",
+      "country": "EA",
+      "date": "2016-08-30",
+      "event": "Industrial Sentiment  (Aug)",
+      "forecast": "-3.0",
+      "previous": "-3.0",
+      "source_event_id": "919-333311-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "-9.0",
+      "country": "EA",
+      "date": "2016-08-30",
+      "event": "Consumer Confidence  (Aug)",
+      "forecast": "-9.0",
+      "previous": "-7.9",
+      "source_event_id": "49-333312-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "103.5",
+      "country": "EA",
+      "date": "2016-08-30",
+      "event": "Business and Consumer Survey  (Aug)",
+      "forecast": "104.1",
+      "previous": "104.5",
+      "source_event_id": "534-333313-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "10.0",
+      "country": "EA",
+      "date": "2016-08-30",
+      "event": "Services Sentiment  (Aug)",
+      "forecast": "11.0",
+      "previous": "11.0",
+      "source_event_id": "1418-333314-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.2%",
+      "country": "EA",
+      "date": "2016-08-31",
+      "event": "CPI (YoY) (Aug)",
+      "forecast": "0.3%",
+      "previous": "0.2%",
+      "source_event_id": "68-333407-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "10.1%",
+      "country": "EA",
+      "date": "2016-08-31",
+      "event": "Unemployment Rate  (Jul)",
+      "forecast": "10.0%",
+      "previous": "10.1%",
+      "source_event_id": "299-333408-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.8%",
+      "country": "EA",
+      "date": "2016-08-31",
+      "event": "Core CPI (YoY) (Aug)",
+      "forecast": "0.9%",
+      "previous": "0.9%",
+      "source_event_id": "317-334245-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-09-01",
+      "event": "ECB's Nowotny Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1587-334386-EuropeanUnion-0",
+      "time": "17:00"
+    },
+    {
+      "actual": "0.1%",
+      "country": "EA",
+      "date": "2016-09-02",
+      "event": "PPI (MoM) (Jul)",
+      "forecast": "0.1%",
+      "previous": "0.8%",
+      "source_event_id": "237-333531-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "-2.8%",
+      "country": "EA",
+      "date": "2016-09-02",
+      "event": "PPI (YoY) (Jul)",
+      "forecast": "-2.9%",
+      "previous": "-3.1%",
+      "source_event_id": "935-333532-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-81.9K",
+      "country": "EA",
+      "date": "2016-09-02",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-76.7K",
+      "source_event_id": "1611-334363-EuropeanUnion-2",
+      "time": "20:30"
+    },
+    {
+      "actual": "27.0%",
+      "country": "EA",
+      "date": "2016-09-05",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "32.7%",
+      "source_event_id": "1155-334430-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "5.6",
+      "country": "EA",
+      "date": "2016-09-05",
+      "event": "Sentix Investor Confidence  (Sep)",
+      "forecast": "5.0",
+      "previous": "4.2",
+      "source_event_id": "268-333674-EuropeanUnion-1",
+      "time": "09:30"
+    },
+    {
+      "actual": "1.1%",
+      "country": "EA",
+      "date": "2016-09-05",
+      "event": "Retail Sales (MoM) (Jul)",
+      "forecast": "0.6%",
+      "previous": "-0.1%",
+      "source_event_id": "255-333676-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "2.9%",
+      "country": "EA",
+      "date": "2016-09-05",
+      "event": "Retail Sales (YoY) (Jul)",
+      "forecast": "1.9%",
+      "previous": "1.7%",
+      "source_event_id": "936-333677-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.3%",
+      "country": "EA",
+      "date": "2016-09-06",
+      "event": "GDP (QoQ) (Q2)",
+      "forecast": "0.3%",
+      "previous": "0.3%",
+      "source_event_id": "120-333736-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.6%",
+      "country": "EA",
+      "date": "2016-09-06",
+      "event": "GDP (YoY) (Q2)",
+      "forecast": "1.6%",
+      "previous": "1.6%",
+      "source_event_id": "925-333737-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.00%",
+      "country": "EA",
+      "date": "2016-09-08",
+      "event": "ECB Interest Rate Decision  (Sep)",
+      "forecast": "0.00%",
+      "previous": "0.00%",
+      "source_event_id": "164-333863-EuropeanUnion-0",
+      "time": "12:45"
+    },
+    {
+      "actual": "-0.40%",
+      "country": "EA",
+      "date": "2016-09-08",
+      "event": "Deposit Facility Rate",
+      "forecast": "-0.40%",
+      "previous": "-0.40%",
+      "source_event_id": "1655-334689-EuropeanUnion-1",
+      "time": "12:45"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-09-08",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-334539-EuropeanUnion-2",
+      "time": "13:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-09-09",
+      "event": "Eurogroup Meetings",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1643-334688-EuropeanUnion-0",
+      "time": "14:00"
+    },
+    {
+      "actual": "-92.6K",
+      "country": "EA",
+      "date": "2016-09-09",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-81.9K",
+      "source_event_id": "1611-334662-EuropeanUnion-1",
+      "time": "20:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-09-10",
+      "event": "EU Finance Ministers Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1648-334675-EuropeanUnion-0",
+      "time": "11:00"
+    },
+    {
+      "actual": "21.2%",
+      "country": "EA",
+      "date": "2016-09-13",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "27.0%",
+      "source_event_id": "1155-334757-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "5.4",
+      "country": "EA",
+      "date": "2016-09-13",
+      "event": "ZEW Economic Sentiment",
+      "forecast": "6.7",
+      "previous": "4.6",
+      "source_event_id": "310-334811-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.4%",
+      "country": "EA",
+      "date": "2016-09-13",
+      "event": "Employment Change (YoY) (Q2)",
+      "forecast": "1.4%",
+      "previous": "1.4%",
+      "source_event_id": "924-334111-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.4%",
+      "country": "EA",
+      "date": "2016-09-13",
+      "event": "Employment Change (QoQ) (Q2)",
+      "forecast": "0.2%",
+      "previous": "0.4%",
+      "source_event_id": "96-334112-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-09-13",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-335065-EuropeanUnion-4",
+      "time": "11:45"
+    },
+    {
+      "actual": "-1.1%",
+      "country": "EA",
+      "date": "2016-09-14",
+      "event": "Industrial Production (MoM) (Jul)",
+      "forecast": "-0.9%",
+      "previous": "0.8%",
+      "source_event_id": "160-334157-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-09-14",
+      "event": "ECB's Nowotny Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1587-335174-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.5%",
+      "country": "EA",
+      "date": "2016-09-14",
+      "event": "Industrial Production (YoY) (Jul)",
+      "forecast": "-0.7%",
+      "previous": "0.7%",
+      "source_event_id": "931-334158-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.2%",
+      "country": "EA",
+      "date": "2016-09-15",
+      "event": "CPI (YoY) (Aug)",
+      "forecast": "0.2%",
+      "previous": "0.2%",
+      "source_event_id": "68-334250-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.1%",
+      "country": "EA",
+      "date": "2016-09-15",
+      "event": "CPI (MoM) (Aug)",
+      "forecast": "0.1%",
+      "previous": "-0.6%",
+      "source_event_id": "928-334249-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "25.3B",
+      "country": "EA",
+      "date": "2016-09-15",
+      "event": "Trade Balance  (Jul)",
+      "forecast": "25.0B",
+      "previous": "29.2B",
+      "source_event_id": "287-334251-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.8%",
+      "country": "EA",
+      "date": "2016-09-15",
+      "event": "Core CPI (YoY) (Aug)",
+      "forecast": "0.8%",
+      "previous": "0.8%",
+      "source_event_id": "317-334333-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.3%",
+      "country": "EA",
+      "date": "2016-09-15",
+      "event": "Core CPI (MoM) (Aug)",
+      "forecast": null,
+      "previous": "-0.7%",
+      "source_event_id": "922-334246-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.1%",
+      "country": "EA",
+      "date": "2016-09-15",
+      "event": "CPI ex Tobacco (MoM) (Aug)",
+      "forecast": null,
+      "previous": "-0.6%",
+      "source_event_id": "938-334247-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.2%",
+      "country": "EA",
+      "date": "2016-09-15",
+      "event": "CPI ex Tobacco (YoY) (Aug)",
+      "forecast": null,
+      "previous": "0.1%",
+      "source_event_id": "939-334248-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.90%",
+      "country": "EA",
+      "date": "2016-09-16",
+      "event": "Wages in euro zone (YoY) (Q2)",
+      "forecast": null,
+      "previous": "1.70%",
+      "source_event_id": "1577-334306-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.00%",
+      "country": "EA",
+      "date": "2016-09-16",
+      "event": "Labor Cost Index (YoY) (Q2)",
+      "forecast": "1.50%",
+      "previous": "1.60%",
+      "source_event_id": "187-334307-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-81.5K",
+      "country": "EA",
+      "date": "2016-09-16",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-92.6K",
+      "source_event_id": "1611-335122-EuropeanUnion-2",
+      "time": "20:30"
+    },
+    {
+      "actual": "34.8%",
+      "country": "EA",
+      "date": "2016-09-19",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "21.2%",
+      "source_event_id": "1155-335216-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "21.0B",
+      "country": "EA",
+      "date": "2016-09-19",
+      "event": "Current Account  (Jul)",
+      "forecast": "27.2B",
+      "previous": "29.5B",
+      "source_event_id": "78-334400-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "31.5B",
+      "country": "EA",
+      "date": "2016-09-19",
+      "event": "Current Account n.s.a.  (Jul)",
+      "forecast": null,
+      "previous": "39.1B",
+      "source_event_id": "1054-334401-EuropeanUnion-2",
+      "time": "09:00"
+    },
+    {
+      "actual": "72.1B",
+      "country": "EA",
+      "date": "2016-09-19",
+      "event": "Net Investment Flow  (Jul)",
+      "forecast": null,
+      "previous": "6.0B",
+      "source_event_id": "1381-334402-EuropeanUnion-3",
+      "time": "09:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-09-22",
+      "event": "ECB Economic Bulletin",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "318-335248-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "45.3B",
+      "country": "EA",
+      "date": "2016-09-22",
+      "event": "ECB LTRO",
+      "forecast": null,
+      "previous": "399.3B",
+      "source_event_id": "1690-339902-EuropeanUnion-1",
+      "time": "10:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-09-22",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-335407-EuropeanUnion-2",
+      "time": "14:00"
+    },
+    {
+      "actual": "-8.2",
+      "country": "EA",
+      "date": "2016-09-22",
+      "event": "Consumer Confidence  (Sep)",
+      "forecast": "-8.2",
+      "previous": "-8.5",
+      "source_event_id": "49-334547-EuropeanUnion-3",
+      "time": "15:00"
+    },
+    {
+      "actual": "-85.0K",
+      "country": "EA",
+      "date": "2016-09-23",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-81.5K",
+      "source_event_id": "1611-335392-EuropeanUnion-0",
+      "time": "20:30"
+    },
+    {
+      "actual": "26.2%",
+      "country": "EA",
+      "date": "2016-09-26",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "34.8%",
+      "source_event_id": "1155-335577-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-09-26",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-335741-EuropeanUnion-1",
+      "time": "15:05"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-09-26",
+      "event": "ECB's Nowotny Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1587-335745-EuropeanUnion-2",
+      "time": "17:00"
+    },
+    {
+      "actual": "5.1%",
+      "country": "EA",
+      "date": "2016-09-27",
+      "event": "M3 Money Supply (YoY) (Aug)",
+      "forecast": "4.9%",
+      "previous": "4.8%",
+      "source_event_id": "198-334749-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "1.8%",
+      "country": "EA",
+      "date": "2016-09-27",
+      "event": "Private Sector Loans (YoY)",
+      "forecast": "1.9%",
+      "previous": "1.8%",
+      "source_event_id": "382-335595-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-09-28",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-335872-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-09-28",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-335755-EuropeanUnion-1",
+      "time": "14:30"
+    },
+    {
+      "actual": "0.0",
+      "country": "EA",
+      "date": "2016-09-29",
+      "event": "Selling Price Expectations  (Sep)",
+      "forecast": null,
+      "previous": "-0.8",
+      "source_event_id": "1572-334844-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "4.7",
+      "country": "EA",
+      "date": "2016-09-29",
+      "event": "Consumer Inflation Expectation  (Sep)",
+      "forecast": null,
+      "previous": "3.3",
+      "source_event_id": "920-334845-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.40",
+      "country": "EA",
+      "date": "2016-09-29",
+      "event": "Business Climate  (Sep)",
+      "forecast": "0.10",
+      "previous": "0.02",
+      "source_event_id": "918-334846-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "-2.0",
+      "country": "EA",
+      "date": "2016-09-29",
+      "event": "Industrial Sentiment  (Sep)",
+      "forecast": "-4.0",
+      "previous": "-4.0",
+      "source_event_id": "919-334847-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "-8.0",
+      "country": "EA",
+      "date": "2016-09-29",
+      "event": "Consumer Confidence  (Sep)",
+      "forecast": "-8.0",
+      "previous": "-8.5",
+      "source_event_id": "49-334848-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "104.9",
+      "country": "EA",
+      "date": "2016-09-29",
+      "event": "Business and Consumer Survey  (Sep)",
+      "forecast": "103.5",
+      "previous": "103.5",
+      "source_event_id": "534-334849-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "10.0",
+      "country": "EA",
+      "date": "2016-09-29",
+      "event": "Services Sentiment  (Sep)",
+      "forecast": "10.0",
+      "previous": "10.0",
+      "source_event_id": "1418-334850-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.4%",
+      "country": "EA",
+      "date": "2016-09-30",
+      "event": "CPI (YoY) (Sep)",
+      "forecast": "0.4%",
+      "previous": "0.2%",
+      "source_event_id": "68-334950-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "10.1%",
+      "country": "EA",
+      "date": "2016-09-30",
+      "event": "Unemployment Rate  (Aug)",
+      "forecast": "10.0%",
+      "previous": "10.1%",
+      "source_event_id": "299-334952-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.8%",
+      "country": "EA",
+      "date": "2016-09-30",
+      "event": "Core CPI (YoY)",
+      "forecast": "0.9%",
+      "previous": "0.8%",
+      "source_event_id": "317-335607-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "-76.0K",
+      "country": "EA",
+      "date": "2016-09-30",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-85.0K",
+      "source_event_id": "1611-335731-EuropeanUnion-3",
+      "time": "20:30"
+    },
+    {
+      "actual": "-0.2%",
+      "country": "EA",
+      "date": "2016-10-04",
+      "event": "PPI (MoM) (Aug)",
+      "forecast": "-0.1%",
+      "previous": "0.3%",
+      "source_event_id": "237-335072-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "-2.1%",
+      "country": "EA",
+      "date": "2016-10-04",
+      "event": "PPI (YoY) (Aug)",
+      "forecast": "-2.1%",
+      "previous": "-2.6%",
+      "source_event_id": "935-335073-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "28.6%",
+      "country": "EA",
+      "date": "2016-10-05",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "26.2%",
+      "source_event_id": "1155-335933-EuropeanUnion-0",
+      "time": "07:00"
+    },
+    {
+      "actual": "-0.1%",
+      "country": "EA",
+      "date": "2016-10-05",
+      "event": "Retail Sales (MoM) (Aug)",
+      "forecast": "-0.3%",
+      "previous": "0.3%",
+      "source_event_id": "255-335176-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.6%",
+      "country": "EA",
+      "date": "2016-10-05",
+      "event": "Retail Sales (YoY) (Aug)",
+      "forecast": "1.5%",
+      "previous": "1.8%",
+      "source_event_id": "936-335177-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-10-06",
+      "event": "ECB Publishes Account of Monetary Policy Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1610-335970-EuropeanUnion-0",
+      "time": "12:30"
+    },
+    {
+      "actual": "-82.1K",
+      "country": "EA",
+      "date": "2016-10-07",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-76.0K",
+      "source_event_id": "1611-336074-EuropeanUnion-0",
+      "time": "20:30"
+    },
+    {
+      "actual": "26.6%",
+      "country": "EA",
+      "date": "2016-10-10",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "28.6%",
+      "source_event_id": "1155-336253-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "8.5",
+      "country": "EA",
+      "date": "2016-10-10",
+      "event": "Sentix Investor Confidence  (Oct)",
+      "forecast": "6.3",
+      "previous": "5.6",
+      "source_event_id": "268-335449-EuropeanUnion-1",
+      "time": "09:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-10-10",
+      "event": "Eurogroup Meetings",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1643-336427-EuropeanUnion-2",
+      "time": "14:00"
+    },
+    {
+      "actual": "12.3",
+      "country": "EA",
+      "date": "2016-10-11",
+      "event": "ZEW Economic Sentiment",
+      "forecast": "6.3",
+      "previous": "5.4",
+      "source_event_id": "310-336269-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-10-11",
+      "event": "EU Finance Ministers Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1648-336561-EuropeanUnion-1",
+      "time": "14:00"
+    },
+    {
+      "actual": "1.6%",
+      "country": "EA",
+      "date": "2016-10-12",
+      "event": "Industrial Production (MoM) (Aug)",
+      "forecast": "1.5%",
+      "previous": "-0.7%",
+      "source_event_id": "160-335521-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.8%",
+      "country": "EA",
+      "date": "2016-10-12",
+      "event": "Industrial Production (YoY) (Aug)",
+      "forecast": "1.1%",
+      "previous": "-0.5%",
+      "source_event_id": "931-335522-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "18.4B",
+      "country": "EA",
+      "date": "2016-10-14",
+      "event": "Trade Balance  (Aug)",
+      "forecast": "15.3B",
+      "previous": "25.3B",
+      "source_event_id": "287-335682-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "-93.5K",
+      "country": "EA",
+      "date": "2016-10-14",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-82.1K",
+      "source_event_id": "1611-336417-EuropeanUnion-1",
+      "time": "20:30"
+    },
+    {
+      "actual": "0.4%",
+      "country": "EA",
+      "date": "2016-10-17",
+      "event": "CPI (YoY) (Sep)",
+      "forecast": "0.4%",
+      "previous": "0.4%",
+      "source_event_id": "68-335815-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.8%",
+      "country": "EA",
+      "date": "2016-10-17",
+      "event": "Core CPI (YoY) (Sep)",
+      "forecast": "0.8%",
+      "previous": "0.8%",
+      "source_event_id": "317-335810-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.4%",
+      "country": "EA",
+      "date": "2016-10-17",
+      "event": "CPI (MoM) (Sep)",
+      "forecast": "0.4%",
+      "previous": "0.1%",
+      "source_event_id": "928-335814-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.5%",
+      "country": "EA",
+      "date": "2016-10-17",
+      "event": "Core CPI (MoM) (Sep)",
+      "forecast": null,
+      "previous": "0.3%",
+      "source_event_id": "922-335811-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.4%",
+      "country": "EA",
+      "date": "2016-10-17",
+      "event": "CPI ex Tobacco (MoM) (Sep)",
+      "forecast": null,
+      "previous": "0.1%",
+      "source_event_id": "938-335812-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.4%",
+      "country": "EA",
+      "date": "2016-10-17",
+      "event": "CPI ex Tobacco (YoY) (Sep)",
+      "forecast": null,
+      "previous": "0.2%",
+      "source_event_id": "939-335813-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-10-17",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-336786-EuropeanUnion-6",
+      "time": "18:35"
+    },
+    {
+      "actual": "30.8%",
+      "country": "EA",
+      "date": "2016-10-18",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "26.6%",
+      "source_event_id": "1155-336541-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": "29.7B",
+      "country": "EA",
+      "date": "2016-10-20",
+      "event": "Current Account  (Aug)",
+      "forecast": "24.3B",
+      "previous": "27.7B",
+      "source_event_id": "78-335913-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "23.6B",
+      "country": "EA",
+      "date": "2016-10-20",
+      "event": "Current Account n.s.a.  (Aug)",
+      "forecast": null,
+      "previous": "33.8B",
+      "source_event_id": "1054-335914-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "79.8B",
+      "country": "EA",
+      "date": "2016-10-20",
+      "event": "Net Investment Flow  (Aug)",
+      "forecast": null,
+      "previous": "80.9B",
+      "source_event_id": "1381-335915-EuropeanUnion-2",
+      "time": "09:00"
+    },
+    {
+      "actual": "0.00%",
+      "country": "EA",
+      "date": "2016-10-20",
+      "event": "ECB Interest Rate Decision  (Oct)",
+      "forecast": "0.00%",
+      "previous": "0.00%",
+      "source_event_id": "164-335978-EuropeanUnion-3",
+      "time": "12:45"
+    },
+    {
+      "actual": "-0.40%",
+      "country": "EA",
+      "date": "2016-10-20",
+      "event": "Deposit Facility Rate",
+      "forecast": "-0.40%",
+      "previous": "-0.40%",
+      "source_event_id": "1655-336806-EuropeanUnion-4",
+      "time": "12:45"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-10-20",
+      "event": "ECB Press Conference",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "396-336660-EuropeanUnion-5",
+      "time": "13:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-10-20",
+      "event": "EU Leaders Summit",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1647-336805-EuropeanUnion-6",
+      "time": "17:00"
+    },
+    {
+      "actual": "-8.0",
+      "country": "EA",
+      "date": "2016-10-21",
+      "event": "Consumer Confidence  (Oct)",
+      "forecast": "-8.0",
+      "previous": "-8.2",
+      "source_event_id": "49-336043-EuropeanUnion-0",
+      "time": "15:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-10-21",
+      "event": "EU Leaders Summit",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1647-336809-EuropeanUnion-1",
+      "time": "17:00"
+    },
+    {
+      "actual": "-109.3K",
+      "country": "EA",
+      "date": "2016-10-21",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-93.5K",
+      "source_event_id": "1611-336775-EuropeanUnion-2",
+      "time": "20:30"
+    },
+    {
+      "actual": "33.4%",
+      "country": "EA",
+      "date": "2016-10-25",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "30.8%",
+      "source_event_id": "1155-336926-EuropeanUnion-0",
+      "time": "07:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-10-25",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-337222-EuropeanUnion-1",
+      "time": "16:30"
+    },
+    {
+      "actual": "5.0%",
+      "country": "EA",
+      "date": "2016-10-27",
+      "event": "M3 Money Supply (YoY) (Sep)",
+      "forecast": "5.1%",
+      "previous": "5.1%",
+      "source_event_id": "198-336233-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "1.8%",
+      "country": "EA",
+      "date": "2016-10-27",
+      "event": "Private Sector Loans (YoY)",
+      "forecast": "1.9%",
+      "previous": "1.8%",
+      "source_event_id": "382-336953-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "3.2",
+      "country": "EA",
+      "date": "2016-10-28",
+      "event": "Selling Price Expectations  (Oct)",
+      "forecast": null,
+      "previous": "0.0",
+      "source_event_id": "1572-337179-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "4.3",
+      "country": "EA",
+      "date": "2016-10-28",
+      "event": "Consumer Inflation Expectation  (Oct)",
+      "forecast": null,
+      "previous": "4.7",
+      "source_event_id": "920-337180-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.60",
+      "country": "EA",
+      "date": "2016-10-28",
+      "event": "Business Climate  (Oct)",
+      "forecast": "0.40",
+      "previous": "0.40",
+      "source_event_id": "918-337181-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "-1.0",
+      "country": "EA",
+      "date": "2016-10-28",
+      "event": "Industrial Sentiment  (Oct)",
+      "forecast": "-2.0",
+      "previous": "-2.0",
+      "source_event_id": "919-337182-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "-8.0",
+      "country": "EA",
+      "date": "2016-10-28",
+      "event": "Consumer Confidence  (Oct)",
+      "forecast": "-8.0",
+      "previous": "-8.2",
+      "source_event_id": "49-337183-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "106.3",
+      "country": "EA",
+      "date": "2016-10-28",
+      "event": "Business and Consumer Survey  (Oct)",
+      "forecast": "104.8",
+      "previous": "104.9",
+      "source_event_id": "534-337184-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "12.0",
+      "country": "EA",
+      "date": "2016-10-28",
+      "event": "Services Sentiment  (Oct)",
+      "forecast": "10.0",
+      "previous": "10.0",
+      "source_event_id": "1418-337185-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": "-123.9K",
+      "country": "EA",
+      "date": "2016-10-28",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-109.3K",
+      "source_event_id": "1611-336998-EuropeanUnion-7",
+      "time": "20:30"
+    },
+    {
+      "actual": "27.4%",
+      "country": "EA",
+      "date": "2016-10-31",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "33.4%",
+      "source_event_id": "1155-337434-EuropeanUnion-0",
+      "time": "06:30"
+    },
+    {
+      "actual": "0.5%",
+      "country": "EA",
+      "date": "2016-10-31",
+      "event": "CPI (YoY) (Oct)",
+      "forecast": "0.5%",
+      "previous": "0.4%",
+      "source_event_id": "68-336495-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.3%",
+      "country": "EA",
+      "date": "2016-10-31",
+      "event": "GDP (QoQ) (Q3)",
+      "forecast": "0.3%",
+      "previous": "0.3%",
+      "source_event_id": "120-337324-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.6%",
+      "country": "EA",
+      "date": "2016-10-31",
+      "event": "GDP (YoY) (Q3)",
+      "forecast": "1.6%",
+      "previous": "1.6%",
+      "source_event_id": "925-337325-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.8%",
+      "country": "EA",
+      "date": "2016-10-31",
+      "event": "Core CPI (YoY) (Oct)",
+      "forecast": "0.8%",
+      "previous": "0.8%",
+      "source_event_id": "317-337398-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-11-03",
+      "event": "ECB Economic Bulletin",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "318-337464-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "10.0%",
+      "country": "EA",
+      "date": "2016-11-03",
+      "event": "Unemployment Rate  (Sep)",
+      "forecast": "10.0%",
+      "previous": "10.0%",
+      "source_event_id": "299-336635-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.1%",
+      "country": "EA",
+      "date": "2016-11-04",
+      "event": "PPI (MoM) (Sep)",
+      "forecast": "-0.1%",
+      "previous": "-0.2%",
+      "source_event_id": "237-336702-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "-1.5%",
+      "country": "EA",
+      "date": "2016-11-04",
+      "event": "PPI (YoY) (Sep)",
+      "forecast": "-1.8%",
+      "previous": "-1.9%",
+      "source_event_id": "935-336703-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-137.4K",
+      "country": "EA",
+      "date": "2016-11-04",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-123.9K",
+      "source_event_id": "1611-337565-EuropeanUnion-2",
+      "time": "19:30"
+    },
+    {
+      "actual": "20.5%",
+      "country": "EA",
+      "date": "2016-11-07",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "27.4%",
+      "source_event_id": "1155-337709-EuropeanUnion-0",
+      "time": "06:30"
+    },
+    {
+      "actual": "13.1",
+      "country": "EA",
+      "date": "2016-11-07",
+      "event": "Sentix Investor Confidence  (Nov)",
+      "forecast": "9.0",
+      "previous": "8.5",
+      "source_event_id": "268-336845-EuropeanUnion-1",
+      "time": "09:30"
+    },
+    {
+      "actual": "-0.2%",
+      "country": "EA",
+      "date": "2016-11-07",
+      "event": "Retail Sales (MoM) (Sep)",
+      "forecast": "-0.3%",
+      "previous": "-0.2%",
+      "source_event_id": "255-336847-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.1%",
+      "country": "EA",
+      "date": "2016-11-07",
+      "event": "Retail Sales (YoY) (Sep)",
+      "forecast": "1.3%",
+      "previous": "1.2%",
+      "source_event_id": "936-336848-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-11-07",
+      "event": "Eurogroup Meetings",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1643-337907-EuropeanUnion-4",
+      "time": "13:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-11-08",
+      "event": "EU Finance Ministers Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1648-337913-EuropeanUnion-0",
+      "time": "13:00"
+    },
+    {
+      "actual": "-0.8%",
+      "country": "EA",
+      "date": "2016-11-14",
+      "event": "Industrial Production (MoM) (Sep)",
+      "forecast": "-1.0%",
+      "previous": "1.8%",
+      "source_event_id": "160-337255-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.2%",
+      "country": "EA",
+      "date": "2016-11-14",
+      "event": "Industrial Production (YoY) (Sep)",
+      "forecast": "1.0%",
+      "previous": "2.2%",
+      "source_event_id": "931-337256-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-11-14",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-338244-EuropeanUnion-2",
+      "time": "15:00"
+    },
+    {
+      "actual": "-129.3K",
+      "country": "EA",
+      "date": "2016-11-14",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-137.4K",
+      "source_event_id": "1611-337892-EuropeanUnion-3",
+      "time": "20:30"
+    },
+    {
+      "actual": "39.1%",
+      "country": "EA",
+      "date": "2016-11-15",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "20.5%",
+      "source_event_id": "1155-338317-EuropeanUnion-0",
+      "time": "06:00"
+    },
+    {
+      "actual": "26.5B",
+      "country": "EA",
+      "date": "2016-11-15",
+      "event": "Trade Balance  (Sep)",
+      "forecast": "22.5B",
+      "previous": "18.4B",
+      "source_event_id": "287-337326-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.3%",
+      "country": "EA",
+      "date": "2016-11-15",
+      "event": "GDP (QoQ) (Q3)",
+      "forecast": "0.3%",
+      "previous": "0.3%",
+      "source_event_id": "120-337608-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.6%",
+      "country": "EA",
+      "date": "2016-11-15",
+      "event": "GDP (YoY) (Q3)",
+      "forecast": "1.6%",
+      "previous": "1.6%",
+      "source_event_id": "925-337609-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "15.8",
+      "country": "EA",
+      "date": "2016-11-15",
+      "event": "ZEW Economic Sentiment",
+      "forecast": "14.3",
+      "previous": "12.3",
+      "source_event_id": "310-338264-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.5%",
+      "country": "EA",
+      "date": "2016-11-17",
+      "event": "CPI (YoY) (Oct)",
+      "forecast": "0.5%",
+      "previous": "0.5%",
+      "source_event_id": "68-337402-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.2%",
+      "country": "EA",
+      "date": "2016-11-17",
+      "event": "CPI (MoM) (Oct)",
+      "forecast": "0.3%",
+      "previous": "0.4%",
+      "source_event_id": "928-337399-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.8%",
+      "country": "EA",
+      "date": "2016-11-17",
+      "event": "Core CPI (YoY) (Oct)",
+      "forecast": "0.8%",
+      "previous": "0.8%",
+      "source_event_id": "317-337542-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.1%",
+      "country": "EA",
+      "date": "2016-11-17",
+      "event": "Core CPI (MoM) (Oct)",
+      "forecast": null,
+      "previous": "0.5%",
+      "source_event_id": "922-337397-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.3%",
+      "country": "EA",
+      "date": "2016-11-17",
+      "event": "CPI ex Tobacco (MoM) (Oct)",
+      "forecast": null,
+      "previous": "0.4%",
+      "source_event_id": "938-337400-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.5%",
+      "country": "EA",
+      "date": "2016-11-17",
+      "event": "CPI ex Tobacco (YoY) (Oct)",
+      "forecast": null,
+      "previous": "0.4%",
+      "source_event_id": "939-337401-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-11-17",
+      "event": "ECB Publishes Account of Monetary Policy Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1610-338275-EuropeanUnion-6",
+      "time": "12:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-11-18",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-338290-EuropeanUnion-0",
+      "time": "08:30"
+    },
+    {
+      "actual": "25.3B",
+      "country": "EA",
+      "date": "2016-11-18",
+      "event": "Current Account  (Sep)",
+      "forecast": "31.3B",
+      "previous": "29.1B",
+      "source_event_id": "78-337506-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "29.8B",
+      "country": "EA",
+      "date": "2016-11-18",
+      "event": "Current Account n.s.a.  (Sep)",
+      "forecast": null,
+      "previous": "22.9B",
+      "source_event_id": "1054-337507-EuropeanUnion-2",
+      "time": "09:00"
+    },
+    {
+      "actual": "53.0B",
+      "country": "EA",
+      "date": "2016-11-18",
+      "event": "Net Investment Flow  (Sep)",
+      "forecast": null,
+      "previous": "80.7B",
+      "source_event_id": "1381-337508-EuropeanUnion-3",
+      "time": "09:00"
+    },
+    {
+      "actual": "-119.2K",
+      "country": "EA",
+      "date": "2016-11-18",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-129.3K",
+      "source_event_id": "1611-338492-EuropeanUnion-4",
+      "time": "20:30"
+    },
+    {
+      "actual": "41.9%",
+      "country": "EA",
+      "date": "2016-11-21",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "39.1%",
+      "source_event_id": "1155-338716-EuropeanUnion-0",
+      "time": "06:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-11-21",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-338682-EuropeanUnion-1",
+      "time": "16:00"
+    },
+    {
+      "actual": "-6.1",
+      "country": "EA",
+      "date": "2016-11-22",
+      "event": "Consumer Confidence  (Nov)",
+      "forecast": "-7.8",
+      "previous": "-8.0",
+      "source_event_id": "49-337664-EuropeanUnion-0",
+      "time": "15:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-11-24",
+      "event": "ECB Financial Stability Review",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1865-387029-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "4.4%",
+      "country": "EA",
+      "date": "2016-11-28",
+      "event": "M3 Money Supply (YoY) (Oct)",
+      "forecast": "5.0%",
+      "previous": "5.0%",
+      "source_event_id": "198-337959-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "1.8%",
+      "country": "EA",
+      "date": "2016-11-28",
+      "event": "Private Sector Loans (YoY)",
+      "forecast": "1.9%",
+      "previous": "1.8%",
+      "source_event_id": "382-339021-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-11-28",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-339022-EuropeanUnion-2",
+      "time": "14:00"
+    },
+    {
+      "actual": "-119.3K",
+      "country": "EA",
+      "date": "2016-11-28",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-119.2K",
+      "source_event_id": "1611-338730-EuropeanUnion-3",
+      "time": "20:30"
+    },
+    {
+      "actual": "37.1%",
+      "country": "EA",
+      "date": "2016-11-29",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "41.9%",
+      "source_event_id": "1155-339069-EuropeanUnion-0",
+      "time": "06:30"
+    },
+    {
+      "actual": "4.8",
+      "country": "EA",
+      "date": "2016-11-29",
+      "event": "Selling Price Expectations  (Nov)",
+      "forecast": null,
+      "previous": "3.5",
+      "source_event_id": "1572-339094-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "6.3",
+      "country": "EA",
+      "date": "2016-11-29",
+      "event": "Consumer Inflation Expectation  (Nov)",
+      "forecast": null,
+      "previous": "4.3",
+      "source_event_id": "920-339095-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.40",
+      "country": "EA",
+      "date": "2016-11-29",
+      "event": "Business Climate  (Nov)",
+      "forecast": "0.60",
+      "previous": "0.60",
+      "source_event_id": "918-339096-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "-1.0",
+      "country": "EA",
+      "date": "2016-11-29",
+      "event": "Industrial Sentiment  (Nov)",
+      "forecast": "-1.0",
+      "previous": "-0.6",
+      "source_event_id": "919-339097-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "-6.0",
+      "country": "EA",
+      "date": "2016-11-29",
+      "event": "Consumer Confidence  (Nov)",
+      "forecast": "-6.0",
+      "previous": "-8.0",
+      "source_event_id": "49-339098-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "106.5",
+      "country": "EA",
+      "date": "2016-11-29",
+      "event": "Business and Consumer Survey  (Nov)",
+      "forecast": "107.0",
+      "previous": "106.4",
+      "source_event_id": "534-339099-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": "12.0",
+      "country": "EA",
+      "date": "2016-11-29",
+      "event": "Services Sentiment  (Nov)",
+      "forecast": "13.0",
+      "previous": "12.0",
+      "source_event_id": "1418-339100-EuropeanUnion-7",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.6%",
+      "country": "EA",
+      "date": "2016-11-30",
+      "event": "CPI (YoY) (Nov)",
+      "forecast": "0.6%",
+      "previous": "0.5%",
+      "source_event_id": "68-338074-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.8%",
+      "country": "EA",
+      "date": "2016-11-30",
+      "event": "Core CPI (YoY)",
+      "forecast": "0.8%",
+      "previous": "0.8%",
+      "source_event_id": "317-339042-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-11-30",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-339043-EuropeanUnion-2",
+      "time": "12:30"
+    },
+    {
+      "actual": "9.8%",
+      "country": "EA",
+      "date": "2016-12-01",
+      "event": "Unemployment Rate  (Oct)",
+      "forecast": "10.0%",
+      "previous": "9.9%",
+      "source_event_id": "299-338162-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.8%",
+      "country": "EA",
+      "date": "2016-12-02",
+      "event": "PPI (MoM) (Oct)",
+      "forecast": "0.2%",
+      "previous": "0.1%",
+      "source_event_id": "237-338197-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.4%",
+      "country": "EA",
+      "date": "2016-12-02",
+      "event": "PPI (YoY) (Oct)",
+      "forecast": "-1.0%",
+      "previous": "-1.5%",
+      "source_event_id": "935-338198-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-119.2K",
+      "country": "EA",
+      "date": "2016-12-02",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-119.3K",
+      "source_event_id": "1611-339138-EuropeanUnion-2",
+      "time": "20:30"
+    },
+    {
+      "actual": "33.8%",
+      "country": "EA",
+      "date": "2016-12-05",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "37.1%",
+      "source_event_id": "1155-339425-EuropeanUnion-0",
+      "time": "06:30"
+    },
+    {
+      "actual": "10.0",
+      "country": "EA",
+      "date": "2016-12-05",
+      "event": "Sentix Investor Confidence  (Dec)",
+      "forecast": "13.1",
+      "previous": "13.1",
+      "source_event_id": "268-338371-EuropeanUnion-1",
+      "time": "09:30"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-12-05",
+      "event": "EU Finance Ministers Meeting",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1648-339449-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.1%",
+      "country": "EA",
+      "date": "2016-12-05",
+      "event": "Retail Sales (MoM) (Oct)",
+      "forecast": "0.8%",
+      "previous": "-0.4%",
+      "source_event_id": "255-338372-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "2.4%",
+      "country": "EA",
+      "date": "2016-12-05",
+      "event": "Retail Sales (YoY) (Oct)",
+      "forecast": "1.7%",
+      "previous": "1.0%",
+      "source_event_id": "936-338373-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-12-05",
+      "event": "Eurogroup Meetings",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1643-339422-EuropeanUnion-5",
+      "time": "13:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-12-05",
+      "event": "ECB President Draghi Speaks",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "565-339387-EuropeanUnion-6",
+      "time": "14:00"
+    },
+    {
+      "actual": "0.3%",
+      "country": "EA",
+      "date": "2016-12-06",
+      "event": "GDP (QoQ) (Q3)",
+      "forecast": "0.3%",
+      "previous": "0.3%",
+      "source_event_id": "120-338422-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.7%",
+      "country": "EA",
+      "date": "2016-12-06",
+      "event": "GDP (YoY) (Q3)",
+      "forecast": "1.6%",
+      "previous": "1.6%",
+      "source_event_id": "925-338423-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.00%",
+      "country": "EA",
+      "date": "2016-12-08",
+      "event": "ECB Interest Rate Decision  (Dec)",
+      "forecast": "0.00%",
+      "previous": "0.00%",
+      "source_event_id": "164-338572-EuropeanUnion-0",
+      "time": "12:45"
+    },
+    {
+      "actual": "-0.40%",
+      "country": "EA",
+      "date": "2016-12-08",
+      "event": "Deposit Facility Rate",
+      "forecast": "-0.40%",
+      "previous": "-0.40%",
+      "source_event_id": "1655-339450-EuropeanUnion-1",
+      "time": "12:45"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-12-08",
+      "event": "ECB Press Conference",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "396-339418-EuropeanUnion-2",
+      "time": "13:30"
+    },
+    {
+      "actual": "-114.6K",
+      "country": "EA",
+      "date": "2016-12-09",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-119.2K",
+      "source_event_id": "1611-339440-EuropeanUnion-0",
+      "time": "20:30"
+    },
+    {
+      "actual": "39.7%",
+      "country": "EA",
+      "date": "2016-12-12",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "33.8%",
+      "source_event_id": "1155-339845-EuropeanUnion-0",
+      "time": "08:15"
+    },
+    {
+      "actual": "18.1",
+      "country": "EA",
+      "date": "2016-12-13",
+      "event": "ZEW Economic Sentiment",
+      "forecast": "16.5",
+      "previous": "15.8",
+      "source_event_id": "310-339822-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.2%",
+      "country": "EA",
+      "date": "2016-12-13",
+      "event": "Employment Change (QoQ) (Q3)",
+      "forecast": "0.3%",
+      "previous": "0.4%",
+      "source_event_id": "96-338815-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.2%",
+      "country": "EA",
+      "date": "2016-12-13",
+      "event": "Employment Change (YoY) (Q3)",
+      "forecast": null,
+      "previous": "1.4%",
+      "source_event_id": "924-338816-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.1%",
+      "country": "EA",
+      "date": "2016-12-14",
+      "event": "Industrial Production (MoM) (Oct)",
+      "forecast": "0.2%",
+      "previous": "-0.9%",
+      "source_event_id": "160-338868-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.6%",
+      "country": "EA",
+      "date": "2016-12-14",
+      "event": "Industrial Production (YoY) (Oct)",
+      "forecast": "0.8%",
+      "previous": "1.3%",
+      "source_event_id": "931-338869-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "62.2B",
+      "country": "EA",
+      "date": "2016-12-15",
+      "event": "ECB LTRO",
+      "forecast": null,
+      "previous": "45.3B",
+      "source_event_id": "1690-339873-EuropeanUnion-0",
+      "time": "10:30"
+    },
+    {
+      "actual": "0.6%",
+      "country": "EA",
+      "date": "2016-12-16",
+      "event": "CPI (YoY) (Nov)",
+      "forecast": "0.6%",
+      "previous": "0.6%",
+      "source_event_id": "68-338979-EuropeanUnion-0",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.8%",
+      "country": "EA",
+      "date": "2016-12-16",
+      "event": "Core CPI (YoY) (Nov)",
+      "forecast": "0.8%",
+      "previous": "0.8%",
+      "source_event_id": "317-338975-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.1%",
+      "country": "EA",
+      "date": "2016-12-16",
+      "event": "CPI (MoM) (Nov)",
+      "forecast": "-0.1%",
+      "previous": "0.2%",
+      "source_event_id": "928-338978-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "20.1B",
+      "country": "EA",
+      "date": "2016-12-16",
+      "event": "Trade Balance  (Oct)",
+      "forecast": "29.0B",
+      "previous": "26.5B",
+      "source_event_id": "287-338981-EuropeanUnion-3",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.2%",
+      "country": "EA",
+      "date": "2016-12-16",
+      "event": "Core CPI (MoM) (Nov)",
+      "forecast": null,
+      "previous": "0.1%",
+      "source_event_id": "922-338976-EuropeanUnion-4",
+      "time": "10:00"
+    },
+    {
+      "actual": "-0.1%",
+      "country": "EA",
+      "date": "2016-12-16",
+      "event": "CPI ex Tobacco (MoM) (Nov)",
+      "forecast": null,
+      "previous": "0.3%",
+      "source_event_id": "938-338977-EuropeanUnion-5",
+      "time": "10:00"
+    },
+    {
+      "actual": "0.5%",
+      "country": "EA",
+      "date": "2016-12-16",
+      "event": "CPI ex Tobacco (YoY) (Nov)",
+      "forecast": null,
+      "previous": "0.5%",
+      "source_event_id": "939-338980-EuropeanUnion-6",
+      "time": "10:00"
+    },
+    {
+      "actual": "-87.5K",
+      "country": "EA",
+      "date": "2016-12-16",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-114.6K",
+      "source_event_id": "1611-339860-EuropeanUnion-7",
+      "time": "20:30"
+    },
+    {
+      "actual": "42.3%",
+      "country": "EA",
+      "date": "2016-12-19",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "39.7%",
+      "source_event_id": "1155-340106-EuropeanUnion-0",
+      "time": "06:30"
+    },
+    {
+      "actual": "1.60%",
+      "country": "EA",
+      "date": "2016-12-19",
+      "event": "Wages in euro zone (YoY) (Q3)",
+      "forecast": null,
+      "previous": "0.90%",
+      "source_event_id": "1577-339101-EuropeanUnion-1",
+      "time": "10:00"
+    },
+    {
+      "actual": "1.50%",
+      "country": "EA",
+      "date": "2016-12-19",
+      "event": "Labor Cost Index (YoY) (Q3)",
+      "forecast": null,
+      "previous": "1.00%",
+      "source_event_id": "187-339102-EuropeanUnion-2",
+      "time": "10:00"
+    },
+    {
+      "actual": "28.4B",
+      "country": "EA",
+      "date": "2016-12-20",
+      "event": "Current Account  (Oct)",
+      "forecast": "24.2B",
+      "previous": "27.7B",
+      "source_event_id": "78-339150-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "32.8B",
+      "country": "EA",
+      "date": "2016-12-20",
+      "event": "Current Account n.s.a.  (Oct)",
+      "forecast": null,
+      "previous": "32.2B",
+      "source_event_id": "1054-339152-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "65.1B",
+      "country": "EA",
+      "date": "2016-12-20",
+      "event": "Net Investment Flow  (Oct)",
+      "forecast": null,
+      "previous": "79.9B",
+      "source_event_id": "1381-339153-EuropeanUnion-2",
+      "time": "09:00"
+    },
+    {
+      "actual": "-5.1",
+      "country": "EA",
+      "date": "2016-12-21",
+      "event": "Consumer Confidence  (Dec)",
+      "forecast": "-6.0",
+      "previous": "-6.1",
+      "source_event_id": "49-339210-EuropeanUnion-0",
+      "time": "15:00"
+    },
+    {
+      "actual": null,
+      "country": "EA",
+      "date": "2016-12-22",
+      "event": "ECB Economic Bulletin",
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "318-340095-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "-78.0K",
+      "country": "EA",
+      "date": "2016-12-23",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-87.5K",
+      "source_event_id": "1611-340119-EuropeanUnion-0",
+      "time": "20:30"
+    },
+    {
+      "actual": "35.8%",
+      "country": "EA",
+      "date": "2016-12-26",
+      "event": "Investing.com EUR/USD Index",
+      "forecast": null,
+      "previous": "42.3%",
+      "source_event_id": "1155-340424-EuropeanUnion-0",
+      "time": "06:30"
+    },
+    {
+      "actual": "4.8%",
+      "country": "EA",
+      "date": "2016-12-29",
+      "event": "M3 Money Supply (YoY) (Nov)",
+      "forecast": "4.4%",
+      "previous": "4.4%",
+      "source_event_id": "198-339688-EuropeanUnion-0",
+      "time": "09:00"
+    },
+    {
+      "actual": "1.9%",
+      "country": "EA",
+      "date": "2016-12-29",
+      "event": "Private Sector Loans (YoY)",
+      "forecast": "1.9%",
+      "previous": "1.8%",
+      "source_event_id": "382-340405-EuropeanUnion-1",
+      "time": "09:00"
+    },
+    {
+      "actual": "-69.4K",
+      "country": "EA",
+      "date": "2016-12-30",
+      "event": "CFTC EUR speculative net positions",
+      "forecast": null,
+      "previous": "-78.0K",
+      "source_event_id": "1611-340437-EuropeanUnion-0",
+      "time": "20:30"
+    }
+  ],
+  "source": "investing",
+  "timezone": "GMT (calendar display)"
+}

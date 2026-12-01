@@ -1,0 +1,28 @@
+{
+  "version": "nfp-compact-v1",
+  "minimumCoverage": 0.8,
+  "features": {
+    "current_consensus": {"units": "thousands", "minAge": 0, "maxAge": 0},
+    "previous_nfp": {"units": "thousands", "minAge": 1, "maxAge": 3},
+    "average_previous_3_months": {"units": "thousands", "minAge": 1, "maxAge": 3},
+    "previous_surprise": {"units": "thousands", "minAge": 1, "maxAge": 3},
+    "initial_claims_4week_avg": {"units": "thousands", "minAge": 0, "maxAge": 1},
+    "initial_claims_4week_change": {"units": "thousands", "minAge": 0, "maxAge": 1},
+    "continuing_claims_4week_avg": {"units": "thousands", "minAge": 0, "maxAge": 1},
+    "continuing_claims_4week_change": {"units": "thousands", "minAge": 0, "maxAge": 1},
+    "jolts_openings_change": {"units": "thousands", "minAge": 1, "maxAge": 3},
+    "jolts_hires_change": {"units": "thousands", "minAge": 1, "maxAge": 3},
+    "ism_mfg_employment_latest": {"units": "index", "minAge": 0, "maxAge": 1},
+    "ism_services_employment_latest": {"units": "index", "minAge": 0, "maxAge": 1},
+    "adp_current_change": {"units": "thousands", "minAge": 0, "maxAge": 0},
+    "adp_current_surprise": {"units": "thousands", "minAge": 0, "maxAge": 0},
+    "ces_aggregate_weekly_hours_change_latest": {"units": "percent", "minAge": 1, "maxAge": 3}
+  },
+  "derived": {
+    "adp_vs_consensus": ["adp_current_change", "current_consensus"],
+    "consensus_vs_trend": ["current_consensus", "average_previous_3_months"]
+  },
+  "requiredVerificationChecks": ["series", "period", "units", "publication", "extraction"],
+  "verifiers": {"manual-attestation-v1": {"kind": "manual"}},
+  "attestationBindingFields": ["feature", "value", "units", "reference_month", "source_sha256", "published_at"]
+}

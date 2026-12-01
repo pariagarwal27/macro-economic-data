@@ -15,6 +15,8 @@ export type ReleaseDriverRow = {
   history: DriverHistoryPoint[];
   rateHistory?: DriverHistoryPoint[];
   effectHistory?: DriverHistoryPoint[];
+  /** Effect-only reconciliation row; omit from component rate charts/tables. */
+  effectOnly?: boolean;
   threeMonthSaar?: number | null;
   threeMonthEffect?: number | null;
 };

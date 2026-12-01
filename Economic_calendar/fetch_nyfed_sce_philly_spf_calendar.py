@@ -231,7 +231,42 @@ def extract_calendar_release(html: str, year: int, month: int, target: str) -> d
     }
 
 
+def fetch_philadelphia_spf_release():
+    from official_calendar_http import fetch_official_text
+    from zoneinfo import ZoneInfo
+    from datetime import datetime
+    url = "https://www.philadelphiafed.org/calendar-of-events?release=survey-of-professional-forecasters"
+    html = fetch_official_text(url)
+    candidates = []
+    for line in html.splitlines():
+        if "data: {" not in line:
+            continue
+        try:
+            data = json.loads(line.split("data: ", 1)[1].strip().rstrip(","))
+        except ValueError:
+            continue
+        for result in data.get("results", []):
+            item = result.get("attributes", result)
+            if item.get("release") != "survey-of-professional-forecasters":
+                continue
+            stamp = datetime.strptime(str(item["day"]) + " " + item["month"], "%d %B %Y")
+            clock = re.search(r"(\d{1,2}):(\d{2})\s*([ap])", item.get("time", ""))
+            if not clock:
+                continue
+            hour = int(clock[1]) % 12 + (12 if clock[3] == "p" else 0)
+            stamp = stamp.replace(hour=hour, minute=int(clock[2]), tzinfo=ZoneInfo("America/New_York"))
+            if stamp > datetime.now(stamp.tzinfo):
+                candidates.append({"date": stamp.date().isoformat(), "release_at": stamp.isoformat(),
+                                   "release_time": stamp.strftime("%H:%M"), "release_name": item["title"],
+                                   "official_source": url, "official_evidence": item["title"] + " " + item["time"]})
+    if not candidates:
+        raise RuntimeError("No future SPF publication in the Philadelphia Fed calendar")
+    return min(candidates, key=lambda item: item["release_at"])
+
+
 def find_next_family_release(family: str) -> dict:
+    if family == "PHILLY_SPF":
+        return fetch_philadelphia_spf_release()
     today = date.today()
     errors = []
 
@@ -282,31 +317,29 @@ def main():
     print("  Philadelphia Fed SPF metrics: 10")
     print("\nFetching official next-release dates...\n")
 
-    print("SCE...")
-    sce_release = find_next_family_release("SCE")
-    print(f"  Survey of Consumer Expectations -> {sce_release['date']}")
-    print(f"  {sce_release['official_evidence']}")
-    print(f"  {sce_release['official_source']}")
-
-    print("\nPHILLY_SPF...")
-    spf_release = find_next_family_release("PHILLY_SPF")
-    print(f"  Survey of Professional Forecasters -> {spf_release['date']}")
-    print(f"  {spf_release['official_evidence']}")
-    print(f"  {spf_release['official_source']}")
-
-    results = (
-        attach_release_date(SCE_METRICS, sce_release)
-        + attach_release_date(PHILLY_SPF_METRICS, spf_release)
-    )
+    results = []
+    dates = {}
+    for family, metrics in (("SCE", SCE_METRICS), ("PHILLY_SPF", PHILLY_SPF_METRICS)):
+        try:
+            release = find_next_family_release(family)
+        except RuntimeError as error:
+            dates[family] = None
+            results.extend({**metric, "release_status": "source_error", "success": False,
+                            "next_release_date": None, "official_evidence": str(error)}
+                           for metric in metrics)
+            print(f"{family}: {error}")
+        else:
+            dates[family] = release["date"]
+            results.extend(attach_release_date(metrics, release))
+            print(f"{family}: {release['date']}")
+    if not any(dates.values()):
+        raise RuntimeError("Neither survey schedule could be confirmed")
 
     payload = {
         "source": "Federal Reserve System",
         "calendar_source": "Federal Reserve Bank of New York Economic Indicators Calendar",
         "fetched_at": datetime.now().isoformat(timespec="seconds"),
-        "family_release_dates": {
-            "SCE": sce_release["date"],
-            "PHILLY_SPF": spf_release["date"],
-        },
+        "family_release_dates": dates,
         "metrics": results,
     }
 
@@ -317,10 +350,6 @@ def main():
 
     print("\n--------------------------------")
     print(f"Total metrics: {len(METRICS)}")
-    print(f"Official dates: {len(results)}")
-    print("--------------------------------")
-    print(f"SCE -> {sce_release['date']} (14 metrics)")
-    print(f"PHILLY_SPF -> {spf_release['date']} (10 metrics)")
     print(f"Saved -> {OUTPUT_FILE}")
 
 

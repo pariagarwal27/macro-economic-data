@@ -28,7 +28,6 @@ import {
   gte,
   inArray,
   lt,
-  sql,
 } from "drizzle-orm";
 import { LIVE_MAP } from "@/catalog/live-map";
 import { getActiveLiveMapping, getSourceConfig, isUsCpiLsegOnlyMetric, isUsCpiMetric, shouldMergeHistoricalBackfill } from "./source-registry";
@@ -44,7 +43,9 @@ import {
   releases,
   sourceHandles,
 } from "@/db/schema";
+import { normalizeLatestObservations } from "@/db/observation-current";
 import { computeSurprise } from "@/lib/surprise";
+import { sanitizeErrorMessage } from "@/lib/sanitize-error";
 import {
   annualized3mFromIndex,
   annualized3mFromMom,
@@ -68,7 +69,6 @@ import { fetchEcbSpfRollingHistory } from "./ecb-spf-rolling";
 import { fetchOnsSeries } from "./ons";
 import { UK_RETAIL_RELEASE_IDS } from "@/lib/uk-retail";
 import {
-  fetchEcbSpfHicp1y,
   fetchEcbSpfSeries,
   fetchEcbSpfCalendarYearHistory,
   fetchEcbCesInflation1y,
@@ -81,7 +81,7 @@ import {
   fetchEcbSafeSellingPriceExpectations,
   fetchEcbSafeInputCostExpectations,
 } from "./ecb-safe";
-import { fetchBoeInflationExpectations1y, fetchBoeInflationExpectations } from "./boe-inflation-attitudes";
+import { fetchBoeInflationExpectations } from "./boe-inflation-attitudes";
 import {
   fetchBoeDmpWages,
   fetchBoeDmpSeries,
@@ -102,6 +102,8 @@ import { fetchBeaNipa, fetchBeaNipaFullHistory } from "./bea";
 import { isPceMonthlySeries } from "@/lib/pce-release";
 import { fetchAdpNational } from "./adp";
 import { fetchDolClaims } from "./dol-claims";
+import { ensureReleaseHistory } from "../db/release-history";
+import { persistPublishedRevisions } from "./published-revisions";
 import { fetchGdpNow } from "./fed-regional";
 import { fetchReleaseFeeds, mapFeedItemsToMetrics, type FeedItem } from "./rss";
 import { applyTransform, round, type RawPoint } from "./transforms";
@@ -196,6 +198,25 @@ const DDL = [
   )`,
   `CREATE UNIQUE INDEX IF NOT EXISTS nfp_forecast_input_uniq ON nfp_forecast_runs(target_month, model_id, input_hash)`,
   `CREATE INDEX IF NOT EXISTS nfp_forecast_latest_idx ON nfp_forecast_runs(target_month, created_at)`,
+  `CREATE TABLE IF NOT EXISTS nfp_direction_runs (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    target_month TEXT NOT NULL,
+    release_at TEXT NOT NULL,
+    model_id TEXT NOT NULL,
+    status TEXT NOT NULL,
+    model_status TEXT NOT NULL,
+    consensus_value REAL,
+    probability_above REAL,
+    direction_call TEXT,
+    threshold REAL NOT NULL,
+    feature_count INTEGER NOT NULL,
+    feature_total INTEGER NOT NULL,
+    input_hash TEXT NOT NULL,
+    inputs_json TEXT NOT NULL,
+    created_at TEXT NOT NULL
+  )`,
+  `CREATE UNIQUE INDEX IF NOT EXISTS nfp_direction_input_uniq ON nfp_direction_runs(target_month, model_id, input_hash)`,
+  `CREATE INDEX IF NOT EXISTS nfp_direction_latest_idx ON nfp_direction_runs(target_month, created_at)`,
   `CREATE TABLE IF NOT EXISTS calendar_events (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     source TEXT NOT NULL DEFAULT 'investing',
@@ -260,6 +281,8 @@ export async function ensureSchema(): Promise<void> {
   }
   // Existing DBs created before expected_value
   await ensureColumn("releases", "expected_value", "REAL");
+  await normalizeLatestObservations(client);
+  await ensureReleaseHistory(client);
 }
 
 export async function seedCatalog(opts?: {
@@ -317,9 +340,10 @@ export async function seedCatalog(opts?: {
   }
 
   if (!opts?.metricIds?.length && opts?.cleanupOrphans !== false) {
-    const existing = await db.select({ id: metrics.id }).from(metrics);
+    const existing = (await client.execute(`SELECT id FROM metrics WHERE id NOT IN
+      (SELECT metric_id FROM metric_period_values UNION SELECT metric_id FROM imported_release_history_metrics)`)).rows;
     for (const row of existing) {
-      if (!catalogIds.has(row.id)) {
+      if (!catalogIds.has(String(row.id))) {
         await client.execute({
           sql: "DELETE FROM observations WHERE metric_id = ?",
           args: [row.id],
@@ -394,7 +418,8 @@ function preparePoints(
   const scaled = scalePoints(metric, raw);
   const transformed = applyTransform(
     scaled,
-    effectiveTransform(metric, opts)
+    effectiveTransform(metric, opts),
+    metric.frequency
   ).map((p) => ({
     ...p,
     value: round(p.value),
@@ -761,7 +786,8 @@ async function warmLiveCaches(targets: MetricDef[] = METRICS, options?: { skipFe
     return !caches.bls.get(seriesId)?.length;
   });
   const needsCpiFallback = targets.some((metric) =>
-    !isUsCpiMetric(metric.id) && ["us-cpi-mom", "us-cpi-yoy", "us-core-cpi-mom", "us-core-cpi-yoy"].includes(metric.id)
+    metric.id === "us-cpi-mom" ||
+    (!isUsCpiMetric(metric.id) && ["us-cpi-yoy", "us-core-cpi-mom", "us-core-cpi-yoy"].includes(metric.id))
   );
   if (providers.has("bls") && needsEmpsitFallback) {
     try {
@@ -1009,6 +1035,10 @@ async function loadLiveRaw(
   metric: MetricDef,
   caches: LiveCaches
 ): Promise<{ points: RawPoint[]; note: string } | null> {
+  if (metric.id === "us-cpi-mom") {
+    const points = caches.cpiRelease?.cpiMomHistory;
+    return points?.length ? { points, note: "Official BLS CPI release page (published headline MoM)" } : null;
+  }
   const ref = getActiveLiveMapping(metric.id);
   if (!ref) {
     if (isUsCpiLsegOnlyMetric(metric.id)) return null;
@@ -1330,8 +1360,7 @@ export async function fetchOfficialLatestFromPipeline(metricId: string) {
     releaseStage: latest.releaseStage,
     releasedAt: new Date().toISOString(),
     note: live.note,
-    ...(UK_RETAIL_RELEASE_IDS.includes(metric.id) ? { history: prepared.map(point => ({ date: point.date, value: point.value })) } : {}),
-    ...(isPceMonthlySeries(metric) ? { history: prepared.map(point => ({ date: point.date, value: point.value, rawValue: point.rawValue })) } : {}),
+    history: prepared,
   };
 }
 
@@ -1745,24 +1774,21 @@ async function fetchBoeBySeriesId(seriesId: string) {
 }
 export async function runIngest(
   mode: "backfill" | "refresh",
-  opts?: { metricIds?: string[] }
+  opts?: { metricIds?: string[]; revisionsOnly?: boolean }
 ): Promise<IngestSummary> {
   await ensureSchema();
-  await seedCatalog({ metricIds: opts?.metricIds, cleanupOrphans: !opts?.metricIds?.length });
+  await seedCatalog({ metricIds: opts?.metricIds, cleanupOrphans: !opts?.revisionsOnly && !opts?.metricIds?.length });
 
   const db = getDb();
   const startedAt = new Date().toISOString();
-  await db.insert(ingestRuns).values({
+  const [runRow] = await db.insert(ingestRuns).values({
     startedAt,
     mode,
     status: "running",
     metricsProcessed: 0,
     observationsUpserted: 0,
-  });
-  const runRow = (
-    await db.select().from(ingestRuns).orderBy(desc(ingestRuns.id)).limit(1)
-  )[0];
-  const runId = runRow?.id ?? 0;
+  }).returning({ id: ingestRuns.id });
+  const runId = runRow.id;
 
   const failures: IngestSummary["failures"] = [];
   let metricsProcessed = 0;
@@ -1810,6 +1836,7 @@ export async function runIngest(
 
   if (targets.length === 0) throw new Error("No metrics matched ingest filter");
 
+  const snapshotStartedAt = new Date().toISOString();
   const liveCaches: LiveCaches =
   mode === "refresh"
     ? await warmLiveCaches(targets, { skipFeeds: targets.every(metric => EA_MARKET_METRIC_IDS.includes(metric.id)) })
@@ -1827,28 +1854,34 @@ export async function runIngest(
               live.note.includes("(change)") ||
               live.note.includes("release page");
             const rss = liveCaches.rssByMetric?.get(metric.id);
-            const count = metric.source === "dol"
-              ? await persistMetricReplace(metric, live.points, live.note, {
-                  treatAsLevel: headline,
-                  docsUrl: rss?.link ?? metric.docsUrl,
-                })
-              : await persistMetricMerge(metric, live.points, live.note, {
+            if (opts?.revisionsOnly && (live.points.length > 1 || metric.id === "us-cpi-mom")) {
+              const count = await persistPublishedRevisions(metric.id,
+                preparePoints(metric, live.points, { treatAsLevel: headline }), snapshotStartedAt, true);
+              return { ok: true as const, metricId: metric.id, count, via: "live" as const };
+            }
+            if (!opts?.revisionsOnly) {
+              const count = await persistMetricMerge(metric, live.points, live.note, {
                   treatAsLevel: headline,
                   docsUrl: rss?.link ?? metric.docsUrl,
                 });
-            return { ok: true as const, metricId: metric.id, count, via: "live" as const };
+              return { ok: true as const, metricId: metric.id, count, via: "live" as const };
+            }
           }
         } catch (err) {
-          console.warn(
-            `[live] ${metric.id} official fetch failed:`,
-            err instanceof Error ? err.message : err
-          );
+          console.warn(`[live] ${metric.id} official fetch failed:`, sanitizeErrorMessage(err));
         }
 
+        if (metric.id === "us-cpi-mom") {
+          throw new Error("BLS bulletin did not return a published headline CPI MoM rate");
+        }
+        if (opts?.revisionsOnly) {
+          const primary = await loadPrimaryOrFallback(metric, fredCache);
+          const count = await persistPublishedRevisions(metric.id, preparePoints(metric, primary.points), snapshotStartedAt, true);
+          return { ok: true as const, metricId: metric.id, count, via: primary.via === "fred" ? "fred" as const : "live" as const };
+        }
         if (metric.source === "fred") {
           const raw = await loadFredRaw(metric, fredCache);
-          const tip = raw.slice(-36);
-          const count = await persistMetricMerge(metric, tip, "FRED source (recent tip)", {
+          const count = await persistMetricMerge(metric, raw, "FRED source", {
             docsUrl: liveCaches.rssByMetric?.get(metric.id)?.link ?? metric.docsUrl,
           });
           return { ok: true as const, metricId: metric.id, count, via: "fred" as const };
@@ -1871,7 +1904,7 @@ export async function runIngest(
         via: primary.via === "primary" ? "live" as const : "fred" as const,
       };
     } catch (err) {
-      const message = err instanceof Error ? err.message : String(err);
+      const message = sanitizeErrorMessage(err);
       console.warn(`[ingest] ${metric.id}: ${message}`);
       return { ok: false as const, metricId: metric.id, error: message };
     }

@@ -1,0 +1,184 @@
+NFP FAILURE AUDIT — 18 November 2026
+
+Scope: all 20 incorrect calls in the selected 58-month history (December 2021–September 2026). Historical source vintages and consensus cutoffs are conditional. Saved scores were inspected; the original 56-feature historical fitting procedure could not be reproduced from a dedicated training script in this repository. New compact experiments are separate chronological refits, not a controlled single-variable ablation of that model.
+
+FINDINGS
+1. Frozen accuracy 38/58 (65.5%); always-Beat 39/58 (67.2%). Beat recall 34/39; miss recall 4/19. Balanced accuracy 54.1%.
+2. All months from March 2025 onward are called Beat. Eight misses in that interval are undetected.
+3. 29/56 inputs have zero gain in the final saved fit, including current_consensus. The top three features account for 48.6% of split gain. This is model reliance, not causal importance or a proof of poor source quality.
+4. Runtime feature builder does not populate 11 ces_prev_* features, forecast_spread/skewness/mean_minus_median, ism_services_business_activity or ism_services_new_orders: at least 16 selected inputs remain null. The all-56 requirement blocks the live call.
+5. Training data can contain missing services employment. Same-day source dates and zero date-level timing flags do not prove availability at the forecast cutoff. Historical consensus has no verified cutoff snapshot.
+6. Delayed October and November 2025 releases share a release date and identical saved probabilities. October inputs include November services data. These observations may be available before the delayed release, but must be distinguished from target-month employment and cannot use outcomes from the same release. Calendar-minus-one-month targeting cannot reliably resolve delayed releases.
+7. Small surprises matter: the model misses beats of +8k and +17k. An arbitrary sign boundary makes minor consensus/vintage discrepancies flip the label. Do not change the target or remove hard months to inflate accuracy.
+
+INPUT TIMING CONTRACT (proposed)
+For every observation store target month, reference period, publication timestamp with timezone, capture timestamp, vintage, source, units and verification state. Publication and capture must precede the exact forecast cutoff. Record actual schedule changes.
+Consensus: target-month survey snapshot captured at each forecast cutoff, before outcome release. Snapshot changes separately.
+ADP: current target month only after its actual publication; previous values use vintages known then. ADP is private payroll, so compare with comparable private employment as a research hypothesis, not a direct total-payroll proxy.
+Initial/continuing claims: latest published weeks and reference-week coverage; normalize to thousands. Record coverage and lag; distinguish target-month survey period from later weeks.
+ISM: use published target-month manufacturing/services releases only when available. Otherwise retain prior-month values with explicit age/missingness; do not silently label them current. Official ISM calendar: https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/
+JOLTS: use the latest available vintage and reference month; it is lagged evidence. Do not conflate rate and level.
+CES sectors/hours: use prior releases as lagged evidence; target-month values arrive with the outcome and are forbidden. Match hours calculation to training definition.
+Strikes/weather/government: capture pre-release evidence aligned with the pay period including the 12th. Weather is not automatically a payroll loss; workers paid for any part of that pay period count. BLS methodology: https://www.bls.gov/web/empsit/cesfaq.htm
+Forecast dispersion/services subindices: establish timestamped sources and history before enabling; currently absent from live assembly.
+
+MONTH-BY-MONTH REVIEW
+Values below are database snapshots, not proof of historical availability. Retrospective notes are inherited from the existing repository review and were not independently reverified. They describe context, not proven causes of individual forecast errors.
+
+2022-04: predicted Miss, actual Beat; P(Beat)=0.398; surprise=+48k.
+ADP surprise=-135.5; initial claims 4-week change=-5.0; continuing claims change=21.25; services employment=nan, reference month=2022-04.
+No verified case-specific narrative; inspect contemporaneous sector evidence.
+False Miss: weak labor indicators can already be priced into consensus. Predicting weakness alone does not identify a negative surprise.
+
+2022-05: predicted Miss, actual Beat; P(Beat)=0.441; surprise=+72k.
+ADP surprise=-172.0; initial claims 4-week change=20.5; continuing claims change=-92.25; services employment=nan, reference month=2022-04.
+No verified case-specific narrative; inspect contemporaneous sector evidence.
+False Miss: weak labor indicators can already be priced into consensus. Predicting weakness alone does not identify a negative surprise.
+Services reference month differs from target month; explicitly account for age.
+
+2022-08: predicted Miss, actual Beat; P(Beat)=0.470; surprise=+17k.
+ADP surprise=-168.0; initial claims 4-week change=-6.0; continuing claims change=57.0; services employment=nan, reference month=2022-07.
+No verified case-specific narrative; inspect contemporaneous sector evidence.
+False Miss: weak labor indicators can already be priced into consensus. Predicting weakness alone does not identify a negative surprise.
+Services reference month differs from target month; explicitly account for age.
+
+2022-09: predicted Miss, actual Beat; P(Beat)=0.421; surprise=+8k.
+ADP surprise=8.0; initial claims 4-week change=-27.25; continuing claims change=-68.25; services employment=nan, reference month=2022-09.
+No verified case-specific narrative; inspect contemporaneous sector evidence.
+False Miss: weak labor indicators can already be priced into consensus. Predicting weakness alone does not identify a negative surprise.
+
+2023-06: predicted Beat, actual Miss; P(Beat)=0.525; surprise=-21k.
+ADP surprise=272.0; initial claims 4-week change=12.25; continuing claims change=-37.25; services employment=53.1, reference month=2023-06.
+Government, health care, social assistance and construction continued trending up; April/May were revised down 110,000 combined.
+No single contradictory input establishes the reason; investigate sector mix and timestamped consensus.
+
+2023-08: predicted Miss, actual Beat; P(Beat)=0.478; surprise=+17k.
+ADP surprise=-18.0; initial claims 4-week change=8.0; continuing claims change=-11.5; services employment=50.7, reference month=2023-07.
+No verified case-specific narrative; inspect contemporaneous sector evidence.
+False Miss: weak labor indicators can already be priced into consensus. Predicting weakness alone does not identify a negative surprise.
+Services reference month differs from target month; explicitly account for age.
+
+2023-10: predicted Beat, actual Miss; P(Beat)=0.550; surprise=-30k.
+ADP surprise=-37.0; initial claims 4-week change=0.5; continuing claims change=90.0; services employment=53.4, reference month=2023-09.
+BLS explicitly said manufacturing employment declined due to strike activity; health care, government and social assistance gained.
+ADP undershot its own consensus, yet final call remained Beat; test incremental usefulness, do not assume causation.
+Both claims measures rose; test whether this deterioration adds information beyond consensus.
+Services reference month differs from target month; explicitly account for age.
+
+2024-04: predicted Beat, actual Miss; P(Beat)=0.675; surprise=-65k.
+ADP surprise=9.5; initial claims 4-week change=-3.0; continuing claims change=-11.0; services employment=48.5, reference month=2024-03.
+Health care, social assistance and transportation/warehousing gained, but total growth was below the prior 12-month average.
+Services employment was below 50, yet final call remained Beat; stale values and consensus expectations must be checked.
+Services reference month differs from target month; explicitly account for age.
+
+2024-07: predicted Beat, actual Miss; P(Beat)=0.585; surprise=-61k.
+ADP surprise=-28.0; initial claims 4-week change=-0.5; continuing claims change=25.5; services employment=46.1, reference month=2024-06.
+Health care, construction and transportation/warehousing grew; information lost jobs and May/June were revised down 29,000 combined.
+ADP undershot its own consensus, yet final call remained Beat; test incremental usefulness, do not assume causation.
+Services employment was below 50, yet final call remained Beat; stale values and consensus expectations must be checked.
+Services reference month differs from target month; explicitly account for age.
+
+2024-08: predicted Beat, actual Miss; P(Beat)=0.592; surprise=-23k.
+ADP surprise=-46.0; initial claims 4-week change=-10.75; continuing claims change=-9.25; services employment=50.2, reference month=2024-08.
+Construction and health care gained, but health-care growth was about half its prior-year monthly average; June/July were revised down 86,000 combined.
+ADP undershot its own consensus, yet final call remained Beat; test incremental usefulness, do not assume causation.
+
+2024-10: predicted Beat, actual Miss; P(Beat)=0.648; surprise=-88k.
+ADP surprise=122.5; initial claims 4-week change=12.5; continuing claims change=37.0; services employment=48.1, reference month=2024-09.
+Manufacturing declined due to strike activity and temporary help services fell; BLS said hurricanes likely affected some industries but could not quantify the national effect.
+Services employment was below 50, yet final call remained Beat; stale values and consensus expectations must be checked.
+Both claims measures rose; test whether this deterioration adds information beyond consensus.
+Services reference month differs from target month; explicitly account for age.
+
+2025-01: predicted Beat, actual Miss; P(Beat)=0.593; surprise=-32k.
+ADP surprise=33.0; initial claims 4-week change=3.75; continuing claims change=1.75; services employment=52.3, reference month=2025-01.
+Health care, retail and social assistance gained while mining declined; BLS also applied its annual benchmark and seasonal revisions.
+Both claims measures rose; test whether this deterioration adds information beyond consensus.
+
+2025-07: predicted Beat, actual Miss; P(Beat)=0.616; surprise=-32k.
+ADP surprise=28.5; initial claims 4-week change=-19.75; continuing claims change=-4.25; services employment=47.2, reference month=2025-06.
+BLS described little change since April; health care/social assistance grew while federal government continued to lose jobs. May/June were revised down 258,000 combined.
+Services employment was below 50, yet final call remained Beat; stale values and consensus expectations must be checked.
+Services reference month differs from target month; explicitly account for age.
+
+2025-08: predicted Beat, actual Miss; P(Beat)=0.553; surprise=-53k.
+ADP surprise=-13.5; initial claims 4-week change=10.75; continuing claims change=-3.0; services employment=46.5, reference month=2025-08.
+Health-care gains were partly offset by losses in federal government and mining; BLS described little change since April.
+ADP undershot its own consensus, yet final call remained Beat; test incremental usefulness, do not assume causation.
+Services employment was below 50, yet final call remained Beat; stale values and consensus expectations must be checked.
+
+2025-10: predicted Beat, actual Miss; P(Beat)=0.639; surprise=-80k.
+ADP surprise=12.0; initial claims 4-week change=-11.5; continuing claims change=-25.75; services employment=48.9, reference month=2025-11.
+October's first payroll estimate was published late with November on December 16 after the shutdown. BLS said collection periods were extended and it could not precisely quantify the shutdown's impact on October/November payroll estimates.
+Services employment was below 50, yet final call remained Beat; stale values and consensus expectations must be checked.
+Services reference month differs from target month; explicitly account for age.
+
+2025-12: predicted Beat, actual Miss; P(Beat)=0.556; surprise=-20k.
+ADP surprise=-9.0; initial claims 4-week change=-4.5; continuing claims change=-27.75; services employment=52.0, reference month=2025-12.
+Food services, health care and social assistance grew while retail trade fell; 2025 average monthly payroll growth was 49,000 versus 168,000 in 2024.
+ADP undershot its own consensus, yet final call remained Beat; test incremental usefulness, do not assume causation.
+
+2026-02: predicted Beat, actual Miss; P(Beat)=0.551; surprise=-147k.
+ADP surprise=13.0; initial claims 4-week change=5.0; continuing claims change=7.0; services employment=51.8, reference month=2026-02.
+Health care fell 28,000, with BLS attributing physician-office losses primarily to strikes; information and federal government also declined.
+Both claims measures rose; test whether this deterioration adds information beyond consensus.
+
+2026-06: predicted Beat, actual Miss; P(Beat)=0.622; surprise=-56k.
+ADP surprise=-22.0; initial claims 4-week change=15.0; continuing claims change=21.75; services employment=47.9, reference month=2026-05.
+Leisure/hospitality fell 61,000 due to weaker-than-usual seasonal hiring, partly offset by professional/business services, social assistance and health care.
+ADP undershot its own consensus, yet final call remained Beat; test incremental usefulness, do not assume causation.
+Services employment was below 50, yet final call remained Beat; stale values and consensus expectations must be checked.
+Both claims measures rose; test whether this deterioration adds information beyond consensus.
+Services reference month differs from target month; explicitly account for age.
+
+2026-07: predicted Beat, actual Miss; P(Beat)=0.567; surprise=-103k.
+ADP surprise=-21.0; initial claims 4-week change=-20.0; continuing claims change=-18.75; services employment=47.4, reference month=2026-07.
+Local-government education and retail declined while health care grew; May/June were revised down 103,000 combined.
+ADP undershot its own consensus, yet final call remained Beat; test incremental usefulness, do not assume causation.
+Services employment was below 50, yet final call remained Beat; stale values and consensus expectations must be checked.
+
+2026-09: predicted Beat, actual Miss; P(Beat)=0.566; surprise=-61k.
+ADP surprise=15.5; initial claims 4-week change=-7.0; continuing claims change=-52.25; services employment=47.8, reference month=2026-08.
+BLS said all major industries changed little; health-care growth continued but at a slower pace, and July/August were revised down 60,000 combined.
+Services employment was below 50, yet final call remained Beat; stale values and consensus expectations must be checked.
+Services reference month differs from target month; explicitly account for age.
+
+EXPERIMENTS
+Five prespecified compact model variants; 120 prior eligible outcomes, minimum 60. Logistic/tree, balanced classes, 24-month recency weighting, and prior surprise history. Five additional adaptive-threshold variants use only earlier out-of-fold forecasts (24 minimum, last 48); thresholds chosen for balanced accuracy. Earlier outcomes must have release date strictly before the origin. No same-release outcome is admitted.
+Repeated historical evaluation: these are exploratory results, not an untouched test. Probability calibration is not established. All months are called; no abstention-based accuracy inflation.
+The source-audited variant uses the existing compact builder masks/provider checks; these are not fully verified point-in-time inputs.
+
+Raw database — matched 58 months
+model | accuracy | beat recall | miss recall | balanced accuracy
+compact_lgb | 56.9% | 82.1% | 5.3% | 43.7%
+compact_lgb_adaptive | 51.7% | 53.8% | 47.4% | 50.6%
+balanced_lgb | 44.8% | 59.0% | 15.8% | 37.4%
+balanced_lgb_adaptive | 53.4% | 53.8% | 52.6% | 53.2%
+recency_balanced_lgb | 60.3% | 82.1% | 15.8% | 48.9%
+recency_balanced_lgb_adaptive | 56.9% | 76.9% | 15.8% | 46.4%
+balanced_logistic | 50.0% | 69.2% | 10.5% | 39.9%
+balanced_logistic_adaptive | 37.9% | 48.7% | 15.8% | 32.3%
+history_balanced_lgb | 48.3% | 64.1% | 15.8% | 39.9%
+history_balanced_lgb_adaptive | 44.8% | 28.2% | 78.9% | 53.6%
+always_beat | 67.2% | 100.0% | 0.0% | 50.0%
+prior_rate | 67.2% | 100.0% | 0.0% | 50.0%
+
+Existing source-audit masks — matched 58 months
+model | accuracy | beat recall | miss recall | balanced accuracy
+compact_lgb | 56.9% | 82.1% | 5.3% | 43.7%
+compact_lgb_adaptive | 51.7% | 53.8% | 47.4% | 50.6%
+balanced_lgb | 44.8% | 59.0% | 15.8% | 37.4%
+balanced_lgb_adaptive | 53.4% | 53.8% | 52.6% | 53.2%
+recency_balanced_lgb | 60.3% | 82.1% | 15.8% | 48.9%
+recency_balanced_lgb_adaptive | 56.9% | 76.9% | 15.8% | 46.4%
+balanced_logistic | 50.0% | 69.2% | 10.5% | 39.9%
+balanced_logistic_adaptive | 37.9% | 48.7% | 15.8% | 32.3%
+history_balanced_lgb | 48.3% | 64.1% | 15.8% | 39.9%
+history_balanced_lgb_adaptive | 44.8% | 28.2% | 78.9% | 53.6%
+always_beat | 67.2% | 100.0% | 0.0% | 50.0%
+prior_rate | 67.2% | 100.0% | 0.0% | 50.0%
+
+RECOMMENDATION
+No tested candidate establishes a joint improvement in accuracy and miss detection sufficient for replacement, and none supports 80–90%. Repair the input contract and train/live parity first. Freeze a small candidate set and select using earlier chronological validation only; optimize balanced accuracy with an overall-accuracy constraint and report both recalls, Brier score, paired uncertainty and year-by-year stability. Register all experiments, including failures. Freeze future predictions before release for genuinely new evidence.
+Next implementation choices: (A) repair inputs and rebuild chronological model selection (recommended); (B) retain the 56-input model and repair its live integration, which alone does not establish better historical accuracy. Product implementation design awaits user direction.
+Outputs: every_wrong_month.csv includes every failure and candidate probabilities; walk_forward_predictions.csv includes training chronology and thresholds; frozen_feature_importance.csv lists all 56 inputs; summary.json includes all metrics. source_audited/ repeats the experiment with existing source masks. analyze.py reproduces both runs.

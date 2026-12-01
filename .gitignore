@@ -65,6 +65,11 @@ next-env.d.ts
 # Investing.com browser profile and site-session cookies
 .playwright-investing-profile/
 .playwright-investing-consensus-profile/
+.playwright-investing-daily-profile/
+.playwright-investing-test-profile/
+.playwright-investing-uk-profile/
+/.cache/
+/.wrangler/
 
 # Isolated local LSEG Python runtime
 /tmp/lseg-venv/
@@ -76,6 +81,12 @@ next-env.d.ts
 /data/credentials/
 /data/cache/
 /data/backups/
+/data/reports/
+/data/investing/*.html
+/data/investing/*_files/
+/data/dashboard-release-history.db
+/data/macro-original-before-release-history.db
+/Economic_calendar/economic_calendar_backup_before_refresh.db
 /data/*.log
 /data/*.png
 /data/*consensus-refresh-state.json*

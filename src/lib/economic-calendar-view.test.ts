@@ -4,6 +4,16 @@ import type { MetricDef } from "@/catalog/metrics";
 import { buildEconomicCalendar, inheritSharedReleaseSchedules, filterReleaseDiaryEvents, filterScheduledCalendarEvents, isWithinLastSevenCalendarDays, isWithinPastAndNextSevenCalendarDays } from "./economic-calendar-view";
 import { getDashboardCalendarMetrics } from './dashboard-calendar-metrics';
 
+test('Atlanta BIE completed before its expected time appears in release history', () => {
+  const metric = getDashboardCalendarMetrics().find(item => item.id === 'us-atlanta-bie-1y')!;
+  const schedule = [{ metricId: metric.id, metricName: metric.name, source: 'Special US Macro', family: 'ATLANTA_BIE', nextReleaseDate: '2026-11-18', nextReleaseAt: null, status: 'official_date', officialSource: null, updatedAt: null }];
+  const actuals = [{ id: 6617, metricId: metric.id, periodDate: '2026-11-01', releasedAt: '2026-11-18T14:57:15.971Z', value: 2.5, expectedValue: null, priorPeriodValue: 2.3 }];
+  const completions = [{ metricId: metric.id, scheduledAt: '2026-11-18', processedAt: '2026-11-18T14:57:26.207Z', releaseId: 6617 }];
+  const result = buildEconomicCalendar(schedule, actuals, [metric], new Date('2026-11-19T12:00:00Z'), { completions });
+  const history = filterReleaseDiaryEvents(result.recentEvents, 'history', result.today, 'US');
+  assert.deepEqual(history.map(event => [event.metricId, event.status, event.actual, event.previous]), [[metric.id, 'released', 2.5, 2.3]]);
+});
+
 test('diary forecast belongs to the same metric and scheduled date', () => {
   const catalog = getDashboardCalendarMetrics().filter(metric => metric.id === 'us-initial-claims');
   const schedule = [{ metricId: 'us-initial-claims', metricName: 'Initial Jobless Claims', source: 'DOL', family: 'CLAIMS', nextReleaseDate: '2026-11-12', nextReleaseAt: '2026-11-12T13:30:00Z', status: 'official_date', officialSource: null, updatedAt: null }];
@@ -57,7 +67,7 @@ test("Eurostat calendar labels a scheduled GDP flash estimate and clears it on f
     nextReleaseDate: "2026-10-30", nextReleaseAt: "2026-10-30T09:00:00Z", status: "official_date",
     officialSource: "https://ec.europa.eu/eurostat", officialEvidence: "Preliminary flash estimate GDP - EU and euro area, Q3/2026", updatedAt: null,
   }], [], [metric], new Date("2026-10-30T08:00:00Z"));
-  assert.equal(flash.allEvents.find(event => event.metricId === metric.id)?.metricName, "Real GDP (Flash estimate)");
+  assert.equal(flash.allEvents.find(event => event.metricId === metric.id)?.metricName, "Real GDP QoQ (Flash estimate)");
 
   const final = buildEconomicCalendar([{
     metricId: metric.id, metricName: metric.name, source: "Eurostat", family: "GDP_EMPLOYMENT",
@@ -65,7 +75,7 @@ test("Eurostat calendar labels a scheduled GDP flash estimate and clears it on f
     officialSource: "https://ec.europa.eu/eurostat", officialEvidence: "GDP main aggregates and employment, Q3/2026", updatedAt: null,
   }], [{ metricId: metric.id, periodDate: "2026-09-30", releasedAt: "2026-12-07T10:00:00Z", value: 0.2,
     expectedValue: null, priorPeriodValue: 0.1, releaseStage: "final" }], [metric], new Date("2026-12-07T12:00:00Z"));
-  assert.equal(final.allEvents.find(event => event.metricId === metric.id)?.metricName, "Real GDP");
+  assert.equal(final.allEvents.find(event => event.metricId === metric.id)?.metricName, "Real GDP QoQ");
 });
 
 test("a placeholder without a date inherits the official calendar from its release family", () => {

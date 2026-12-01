@@ -1,0 +1,235 @@
+{
+  "input_sha256": "4ef7c1fbced529ffd0c4f90328ddc1debe6096dc74c67ee828b1379c32d2dbc4",
+  "metadata_sha256": "4a5d8730d544570618d5d0fa296d4d61f8c22766a24927c200c724a476d867f0",
+  "half_life_months": [
+    12,
+    24,
+    36,
+    60,
+    120
+  ],
+  "validation_selected": "half_life_36",
+  "results": {
+    "validation_2021_2023": {
+      "consensus_mae": 146.91666666666666,
+      "models": {
+        "original": {
+          "months": 36,
+          "mae": 143.18029839656535,
+          "rmse": 216.0627918653677,
+          "bias": 3.284534532961262,
+          "improvement_vs_consensus": 3.7363682701013112,
+          "improvement_vs_consensus_95": [
+            -5.46446242842928,
+            12.55562974455198
+          ],
+          "improvement_vs_original": 0.0,
+          "improvement_vs_original_95": [
+            0.0,
+            0.0
+          ],
+          "months_beating_consensus": 19
+        },
+        "half_life_12": {
+          "months": 36,
+          "mae": 147.63154696836864,
+          "rmse": 212.51288150680955,
+          "bias": -5.427639545195989,
+          "improvement_vs_consensus": -0.7148803017019674,
+          "improvement_vs_consensus_95": [
+            -23.314931715140748,
+            22.295563419326342
+          ],
+          "improvement_vs_original": -4.451248571803279,
+          "improvement_vs_original_95": [
+            -23.33550259553663,
+            16.28385829265168
+          ],
+          "months_beating_consensus": 14
+        },
+        "half_life_24": {
+          "months": 36,
+          "mae": 147.4002866341524,
+          "rmse": 216.7379141600121,
+          "bias": -7.084007772239835,
+          "improvement_vs_consensus": -0.48361996748571556,
+          "improvement_vs_consensus_95": [
+            -15.785305107266911,
+            14.740424467759897
+          ],
+          "improvement_vs_original": -4.219988237587029,
+          "improvement_vs_original_95": [
+            -16.71771016841426,
+            8.044790830345576
+          ],
+          "months_beating_consensus": 20
+        },
+        "half_life_36": {
+          "months": 36,
+          "mae": 139.73470269255975,
+          "rmse": 212.29306390135582,
+          "bias": -1.5474299012047865,
+          "improvement_vs_consensus": 7.181963974106935,
+          "improvement_vs_consensus_95": [
+            -3.0593112120203605,
+            18.00249688742974
+          ],
+          "improvement_vs_original": 3.445595704005624,
+          "improvement_vs_original_95": [
+            -3.4058527089255315,
+            10.656262469027242
+          ],
+          "months_beating_consensus": 21
+        },
+        "half_life_60": {
+          "months": 36,
+          "mae": 143.05282511224667,
+          "rmse": 217.66692824339282,
+          "bias": -2.4655850402121384,
+          "improvement_vs_consensus": 3.863841554420005,
+          "improvement_vs_consensus_95": [
+            -7.552748448658466,
+            14.591332427223374
+          ],
+          "improvement_vs_original": 0.1274732843186936,
+          "improvement_vs_original_95": [
+            -5.4424011892849915,
+            5.305060613088793
+          ],
+          "months_beating_consensus": 20
+        },
+        "half_life_120": {
+          "months": 36,
+          "mae": 145.6802359910613,
+          "rmse": 217.05282221841028,
+          "bias": -1.7561244626293002,
+          "improvement_vs_consensus": 1.2364306756053405,
+          "improvement_vs_consensus_95": [
+            -8.041009512412202,
+            10.090966412709362
+          ],
+          "improvement_vs_original": -2.4999375944959707,
+          "improvement_vs_original_95": [
+            -6.144062570355908,
+            0.6363454455768277
+          ],
+          "months_beating_consensus": 19
+        }
+      }
+    },
+    "diagnostic_2024_2026": {
+      "consensus_mae": 65.24242424242425,
+      "models": {
+        "original": {
+          "months": 33,
+          "mae": 66.79490081637857,
+          "rmse": 78.21855830162342,
+          "bias": 10.447401025723183,
+          "improvement_vs_consensus": -1.552476573954343,
+          "improvement_vs_consensus_95": [
+            -8.46839057149524,
+            5.149209708789825
+          ],
+          "improvement_vs_original": 0.0,
+          "improvement_vs_original_95": [
+            0.0,
+            0.0
+          ],
+          "months_beating_consensus": 18
+        },
+        "half_life_12": {
+          "months": 33,
+          "mae": 70.16978447828248,
+          "rmse": 81.39106629571057,
+          "bias": 15.973721707770544,
+          "improvement_vs_consensus": -4.92736023585824,
+          "improvement_vs_consensus_95": [
+            -16.5496019906752,
+            8.257394123427392
+          ],
+          "improvement_vs_original": -3.374883661903897,
+          "improvement_vs_original_95": [
+            -13.154866034827652,
+            8.028937668571754
+          ],
+          "months_beating_consensus": 15
+        },
+        "half_life_24": {
+          "months": 33,
+          "mae": 72.59693270193596,
+          "rmse": 84.17083340929352,
+          "bias": 14.894247809403733,
+          "improvement_vs_consensus": -7.354508459511711,
+          "improvement_vs_consensus_95": [
+            -15.652325914865514,
+            2.0682182815353864
+          ],
+          "improvement_vs_original": -5.802031885557369,
+          "improvement_vs_original_95": [
+            -12.023361653420249,
+            0.5348655120907645
+          ],
+          "months_beating_consensus": 12
+        },
+        "half_life_36": {
+          "months": 33,
+          "mae": 73.0206895814379,
+          "rmse": 85.33530817180386,
+          "bias": 14.037087178247916,
+          "improvement_vs_consensus": -7.778265339013661,
+          "improvement_vs_consensus_95": [
+            -16.070678469118846,
+            1.0266571501615391
+          ],
+          "improvement_vs_original": -6.225788765059318,
+          "improvement_vs_original_95": [
+            -12.047092560799191,
+            -0.7697345666609834
+          ],
+          "months_beating_consensus": 13
+        },
+        "half_life_60": {
+          "months": 33,
+          "mae": 67.96291513903702,
+          "rmse": 78.86315006559177,
+          "bias": 9.327444165881646,
+          "improvement_vs_consensus": -2.7204908966127714,
+          "improvement_vs_consensus_95": [
+            -9.060791143248261,
+            4.104760962247795
+          ],
+          "improvement_vs_original": -1.1680143226584285,
+          "improvement_vs_original_95": [
+            -5.710292745735191,
+            2.79761646098845
+          ],
+          "months_beating_consensus": 17
+        },
+        "half_life_120": {
+          "months": 33,
+          "mae": 68.6178968864305,
+          "rmse": 79.91523005771423,
+          "bias": 9.38526495490139,
+          "improvement_vs_consensus": -3.3754726440062526,
+          "improvement_vs_consensus_95": [
+            -9.836053247267824,
+            2.7557423760049016
+          ],
+          "improvement_vs_original": -1.8229960700519094,
+          "improvement_vs_original_95": [
+            -4.668835816732459,
+            0.7641859536347284
+          ],
+          "months_beating_consensus": 14
+        }
+      }
+    }
+  },
+  "weighting": "2^(-(age_months-1)/half_life), normalized to mean 1 per fit; only LightGBM sample weights change. Feature pruning, imputation and scaling remain unweighted.",
+  "limitations": [
+    "Historical input vintages and consensus cutoff are not fully certified.",
+    "The selected original configuration and the 2024\u20132026 period were previously inspected; no untouched holdout.",
+    "Bootstrap intervals are descriptive and do not adjust for searching multiple half-lives.",
+    "No production model or forecast gate is changed."
+  ]
+}

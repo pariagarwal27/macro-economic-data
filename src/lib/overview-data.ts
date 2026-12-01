@@ -28,6 +28,11 @@ export function overviewAxisTicks(data: OverviewChartPoint[], indicator: Overvie
   if (!values.length) return [];
   return getNiceTicks(values, 9, 0.05);
 }
+export function overviewValueAxisTicks(data: OverviewChartPoint[], fields: string[]): number[] {
+  const values = data.flatMap(point => fields.map(field => point[field]).filter((value): value is number => typeof value === "number" && Number.isFinite(value)));
+  if (!values.length) return [];
+  return getNiceTicks(values, 9, 0.05);
+}
 export function overviewRegionAxisTicks(data: OverviewChartPoint[], regions: OverviewRegion[]): number[] {
   const values = data.flatMap(point => regions.flatMap(region => [point[region], point[`${region}Trend`]]).filter((value): value is number => typeof value === "number" && Number.isFinite(value)));
   if (!values.length) return [];
@@ -428,6 +433,7 @@ function compoundedThreeMonthAnnualizedIndex(payload: OverviewPayload, metricId:
 
 function overviewThreeMonthReadings(payload: OverviewPayload, region: OverviewRegion, indicator: OverviewIndicator, readings: ReturnType<typeof overviewReadings>, now: Date) {
   if (indicator === "unemployment") {
+    if (region === "UK") return [];
     return readings.flatMap(point => {
       const value = trailingMonthlyAverage(readings, point.periodIndex);
       return value == null ? [] : [{ ...point, value }];

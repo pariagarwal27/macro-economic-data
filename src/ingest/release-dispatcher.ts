@@ -1,4 +1,4 @@
-import { getDb, executeSql } from "@/db";
+import { executeSql } from "@/db";
 import {
   getEconomicCalendarRows,
   type ScheduledCalendarRow,
@@ -28,9 +28,9 @@ import {
   CPI_CALENDAR_DEPENDENT_METRIC_IDS,
   cpiReleaseCandidates,
 } from "./cpi-release-schedule";
-import { isOnScheduledReleaseDay, isRecoverableFedMetric, retryableHistoricalSchedules } from "./release-schedule-retries";
+import { isOnScheduledReleaseDay, isRecoverableFedMetric, isRecoverablePublicMetric, retryableHistoricalSchedules } from "./release-schedule-retries";
 import { createReleaseAttemptRunner } from "./release-attempt-runner";
-import { retailReleaseCandidates, UK_RETAIL_RELEASE_IDS, isUkRetailReleasePeriod } from "@/lib/uk-retail";
+import { retailReleaseCandidates, UK_RETAIL_RELEASE_IDS, expectedUkRetailReleasePeriod } from "@/lib/uk-retail";
 import { persistUkRetailHistory } from "./uk-retail-history";
 import { contributionMetricIds } from "@/lib/inflation-contributions";
 import { inheritSharedReleaseSchedules } from "@/lib/economic-calendar-view";
@@ -41,11 +41,16 @@ import { expectedPcePeriod, isPceMonthlySeries } from "@/lib/pce-release";
 import { persistPceHistoryRevisions, type PceHistoryPoint } from "./pce-history";
 import { exactReleaseTimestamp, isWithinReleaseFetchWindow, RELEASE_PREPARE_LEAD_MS, releaseRetryDelayMs, waitForReleaseInstant } from "./release-clock";
 import { prepareDolClaimsParser } from "./dol-claims";
+import { persistPublishedRevisions } from "./published-revisions";
 
 function withinCandidateFetchWindow(metricId: string, scheduledAt: string, now = Date.now(), lead = 0, timeZone = "UTC") {
-  if (!isRecoverableFedMetric(metricId)) return isWithinReleaseFetchWindow(scheduledAt, now, lead, timeZone);
-  const instant = exactReleaseTimestamp(scheduledAt);
-  return isOnScheduledReleaseDay(metricId, scheduledAt, new Date(now)) && (instant == null || now >= instant - lead);
+  return isWithinReleaseFetchWindow(
+    scheduledAt,
+    now,
+    lead,
+    timeZone,
+    isRecoverableFedMetric(metricId) ? 7 : isRecoverablePublicMetric(metricId) ? 3 : 0,
+  );
 }
 const attemptRunner = createReleaseAttemptRunner();
 const dashboardReleaseMetrics = METRICS.filter(metric => dashboardReleaseTarget(metric.id));
@@ -100,7 +105,6 @@ function isDue(row: ScheduledCalendarRow, now: Date) {
 
   // A date without an official time is intentionally treated as a release-day
   // window. We do not invent a time; we poll throughout that local date.
-  const tz = sourceTimeZone(row.metricId);
   return isOnScheduledReleaseDay(row.metricId, row.nextReleaseDate.slice(0, 10), now);
 }
 
@@ -159,6 +163,7 @@ function pceReleaseCandidates(rows: ScheduledCalendarRow[], now: Date): Candidat
 function ismEmploymentReleaseCandidates(rows: ScheduledCalendarRow[], now: Date): Candidate[] {
   const scheduleLinks = [
     ["us-ism-manufacturing-pmi", "us-ism-manufacturing-employment"],
+    ["us-ism-manufacturing-pmi", "us-ism-manufacturing-new-orders"],
     ["us-ism-services-pmi", "us-ism-services-employment"],
   ] as const;
   return scheduleLinks.flatMap(([scheduleMetricId, metricId]) => {
@@ -333,7 +338,8 @@ async function processCandidate(candidate: Candidate) {
     const metric = METRICS.find(metric => metric.id === candidate.metricId);
     const isPce = Boolean(metric && isPceMonthlySeries(metric));
     const expectedPce = isPce ? expectedPcePeriod(candidate.scheduledAt) : null;
-    const result = fetched && ((isUkRetail && !isUkRetailReleasePeriod(candidate.scheduledAt, fetched.periodDate)) ||
+    const expectedRetail = isUkRetail ? expectedUkRetailReleasePeriod(candidate.scheduledAt) : null;
+    const result = fetched && ((isUkRetail && fetched.periodDate !== expectedRetail) ||
       (expectedPce && fetched.periodDate < expectedPce) ||
       (candidate.expectedPeriodDate && fetched.periodDate < candidate.expectedPeriodDate)) ? null : fetched;
     const sourceFetchMs = Date.now() - fetchStartedMs;
@@ -359,8 +365,8 @@ async function processCandidate(candidate: Candidate) {
         ...context,
         status: "waiting_for_source",
         reason: "Official source has not published a new value yet.",
-        retryEligibleAt: nextReleaseRetryAt(new Date().toISOString(), releaseRetryDelayMs(config?.adapter, candidate.scheduledAt)),
-        retryDelaySeconds: releaseRetryDelayMs(config?.adapter, candidate.scheduledAt) / 1000,
+        retryEligibleAt: nextReleaseRetryAt(new Date().toISOString(), releaseRetryDelayMs(config?.adapter, candidate.scheduledAt, Date.now(), sourceTimeZone(candidate.metricId))),
+        retryDelaySeconds: releaseRetryDelayMs(config?.adapter, candidate.scheduledAt, Date.now(), sourceTimeZone(candidate.metricId)) / 1000,
         elapsedMs: Date.now() - Date.parse(attemptStartedAt),
       });
       return {
@@ -380,7 +386,7 @@ async function processCandidate(candidate: Candidate) {
       await persistPceHistoryRevisions(candidate.metricId, history);
     }
     if (isUkRetail) {
-      const history = (result as { history?: { date: string; value: number }[] }).history;
+      const history = (result as { history?: { date: string; value: number; rawValue?: number }[] }).history;
       if (!history?.length || history.at(-1)?.date !== result.periodDate || history.at(-1)?.value !== result.value) {
         throw new Error("ONS retail release did not include a matching published history");
       }
@@ -391,6 +397,9 @@ async function processCandidate(candidate: Candidate) {
     const processed = await processFetchedRelease({
       metricId: candidate.metricId,
       scheduledAt: candidate.scheduledAt,
+      // UK retail already passed the exact reference-month check above.
+      // Its history write includes the latest observation before this call.
+      expectedPeriodDate: expectedRetail ?? (expectedPce === result.periodDate ? expectedPce : undefined),
       result: {
         periodDate: result.periodDate,
         value: result.value,
@@ -404,6 +413,14 @@ async function processCandidate(candidate: Candidate) {
     const alreadyRecorded = processed.reason === "already-recorded";
     const confirmedUnchanged = processed.reason === "confirmed-unchanged";
     if (processed.updated || alreadyRecorded || confirmedUnchanged) {
+  if (!isPce && !isUkRetail) {
+    const history = (result as { history?: PceHistoryPoint[] }).history;
+    if (history?.length) {
+      await persistPublishedRevisions(candidate.metricId,
+        history.filter(point => point.date < result.periodDate),
+        new Date(fetchStartedMs).toISOString());
+    }
+  }
   if (isUkRetail) {
     // Release metadata persistence may append a vintage of the same newest
     // observation. The canonical ONS chart history keeps one row per month;
@@ -487,8 +504,8 @@ async function processCandidate(candidate: Candidate) {
       stage,
       status: "error",
       error: message,
-      retryEligibleAt: nextReleaseRetryAt(new Date().toISOString(), releaseRetryDelayMs(config?.adapter, candidate.scheduledAt)),
-      retryDelaySeconds: releaseRetryDelayMs(config?.adapter, candidate.scheduledAt) / 1000,
+      retryEligibleAt: nextReleaseRetryAt(new Date().toISOString(), releaseRetryDelayMs(config?.adapter, candidate.scheduledAt, Date.now(), sourceTimeZone(candidate.metricId))),
+      retryDelaySeconds: releaseRetryDelayMs(config?.adapter, candidate.scheduledAt, Date.now(), sourceTimeZone(candidate.metricId)) / 1000,
       elapsedMs: Date.now() - Date.parse(attemptStartedAt),
     });
 
@@ -542,17 +559,17 @@ export async function dispatchDueReleases(options?: {
           !withinCandidateFetchWindow(candidate.metricId, candidate.scheduledAt, Date.now(), 0, sourceTimeZone(candidate.metricId))) {
         await markReleaseExpired(candidate.metricId, candidate.scheduledAt);
         logReleaseEvent({ event: "release_window_expired", metricId: candidate.metricId,
-          scheduledAt: candidate.scheduledAt, window: "release-day" });
+          scheduledAt: candidate.scheduledAt, window: "release-recovery" });
         return false;
       }
-      await new Promise(resolve => setTimeout(resolve, releaseRetryDelayMs(sourceConfig(candidate.metricId)?.adapter, candidate.scheduledAt)));
+      await new Promise(resolve => setTimeout(resolve, releaseRetryDelayMs(sourceConfig(candidate.metricId)?.adapter, candidate.scheduledAt, Date.now(), sourceTimeZone(candidate.metricId))));
       const afterRetryWait = new Date();
       const stillWithinWindow = isOnScheduledReleaseDay(candidate.metricId, candidate.scheduledAt, afterRetryWait) &&
         withinCandidateFetchWindow(candidate.metricId, candidate.scheduledAt, afterRetryWait.getTime(), 0, sourceTimeZone(candidate.metricId));
       if (!stillWithinWindow) {
         await markReleaseExpired(candidate.metricId, candidate.scheduledAt);
         logReleaseEvent({ event: "release_window_expired", metricId: candidate.metricId,
-          scheduledAt: candidate.scheduledAt, window: "release-day" });
+          scheduledAt: candidate.scheduledAt, window: "release-recovery" });
       }
       return Date.now() < retryDeadline && stillWithinWindow;
     },

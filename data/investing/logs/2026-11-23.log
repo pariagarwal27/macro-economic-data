@@ -1,0 +1,247 @@
+[2026-11-23T08:50:27.401Z] ═══════════════════════════════════════════════════════════════
+[2026-11-23T08:50:27.404Z] Daily Investing.com Consensus Collector
+[2026-11-23T08:50:27.404Z] Date: 2026-11-23 | Mode: both | Max retries: 2
+[2026-11-23T08:50:27.405Z] ═══════════════════════════════════════════════════════════════
+[2026-11-23T08:50:27.407Z] Launching Playwright (headless=false, profile=C:\Users\pari.agarwal\Downloads\macro_economic_data_patched\macro_economic_data - Copy\.playwright-investing-daily-profile)
+[2026-11-23T08:59:10.370Z] ═══════════════════════════════════════════════════════════════
+[2026-11-23T08:59:10.372Z] Daily Investing.com Consensus Collector
+[2026-11-23T08:59:10.373Z] Date: 2026-11-23 | Mode: both | Max retries: 2
+[2026-11-23T08:59:10.374Z] ═══════════════════════════════════════════════════════════════
+[2026-11-23T08:59:10.375Z] Launching Playwright (headless=false, profile=C:\Users\pari.agarwal\Downloads\macro_economic_data_patched\macro_economic_data - Copy\.playwright-investing-daily-profile)
+[2026-11-23T08:59:15.553Z] Warming up: homepage → calendar…
+[2026-11-23T08:59:36.402Z] Cloudflare challenge detected — waiting for auto-resolve or manual intervention (up to 5 min)…
+[2026-11-23T09:04:38.140Z] Failure screenshot saved: failure-2026-11-23-1795424678043.png (reason: Error: Calendar did not load after warm-up — Cloudflare may require manual intervention)
+[2026-11-23T09:04:38.482Z] Attempt 1 failed: Calendar did not load after warm-up — Cloudflare may require manual intervention
+[2026-11-23T09:04:38.484Z] Retry 1/2 in 30s…
+[2026-11-23T09:05:08.500Z] Launching Playwright (headless=false, profile=C:\Users\pari.agarwal\Downloads\macro_economic_data_patched\macro_economic_data - Copy\.playwright-investing-daily-profile)
+[2026-11-23T09:05:13.738Z] Warming up: homepage → calendar…
+[2026-11-23T09:05:32.692Z] Cloudflare challenge detected — waiting for auto-resolve or manual intervention (up to 5 min)…
+[2026-11-23T09:10:33.519Z] Failure screenshot saved: failure-2026-11-23-1795425033447.png (reason: Error: Calendar did not load after warm-up — Cloudflare may require manual intervention)
+[2026-11-23T09:10:33.811Z] Attempt 2 failed: Calendar did not load after warm-up — Cloudflare may require manual intervention
+[2026-11-23T09:10:33.813Z] Retry 2/2 in 60s…
+[2026-11-23T09:11:33.821Z] Launching Playwright (headless=false, profile=C:\Users\pari.agarwal\Downloads\macro_economic_data_patched\macro_economic_data - Copy\.playwright-investing-daily-profile)
+[2026-11-23T09:11:38.397Z] Warming up: homepage → calendar…
+[2026-11-23T09:11:59.948Z] Cloudflare challenge detected — waiting for auto-resolve or manual intervention (up to 5 min)…
+[2026-11-23T09:17:02.114Z] Failure screenshot saved: failure-2026-11-23-1795425422032.png (reason: Error: Calendar did not load after warm-up — Cloudflare may require manual intervention)
+[2026-11-23T09:17:02.495Z] Attempt 3 failed: Calendar did not load after warm-up — Cloudflare may require manual intervention
+[2026-11-23T09:17:02.497Z] FAILED after 3 attempts: Calendar did not load after warm-up — Cloudflare may require manual intervention
+[2026-11-23T09:18:14.130Z] ═══════════════════════════════════════════════════════════════
+[2026-11-23T09:18:14.132Z] Daily Investing.com Consensus Collector
+[2026-11-23T09:18:14.133Z] Date: 2026-11-23 | Mode: both | Max retries: 2
+[2026-11-23T09:18:14.134Z] ═══════════════════════════════════════════════════════════════
+[2026-11-23T09:18:14.135Z] Launching Playwright (headless=false, profile=C:\Users\pari.agarwal\Downloads\macro_economic_data_patched\macro_economic_data - Copy\.playwright-investing-daily-profile)
+[2026-11-23T09:18:18.122Z] Warming up: homepage → calendar…
+[2026-11-23T09:18:37.655Z] Cloudflare challenge detected — attempting auto-click or waiting for clearance…
+[2026-11-23T09:23:39.191Z] Failure screenshot saved: failure-2026-11-23-1795425819123.png (reason: Error: Calendar did not load after warm-up — Cloudflare may require manual intervention)
+[2026-11-23T09:23:39.503Z] Attempt 1 failed: Calendar did not load after warm-up — Cloudflare may require manual intervention
+[2026-11-23T09:23:39.505Z] Retry 1/2 in 30s…
+[2026-11-23T09:24:09.514Z] Launching Playwright (headless=false, profile=C:\Users\pari.agarwal\Downloads\macro_economic_data_patched\macro_economic_data - Copy\.playwright-investing-daily-profile)
+[2026-11-23T09:24:12.502Z] Warming up: homepage → calendar…
+[2026-11-23T09:24:33.430Z] Cloudflare challenge detected — attempting auto-click or waiting for clearance…
+[2026-11-23T09:29:36.950Z] Failure screenshot saved: failure-2026-11-23-1795426176895.png (reason: Error: Calendar did not load after warm-up — Cloudflare may require manual intervention)
+[2026-11-23T09:29:37.242Z] Attempt 2 failed: Calendar did not load after warm-up — Cloudflare may require manual intervention
+[2026-11-23T09:29:37.243Z] Retry 2/2 in 60s…
+[2026-11-23T09:30:37.259Z] Launching Playwright (headless=false, profile=C:\Users\pari.agarwal\Downloads\macro_economic_data_patched\macro_economic_data - Copy\.playwright-investing-daily-profile)
+[2026-11-23T09:30:42.474Z] Warming up: homepage → calendar…
+[2026-11-23T09:31:02.042Z] Cloudflare challenge detected — attempting auto-click or waiting for clearance…
+[2026-11-23T09:36:03.048Z] Failure screenshot saved: failure-2026-11-23-1795426562968.png (reason: Error: Calendar did not load after warm-up — Cloudflare may require manual intervention)
+[2026-11-23T09:36:03.371Z] Attempt 3 failed: Calendar did not load after warm-up — Cloudflare may require manual intervention
+[2026-11-23T09:36:03.373Z] FAILED after 3 attempts: Calendar did not load after warm-up — Cloudflare may require manual intervention
+[2026-11-23T09:38:31.210Z] ═══════════════════════════════════════════════════════════════
+[2026-11-23T09:38:31.212Z] Daily Investing.com Consensus Collector
+[2026-11-23T09:38:31.213Z] Date: 2026-11-23 | Mode: both | Max retries: 2
+[2026-11-23T09:38:31.215Z] ═══════════════════════════════════════════════════════════════
+[2026-11-23T09:38:31.216Z] Launching Playwright (headless=false, profile=C:\Users\pari.agarwal\Downloads\macro_economic_data_patched\macro_economic_data - Copy\.playwright-investing-daily-profile)
+[2026-11-23T09:38:34.190Z] Warming up: homepage → calendar…
+[2026-11-23T09:39:19.673Z] Calendar page loaded successfully
+[2026-11-23T09:39:21.842Z] Timezone set to London
+[2026-11-23T09:39:52.129Z] Warning: Could not set timezone programmatically (TimeoutError: locator.check: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('radio', { name: 'Display time only' })[22m
+[2m    - locator resolved to <input type="radio" class="h-3.25 w-3.25 shrink-0 cursor-pointer align-middle outline-none"/>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+[2m    - element is visible, enabled and stable[22m
+[2m    - scrolling into view if needed[22m
+[2m    - done scrolling[22m
+[2m    - performing click action[22m
+[2m    - click action done[22m
+[2m    - waiting for scheduled navigations to finish[22m
+[2m    - navigations have finished[22m
+). Proceeding with current setting.
+[2026-11-23T09:39:52.132Z] Fetching calendar data for 2026-11-23 (mode: both)…
+[2026-11-23T09:39:53.302Z] Failure screenshot saved: failure-2026-11-23-1795426792370.png (reason: Error: Calendar API returned HTTP 404 on first page)
+[2026-11-23T09:39:54.218Z] Attempt 1 failed: Calendar API returned HTTP 404 on first page
+[2026-11-23T09:39:54.221Z] Retry 1/2 in 30s…
+[2026-11-23T09:40:16.659Z] ═══════════════════════════════════════════════════════════════
+[2026-11-23T09:40:16.661Z] Daily Investing.com Consensus Collector
+[2026-11-23T09:40:16.662Z] Date: 2026-11-23 | Mode: both | Max retries: 2
+[2026-11-23T09:40:16.663Z] ═══════════════════════════════════════════════════════════════
+[2026-11-23T09:40:16.665Z] Launching Playwright (headless=false, profile=C:\Users\pari.agarwal\Downloads\macro_economic_data_patched\macro_economic_data - Copy\.playwright-investing-daily-profile)
+[2026-11-23T09:40:21.465Z] Warming up: homepage → calendar…
+[2026-11-23T09:40:24.227Z] Launching Playwright (headless=false, profile=C:\Users\pari.agarwal\Downloads\macro_economic_data_patched\macro_economic_data - Copy\.playwright-investing-daily-profile)
+[2026-11-23T09:40:30.494Z] Attempt 2 failed: browserType.launchPersistentContext: Failed to create a ProcessSingleton for your profile directory. This usually means that the profile is already in use by another instance of Chromium.
+Call log:
+[2m  - <launching> C:\Program Files\Google\Chrome\Application\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --disable-infobars --no-first-run --no-default-browser-check --user-data-dir=C:\Users\pari.agarwal\Downloads\macro_economic_data_patched\macro_economic_data - Copy\.playwright-investing-daily-profile --remote-debugging-pipe about:blank[22m
+[2m  - <launched> pid=36844[22m
+[2m  - [pid=36844][err] [36844:36224:1123/014029.460:ERROR:chrome\browser\process_singleton_win.cc:286] Lock file can not be created: The process cannot access the file because it is being used by another process. (0x20)[22m
+[2m  - [pid=36844][err] [36844:36224:1123/014029.460:ERROR:chrome\app\chrome_main_delegate.cc:635] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.[22m
+[2m  - [pid=36844] <gracefully close start>[22m
+[2m  - [pid=36844] <kill>[22m
+[2m  - [pid=36844] <will force kill>[22m
+[2m  - [pid=36844] taskkill stderr: ERROR: The process "36844" not found.[22m
+[2m  - [pid=36844] <process did exit: exitCode=21, signal=null>[22m
+[2m  - [pid=36844] starting temporary directories cleanup[22m
+[2m  - [pid=36844] finished temporary directories cleanup[22m
+[2m  - [pid=36844] <gracefully close end>[22m
+
+[2026-11-23T09:40:30.497Z] Retry 2/2 in 60s…
+[2026-11-23T09:40:48.209Z] Calendar page loaded successfully
+[2026-11-23T09:41:18.351Z] Warning: Could not set timezone programmatically (TimeoutError: locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for getByText('Current Time:', { exact: true })[22m
+[2m    - locator resolved to <span class="text-inv-blue-500">Current Time:</span>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+[2m    - element is visible, enabled and stable[22m
+[2m    - scrolling into view if needed[22m
+[2m    - done scrolling[22m
+[2m    - <div class="absolute inset-0 w-full grow-0 bg-gradient-transparent-to-black">…</div> from <div id="regwall-container" class="flow-row fixed inset-0 items-center justify-center transition duration-1000 transform z-12">…</div> subtree intercepts pointer events[22m
+[2m  - retrying click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+[2m    - element is visible, enabled and stable[22m
+[2m    - scrolling into view if needed[22m
+[2m    - done scrolling[22m
+[2m    - <div class="grow-1 absolute bottom-0 left-0 w-full transition duration-1000 ease-in-out transform translate-y-0 font-sans-v2 bg-white px-12 py-10 shadow-[0px_-4px_52px_0px_rgba(0,0,0,0.48)]">…</div> from <div id="regwall-container" class="flow-row fixed inset-0 items-center justify-center transition duration-1000 transform z-12">…</div> subtree intercepts pointer events[22m
+[2m  - retrying click action[22m
+[2m    - waiting 20ms[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+[2m    - element is visible, enabled and stable[22m
+[2m    - scrolling into view if needed[22m
+[2m    - done scrolling[22m
+[2m    - <div class="absolute inset-0 w-full grow-0 bg-gradient-transparent-to-black">…</div> from <div id="regwall-container" class="flow-row fixed inset-0 items-center justify-center transition duration-1000 transform z-12">…</div> subtree intercepts pointer events[22m
+[2m  2 × retrying click action[22m
+[2m      - waiting 100ms[22m
+[2m      - waiting for element to be visible, enabled and stable[22m
+[2m      - element is visible, enabled and stable[22m
+[2m      - scrolling into view if needed[22m
+[2m      - done scrolling[22m
+[2m      - <section class="header_top-row__i6XkJ w-full max-w-screen-md xl:container mdMax:bg-inv-grey-800 md:max-w-full md:!px-7 md2:!px-8 xl:mx-auto">…</section> from <header data-test="main-header" class="header_header__ts5le md:!mb-[106px] bg-inv-grey-800 p-2.5 md:p-0">…</header> subtree intercepts pointer events[22m
+[2m  14 × retrying click action[22m
+[2m       - waiting 500ms[22m
+[2m       - waiting for element to be visible, enabled and stable[22m
+[2m       - element is visible, enabled and stable[22m
+[2m       - scrolling into view if needed[22m
+[2m       - done scrolling[22m
+[2m       - <div class="grow-1 absolute bottom-0 left-0 w-full transition duration-1000 ease-in-out transform translate-y-0 font-sans-v2 bg-white px-12 py-10 shadow-[0px_-4px_52px_0px_rgba(0,0,0,0.48)]">…</div> from <div id="regwall-container" class="flow-row fixed inset-0 items-center justify-center transition duration-1000 transform z-12">…</div> subtree intercepts pointer events[22m
+[2m     - retrying click action[22m
+[2m       - waiting 500ms[22m
+[2m       - waiting for element to be visible, enabled and stable[22m
+[2m       - element is visible, enabled and stable[22m
+[2m       - scrolling into view if needed[22m
+[2m       - done scrolling[22m
+[2m       - <div class="absolute inset-0 w-full grow-0 bg-gradient-transparent-to-black">…</div> from <div id="regwall-container" class="flow-row fixed inset-0 items-center justify-center transition duration-1000 transform z-12">…</div> subtree intercepts pointer events[22m
+[2m     - retrying click action[22m
+[2m       - waiting 500ms[22m
+[2m       - waiting for element to be visible, enabled and stable[22m
+[2m       - element is visible, enabled and stable[22m
+[2m       - scrolling into view if needed[22m
+[2m       - done scrolling[22m
+[2m       - <section class="header_top-row__i6XkJ w-full max-w-screen-md xl:container mdMax:bg-inv-grey-800 md:max-w-full md:!px-7 md2:!px-8 xl:mx-auto">…</section> from <header data-test="main-header" class="header_header__ts5le md:!mb-[106px] bg-inv-grey-800 p-2.5 md:p-0">…</header> subtree intercepts pointer events[22m
+[2m     - retrying click action[22m
+[2m       - waiting 500ms[22m
+[2m       - waiting for element to be visible, enabled and stable[22m
+[2m       - element is visible, enabled and stable[22m
+[2m       - scrolling into view if needed[22m
+[2m       - done scrolling[22m
+[2m       - <section class="header_top-row__i6XkJ w-full max-w-screen-md xl:container mdMax:bg-inv-grey-800 md:max-w-full md:!px-7 md2:!px-8 xl:mx-auto">…</section> from <header data-test="main-header" class="header_header__ts5le md:!mb-[106px] bg-inv-grey-800 p-2.5 md:p-0">…</header> subtree intercepts pointer events[22m
+[2m  - retrying click action[22m
+[2m    - waiting 500ms[22m
+). Proceeding with current setting.
+[2026-11-23T09:41:18.354Z] Fetching calendar data for 2026-11-23 (mode: both)…
+[2026-11-23T09:41:19.169Z] Failure screenshot saved: failure-2026-11-23-1795426878555.png (reason: Error: Calendar API returned HTTP 404 on first page)
+[2026-11-23T09:41:19.659Z] Attempt 1 failed: Calendar API returned HTTP 404 on first page
+[2026-11-23T09:41:19.667Z] Retry 1/2 in 30s…
+[2026-11-23T09:41:30.510Z] Launching Playwright (headless=false, profile=C:\Users\pari.agarwal\Downloads\macro_economic_data_patched\macro_economic_data - Copy\.playwright-investing-daily-profile)
+[2026-11-23T09:41:35.398Z] Warming up: homepage → calendar…
+[2026-11-23T09:41:49.673Z] Launching Playwright (headless=false, profile=C:\Users\pari.agarwal\Downloads\macro_economic_data_patched\macro_economic_data - Copy\.playwright-investing-daily-profile)
+[2026-11-23T09:41:56.075Z] Attempt 2 failed: browserType.launchPersistentContext: Failed to create a ProcessSingleton for your profile directory. This usually means that the profile is already in use by another instance of Chromium.
+Call log:
+[2m  - <launching> C:\Program Files\Google\Chrome\Application\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --disable-infobars --no-first-run --no-default-browser-check --user-data-dir=C:\Users\pari.agarwal\Downloads\macro_economic_data_patched\macro_economic_data - Copy\.playwright-investing-daily-profile --remote-debugging-pipe about:blank[22m
+[2m  - <launched> pid=31664[22m
+[2m  - [pid=31664][err] [31664:34420:1123/014154.925:ERROR:chrome\browser\process_singleton_win.cc:286] Lock file can not be created: The process cannot access the file because it is being used by another process. (0x20)[22m
+[2m  - [pid=31664][err] [31664:34420:1123/014154.926:ERROR:chrome\app\chrome_main_delegate.cc:635] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.[22m
+[2m  - [pid=31664] <gracefully close start>[22m
+[2m  - [pid=31664] <kill>[22m
+[2m  - [pid=31664] <will force kill>[22m
+[2m  - [pid=31664] taskkill stderr: ERROR: The process "31664" not found.[22m
+[2m  - [pid=31664] <process did exit: exitCode=21, signal=null>[22m
+[2m  - [pid=31664] starting temporary directories cleanup[22m
+[2m  - [pid=31664] finished temporary directories cleanup[22m
+[2m  - [pid=31664] <gracefully close end>[22m
+
+[2026-11-23T09:41:56.078Z] Retry 2/2 in 60s…
+[2026-11-23T09:42:05.929Z] Calendar page loaded successfully
+[2026-11-23T09:42:16.134Z] Warning: Could not set timezone programmatically (TimeoutError: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+[2m  - waiting for getByText(/Dublin, Edinburgh, Lisbon, London/).last() to be visible[22m
+). Proceeding with current setting.
+[2026-11-23T09:42:16.137Z] Fetching calendar data for 2026-11-23 (mode: both)…
+[2026-11-23T09:42:16.894Z] Failure screenshot saved: failure-2026-11-23-1795426936337.png (reason: Error: Calendar API returned HTTP 404 on first page)
+[2026-11-23T09:42:17.655Z] Attempt 3 failed: Calendar API returned HTTP 404 on first page
+[2026-11-23T09:42:17.658Z] FAILED after 3 attempts: Calendar API returned HTTP 404 on first page
+[2026-11-23T09:42:56.089Z] Launching Playwright (headless=false, profile=C:\Users\pari.agarwal\Downloads\macro_economic_data_patched\macro_economic_data - Copy\.playwright-investing-daily-profile)
+[2026-11-23T09:42:58.845Z] Warming up: homepage → calendar…
+[2026-11-23T09:43:33.675Z] Calendar page loaded successfully
+[2026-11-23T09:43:43.889Z] Warning: Could not set timezone programmatically (TimeoutError: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+[2m  - waiting for getByText(/Dublin, Edinburgh, Lisbon, London/).last() to be visible[22m
+). Proceeding with current setting.
+[2026-11-23T09:43:43.890Z] Fetching calendar data for 2026-11-23 (mode: both)…
+[2026-11-23T09:43:44.966Z] Failure screenshot saved: failure-2026-11-23-1795427024447.png (reason: Error: Calendar API returned HTTP 404 on first page)
+[2026-11-23T09:43:45.484Z] Attempt 3 failed: Calendar API returned HTTP 404 on first page
+[2026-11-23T09:43:45.487Z] FAILED after 3 attempts: Calendar API returned HTTP 404 on first page
+[2026-11-23T10:03:37.430Z] ═══════════════════════════════════════════════════════════════
+[2026-11-23T10:03:37.433Z] Daily Investing.com Consensus Collector
+[2026-11-23T10:03:37.434Z] Date: 2026-11-23 | Mode: both | Max retries: 2
+[2026-11-23T10:03:37.436Z] ═══════════════════════════════════════════════════════════════
+[2026-11-23T10:03:37.438Z] Launching Playwright (headless=false, profile=C:\Users\pari.agarwal\Downloads\macro_economic_data_patched\macro_economic_data - Copy\.playwright-investing-daily-profile)
+[2026-11-23T10:03:40.360Z] Warming up: homepage → calendar…
+[2026-11-23T10:04:10.573Z] Calendar page loaded successfully
+[2026-11-23T10:04:20.780Z] Warning: Could not set timezone programmatically (TimeoutError: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+[2m  - waiting for getByText(/Dublin, Edinburgh, Lisbon, London/).last() to be visible[22m
+). Proceeding with current setting.
+[2026-11-23T10:04:20.786Z] Fetching calendar data for 2026-11-23 (mode: both)…
+[2026-11-23T10:04:20.789Z] Extracting calendar data directly from page DOM…
+[2026-11-23T10:04:30.373Z] Successfully extracted 23 events directly from page DOM
+[2026-11-23T10:04:30.378Z] Fetched 23 events: 14 with forecast, 11 with actual (1 pages, 9590ms)
+[2026-11-23T10:04:30.852Z] JSON dump: C:\Users\pari.agarwal\Downloads\macro_economic_data_patched\macro_economic_data - Copy\data\investing\consensus-2026-11-23-both.json
+[2026-11-23T10:04:30.905Z] Calendar DB: imported 23 rows (0 mapped to metrics)
+[2026-11-23T10:04:30.910Z] ═══════════════════════════════════════════════════════════════
+[2026-11-23T10:04:30.914Z] Collection complete!
+[2026-11-23T10:04:30.918Z] {
+  "date": "2026-11-23",
+  "mode": "both",
+  "status": "success",
+  "attempt": 1,
+  "totalEvents": 23,
+  "withForecast": 14,
+  "withActual": 11,
+  "byCountry": {
+    "US": 8,
+    "UK": 3,
+    "EA": 3,
+    "DE": 3,
+    "FR": 6,
+    "IT": 0,
+    "ES": 0,
+    "AU": 0
+  },
+  "calendarImported": 23,
+  "consensusArchived": 0,
+  "pagesScanned": 1,
+  "fetchTimeMs": 9590,
+  "outFile": "C:\\Users\\pari.agarwal\\Downloads\\macro_economic_data_patched\\macro_economic_data - Copy\\data\\investing\\consensus-2026-11-23-both.json"
+}
+[2026-11-23T10:04:30.921Z] ═══════════════════════════════════════════════════════════════

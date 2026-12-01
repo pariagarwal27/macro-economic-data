@@ -1,0 +1,2255 @@
+{
+  "count": 321,
+  "page": 1,
+  "total_pages": 1,
+  "page_size": 1000,
+  "results": [
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2026-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 340.197,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2026-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 337.834,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2026-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 321.148,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2026-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 314.553,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2026-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 319.29,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2026-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 338.639,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2026-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 325.978,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2026-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 314.019,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2026-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 283.223,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2026-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 281.436,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2025-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 285.016,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2025-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 284.167,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2025-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 281.12,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2025-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 276.936,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2025-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 275.044,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2025-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 278.012,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2025-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 275.406,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2025-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 278.118,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2025-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 276.274,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2025-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 283.035,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2025-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 282.481,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2024-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 279.455,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2024-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 272.863,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2024-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 272.629,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2024-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 273.238,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2024-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 275.863,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2024-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 278.634,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2024-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 279.824,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2024-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 284.275,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2024-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 288.138,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2024-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 285.463,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2024-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 283.983,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2024-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 280.238,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2023-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 280.311,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2023-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 281.732,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2023-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 286.478,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2023-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 293.194,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2023-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 287.508,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2023-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 275.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2023-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 277.109,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2023-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 274.466,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2023-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 281.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2023-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 280.323,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2023-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 289.134,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2023-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 292.447,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2022-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 285.672,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2022-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 297.403,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2022-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 299.791,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2022-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 294.581,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2022-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 298.772,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2022-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 314.944,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2022-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 332.281,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2022-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 309.418,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2022-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 296.071,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2022-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 300.345,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2022-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 275.672,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2022-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 269.67,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2021-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 267.047,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2021-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 262.745,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2021-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 254.669,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2021-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 245.525,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2021-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 241.446,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2021-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 237.425,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2021-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 234.697,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2021-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 230.26,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2021-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 227.637,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2021-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 228.068,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2021-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 219.204,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2021-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 211.551,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2020-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 205.67,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2020-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 197.017,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2020-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 196.113,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2020-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 196.705,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2020-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 193.307,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2020-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 191.966,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2020-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 188.734,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2020-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 180.04,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2020-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 182.586,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2020-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 201.681,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2020-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 214.294,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2020-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 220.147,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2019-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 221.18,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2019-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 217.488,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2019-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 215.268,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2019-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 213.015,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2019-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 213.847,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2019-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 216.696,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2019-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 214.926,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2019-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 220.523,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2019-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 222.42,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2019-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 214.934,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2019-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 208.144,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2019-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 204.34,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2018-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 213.63,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2018-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 218.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2018-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 226.022,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2018-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 223.955,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2018-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 222.781,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2018-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 219.929,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2018-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 220.947,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2018-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 221.045,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2018-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 219.165,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2018-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 215.72,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2018-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 220.141,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2018-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 216.855,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2017-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 213.574,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2017-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 213.047,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2017-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 208.328,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2017-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 212.723,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2017-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 201.45,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2017-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 195.994,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2017-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 197.808,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2017-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 198.449,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2017-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 202.954,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2017-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 202.528,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2017-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 204.133,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2017-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 205.369,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2016-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 199.513,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2016-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 196.372,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2016-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 195.979,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2016-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 192.243,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2016-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 188.772,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2016-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 189.046,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2016-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 192.899,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2016-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 188.596,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2016-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 186.713,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2016-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 182.234,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2016-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 176.401,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2016-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 185.235,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2015-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 190.143,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2015-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 195.114,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2015-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 195.616,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2015-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 197.246,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2015-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 208.579,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2015-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 211.623,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2015-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 212.015,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2015-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 208.973,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2015-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 203.577,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2015-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 205.757,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2015-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 203.021,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2015-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 199.926,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2014-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 218.536,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2014-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 229.016,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2014-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 237.061,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2014-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 241.61,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2014-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 245.699,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2014-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 248.744,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2014-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 249.714,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2014-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 249.213,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2014-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 249.864,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2014-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 249.961,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2014-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 249.925,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2014-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 250.34,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2013-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 245.733,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2013-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 242.718,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2013-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 241.954,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2013-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 242.745,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2013-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 244.833,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2013-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 242.986,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2013-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 242.711,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2013-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 240.468,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2013-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 240.473,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2013-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 246.595,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2013-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 255.696,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2013-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 245.025,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2012-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 244.708,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2012-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 248.819,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2012-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 256.017,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2012-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 252.987,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2012-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 244.987,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2012-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 233.568,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2012-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 235.897,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2012-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 241.806,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2012-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 249.677,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2012-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 249.742,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2012-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 248.898,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2012-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 244.876,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2011-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 243.353,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2011-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 247.64,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2011-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 246.655,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2011-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 248.55,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2011-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 246.88,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2011-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 246.187,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2011-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 245.534,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2011-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 250.744,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2011-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 247.977,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2011-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 240.079,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2011-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 232.068,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2011-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 229.258,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2010-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 227.13,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2010-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 219.496,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2010-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 216.71,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2010-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 209.832,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2010-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 208.77,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2010-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 206.877,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2010-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 203.764,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2010-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 206.631,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2010-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 209.219,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2010-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 209.326,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2010-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 209.624,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2010-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 212.807,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2009-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 209.915,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2009-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 210.932,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2009-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 204.719,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2009-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 202.777,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2009-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 201.583,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2009-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 195.778,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2009-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 197.033,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2009-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 179.83,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2009-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 177.552,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2009-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 178.415,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2009-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 183.721,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2009-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 178.661,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2008-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 176.583,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2008-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 195.155,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2008-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 238.065,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2008-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 260.125,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2008-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 262.566,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2008-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 271.149,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2008-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 262.081,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2008-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 243.924,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2008-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 234.778,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2008-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 233.349,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2008-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 229.731,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2008-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 226.775,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2007-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 225.649,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2007-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 223.814,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2007-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 212.386,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2007-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 210.742,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2007-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 206.412,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2007-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 209.639,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2007-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 209.799,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2007-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 208.635,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2007-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 203.307,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2007-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 200.206,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2007-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 192.31,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2007-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 190.281,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2006-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 192.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2006-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 184.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2006-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 184.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2006-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 198.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2006-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 211.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2006-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 207.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2006-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 199.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2006-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 199.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2006-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 198.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2006-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 192,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2006-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 194.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2006-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 196.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2005-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 187.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2005-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 191,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2005-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 205.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2005-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 208.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2005-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 183.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2005-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 172.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2005-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 163.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2005-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 163.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2005-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 166.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2005-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 163.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2005-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 161.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2005-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 157.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2004-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 162.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2004-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 163.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2004-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 158.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2004-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 152.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2004-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 151.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2004-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 151.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2004-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 151.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2004-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 147.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2004-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 143.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2004-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 145.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2004-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 145.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2004-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 143.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2003-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 138.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2003-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 136.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2003-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 137.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2003-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 142.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2003-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 137.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2003-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 132.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2003-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 129.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2003-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 129.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2003-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 136.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2003-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 143.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2003-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 140.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2003-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 133.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2002-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2002-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 126.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2002-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2002-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 123.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2002-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 123.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2002-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 122.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2002-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 121.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2002-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 121.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2002-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 121.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2002-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 117.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2002-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 113.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2002-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 114.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2001-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 113.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2001-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 116.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2001-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 122.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2001-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 130.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2001-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2001-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 129.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2001-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 136.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2001-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 138.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2001-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 132.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2001-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 131.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2001-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 134.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2001-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 135,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2000-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 130.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2000-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 129.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2000-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 129.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2000-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 129.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2000-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 123.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2000-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2000-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 126.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2000-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 120,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2000-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 120.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2000-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 124.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2000-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 118.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Energy SA_1M",
+      "date": "2000-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 115,
+      "estimates": null
+    }
+  ]
+}

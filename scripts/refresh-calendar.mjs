@@ -44,11 +44,36 @@ else {
     });
     if (code !== 0) throw Error(`Calendar refresh failed (exit ${code}).`);
     const merged = JSON.parse(readFileSync(path.join(root, 'Economic_calendar', 'all_calendar_results.json'), 'utf8'));
-    const failures = merged.metrics.filter(metric => metric.release_status === 'source_error');
-    if (failures.length) throw Error(`Calendar refresh partially completed: ${failures.length} provider schedules could not be fetched. Retry is required.`);
+    const failures = (merged.metrics ?? []).filter(metric => metric.release_status === 'source_error');
+    const warning = failures.length
+      ? `Partial calendar refresh: ${failures.length} metric schedule(s) could not be confirmed; previous dates were retained where available.`
+      : null;
+    if (warning) console.warn(`[calendar-refresh] ${warning}`);
     if (process.env.CALENDAR_REFRESH_LOCK_HELD !== '1') {
-      await saveRefreshState(statePath, { ...await readRefreshState(statePath), lastSuccessAt: new Date().toISOString(), lastAttemptAt: new Date().toISOString(), lastError: null });
+      const completedAt = new Date().toISOString();
+      await saveRefreshState(statePath, {
+        ...await readRefreshState(statePath),
+        lastSuccessAt: completedAt,
+        lastAttemptAt: completedAt,
+        ...(process.env.CALENDAR_RETRY_FAILED_ONLY === '1' ? {} : { lastFullRefreshAt: completedAt }),
+        lastError: null,
+        lastWarning: warning,
+      });
     }
-  } catch (error) { console.error(redact(error.message)); process.exitCode = 1; }
+  } catch (error) {
+    const message = redact(error.message);
+    console.error(message);
+    if (process.env.CALENDAR_REFRESH_LOCK_HELD !== '1') {
+      try {
+        await saveRefreshState(statePath, {
+          ...await readRefreshState(statePath),
+          lastAttemptAt: new Date().toISOString(),
+          lastError: message,
+          lastWarning: null,
+        });
+      } catch (stateError) { console.error(redact(stateError.message)); }
+    }
+    process.exitCode = 1;
+  }
   finally { await unlock(); process.off('SIGTERM', stop); process.off('SIGINT', stop); }
 }

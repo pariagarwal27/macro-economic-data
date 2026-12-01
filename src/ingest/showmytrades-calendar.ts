@@ -6,6 +6,8 @@ const CURRENCIES: Record<string, string> = {
   USD: "US", GBP: "UK", EUR: "EA", JPY: "JP", AUD: "AU",
   NZD: "NZ", CAD: "CA", CHF: "CH", CNY: "CN",
 };
+const EURO_AREA_MEMBER_SUFFIX = /\((?:AT|BE|CY|DE|EE|ES|FI|FR|GR|HR|IE|IT|LT|LU|LV|MT|NL|PT|SI|SK)\)\s*$/i;
+const EURO_AREA_PRICE_INDEX = /\b(cpi|hicp|consumer price index|harmonized index of consumer prices)\b/i;
 
 type SourceEvent = {
   id?: unknown; time?: unknown; currency?: unknown; impact?: unknown;
@@ -55,8 +57,11 @@ const SHOWMYTRADES_SERIES_METRICS: Record<string, string> = {
 };
 
 /** Map feed series to the current dashboard catalog, including existing stored rows. */
-export function resolveShowMyTradesMetric(metricId: string | null, eventName: string) {
+export function resolveShowMyTradesMetric(metricId: string | null, eventName: string, currency?: string | null, country?: string | null) {
   const normalizedName = eventName.toLowerCase();
+  // National HICP events share EUR and may carry an EA series ID. They are not
+  // euro-area aggregate forecasts and must never fill the EA calendar row.
+  if (EURO_AREA_MEMBER_SUFFIX.test(eventName) && EURO_AREA_PRICE_INDEX.test(eventName)) return null;
   if (normalizedName.includes("excluding bonus") || normalizedName.includes("excl bonus")) return "uk-awe-regular-yoy";
   if (normalizedName.includes("including bonus") || normalizedName.includes("incl bonus")) return "uk-awe-total-yoy";
   if (metricId === "us-nfp") return "us-payrolls-level";
@@ -66,10 +71,11 @@ export function resolveShowMyTradesMetric(metricId: string | null, eventName: st
     if (normalizedName.includes("ex-fuel")) return normalizedName.includes("yoy") ? "uk-retail-sales-ex-fuel-yoy" : "uk-retail-sales-ex-fuel";
     return normalizedName.includes("mom") ? "uk-retail-sales-total-ex-fuel" : "uk-retail-sales-total-yoy";
   }
-  return metricId;
+  return metricId ?? mapInvestingEvent({ eventName, currency, country });
 }
 
 function showMyTradesMetricId(id: string, title: string, currency: string, country: string) {
+  if (country === "EA" && EURO_AREA_MEMBER_SUFFIX.test(title) && EURO_AREA_PRICE_INDEX.test(title)) return null;
   const seriesId = id.split(".", 1)[0];
   return SHOWMYTRADES_SERIES_METRICS[seriesId] ?? mapInvestingEvent({ eventName: title, currency, country });
 }

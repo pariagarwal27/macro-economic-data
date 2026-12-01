@@ -1,8 +1,15 @@
 {
-  "active_model": "revised_no_indeed_pruned",
-  "activated_from": "results/lightgbm_failure_fixes_2026-11-06",
-  "candidate_promoted": false,
+  "active_model": "unified_main_lgbm_56_inputs",
+  "selected_by_user": true,
+  "activated_from": "results/unified_main_nfp/selection.json",
+  "candidate_promoted": true,
+  "performance_scope": "Historical directional backtest over 58 releases; 38 correct (65.5%), including 34/39 beats and 4/19 misses.",
   "live_forecasts_require_evidence": true,
-  "performance_scope": "Historical diagnostic only; no future accuracy guarantee",
-  "forecast_allowed": false
+  "forecast_allowed": false,
+  "live_status": "connected_to_frozen_model_awaiting_complete_inputs",
+  "architecture": "Single LightGBM with 56 inputs. CES, ADP, ISM, JOLTS, claims, forecast distribution, and prior-surprise features are learned jointly; no CES-specific override or gain penalty.",
+  "model_artifact": "results/unified_main_nfp/model.joblib",
+  "selection_manifest": "results/unified_main_nfp/selection.json",
+  "runtime_artifact": "results/unified_main_nfp/runtime.json",
+  "artifact_sha256": "56a3832b83b94f5c13d606ff32be4e7fbed86c235d6ef6e56c853436e667a674"
 }

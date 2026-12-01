@@ -1,0 +1,1429 @@
+{
+  "count": 203,
+  "page": 1,
+  "total_pages": 1,
+  "page_size": 1000,
+  "results": [
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2026-10-31T01:00:00",
+      "releasedate": "2026-11-06T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2026-10-31T00:00:00",
+      "releasedate": "2026-11-06T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2026-09-30T00:00:00",
+      "releasedate": "2026-10-02T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2026-08-30T23:00:00",
+      "releasedate": "2026-09-04T12:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2026-07-30T23:00:00",
+      "releasedate": "2026-08-07T12:30:00",
+      "actual": 0.1,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2026-06-30T00:00:00",
+      "releasedate": "2026-07-02T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2026-05-31T00:00:00",
+      "releasedate": "2026-06-05T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2026-04-30T00:00:00",
+      "releasedate": "2026-05-08T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2026-03-31T00:00:00",
+      "releasedate": "2026-04-03T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2026-02-28T00:00:00",
+      "releasedate": "2026-03-06T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2026-01-31T00:00:00",
+      "releasedate": "2026-02-11T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2025-12-31T00:00:00",
+      "releasedate": "2026-01-09T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2025-11-30T00:00:00",
+      "releasedate": "2025-12-16T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2025-10-31T00:00:00",
+      "releasedate": "2025-12-16T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2025-09-30T00:00:00",
+      "releasedate": "2025-11-20T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2025-08-31T00:00:00",
+      "releasedate": "2025-09-05T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2025-07-31T00:00:00",
+      "releasedate": "2025-08-01T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2025-06-30T00:00:00",
+      "releasedate": "2025-07-03T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2025-05-31T00:00:00",
+      "releasedate": "2025-06-06T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2025-04-30T00:00:00",
+      "releasedate": "2025-05-02T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2025-03-31T00:00:00",
+      "releasedate": "2025-04-04T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2025-02-28T00:00:00",
+      "releasedate": "2025-03-07T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2025-01-31T00:00:00",
+      "releasedate": "2025-02-07T13:30:00",
+      "actual": 0.5,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2024-12-31T00:00:00",
+      "releasedate": "2025-01-10T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2024-11-30T00:00:00",
+      "releasedate": "2024-12-06T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2024-10-31T00:00:00",
+      "releasedate": "2024-11-01T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2024-09-30T00:00:00",
+      "releasedate": "2024-10-04T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2024-08-31T00:00:00",
+      "releasedate": "2024-09-06T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2024-07-31T00:00:00",
+      "releasedate": "2024-08-02T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2024-06-30T00:00:00",
+      "releasedate": "2024-07-05T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2024-05-31T00:00:00",
+      "releasedate": "2024-06-07T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2024-04-30T00:00:00",
+      "releasedate": "2024-05-03T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2024-03-31T00:00:00",
+      "releasedate": "2024-04-05T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2024-02-29T00:00:00",
+      "releasedate": "2024-03-08T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2024-01-31T00:00:00",
+      "releasedate": "2024-02-02T13:30:00",
+      "actual": 0.6,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2023-12-31T00:00:00",
+      "releasedate": "2024-01-05T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2023-11-30T00:00:00",
+      "releasedate": "2023-12-08T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2023-10-31T00:00:00",
+      "releasedate": "2023-11-03T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2023-09-30T00:00:00",
+      "releasedate": "2023-10-06T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2023-08-31T00:00:00",
+      "releasedate": "2023-09-01T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2023-07-31T00:00:00",
+      "releasedate": "2023-08-04T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2023-06-30T00:00:00",
+      "releasedate": "2023-07-07T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2023-05-31T00:00:00",
+      "releasedate": "2023-06-02T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2023-04-30T00:00:00",
+      "releasedate": "2023-05-05T13:30:00",
+      "actual": 0.5,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2023-03-31T00:00:00",
+      "releasedate": "2023-04-07T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2023-02-28T00:00:00",
+      "releasedate": "2023-03-10T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2023-01-31T00:00:00",
+      "releasedate": "2023-02-03T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2022-12-31T00:00:00",
+      "releasedate": "2023-01-06T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2022-11-30T00:00:00",
+      "releasedate": "2022-12-02T13:30:00",
+      "actual": 0.6,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2022-10-31T00:00:00",
+      "releasedate": "2022-11-04T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2022-09-30T00:00:00",
+      "releasedate": "2022-10-07T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2022-08-31T00:00:00",
+      "releasedate": "2022-09-02T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2022-07-31T00:00:00",
+      "releasedate": "2022-08-05T13:30:00",
+      "actual": 0.5,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2022-06-30T00:00:00",
+      "releasedate": "2022-07-08T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2022-05-31T00:00:00",
+      "releasedate": "2022-06-03T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2022-04-30T00:00:00",
+      "releasedate": "2022-05-06T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2022-03-31T00:00:00",
+      "releasedate": "2022-04-01T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2022-02-28T00:00:00",
+      "releasedate": "2022-03-04T13:30:00",
+      "actual": 0,
+      "estimates": 0.5
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2022-01-31T00:00:00",
+      "releasedate": "2022-02-04T13:30:00",
+      "actual": 0.7,
+      "estimates": 0.5
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2021-12-31T00:00:00",
+      "releasedate": "2022-01-07T13:30:00",
+      "actual": 0.6,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2021-11-30T00:00:00",
+      "releasedate": "2021-12-03T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2021-10-31T00:00:00",
+      "releasedate": "2021-11-05T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2021-09-30T00:00:00",
+      "releasedate": "2021-10-08T13:30:00",
+      "actual": 0.6,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2021-08-31T00:00:00",
+      "releasedate": "2021-09-03T13:30:00",
+      "actual": 0.6,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2021-07-31T00:00:00",
+      "releasedate": "2021-08-06T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2021-06-30T00:00:00",
+      "releasedate": "2021-07-02T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2021-05-31T00:00:00",
+      "releasedate": "2021-06-04T13:30:00",
+      "actual": 0.5,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2021-04-30T00:00:00",
+      "releasedate": "2021-05-07T13:30:00",
+      "actual": 0.7,
+      "estimates": 0
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2021-03-31T00:00:00",
+      "releasedate": "2021-04-02T13:30:00",
+      "actual": -0.1,
+      "estimates": 0.1
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2021-02-28T00:00:00",
+      "releasedate": "2021-03-05T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2021-01-31T00:00:00",
+      "releasedate": "2021-02-05T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2020-12-31T00:00:00",
+      "releasedate": "2021-01-08T13:30:00",
+      "actual": 0.8,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2020-11-30T00:00:00",
+      "releasedate": "2020-12-04T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.1
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2020-10-31T00:00:00",
+      "releasedate": "2020-11-06T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2020-09-30T00:00:00",
+      "releasedate": "2020-10-02T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2020-08-31T00:00:00",
+      "releasedate": "2020-09-04T13:30:00",
+      "actual": 0.4,
+      "estimates": 0
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2020-07-31T00:00:00",
+      "releasedate": "2020-08-07T13:30:00",
+      "actual": 0.2,
+      "estimates": -0.5
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2020-06-30T00:00:00",
+      "releasedate": "2020-07-02T13:30:00",
+      "actual": -1.2,
+      "estimates": -0.8
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2020-05-31T00:00:00",
+      "releasedate": "2020-06-05T13:30:00",
+      "actual": -1,
+      "estimates": 1
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2020-04-30T00:00:00",
+      "releasedate": "2020-05-08T13:30:00",
+      "actual": 4.7,
+      "estimates": 0.4
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2020-03-31T00:00:00",
+      "releasedate": "2020-04-03T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2020-02-29T00:00:00",
+      "releasedate": "2020-03-06T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2020-01-31T00:00:00",
+      "releasedate": "2020-02-07T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2019-12-31T00:00:00",
+      "releasedate": "2020-01-10T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2019-11-30T00:00:00",
+      "releasedate": "2019-12-06T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2019-10-31T00:00:00",
+      "releasedate": "2019-11-01T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2019-09-30T00:00:00",
+      "releasedate": "2019-10-04T13:30:00",
+      "actual": 0,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2019-08-31T00:00:00",
+      "releasedate": "2019-09-06T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2019-07-31T00:00:00",
+      "releasedate": "2019-08-02T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2019-06-30T00:00:00",
+      "releasedate": "2019-07-05T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2019-05-31T00:00:00",
+      "releasedate": "2019-06-07T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2019-04-30T00:00:00",
+      "releasedate": "2019-05-03T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2019-03-31T00:00:00",
+      "releasedate": "2019-04-05T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2019-02-28T00:00:00",
+      "releasedate": "2019-03-08T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2019-01-31T00:00:00",
+      "releasedate": "2019-02-01T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2018-12-31T00:00:00",
+      "releasedate": "2019-01-04T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2018-11-30T00:00:00",
+      "releasedate": "2018-12-07T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2018-10-31T00:00:00",
+      "releasedate": "2018-11-02T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2018-09-30T00:00:00",
+      "releasedate": "2018-10-05T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2018-08-31T00:00:00",
+      "releasedate": "2018-09-07T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2018-07-31T00:00:00",
+      "releasedate": "2018-08-03T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2018-06-30T00:00:00",
+      "releasedate": "2018-07-06T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2018-05-31T00:00:00",
+      "releasedate": "2018-06-01T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2018-04-30T00:00:00",
+      "releasedate": "2018-05-04T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2018-03-31T00:00:00",
+      "releasedate": "2018-04-06T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2018-02-28T00:00:00",
+      "releasedate": "2018-03-09T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2018-01-31T00:00:00",
+      "releasedate": "2018-02-02T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2017-12-31T00:00:00",
+      "releasedate": "2018-01-05T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2017-11-30T00:00:00",
+      "releasedate": "2017-12-08T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2017-10-31T00:00:00",
+      "releasedate": "2017-11-03T13:30:00",
+      "actual": 0,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2017-09-30T00:00:00",
+      "releasedate": "2017-10-06T13:30:00",
+      "actual": 0.5,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2017-08-31T00:00:00",
+      "releasedate": "2017-09-01T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2017-07-31T00:00:00",
+      "releasedate": "2017-08-04T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2017-06-30T00:00:00",
+      "releasedate": "2017-07-07T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2017-05-31T00:00:00",
+      "releasedate": "2017-06-02T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2017-04-30T00:00:00",
+      "releasedate": "2017-05-05T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2017-03-31T00:00:00",
+      "releasedate": "2017-04-07T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2017-02-28T00:00:00",
+      "releasedate": "2017-03-10T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2017-01-31T00:00:00",
+      "releasedate": "2017-02-03T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2016-12-31T00:00:00",
+      "releasedate": "2017-01-06T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2016-11-30T00:00:00",
+      "releasedate": "2016-12-02T13:30:00",
+      "actual": -0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2016-10-31T00:00:00",
+      "releasedate": "2016-11-04T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2016-09-30T00:00:00",
+      "releasedate": "2016-10-07T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2016-08-31T00:00:00",
+      "releasedate": "2016-09-02T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2016-07-31T00:00:00",
+      "releasedate": "2016-08-05T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2016-06-30T00:00:00",
+      "releasedate": "2016-07-08T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2016-05-31T00:00:00",
+      "releasedate": "2016-06-03T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2016-04-30T00:00:00",
+      "releasedate": "2016-05-06T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2016-03-31T00:00:00",
+      "releasedate": "2016-04-01T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2016-02-29T00:00:00",
+      "releasedate": "2016-03-04T13:30:00",
+      "actual": -0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2016-01-31T00:00:00",
+      "releasedate": "2016-02-05T13:30:00",
+      "actual": 0.5,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2015-12-31T00:00:00",
+      "releasedate": "2016-01-08T13:30:00",
+      "actual": 0,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2015-11-30T00:00:00",
+      "releasedate": "2015-12-04T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2015-10-31T00:00:00",
+      "releasedate": "2015-11-06T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2015-09-30T00:00:00",
+      "releasedate": "2015-10-02T13:30:00",
+      "actual": 0,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2015-08-31T00:00:00",
+      "releasedate": "2015-09-04T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2015-07-31T00:00:00",
+      "releasedate": "2015-08-07T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2015-06-30T00:00:00",
+      "releasedate": "2015-07-02T13:30:00",
+      "actual": 0,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2015-05-31T00:00:00",
+      "releasedate": "2015-06-05T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2015-04-30T00:00:00",
+      "releasedate": "2015-05-08T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2015-03-31T00:00:00",
+      "releasedate": "2015-04-03T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2015-02-28T00:00:00",
+      "releasedate": "2015-03-06T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2015-01-31T00:00:00",
+      "releasedate": "2015-02-06T13:30:00",
+      "actual": 0.5,
+      "estimates": 0.3
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2014-12-31T00:00:00",
+      "releasedate": "2015-01-09T13:30:00",
+      "actual": -0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2014-11-30T00:00:00",
+      "releasedate": "2014-12-05T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2014-10-31T00:00:00",
+      "releasedate": "2014-11-07T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2014-09-30T00:00:00",
+      "releasedate": "2014-10-03T13:30:00",
+      "actual": 0,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2014-08-31T00:00:00",
+      "releasedate": "2014-09-05T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2014-07-31T00:00:00",
+      "releasedate": "2014-08-01T13:30:00",
+      "actual": 0,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2014-06-30T00:00:00",
+      "releasedate": "2014-07-03T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2014-05-31T00:00:00",
+      "releasedate": "2014-06-06T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2014-04-30T00:00:00",
+      "releasedate": "2014-05-02T13:30:00",
+      "actual": 0,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2014-03-31T00:00:00",
+      "releasedate": "2014-04-04T13:30:00",
+      "actual": 0,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2014-02-28T00:00:00",
+      "releasedate": "2014-03-07T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2014-01-31T00:00:00",
+      "releasedate": "2014-02-07T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2013-12-31T00:00:00",
+      "releasedate": "2014-01-10T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2013-11-30T00:00:00",
+      "releasedate": "2013-12-06T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2013-10-31T00:00:00",
+      "releasedate": "2013-11-08T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2013-09-30T00:00:00",
+      "releasedate": "2013-10-22T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2013-08-31T00:00:00",
+      "releasedate": "2013-09-06T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2013-07-31T00:00:00",
+      "releasedate": "2013-08-02T13:30:00",
+      "actual": -0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2013-06-30T00:00:00",
+      "releasedate": "2013-07-05T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2013-05-31T00:00:00",
+      "releasedate": "2013-06-07T13:30:00",
+      "actual": 0,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2013-04-30T00:00:00",
+      "releasedate": "2013-05-03T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2013-03-31T00:00:00",
+      "releasedate": "2013-04-05T13:30:00",
+      "actual": 0,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2013-02-28T00:00:00",
+      "releasedate": "2013-03-08T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2013-01-31T00:00:00",
+      "releasedate": "2013-02-01T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.1
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2012-12-31T00:00:00",
+      "releasedate": "2013-01-04T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2012-11-30T00:00:00",
+      "releasedate": "2012-12-07T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2012-10-31T00:00:00",
+      "releasedate": "2012-11-02T13:30:00",
+      "actual": 0,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2012-09-30T00:00:00",
+      "releasedate": "2012-10-05T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2012-08-31T00:00:00",
+      "releasedate": "2012-09-07T13:30:00",
+      "actual": 0,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2012-07-31T00:00:00",
+      "releasedate": "2012-08-03T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2012-06-30T00:00:00",
+      "releasedate": "2012-07-06T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2012-05-31T00:00:00",
+      "releasedate": "2012-06-01T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2012-04-30T00:00:00",
+      "releasedate": "2012-05-04T13:30:00",
+      "actual": 0,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2012-03-31T00:00:00",
+      "releasedate": "2012-04-06T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2012-02-29T00:00:00",
+      "releasedate": "2012-03-09T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2012-01-31T00:00:00",
+      "releasedate": "2012-02-03T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2011-12-31T00:00:00",
+      "releasedate": "2012-01-06T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2011-11-30T00:00:00",
+      "releasedate": "2011-12-02T13:30:00",
+      "actual": -0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2011-10-31T00:00:00",
+      "releasedate": "2011-11-04T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2011-09-30T00:00:00",
+      "releasedate": "2011-10-07T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2011-08-31T00:00:00",
+      "releasedate": "2011-09-02T13:30:00",
+      "actual": -0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2011-07-31T00:00:00",
+      "releasedate": "2011-08-05T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2011-06-30T00:00:00",
+      "releasedate": "2011-07-08T13:30:00",
+      "actual": 0,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2011-05-31T00:00:00",
+      "releasedate": "2011-06-03T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2011-04-30T00:00:00",
+      "releasedate": "2011-05-06T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2011-03-31T00:00:00",
+      "releasedate": "2011-04-01T13:30:00",
+      "actual": 0,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2011-02-28T00:00:00",
+      "releasedate": "2011-03-04T13:30:00",
+      "actual": 0,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2011-01-31T00:00:00",
+      "releasedate": "2011-02-04T13:30:00",
+      "actual": 0.4,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2010-12-31T00:00:00",
+      "releasedate": "2011-01-07T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2010-11-30T00:00:00",
+      "releasedate": "2010-12-03T13:30:00",
+      "actual": 0,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2010-10-31T00:00:00",
+      "releasedate": "2010-11-05T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2010-09-30T00:00:00",
+      "releasedate": "2010-10-08T13:30:00",
+      "actual": 0,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2010-08-31T00:00:00",
+      "releasedate": "2010-09-03T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.1
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2010-07-31T00:00:00",
+      "releasedate": "2010-08-06T13:30:00",
+      "actual": 0.2,
+      "estimates": 0.1
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2010-06-30T00:00:00",
+      "releasedate": "2010-07-02T13:30:00",
+      "actual": -0.1,
+      "estimates": 0.1
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2010-05-31T00:00:00",
+      "releasedate": "2010-06-04T13:30:00",
+      "actual": 0.3,
+      "estimates": 0.1
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2010-04-30T00:00:00",
+      "releasedate": "2010-05-07T13:30:00",
+      "actual": 0,
+      "estimates": 0.1
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2010-03-31T00:00:00",
+      "releasedate": "2010-04-02T13:30:00",
+      "actual": -0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2010-02-28T00:00:00",
+      "releasedate": "2010-03-05T13:30:00",
+      "actual": 0.1,
+      "estimates": 0.2
+    },
+    {
+      "qhcode": "US Average Hourly Earnings MoM_1M",
+      "date": "2010-01-31T00:00:00",
+      "releasedate": "2010-02-05T13:30:00",
+      "actual": 0.2,
+      "estimates": null
+    }
+  ]
+}

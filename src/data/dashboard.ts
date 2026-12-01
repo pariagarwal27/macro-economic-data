@@ -29,7 +29,7 @@ import {
   calendarEvents,
   ingestRuns,
   metrics,
-  observations,
+  revisedDashboardValues,
   releases,
   sourceHandles,
 } from "@/db/schema";
@@ -354,11 +354,12 @@ export async function getDashboardData(filters?: {
 
   const cards = [];
   // Fetch the latest records in two queries instead of two queries per metric.
-  // Fetch recent observations in one query rather than one query per metric.
-  const recentObservations = await db.select().from(observations).where(sql`${observations.id} IN (
-    SELECT recent.id FROM metrics catalog JOIN observations recent
-      ON recent.id IN (SELECT id FROM observations WHERE metric_id = catalog.id ORDER BY date DESC, id DESC LIMIT 2)
-  )`).orderBy(desc(observations.date));
+  const recentObservations = await db.select().from(revisedDashboardValues).where(sql`${revisedDashboardValues.id} IN (
+    SELECT id FROM (
+      SELECT id, ROW_NUMBER() OVER (PARTITION BY metric_id ORDER BY date DESC) AS rn
+      FROM revised_dashboard_values
+    ) WHERE rn <= 2
+  )`).orderBy(desc(revisedDashboardValues.date));
   const recentReleases = await db.select().from(releases).where(sql`${releases.id} IN (
     SELECT id FROM (
       SELECT id, ROW_NUMBER() OVER (PARTITION BY metric_id ORDER BY released_at DESC) AS rn
@@ -374,7 +375,7 @@ export async function getDashboardData(filters?: {
     const displayRelease = pickDisplayRelease(releaseRows, latest?.date ?? null);
     const release = releaseRows[0] ?? null;
     const expectedValue = displayRelease?.expectedValue ?? null;
-    const actualValue = latest?.value ?? displayRelease?.value ?? null;
+    const actualValue = latest?.value ?? null;
     const surprise = computeSurprise(actualValue, expectedValue, m.unit);
 
     const live = getActiveLiveMapping(m.id);
@@ -439,9 +440,9 @@ export async function getSeriesHistory(metricId: string, limit = 240) {
 
   const rows = await db
     .select()
-    .from(observations)
-    .where(eq(observations.metricId, metricId))
-    .orderBy(desc(observations.date), desc(observations.id))
+    .from(revisedDashboardValues)
+    .where(eq(revisedDashboardValues.metricId, metricId))
+    .orderBy(desc(revisedDashboardValues.date))
     .limit(limit);
 
   const latestObservationByDate = new Map<string, (typeof rows)[number]>();
@@ -478,9 +479,7 @@ export async function getSeriesHistory(metricId: string, limit = 240) {
     releaseStage: releaseStageFromNote(row.notes),
   }));
   const expectedValue = displayRelease?.expectedValue ?? (metricId === "us-nfp" && displayRelease ? forecastForNfpReleaseDate(displayRelease.releasedAt, nfpCalendarCandidates) : null);
-  const actualValue = latestPeriod
-    ? (history[history.length - 1]?.value ?? displayRelease?.value ?? null)
-    : null;
+  const actualValue = history.at(-1)?.value ?? null;
   const surprise = computeSurprise(actualValue, expectedValue, meta.unit);
   const upcomingForecast = metricId === "us-nfp" ? selectUpcomingNfpForecast(nfpCalendarCandidates) : null;
 
@@ -543,7 +542,7 @@ export async function getSeriesHistories(
     rawValue: number | null;
     releasedAt: string | null;
     vintageDate: string | null;
-      isLatest: boolean | null;
+    isLatest: boolean;
   };
 
   type ReleaseRow = {
@@ -565,7 +564,7 @@ export async function getSeriesHistories(
   const observationPlaceholders = ids.map(() => "?").join(",");
 
   const observationResult = await executeRead({
-    sql: `SELECT * FROM (${ids.map(() => `SELECT * FROM (SELECT * FROM observations WHERE metric_id = ? ORDER BY date DESC, id DESC LIMIT ${Math.trunc(safeLimit)})`).join(" UNION ALL ")}) ORDER BY metric_id, date DESC, id DESC`,
+    sql: `SELECT * FROM (${ids.map(() => `SELECT * FROM (SELECT * FROM revised_dashboard_values WHERE metric_id = ? ORDER BY date DESC LIMIT ${Math.trunc(safeLimit)})`).join(" UNION ALL ")}) ORDER BY metric_id, date DESC`,
     args: ids,
   });
 
@@ -629,10 +628,7 @@ export async function getSeriesHistories(
         row.released_at == null ? null : String(row.released_at),
       vintageDate:
         row.vintage_date == null ? null : String(row.vintage_date),
-      isLatest:
-  row.is_latest == null
-    ? null
-    : Boolean(Number(row.is_latest)),
+      isLatest: true,
     };
 
     const bucket = observationsByMetric.get(metricId) ?? [];
@@ -734,50 +730,7 @@ export async function getSeriesHistories(
   )
   .slice(0, VINTAGE_TRACKED_METRICS.has(metricId) ? 24 : 12);
 
-// ---------------------------------------------------------
-// Some official series can have a current release available
-// before the matching observation has been written/updated.
-// Use release rows to fill missing current periods.
-// ---------------------------------------------------------
-const historyByDate = new Map<
-  string,
-  { date: string; value: number }
->();
-
-for (const point of history) {
-  historyByDate.set(point.date.slice(0, 10), {
-    date: point.date.slice(0, 10),
-    value: Number(point.value),
-  });
-}
-
-for (const release of releasesDeduped) {
-  const date = release.periodDate.slice(0, 10);
-
-  if (!date) continue;
-
-  // Only fill a missing observation date.
-  // Existing observations remain authoritative.
-  if (!historyByDate.has(date)) {
-    historyByDate.set(date, {
-      date,
-      value: Number(release.value),
-    });
-  }
-}
-
-const mergedHistory = [...historyByDate.values()]
-  .filter((point) =>
-    Number.isFinite(point.value)
-  )
-  .sort((a, b) =>
-    a.date.localeCompare(b.date)
-  );
-
-const latestPeriod =
-  mergedHistory[
-    mergedHistory.length - 1
-  ]?.date ?? null;
+    const latestPeriod = history.at(-1)?.date ?? null;
 
     const displayRelease = pickDisplayRelease(
       releasesDeduped,
@@ -792,15 +745,7 @@ const latestPeriod =
 
     const expectedValue = displayRelease?.expectedValue ?? (metricId === "us-nfp" && displayRelease ? forecastForNfpReleaseDate(displayRelease.releasedAt, nfpCalendarCandidates) : null);
 
-    const actualValue = latestPeriod
-  ? (
-      mergedHistory[
-        mergedHistory.length - 1
-      ]?.value ??
-      displayRelease?.value ??
-      null
-    )
-  : null;
+    const actualValue = history.at(-1)?.value ?? null;
 
     const surprise = computeSurprise(
       actualValue,
@@ -863,12 +808,12 @@ export async function getDeskMatrixData(opts?: { months?: number }) {
 
   const obsRows = await db
     .select({
-      metricId: observations.metricId,
-      date: observations.date,
-      value: observations.value,
+      metricId: revisedDashboardValues.metricId,
+      date: revisedDashboardValues.date,
+      value: revisedDashboardValues.value,
     })
-    .from(observations)
-    .where(and(inArray(observations.metricId, metricIds), gte(observations.date, start)));
+    .from(revisedDashboardValues)
+    .where(and(inArray(revisedDashboardValues.metricId, metricIds), gte(revisedDashboardValues.date, start)));
 
   const releaseRows = await db
     .select({
@@ -1004,13 +949,13 @@ export async function getDeskSmoothedData(opts?: { months?: number }) {
 
   const obsRows = await db
     .select({
-      metricId: observations.metricId,
-      date: observations.date,
-      value: observations.value,
-      rawValue: observations.rawValue,
+      metricId: revisedDashboardValues.metricId,
+      date: revisedDashboardValues.date,
+      value: revisedDashboardValues.value,
+      rawValue: revisedDashboardValues.rawValue,
     })
-    .from(observations)
-    .where(and(inArray(observations.metricId, metricIds), gte(observations.date, lookback)));
+    .from(revisedDashboardValues)
+    .where(and(inArray(revisedDashboardValues.metricId, metricIds), gte(revisedDashboardValues.date, lookback)));
 
   const seriesMapsByMetric = new Map<string, Map<string, SeriesPoint>>();
   for (const row of obsRows) {

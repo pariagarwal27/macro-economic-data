@@ -1,0 +1,9 @@
+{
+  "active_model": "unified_main_lgbm_56_inputs",
+  "artifact_sha256": "56a3832b83b94f5c13d606ff32be4e7fbed86c235d6ef6e56c853436e667a674",
+  "candidate_promoted": true,
+  "shadow_allowed": true,
+  "production_allowed": false,
+  "dashboard_evidence_contract": "not_ready",
+  "performance_scope": "Frozen selected model: historical accuracy 65.5% (38/58), correct beats 34/39, correct misses 4/19. Full-history walk-forward accuracy 55.5% (111/200). Reused historical evaluation; future accuracy is not established."
+}

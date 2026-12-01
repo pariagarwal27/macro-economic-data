@@ -3,6 +3,7 @@ import { logReleaseEvent } from "../src/ingest/release-logging";
 import { METRICS } from "../src/catalog/metrics";
 import { UK_RETAIL_RELEASE_IDS } from "../src/lib/uk-retail";
 import { createEaMarketRefresh, EA_MARKET_METRIC_IDS } from "../src/ingest/ea-market-refresh";
+import { createUkLabourRefresh, UK_LABOUR_COMPONENT_IDS } from "../src/ingest/uk-labour-refresh";
 
 loadEnvConfig(process.cwd());
 
@@ -13,7 +14,12 @@ async function main() {
     .filter(metric => metric.id === "us-sticky-cpi" || metric.id === "us-core-sticky-cpi" || metric.id === "us-flexible-cpi" || metric.id === "us-cleveland-median-pce" || metric.id === "us-cleveland-median-pce-mom" || metric.id === "us-dallas-trimmed-mean-pce" || metric.id === "us-dallas-trimmed-mean-pce-mom" || metric.id === "us-cleveland-median-cpi" || metric.id === "us-cleveland-trimmed-cpi" || metric.id.endsWith("-sticky-cpi-mom") || metric.id.endsWith("-flexible-cpi-mom") || metric.id.endsWith("-cleveland-median-cpi-mom") || metric.id.endsWith("-cleveland-trimmed-cpi-mom"))
     .map(metric => metric.id);
   await ensureSchema();
-  await seedCatalog({ metricIds: [...underlyingIds, ...UK_RETAIL_RELEASE_IDS] });
+  await seedCatalog({ metricIds: [...underlyingIds, ...UK_RETAIL_RELEASE_IDS, ...UK_LABOUR_COMPONENT_IDS] });
+  const refreshUkLabour = createUkLabourRefresh({ ingest: runIngest });
+  const pollUkLabour = async () => {
+    try { await refreshUkLabour(); }
+    catch (error) { logReleaseEvent({ event: "uk_labour_refresh_failed", error: error instanceof Error ? error.message : String(error) }); }
+  };
 
   // Market quotes do not have monthly release events. Keep their local LSEG
   // history and tip updated independently of calendar-driven dispatch.
@@ -41,7 +47,44 @@ async function main() {
   };
 
   const { dispatchDueReleases } = await import("../src/ingest/release-dispatcher");
-  const { refreshNfpForecast } = await import("../src/ingest/nfp-forecast");
+  const { refreshNfpDirection } = await import("../src/ingest/nfp-direction");
+  const { refreshPublishedDolClaims } = await import("../src/ingest/dol-claims-catchup");
+
+  let nextClaimsCheck = 0;
+  let claimsRunning = false;
+  const pollClaims = async () => {
+    if (claimsRunning || Date.now() < nextClaimsCheck) return;
+    claimsRunning = true;
+    nextClaimsCheck = Date.now() + 15 * 60_000;
+    try {
+      const recorded = await refreshPublishedDolClaims();
+      if (recorded) logReleaseEvent({ event: "dol_claims_catchup", recorded });
+    } catch (error) {
+      logReleaseEvent({ event: "dol_claims_catchup_failed", error: error instanceof Error ? error.message : String(error) });
+    } finally {
+      claimsRunning = false;
+    }
+  };
+
+  // Scan provider history for revisions published outside scheduled releases.
+  const revisionInterval = Number(process.env.REVISION_REFRESH_INTERVAL_MS ?? 86_400_000);
+  let revisionRunning = false;
+  let nextRevisionRefresh = Date.now() + 60_000;
+  const pollRevisions = async () => {
+    if (!Number.isFinite(revisionInterval) || revisionInterval <= 0 ||
+        revisionRunning || Date.now() < nextRevisionRefresh) return;
+    revisionRunning = true;
+    try {
+      const summary = await runIngest("refresh", { revisionsOnly: true });
+      logReleaseEvent({ event: "revision_refresh_completed",
+        observationsUpserted: summary.observationsUpserted, failures: summary.failures.length });
+    } catch (error) {
+      logReleaseEvent({ event: "revision_refresh_failed", error: error instanceof Error ? error.message : String(error) });
+    } finally {
+      nextRevisionRefresh = Date.now() + revisionInterval;
+      revisionRunning = false;
+    }
+  };
 
   // Run independently of dispatch: a source can keep retrying while other
   // releases have already been saved and are ready for the forecast.
@@ -52,9 +95,9 @@ async function main() {
     forecastRunning = true;
     lastForecastAttempt = Date.now();
     try {
-      await refreshNfpForecast();
+      await refreshNfpDirection();
     } catch (error) {
-      logReleaseEvent({ event: "nfp_forecast_refresh_failed", error: error instanceof Error ? error.message : String(error) });
+      logReleaseEvent({ event: "nfp_direction_refresh_failed", error: error instanceof Error ? error.message : String(error) });
       if (process.env.RUN_ONCE === "1") process.exitCode = 1;
     } finally {
       forecastRunning = false;
@@ -70,7 +113,7 @@ async function main() {
   logReleaseEvent({
     event: "worker_started",
     discoveryIntervalMs: interval,
-    retryDelayMs: "public sources: 500 for first minute, 1000 through five minutes, 5000 thereafter; LSEG: 1000 for first 30 seconds, 5000 thereafter",
+    retryDelayMs: "Fast checks near release, then bounded backoff during recovery; date-only schedules back off after their local publication day",
     dispatchMode: "all-eligible-metrics-concurrent",
     retryMode: "source-aware-independent-per-metric",
     runOnce,
@@ -98,7 +141,7 @@ async function main() {
     });
 
   if (runOnce) {
-    await Promise.all([dispatch(), pollEaMarket()]);
+    await Promise.all([dispatch(), pollEaMarket(), pollUkLabour(), pollClaims()]);
     await pollNfpForecast();
     return;
   }
@@ -108,7 +151,10 @@ async function main() {
     // The dispatcher owns one independent request stream per metric.
     void dispatch();
     void pollEaMarket();
+    void pollUkLabour();
+    void pollClaims();
     void pollNfpForecast();
+    void pollRevisions();
     await new Promise((resolve) => setTimeout(resolve, interval));
   } while (true);
 }

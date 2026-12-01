@@ -204,6 +204,10 @@ export const LIVE_MAP: Record<string, LiveSeriesRef> = {
     provider: "bls",
     seriesId: "CUSR0000SAF1",
   },
+  "us-cpi-food-beverages": {
+    provider: "bls",
+    seriesId: "CUSR0000SAF",
+  },
   "us-cpi-energy": {
     provider: "bls",
     seriesId: "CUSR0000SA0E",
@@ -228,9 +232,17 @@ export const LIVE_MAP: Record<string, LiveSeriesRef> = {
     provider: "bls",
     seriesId: "CUSR0000SARC",
   },
+  "us-cpi-recreation": {
+    provider: "bls",
+    seriesId: "CUSR0000SAR",
+  },
   "us-cpi-education-commodities": {
     provider: "bls",
     seriesId: "CUSR0000SAEC",
+  },
+  "us-cpi-education-communication": {
+    provider: "bls",
+    seriesId: "CUSR0000SAE",
   },
   "us-cpi-other-goods": {
     provider: "bls",
@@ -531,7 +543,15 @@ export const LIVE_MAP: Record<string, LiveSeriesRef> = {
   },
   "uk-core-cpi-mom": {
     provider: "ons",
-    seriesId: "DKC6",
+    seriesId: "DKI7",
+  },
+  "uk-core-cpih-yoy": {
+    provider: "ons",
+    seriesId: "L5LQ",
+  },
+  "uk-core-cpih-mom": {
+    provider: "ons",
+    seriesId: "L5N5",
   },
   "uk-services-cpi-yoy": {
     provider: "ons",

@@ -7,7 +7,7 @@ export type ThreeMonthTrend = {
   frequency: MetricDef["frequency"];
   history: TrendPoint[];
 };
-export type ThreeMonthMethod = "published-saar" | "published-3m3m" | "rolling-3m3m-index" | "saar-3m3m" | "moving-average" | "published-average" | "not-applicable";
+export type ThreeMonthMethod = "published-saar" | "published-3m3m" | "rolling-3m3m-index" | "saar-3m3m" | "estimated-saar" | "moving-average" | "published-average" | "not-applicable";
 
 export type ThreeMonthMethodEntry = {
   method: ThreeMonthMethod;
@@ -51,6 +51,30 @@ function annualizedThreeMonthRates(points: TrendPoint[]): TrendPoint[] {
     const compounded = window.reduce((acc, rate) => acc * (1 + rate / 100), 1);
     const annualized = (Math.pow(compounded, 4) - 1) * 100;
     return Number.isFinite(annualized) ? [{ date: point.date, value: annualized }] : [];
+  });
+}
+
+/** Remove recurring calendar-month effects estimated from the preceding five years.
+ * Operate in log changes so the seasonal factors compound consistently. */
+function estimatedSeasonalAnnualizedRates(points: TrendPoint[]): TrendPoint[] {
+  const values = monthlyMap(points);
+  return points.flatMap(point => {
+    const training = contiguousMonthlyWindow(values, monthOffset(point.date, -3), 60);
+    const recent = contiguousMonthlyWindow(values, point.date, 3);
+    if (!training || !recent || [...training, ...recent].some(rate => rate <= -100)) return [];
+    const logs = training.map(rate => Math.log1p(rate / 100));
+    const overall = logs.reduce((a, b) => a + b, 0) / 60;
+    const sums = Array(12).fill(0) as number[];
+    for (let i = 0; i < 60; i++) {
+      const month = Number(monthOffset(point.date, -62 + i).slice(5, 7)) - 1;
+      sums[month] += logs[i]!;
+    }
+    const adjusted = recent.reduce((total, rate, i) => {
+      const month = Number(monthOffset(point.date, -2 + i).slice(5, 7)) - 1;
+      return total + Math.log1p(rate / 100) - (sums[month]! / 5 - overall);
+    }, 0);
+    const value = Math.expm1(adjusted * 4) * 100;
+    return Number.isFinite(value) ? [{ date: point.date, value }] : [];
   });
 }
 
@@ -127,7 +151,13 @@ export function buildThreeMonthMethodMap(metrics: MetricDef[]): Map<string, Thre
     const momMetric = momId ? byId.get(momId) : undefined;
     let entry: ThreeMonthMethodEntry;
 
-    if (metric.region === "EA" && metric.id === "ea-retail-sales-total-ex-motor-vehicles") {
+    const inflationMomId = (metric.region === "UK" || metric.region === "EA") && metric.category === "inflation" && metric.id.endsWith("-yoy")
+      ? metric.id.replace(/-yoy$/, "-mom") : "";
+    if (inflationMomId && byId.has(inflationMomId)) {
+      entry = { method: "estimated-saar", label: "3m/3m SAAR (estimated)", frequency: metric.frequency, seasonallyAdjusted: true, sourceMetricIds: [inflationMomId] };
+    } else if (inflationMomId) {
+      entry = { method: "not-applicable", label: "", frequency: metric.frequency, seasonallyAdjusted: false, sourceMetricIds: [], notApplicableReason: "A matching monthly price series is required to estimate SAAR." };
+    } else if (metric.region === "EA" && metric.id === "ea-retail-sales-total-ex-motor-vehicles") {
       entry = { method: "saar-3m3m", label: "3m/3m SAAR", frequency: metric.frequency, seasonallyAdjusted: true, sourceMetricIds: [metric.id] };
     } else if (metric.region === "EA" && metric.id === "ea-retail-sales-ex-fuel") {
       entry = { method: "saar-3m3m", label: "3m/3m SAAR", frequency: metric.frequency, seasonallyAdjusted: true, sourceMetricIds: [metric.id] };
@@ -154,6 +184,8 @@ export function buildThreeMonthMethodMap(metrics: MetricDef[]): Map<string, Thre
       // ONS PPI is not seasonally adjusted. Retain the requested annualized
       // three-month rate, and disclose the NSA source in the trend note.
       entry = { method: "saar-3m3m", label: "3m/3m SAAR", frequency: metric.frequency, seasonallyAdjusted: false, sourceMetricIds: [momMetric.id] };
+    } else if (metric.id === "uk-unemployment") {
+      entry = { method: "not-applicable", label: "", frequency: metric.frequency, seasonallyAdjusted: true, sourceMetricIds: [], notApplicableReason: "The ONS headline rate already covers a rolling three-month period." };
     } else if (metric.region === "UK" && metric.id === "uk-gdp-qoq") {
       entry = {
         method: "not-applicable",
@@ -222,10 +254,15 @@ export function buildThreeMonthTrend(
 ): ThreeMonthTrend | null {
   if ((metric.region !== "US" && metric.region !== "UK" && metric.region !== "EA") || history.length === 0 || method.method === "not-applicable") return null;
 
+  if (method.method === "estimated-saar") {
+    if (!companionPublishedHistory?.length) return null;
+    return { label: method.label, note: "Estimated seasonal adjustment using five prior years of monthly rates; the latest three adjusted monthly changes are compounded and annualised. Estimates can differ from official seasonal adjustment and seasonal patterns may change.", frequency: method.frequency, history: estimatedSeasonalAnnualizedRates(companionPublishedHistory) };
+  }
+
   if (method.method === "published-3m3m" && companionPublishedHistory?.length) {
     return {
       label: method.label,
-      note: "Official ONS seasonally adjusted rolling three-month change compared with the previous three months.",
+      note: "Eurostat Labour Cost Index: published quarter-on-quarter change in seasonally and calendar-adjusted wages and salaries.",
       frequency: method.frequency,
       history: companionPublishedHistory,
     };

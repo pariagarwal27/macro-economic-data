@@ -18,8 +18,10 @@ export function ReleaseAutoOpen() {
   const cursor = useRef<number | null>(null);
   const pendingUpdates = useRef<ReleaseUpdate[]>([]);
   const openingTimer = useRef<number | null>(null);
+  const toastTimer = useRef<number | null>(null);
   const visited = useRef(false);
   const [waiting, setWaiting] = useState(0);
+  const [releaseToast, setReleaseToast] = useState<ReleaseOpening | null>(null);
 
   const save = useCallback(() => {
     try {
@@ -31,6 +33,12 @@ export function ReleaseAutoOpen() {
     if (current.current || !queue.current.length) return;
     const next = queue.current.shift()!;
     current.current = next;
+    setReleaseToast(next);
+    if (toastTimer.current != null) window.clearTimeout(toastTimer.current);
+    toastTimer.current = window.setTimeout(() => {
+      toastTimer.current = null;
+      setReleaseToast(null);
+    }, 9_000);
     const path = `/country/${next.region.toLowerCase()}`;
     visited.current = window.location.pathname === path;
     setWaiting(queue.current.length);
@@ -92,6 +100,8 @@ export function ReleaseAutoOpen() {
       window.clearTimeout(restoreTimer);
       if (openingTimer.current != null) window.clearTimeout(openingTimer.current);
       openingTimer.current = null;
+      if (toastTimer.current != null) window.clearTimeout(toastTimer.current);
+      toastTimer.current = null;
       pendingUpdates.current = [];
       window.removeEventListener("macrohub:release-card-closed", onClose);
       stream.close();
@@ -112,5 +122,17 @@ export function ReleaseAutoOpen() {
     }
   }, [pathname, openNext, save]);
 
-  return waiting > 0 ? <div className="release-auto-open-queue" role="status">{waiting} more {waiting === 1 ? "release" : "releases"} waiting · close this card to view the next</div> : null;
+  const regionName = releaseToast?.region === "EA" ? "Euro Area" : releaseToast?.region === "UK" ? "United Kingdom" : "United States";
+  return <>
+    {releaseToast && <div className="release-notification-stack" aria-live="polite" aria-atomic="false">
+      <div className="release-notification released" role="status">
+        <span className="release-notification-mark" aria-hidden="true">✓</span>
+        <div>
+          <strong>Data released and updated</strong>
+          <p>{releaseToast.title} · {regionName} — new official data is available in the opening card.</p>
+        </div>
+      </div>
+    </div>}
+    {waiting > 0 && <div className="release-auto-open-queue" role="status">{waiting} more {waiting === 1 ? "release" : "releases"} waiting · close this card to view the next</div>}
+  </>;
 }

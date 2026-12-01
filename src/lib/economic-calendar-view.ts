@@ -171,7 +171,9 @@ export function buildEconomicCalendar(schedule: ScheduledCalendarRow[], actuals:
     const scheduleType = continuous ? (metric.frequency === "hourly" ? "hourly" as const : "daily" as const) : scheduledDate ? "scheduled" as const : row?.status === "source_error" ? "source-error" as const : "unannounced" as const;
     const startMs = scheduledAt ? Date.parse(scheduledAt) : scheduledDate ? Date.parse(`${scheduledDate}T00:00:00Z`) : Infinity;
     const nextMs = Math.min(Infinity, ...knownSchedules.filter(candidate=>candidate.metricId===metric.id).map(candidate=>Date.parse(candidate.nextReleaseAt ?? `${candidate.nextReleaseDate}T00:00:00Z`)).filter(value=>value>startMs));
-    const completion = options.completions?.find(item=>item.metricId===metric.id && item.scheduledAt===(row?.nextReleaseAt ?? row?.nextReleaseDate) && Date.parse(item.processedAt)>=startMs && Date.parse(item.processedAt)<=now.getTime());
+    const completion = options.completions?.find(item=>item.metricId===metric.id && item.scheduledAt===(row?.nextReleaseAt ?? row?.nextReleaseDate) &&
+      (Date.parse(item.processedAt)>=startMs || (atlantaBieTime && item.releaseId != null && Number.isFinite(Date.parse(item.processedAt)) && dayKey(new Date(item.processedAt)) === scheduledDate)) &&
+      Date.parse(item.processedAt)<=now.getTime());
     // Durable completion IDs identify the precise committed release, even when
     // a provider timestamps its data earlier than our eventual ingestion.
     const actual = scheduledDate ? actuals.filter(item => {

@@ -1,0 +1,153 @@
+{
+  "target": "first-release NFP > same-month consensus",
+  "label_rule": "1 when first-release actual is strictly greater than stored consensus; 0 otherwise",
+  "features": [
+    "current_consensus",
+    "previous_nfp",
+    "previous_surprise",
+    "initial_claims_4week_avg",
+    "initial_claims_4week_change",
+    "continuing_claims_4week_avg",
+    "continuing_claims_4week_change",
+    "jolts_openings_change",
+    "jolts_hires_change",
+    "ism_mfg_employment_latest",
+    "ism_services_employment_latest",
+    "adp_current_change",
+    "adp_current_surprise",
+    "ces_aggregate_weekly_hours_change_latest"
+  ],
+  "selected_lgbm_config_by_validation_brier": {
+    "name": "lgbm_depth1_50",
+    "max_depth": 1,
+    "num_leaves": 2,
+    "min_child_samples": 20,
+    "n_estimators": 50,
+    "learning_rate": 0.03
+  },
+  "validation_2021_2023": {
+    "lgbm_depth1_50": {
+      "months": 36,
+      "actual_above": 25,
+      "actual_below_or_equal": 11,
+      "predicted_above_at_50pct": 30,
+      "accuracy_pct": 63.888888888888886,
+      "balanced_accuracy_pct": 51.090909090909086,
+      "brier_score": 0.23411143152410224,
+      "auc": 0.4945454545454545,
+      "confusion": {
+        "true_below": 2,
+        "false_above": 9,
+        "missed_beats": 4,
+        "true_above": 21
+      },
+      "always_above_accuracy_pct": 69.44444444444444,
+      "always_above_balanced_accuracy_pct": 50.0,
+      "always_above_brier_score": 0.3055555555555556
+    },
+    "lgbm_depth1_100": {
+      "months": 36,
+      "actual_above": 25,
+      "actual_below_or_equal": 11,
+      "predicted_above_at_50pct": 30,
+      "accuracy_pct": 63.888888888888886,
+      "balanced_accuracy_pct": 51.090909090909086,
+      "brier_score": 0.23608190018500613,
+      "auc": 0.46181818181818185,
+      "confusion": {
+        "true_below": 2,
+        "false_above": 9,
+        "missed_beats": 4,
+        "true_above": 21
+      },
+      "always_above_accuracy_pct": 69.44444444444444,
+      "always_above_balanced_accuracy_pct": 50.0,
+      "always_above_brier_score": 0.3055555555555556
+    },
+    "lgbm_depth2_50": {
+      "months": 36,
+      "actual_above": 25,
+      "actual_below_or_equal": 11,
+      "predicted_above_at_50pct": 28,
+      "accuracy_pct": 58.333333333333336,
+      "balanced_accuracy_pct": 47.09090909090909,
+      "brier_score": 0.2477147762626727,
+      "auc": 0.4036363636363636,
+      "confusion": {
+        "true_below": 2,
+        "false_above": 9,
+        "missed_beats": 6,
+        "true_above": 19
+      },
+      "always_above_accuracy_pct": 69.44444444444444,
+      "always_above_balanced_accuracy_pct": 50.0,
+      "always_above_brier_score": 0.3055555555555556
+    },
+    "lgbm_depth2_100": {
+      "months": 36,
+      "actual_above": 25,
+      "actual_below_or_equal": 11,
+      "predicted_above_at_50pct": 29,
+      "accuracy_pct": 55.55555555555556,
+      "balanced_accuracy_pct": 42.54545454545455,
+      "brier_score": 0.2587096328853226,
+      "auc": 0.36727272727272725,
+      "confusion": {
+        "true_below": 1,
+        "false_above": 10,
+        "missed_beats": 6,
+        "true_above": 19
+      },
+      "always_above_accuracy_pct": 69.44444444444444,
+      "always_above_balanced_accuracy_pct": 50.0,
+      "always_above_brier_score": 0.3055555555555556
+    }
+  },
+  "diagnostic_2024_onward": {
+    "regularized_logistic": {
+      "months": 33,
+      "actual_above": 19,
+      "actual_below_or_equal": 14,
+      "predicted_above_at_50pct": 33,
+      "accuracy_pct": 57.57575757575758,
+      "balanced_accuracy_pct": 50.0,
+      "brier_score": 0.2776333339341934,
+      "auc": 0.39473684210526316,
+      "confusion": {
+        "true_below": 0,
+        "false_above": 14,
+        "missed_beats": 0,
+        "true_above": 19
+      },
+      "always_above_accuracy_pct": 57.57575757575758,
+      "always_above_balanced_accuracy_pct": 50.0,
+      "always_above_brier_score": 0.42424242424242425
+    },
+    "validation_selected_lgbm": {
+      "months": 33,
+      "actual_above": 19,
+      "actual_below_or_equal": 14,
+      "predicted_above_at_50pct": 30,
+      "accuracy_pct": 54.54545454545454,
+      "balanced_accuracy_pct": 48.30827067669173,
+      "brier_score": 0.2677645269693296,
+      "auc": 0.2969924812030075,
+      "confusion": {
+        "true_below": 1,
+        "false_above": 13,
+        "missed_beats": 2,
+        "true_above": 17
+      },
+      "always_above_accuracy_pct": 57.57575757575758,
+      "always_above_balanced_accuracy_pct": 50.0,
+      "always_above_brier_score": 0.42424242424242425
+    }
+  },
+  "status": "conditional retrospective research; not promoted",
+  "limitations": [
+    "Historical consensus and source vintages are not independently verified at the project cutoff.",
+    "2024 onward has been inspected in prior work; this diagnostic is not an untouched holdout.",
+    "The comparison is research only and does not establish prospective directional skill.",
+    "No live classifier artifact is exported and the production promotion gate is not changed."
+  ]
+}

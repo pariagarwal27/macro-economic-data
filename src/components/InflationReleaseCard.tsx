@@ -27,6 +27,7 @@ export function InflationReleaseCard({ metricId, metrics, onComponentOpen, onDis
   return <ReleaseDriverReport title={selectedName} displayTitle={selectedName} onDisplayTitleChange={onDisplayTitleChange} period={period} mode={mode} rows={rows} effects={effects}
     headlineHistory={calendarWindow(period).map(month => ({ period: month, value: buildInflationContributions(config, metrics, month, core, mode).published }))}
     kpis={kpis} classified={config.headline === "us-cpi"} highlighted={hovered} onHighlight={setHovered} onOpen={row => row.metricId && onComponentOpen(row.metricId)}
+    chartRateTraces={config.chartRateTraces} effectTotalLabel={config.effectTotalLabel}
     controls={<>
       {config.core && <div className="drivers-toggle" role="group" aria-label={config.headlineName ? "Core inflation index" : "Inflation basket"}>{[false, true].map(value => <button key={String(value)} type="button" aria-pressed={core === value} onClick={() => setCore(value)}>{value ? config.coreName ?? "Core" : config.headlineName ?? "Headline"}</button>)}</div>}
       <div className="drivers-toggle" role="group" aria-label="Contribution measure">{(["mom", "yoy"] as const).map(value => <button key={value} type="button" aria-pressed={mode === value} onClick={() => setMode(value)}>{value === "yoy" ? "YoY" : "MoM"}</button>)}</div>

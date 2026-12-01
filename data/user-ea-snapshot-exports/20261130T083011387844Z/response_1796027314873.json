@@ -1,0 +1,2262 @@
+{
+  "count": 322,
+  "page": 1,
+  "total_pages": 1,
+  "page_size": 1000,
+  "results": [
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2026-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 96.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2026-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 97.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2026-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 98.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2026-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 96.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2026-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 95,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2026-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 93.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2026-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 93,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2026-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 96.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2026-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 98.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2026-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 99.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2025-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 96.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2025-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 97.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2025-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 96.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2025-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 95.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2025-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 95.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2025-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 95.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2025-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 94.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2025-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 95,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2025-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 93.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2025-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 95.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2025-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 96.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2025-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 95.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2024-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 93.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2024-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 95.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2024-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 96,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2024-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 95.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2024-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 96.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2024-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 96,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2024-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 96.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2024-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 96,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2024-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 95.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2024-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 96,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2024-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 95.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2024-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 95.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2023-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 96.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2023-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 93.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2023-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 93.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2023-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 93.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2023-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 94,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2023-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 95,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2023-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 95.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2023-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 96.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2023-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 98.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2023-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 98.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2023-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 98.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2023-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 99.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2022-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 96.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2022-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 95.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2022-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 93.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2022-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 94.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2022-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 98.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2022-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 99.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2022-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 104.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2022-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 105,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2022-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 104.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2022-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 106.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2022-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 114.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2022-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 113.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2021-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 115.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2021-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 117.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2021-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2021-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 119,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2021-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 118.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2021-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 118.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2021-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 116.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2021-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 110.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2021-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 105.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2021-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 103.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2021-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 97.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2021-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 95.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2020-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 96.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2020-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 92.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2020-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 95.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2020-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 95,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2020-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 90.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2020-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 83.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2020-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 75.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2020-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 63.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2020-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 58.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2020-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 93.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2020-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 105.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2020-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 105.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2019-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 103.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2019-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 102.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2019-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 101.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2019-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 101.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2019-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 102.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2019-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 102.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2019-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 103.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2019-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 105.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2019-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 104.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2019-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 106.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2019-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 106.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2019-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 107.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2018-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 108.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2018-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 110.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2018-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 110.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2018-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 110.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2018-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 110.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2018-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 110.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2018-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 111.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2018-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 111.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2018-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 113.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2018-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 112.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2018-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 114.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2018-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 115,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2017-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 115.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2017-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 114.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2017-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 113.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2017-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 112.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2017-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 111.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2017-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 111.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2017-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 110.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2017-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 109.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2017-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 109.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2017-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 108.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2017-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 108.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2017-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 108.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2016-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 107.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2016-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 106,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2016-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 105.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2016-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 104.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2016-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 103.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2016-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 103.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2016-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 104.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2016-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 103.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2016-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 104,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2016-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 103.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2016-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 103.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2016-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 104.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2015-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 105.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2015-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 104.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2015-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 104.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2015-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 104.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2015-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 103.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2015-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 103,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2015-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 103,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2015-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 102.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2015-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 103.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2015-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 103.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2015-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 101.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2015-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 99.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2014-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 97.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2014-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 97.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2014-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 97.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2014-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 96.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2014-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 97.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2014-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 98.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2014-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 98.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2014-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 99.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2014-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 99.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2014-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 100,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2014-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 99,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2014-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 98.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2013-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 97.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2013-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 96.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2013-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 95.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2013-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 95.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2013-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 93.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2013-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 90.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2013-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 89.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2013-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 88.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2013-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 87.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2013-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 88.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2013-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 88.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2013-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 88.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2012-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 86.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2012-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 86.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2012-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 85.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2012-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 85.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2012-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 87.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2012-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 88,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2012-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 89.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2012-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 90,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2012-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 91.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2012-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 92.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2012-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 92,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2012-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 91.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2011-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 91.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2011-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 92.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2011-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 93.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2011-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 94.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2011-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 96.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2011-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 100.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2011-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 101.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2011-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 101.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2011-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 102.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2011-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 103.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2011-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 103.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2011-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 103,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2010-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 103.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2010-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 102.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2010-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 101.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2010-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 101.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2010-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 100.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2010-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 98.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2010-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 96.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2010-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 96.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2010-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 98.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2010-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 94.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2010-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 92.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2010-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 93.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2009-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 92.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2009-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 90.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2009-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 89.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2009-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 87.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2009-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 84.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2009-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 79.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2009-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 76.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2009-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 73.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2009-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 69.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2009-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 67.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2009-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 68.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2009-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 70.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2008-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 70.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2008-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 77.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2008-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 82.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2008-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 88.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2008-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 89.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2008-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 91.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2008-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 94.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2008-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 99,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2008-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 99.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2008-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 102.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2008-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 102.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2008-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 104.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2007-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 105.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2007-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 106.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2007-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 107.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2007-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 108,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2007-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 110,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2007-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 111,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2007-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 111.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2007-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 111.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2007-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 111.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2007-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 111.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2007-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 111.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2007-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 110.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2006-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 112.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2006-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 111.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2006-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 110.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2006-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 110.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2006-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 109.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2006-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 109.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2006-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 108.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2006-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 108.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2006-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 108.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2006-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 106.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2006-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 105.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2006-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 105.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2005-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 103.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2005-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 102.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2005-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 102.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2005-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 100.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2005-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 99.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2005-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 98.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2005-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 97.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2005-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 97,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2005-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 98.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2005-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 98.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2005-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 99.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2005-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 100.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2004-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 99.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2004-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 99.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2004-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 100.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2004-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 100.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2004-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 99.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2004-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 100.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2004-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 100,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2004-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 99.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2004-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 99.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2004-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 99,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2004-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 99.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2004-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 98.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2003-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 98.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2003-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 98.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2003-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 97,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2003-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 95.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2003-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 94.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2003-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 92.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2003-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 92,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2003-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 91,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2003-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 91.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2003-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 90.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2003-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 92.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2003-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 91.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2002-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 91.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2002-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 92.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2002-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 92.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2002-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 94.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2002-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 92.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2002-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 95,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2002-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 96.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2002-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 98.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2002-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 97.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2002-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 98.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2002-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 96.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2002-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 96,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2001-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 93.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2001-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 90.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2001-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 92.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2001-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 95.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2001-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 100,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2001-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 101.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2001-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 102.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2001-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 102.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2001-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 105.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2001-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 108,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2001-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 110.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2001-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 113.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2000-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 114.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2000-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 115.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2000-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 115.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2000-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 114.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2000-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 117.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2000-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 116.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2000-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 116.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2000-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 118.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2000-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 116.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2000-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 118.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2000-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 117.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "EU Economic Sentiment SA_1M",
+      "date": "2000-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 115.2,
+      "estimates": null
+    }
+  ]
+}

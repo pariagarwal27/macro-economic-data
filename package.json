@@ -31,12 +31,13 @@
     "repair:bea-derived": "tsx scripts/repair-bea-derived.ts",
     "calendar:refresh": "node scripts/refresh-calendar.mjs",
     "calendar:worker": "node scripts/calendar-worker.mjs",
-    "refresh:free-consensus": "tsx scripts/refresh-free-consensus.ts"
+    "refresh:free-consensus": "tsx scripts/refresh-free-consensus.ts",
+    "consensus:daily": "tsx scripts/daily-investing-consensus.ts"
   },
   "dependencies": {
     "@libsql/client": "^0.17.4",
     "@libsql/isomorphic-ws": "^0.1.5",
-    "@next/env": "^16.3.6",
+    "@next/env": "^15.5.29",
     "adm-zip": "^0.6.1",
     "cheerio": "^1.2.0",
     "clsx": "^2.1.1",
@@ -44,12 +45,13 @@
     "dotenv": "^16.6.1",
     "drizzle-orm": "^0.45.2",
     "lucide-react": "^1.31.0",
-    "next": "^15.5.27",
+    "next": "^15.5.29",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "recharts": "^3.10.1",
-    "xlsx": "^0.18.5",
-    "zod": "^4.4.3"
+    "tsx": "^4.23.15",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
@@ -64,7 +66,6 @@
     "pdf-parse": "^2.4.5",
     "playwright": "^1.63.0",
     "tailwindcss": "^4",
-    "tsx": "^4.23.15",
     "typescript": "^5"
   },
   "allowScripts": {
@@ -74,5 +75,11 @@
     "esbuild@0.28.2": true,
     "sharp@0.34.5": true,
     "unrs-resolver@1.12.2": true
+  },
+  "overrides": {
+    "postcss": "8.5.26",
+    "minimatch@^3.1.5": {
+      "brace-expansion": "1.1.21"
+    }
   }
 }

@@ -2,8 +2,10 @@ import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { createClient } from '@libsql/client';
 import { existsSync } from 'node:fs';
+import { pathToFileURL } from 'node:url';
 
 export const DAY_MS = 24 * 60 * 60 * 1000;
+export const WEEK_MS = 7 * DAY_MS;
 export const refreshStatePath = () => process.env.CALENDAR_REFRESH_STATE_PATH ?? path.join(process.cwd(), 'data', 'calendar-refresh-state.json');
 export async function readRefreshState(statePath) {
   try { return JSON.parse(await readFile(statePath, 'utf8')); }
@@ -15,12 +17,18 @@ export async function saveRefreshState(statePath, state) {
   await writeFile(temporary, JSON.stringify(state, null, 2));
   await rename(temporary, statePath);
 }
+
+function safeErrorMessage(error) {
+  return String(error?.message ?? error)
+    .replace(/((?:api_key|registrationkey|token|apikey)=)[^&\s]+/gi, '$1[redacted]')
+    .slice(0, 1000);
+}
 export async function acquireRefreshLock(statePath) {
   await mkdir(path.dirname(statePath), { recursive: true });
   // This database is exclusively for coordination, so holding its transaction
   // never blocks dashboard reads or the actual calendar database loader.
   // SQLite's OS lock disappears on process death, irrespective of PID reuse.
-  const client = createClient({url:`file:${path.resolve(`${statePath}.lock.db`).replace(/\\/g,'/')}`});
+  const client = createClient({url:pathToFileURL(path.resolve(`${statePath}.lock.db`)).href});
   try {
     await client.execute('PRAGMA busy_timeout=0');
     // Use this local client's connection directly, so close() also releases
@@ -37,7 +45,7 @@ export async function acquireRefreshLock(statePath) {
 /** A known publication elapsed since the last successful schedule fetch. */
 export async function hasElapsedCalendarRelease({ since, now, databasePath = process.env.CALENDAR_DB_PATH ?? path.join(process.cwd(), 'Economic_calendar', 'economic_calendar.db') }) {
   if (!since || !existsSync(databasePath)) return false;
-  const client = createClient({ url: `file:${path.resolve(databasePath).replace(/\\/g, '/')}` });
+  const client = createClient({ url: pathToFileURL(path.resolve(databasePath)).href });
   try {
     const result = await client.execute({
       sql: `SELECT 1 FROM calendar WHERE status != 'daily_series' AND (
@@ -55,9 +63,9 @@ export async function hasElapsedCalendarRelease({ since, now, databasePath = pro
 
 export class CalendarRefreshScheduler {
   running = false;
-  constructor({ statePath = refreshStatePath(), run, now = Date.now, onError = () => {}, isReleaseDue = hasElapsedCalendarRelease, retryIntervalMs = 3_600_000 }) {
+  constructor({ statePath = refreshStatePath(), run, now = Date.now, onError = () => {}, isReleaseDue = hasElapsedCalendarRelease, retryIntervalMs = 3_600_000, refreshIntervalMs = DAY_MS }) {
     this.statePath = statePath; this.run = run; this.now = now; this.onError = onError;
-    this.isReleaseDue = isReleaseDue; this.retryIntervalMs = retryIntervalMs;
+    this.isReleaseDue = isReleaseDue; this.retryIntervalMs = retryIntervalMs; this.refreshIntervalMs = refreshIntervalMs;
   }
   async tick() {
     if (this.running) return 'busy';
@@ -70,16 +78,27 @@ export class CalendarRefreshScheduler {
       // Re-read after taking the lock in case another process just finished.
       const latest = await readRefreshState(this.statePath);
       if (latest.lastAttemptAt && now - Date.parse(latest.lastAttemptAt) < this.retryIntervalMs) return 'not-due';
-      if (latest.lastSuccessAt && now - Date.parse(latest.lastSuccessAt) < DAY_MS &&
-        !await this.isReleaseDue({ since: latest.lastSuccessAt, now })) return 'not-due';
+      const lastFullRefreshAt = latest.lastFullRefreshAt ?? latest.lastSuccessAt;
+      if (lastFullRefreshAt && now - Date.parse(lastFullRefreshAt) < this.refreshIntervalMs &&
+        !await this.isReleaseDue({ since: lastFullRefreshAt, now })) return 'not-due';
       const attempt = { ...latest, lastAttemptAt: new Date(now).toISOString() };
       await saveRefreshState(this.statePath, attempt);
       try {
-        await this.run();
-        await saveRefreshState(this.statePath, { ...attempt, lastSuccessAt: new Date(this.now()).toISOString(), lastError: null });
+        const result = await this.run();
+        const completedAt = new Date(this.now()).toISOString();
+        await saveRefreshState(this.statePath, {
+          ...attempt,
+          lastSuccessAt: completedAt,
+          ...(result?.fullRefresh === true ? { lastFullRefreshAt: completedAt } : {}),
+          ...(result?.fullRefresh === false && !attempt.lastFullRefreshAt && attempt.lastSuccessAt
+            ? { lastFullRefreshAt: attempt.lastSuccessAt }
+            : {}),
+          lastError: null,
+          lastWarning: result?.warning ?? null,
+        });
         return 'refreshed';
       } catch (error) {
-        await saveRefreshState(this.statePath, { ...attempt, lastError: 'Calendar refresh failed; see server logs.' });
+        await saveRefreshState(this.statePath, { ...attempt, lastError: safeErrorMessage(error), lastWarning: null });
         this.onError(error);
         return 'failed';
       }

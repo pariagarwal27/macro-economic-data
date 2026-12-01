@@ -45,8 +45,7 @@ test('business release polling reads the exact own-price three-month average fro
   };
   try {
     const points = await withFreshReleaseFetch(() => fetchBoeDmpSeries('DMP_OWN_PRICE_EXPECTED_1Y'));
-    const month = new Date().toISOString().slice(0, 7);
-    assert.deepEqual(points, [{date: `${month}-01`, value: 3.812}]);
+    assert.deepEqual(points, [{date: '2026-10-01', value: 3.812}]);
     assert.ok(requests.some(url => url.endsWith('.xlsx')));
   } finally { globalThis.fetch = original; }
 });

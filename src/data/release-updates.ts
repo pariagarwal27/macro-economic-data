@@ -8,9 +8,16 @@ export async function readReleaseUpdates(after: number | null, query: Query = ex
     const result = await query({ sql: "SELECT COALESCE(MAX(id), 0) AS id FROM releases" });
     return { cursor: Number(result.rows[0]?.id ?? 0), updates: [], hasMore: false };
   }
-  const result = await query({ sql: "SELECT id, metric_id, period_date, released_at, value, notes, change_vs_prior_release FROM releases WHERE id > ? ORDER BY id ASC LIMIT 250", args: [after] });
+  const result = await query({
+    sql: `SELECT r.id,r.metric_id,r.period_date,r.released_at,p.final_revision_value AS value,r.notes,r.change_vs_prior_release
+      FROM releases r LEFT JOIN metric_period_values p
+        ON p.metric_id=r.metric_id AND p.reference_period=r.period_date
+      WHERE r.id > ? ORDER BY r.id ASC LIMIT 250`,
+    args: [after],
+  });
   const updates = result.rows.flatMap(row => {
     const metricId = String(row.metric_id ?? "");
+    if (row.value == null) return [];
     const value = Number(row.value);
     if (!dashboardReleaseTarget(metricId) || !Number.isFinite(value)) return [];
     const change = row.change_vs_prior_release == null ? 0 : Number(row.change_vs_prior_release);

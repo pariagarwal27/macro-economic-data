@@ -4,7 +4,7 @@ export type ContributionMetric = { meta: { unit?: string; transform?: string }; 
 export type ContributionMetrics = Record<string, ContributionMetric | undefined>;
 export type ContributionMode = "yoy" | "mom";
 type Component = { id: string; label: string; momId?: string; children?: Component[] };
-export type ContributionConfig = { title: string; headline: string; core?: string; headlineName?: string; coreName?: string; displayRatesOnly?: boolean; note?: string; noteSource?: { label: string; url: string }; headlineYoy?: string; headlineMom?: string; coreYoy?: string; coreMom?: string; components: Component[]; coreComponents?: Component[] };
+export type ContributionConfig = { title: string; headline: string; core?: string; headlineName?: string; coreName?: string; displayRatesOnly?: boolean; chartRateTraces?: boolean; coreBasketWeight?: boolean; effectResidualLabel?: string; effectTotalLabel?: string; note?: string; noteSource?: { label: string; url: string }; headlineYoy?: string; headlineMom?: string; coreYoy?: string; coreMom?: string; components: Component[]; coreComponents?: Component[] };
 const usCore: Component[] = [
   { id: "us-core-goods-cpi-yoy", label: "Core goods", momId: "us-core-goods-cpi-mom", children: [
     { id: "us-cpi-apparel", label: "Apparel" },
@@ -36,8 +36,8 @@ export const CONTRIBUTION_CONFIGS: Record<string, ContributionConfig> = {
   "uk-cpih-yoy": { title: "CPIH", headline: "uk-cpih-yoy", headlineMom: "uk-cpih-mom", components: ukComponents("cpih") },
   "uk-core-cpi-yoy": {
     title: "Core inflation", headline: "uk-core-cpi-yoy", core: "uk-core-cpih-yoy",
-    headlineName: "Core CPI", coreName: "Core CPIH", displayRatesOnly: true,
-    headlineMom: "uk-core-cpi-mom",
+    headlineName: "Core CPI", coreName: "Core CPIH", chartRateTraces: true, coreBasketWeight: true,
+    headlineMom: "uk-core-cpi-mom", coreMom: "uk-core-cpih-mom",
     components: ["clothing", "furniture", "health", "communication", "recreation", "education", "restaurants-hotels", "miscellaneous"].map((division) => ({
       id: `uk-${division}-cpi-yoy`, momId: `uk-${division}-cpi-mom`,
       label: ukLabels[ukDivisions.indexOf(division)],
@@ -46,7 +46,9 @@ export const CONTRIBUTION_CONFIGS: Record<string, ContributionConfig> = {
       id: `uk-${division}-cpih-yoy`, momId: `uk-${division}-cpih-mom`,
       label: ukLabels[ukDivisions.indexOf(division)],
     })),
-    note: "ONS core excludes energy, food, alcohol and tobacco. This table shows CPI/CPIH divisions fully within that definition; housing and transport are omitted because their published division rates also include excluded direct energy items. Weights are published shares of the full basket, and rates are not additive contributions. Core CPIH MoM is not mapped, so that KPI remains blank rather than substituting YoY.",
+    effectResidualLabel: "Other core items (derived)",
+    effectTotalLabel: "TOTAL — PUBLISHED CORE RATE (EST.)",
+    note: "ONS core excludes energy, food, alcohol and tobacco. Published division rates are shown as separate lines and are not additive. The effect table estimates contributions for fully matched divisions using ONS comparison-year weights; its derived residual captures eligible housing and transport subcomponents, aggregation and rounding. Core CPI and CPIH MoM rates are official ONS series.",
     noteSource: { label: "ONS explanation of energy exclusions", url: "https://www.ons.gov.uk/aboutus/transparencyandgovernance/freedomofinformationfoi/energycostsandthecomputationofcoreinflation" },
   },
   "ea-hicp-yoy": ea, "ea-core-hicp-yoy": ea,
@@ -90,11 +92,14 @@ export function buildInflationContributions(config: ContributionConfig, metrics:
       basis: `BLS CPI-U monthly relative importance for ${comparisonPeriod}; comparison-base-period weight`,
       source: "https://www.bls.gov/cpi/factsheets/using-cpi-metadata-aspect-files.htm",
     };
-    // Preserve the published annual-reference fallback for recent periods if
-    // the official monthly aspect feed is temporarily unavailable.
-    return getOfficialComponentWeight(id, displayedPeriod);
+    // Use the comparison-base year's official basket for the estimate. If a
+    // source has no base-year mapping, retain the selected-period fallback.
+    return getOfficialComponentWeight(id, comparisonPeriod) ?? getOfficialComponentWeight(id, displayedPeriod);
   };
-  const denominatorAt = (month: string) => core && !config.displayRatesOnly ? components.reduce((sum, item) => sum + (weightAt(item.id, basePeriod(month), month)?.value ?? 0), 0) : 100;
+  const denominatorAt = (month: string) => {
+    if (config.coreBasketWeight) return weightAt(core ? config.core! : config.headline, basePeriod(month), month)?.value ?? 0;
+    return core && !config.displayRatesOnly ? components.reduce((sum, item) => sum + (weightAt(item.id, basePeriod(month), month)?.value ?? 0), 0) : 100;
+  };
   const denominator = denominatorAt(period);
   const priorDenominator = denominatorAt(priorPeriod);
   const buildRow = (item: Component, parent: string | null = null) => {

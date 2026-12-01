@@ -69,3 +69,18 @@ export async function fetchIsmEmploymentIndex(series: IsmEmploymentSeries, signa
     note: `Official ISM ${series} employment index`,
   };
 }
+
+export async function fetchIsmManufacturingNewOrders(signal?: AbortSignal) {
+  const response = await fetch(REPORT_URLS.manufacturing, { cache: "no-store", signal });
+  if (!response.ok) throw new Error(`ISM manufacturing report returned HTTP ${response.status}`);
+  const $ = load(await response.text());
+  const text = normalizeText($("body").text());
+  const end = periodEndFromReport(text);
+  const match = text.match(/New Orders Index\s+(?:registered|was|at)\s+(\d{1,2}(?:\.\d+)?)\s*(?:percent|%)/i);
+  const value = match ? Number(match[1]) : NaN;
+  if (!end || !Number.isFinite(value) || value > 100) {
+    throw new Error("ISM Manufacturing New Orders is unavailable in the official report");
+  }
+  return { periodDate: `${end.slice(0, 7)}-01`, value, rawValue: value,
+    note: "Official ISM Manufacturing PMI report New Orders index" };
+}

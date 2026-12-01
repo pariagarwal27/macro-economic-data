@@ -1,4 +1,5 @@
-import { sqliteTable, text, real, integer, index, uniqueIndex } from "drizzle-orm/sqlite-core";
+import { sql } from "drizzle-orm";
+import { sqliteTable, sqliteView, text, real, integer, index, uniqueIndex } from "drizzle-orm/sqlite-core";
 
 export const metrics = sqliteTable(
   "metrics",
@@ -46,10 +47,22 @@ export const observations = sqliteTable(
   },
   (t) => [
     uniqueIndex("obs_metric_date_vintage").on(t.metricId, t.date, t.vintageDate),
+    uniqueIndex("obs_one_latest_per_metric_date_idx").on(t.metricId, t.date).where(sql`${t.isLatest} = 1`),
     index("obs_metric_date_idx").on(t.metricId, t.date),
     index("obs_latest_idx").on(t.metricId, t.isLatest),
   ]
 );
+
+export const revisedDashboardValues = sqliteView("revised_dashboard_values", {
+  id: integer("id").notNull(),
+  metricId: text("metric_id").notNull(),
+  date: text("date").notNull(),
+  value: real("value").notNull(),
+  rawValue: real("raw_value"),
+  releasedAt: text("released_at"),
+  vintageDate: text("vintage_date"),
+  isLatest: integer("is_latest", { mode: "boolean" }).notNull(),
+}).existing();
 
 export const releases = sqliteTable(
   "releases",
@@ -97,6 +110,31 @@ export const nfpForecastRuns = sqliteTable(
   (t) => [
     uniqueIndex("nfp_forecast_input_uniq").on(t.targetMonth, t.modelId, t.inputHash),
     index("nfp_forecast_latest_idx").on(t.targetMonth, t.createdAt),
+  ],
+);
+
+export const nfpDirectionRuns = sqliteTable(
+  "nfp_direction_runs",
+  {
+    id: integer("id").primaryKey({ autoIncrement: true }),
+    targetMonth: text("target_month").notNull(),
+    releaseAt: text("release_at").notNull(),
+    modelId: text("model_id").notNull(),
+    status: text("status").notNull(),
+    modelStatus: text("model_status").notNull(),
+    consensusValue: real("consensus_value"),
+    probabilityAbove: real("probability_above"),
+    directionCall: text("direction_call"),
+    threshold: real("threshold").notNull(),
+    featureCount: integer("feature_count").notNull(),
+    featureTotal: integer("feature_total").notNull(),
+    inputHash: text("input_hash").notNull(),
+    inputsJson: text("inputs_json").notNull(),
+    createdAt: text("created_at").notNull(),
+  },
+  (t) => [
+    uniqueIndex("nfp_direction_input_uniq").on(t.targetMonth, t.modelId, t.inputHash),
+    index("nfp_direction_latest_idx").on(t.targetMonth, t.createdAt),
   ],
 );
 

@@ -1,7 +1,7 @@
 import { desc, eq } from "drizzle-orm";
 import { getDb } from "@/db";
 import { getActiveLiveSource } from "@/ingest/source-registry";
-import { metrics, observations } from "@/db/schema";
+import { metrics, revisedDashboardValues } from "@/db/schema";
 import { round } from "./transforms";
 
 type Point = { date: string; value: number };
@@ -54,9 +54,9 @@ export const PCE_COMPONENTS = [
 
 async function getHistory(id: string): Promise<Point[]> {
   const db = getDb();
-  const rows = await db.select({ date: observations.date, value: observations.value })
-    .from(observations).where(eq(observations.metricId, id))
-    .orderBy(desc(observations.date)).limit(240);
+  const rows = await db.select({ date: revisedDashboardValues.date, value: revisedDashboardValues.value })
+    .from(revisedDashboardValues).where(eq(revisedDashboardValues.metricId, id))
+    .orderBy(desc(revisedDashboardValues.date)).limit(240);
   return rows.reverse().map((r) => ({ date: String(r.date), value: Number(r.value) }));
 }
 
@@ -110,6 +110,10 @@ export async function getUsInflationDashboard() {
 
   if (cpiHeadline && cpiHeadlineNsa) cpiHeadline.yoy = cpiHeadlineNsa.yoy;
   if (cpiCore && cpiCoreNsa) cpiCore.yoy = cpiCoreNsa.yoy;
+  if (cpiHeadline?.date) {
+    const publishedMom = (await getHistory("us-cpi-mom")).find(row => row.date === cpiHeadline.date);
+    if (publishedMom) cpiHeadline.mom = publishedMom.value;
+  }
 
   return {
     asOf: values.get("us-cpi")?.date ?? values.get("us-pce")?.date ?? null,

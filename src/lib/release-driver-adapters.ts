@@ -38,28 +38,37 @@ export function inflationReleaseRows(config: ContributionConfig, metrics: Contri
   const result = buildInflationContributions(config, metrics, period, core, mode);
   const leaves = result.rows.filter(row => !row.subtotal);
   const effects = leaves.some(row => row.current != null);
-  const history = calendarWindow(period).map(month => ({ month, rows: buildInflationContributions(config, metrics, month, core, mode).rows }));
+  const history = calendarWindow(period).map(month => ({ month, result: buildInflationContributions(config, metrics, month, core, mode) }));
   // The first monthly comparison starts at t-3; its shares also provide the
   // comparison-base weights for the complete three-month CPI price change.
   const threeMonthBaseRows = config.headline === "us-cpi"
     ? buildInflationContributions(config, metrics, calendarWindow(period, 3)[0], core, "mom").rows
     : [];
-  return leaves.map(row => ({
+  const componentRows = leaves.map(row => ({
     id: row.id, metricId: row.id, label: row.label,
     weight: row.weight && (row.weight.basis.includes("monthly relative importance") || (row.weight.year === Number(period.slice(0, 4)) && period >= row.weight.validFrom)) ? row.share : null,
     weightSource: row.weight?.source, weightNote: row.weight?.basis,
     rate: row.currentRate, current: row.current,
-    previous: effects ? row.previous : history.at(-2)?.rows.find(point => point.id === row.id)?.currentRate ?? null,
+    previous: effects ? row.previous : history.at(-2)?.result.rows.find(point => point.id === row.id)?.currentRate ?? null,
     classification: classifyCpiDriver(row.id),
-    history: history.map(item => { const value = item.rows.find(point => point.id === row.id); return { period: item.month, value: effects ? value?.current ?? null : value?.currentRate ?? null }; }),
-    rateHistory: history.map(item => ({ period: item.month, value: item.rows.find(point => point.id === row.id)?.currentRate ?? null })),
-    effectHistory: history.map(item => ({ period: item.month, value: item.rows.find(point => point.id === row.id)?.current ?? null })),
+    history: history.map(item => { const value = item.result.rows.find(point => point.id === row.id); return { period: item.month, value: effects ? value?.current ?? null : value?.currentRate ?? null }; }),
+    rateHistory: history.map(item => ({ period: item.month, value: item.result.rows.find(point => point.id === row.id)?.currentRate ?? null })),
+    effectHistory: history.map(item => ({ period: item.month, value: item.result.rows.find(point => point.id === row.id)?.current ?? null })),
     ...(config.headline === "us-cpi" ? (() => {
       const threeMonthSaar = componentThreeMonthSaar(metrics[row.id], period);
       const share = threeMonthBaseRows.find(base => base.id === row.id)?.share ?? null;
       return { threeMonthSaar, threeMonthEffect: threeMonthSaar != null && share != null ? threeMonthSaar * share / 100 : null };
     })() : {}),
   }));
+  if (!config.effectResidualLabel) return componentRows;
+  const residualHistory = history.map(item => ({ period: item.month, value: item.result.residual }));
+  return [...componentRows, {
+    id: `${config.headline}-derived-core-residual`, label: config.effectResidualLabel,
+    weight: null, weightNote: "Derived as the published core rate minus the estimated matched-division effects; not an official ONS component.",
+    rate: null, current: result.residual, previous: history.at(-2)?.result.residual ?? null,
+    classification: "unclassified" as const, effectOnly: true,
+    history: residualHistory, rateHistory: residualHistory.map(point => ({ ...point, value: null })), effectHistory: residualHistory,
+  }];
 }
 export function indexReleaseRows(nodes: ReleaseNode[], metrics: ReleaseMetrics, period: string, mode: ContributionMode): ReleaseDriverRow[] {
   const priorPeriod = previousContributionMonth(period);
@@ -93,33 +102,104 @@ export function pceReleaseRows(nodes: ReleaseNode[], metrics: ReleaseMetrics, pe
     const numerator = valueAt(spendId, month), denominator = valueAt(core ? "us-pce-spend-core" : "us-pce-spend-total", month);
     return numerator != null && numerator >= 0 && denominator != null && denominator > 0 ? numerator / denominator * 100 : null;
   };
-  // Average the two adjacent current-dollar expenditure shares used by the
-  // requested Fisher-style display weight: w(i,t) = 0.5*s(i,t-1) + 0.5*s(i,t).
+  // Use the BEA current-dollar expenditure share from the comparison-base
+  // month. The current month’s expenditure table can lag the price release,
+  // so requiring it would suppress otherwise valid component effects.
   // These are analytical weights, not BEA-published chain contributions.
   const weightAt = (id: string, month: string, comparisonMonth = previousContributionMonth(month)) => {
-    const previousShare = expenditureShareAt(id, comparisonMonth);
-    const currentShare = expenditureShareAt(id, month);
-    return previousShare != null && currentShare != null ? (previousShare + currentShare) / 2 : null;
+    return expenditureShareAt(id, comparisonMonth);
   };
   return rows.map(row => {
     const effectHistory = row.rateHistory!.map(point => { const weight = weightAt(row.metricId!, point.period); return { period: point.period, value: weight != null && point.value != null ? weight * point.value / 100 : null }; });
     const weight = weightAt(row.metricId!, period);
     const threeMonthSaar = componentThreeMonthSaar(metrics[row.metricId!], period);
-    const threeMonthWeight = weightAt(row.metricId!, period, previousContributionMonth(calendarWindow(period, 3)[0]));
+    const threeMonthBaseMonth = previousContributionMonth(calendarWindow(period, 3)[0]);
+    const threeMonthBaseShare = expenditureShareAt(row.metricId!, threeMonthBaseMonth);
+    const threeMonthCurrentShare = expenditureShareAt(row.metricId!, period);
+    const threeMonthWeight = threeMonthBaseShare != null && threeMonthCurrentShare != null
+      ? (threeMonthBaseShare + threeMonthCurrentShare) / 2
+      : null;
     const threeMonthEffect = threeMonthSaar != null && threeMonthWeight != null ? threeMonthWeight * threeMonthSaar / 100 : null;
-    return { ...row, classification: classifyPceProxy(row.metricId!), weight, weightSource: "https://apps.bea.gov/iTable/?categories=survey&isuri=1&nipa_table_list=70&reqid=19&step=3", weightNote: "Display weight = 50% of the component's BEA Table 2.8.5 expenditure share in t−1 + 50% in t. Estimated analytical weight; BEA does not publish it as an official fixed weight or component contribution.", current: effectHistory.at(-1)?.value ?? null, previous: effectHistory.at(-2)?.value ?? null, effectHistory, threeMonthSaar, threeMonthEffect };
+    return { ...row, classification: classifyPceProxy(row.metricId!), weight, weightSource: "https://apps.bea.gov/iTable/?categories=survey&isuri=1&nipa_table_list=70&reqid=19&step=3", weightNote: "Monthly display weight = BEA Table 2.8.5 expenditure share in the comparison-base month. Three-month SAAR display effects average the shares at the start and end months. These are analytical estimates, not BEA-published fixed weights or contributions.", current: effectHistory.at(-1)?.value ?? null, previous: effectHistory.at(-2)?.value ?? null, effectHistory, threeMonthSaar, threeMonthEffect };
   });
 }
-export function retailReleaseRows(nodes: ReleaseNode[], metrics: ReleaseMetrics, period: string, mode: ContributionMode): ReleaseDriverRow[] {
+export function retailReleaseRows(nodes: ReleaseNode[], metrics: ReleaseMetrics, period: string, mode: ContributionMode, basketMetricId?: string): ReleaseDriverRow[] {
   const priorPeriod = previousContributionMonth(period);
-  return disjointNodes(nodes).map(node => {
+  const rows = disjointNodes(nodes).map(node => {
     const weight = getOfficialRetailIndexWeight(node.metricId);
     const rateAt = (month: string) => retailDriverRate(metrics, node.metricId!, mode, month);
     return { id: node.id, metricId: node.metricId, label: node.label, weight: weight?.value ?? null,
       weightSource: weight?.source, weightNote: weight ? `${weight.basis}. Reference weight only; not used to estimate this release's contribution.` : "A matching category weight is not mapped. No weighted effect is inferred.",
-      rate: rateAt(period), current: null, previous: rateAt(priorPeriod), classification: "unclassified",
+      rate: rateAt(period), current: null, previous: rateAt(priorPeriod), classification: "unclassified" as const,
       history: calendarWindow(period).map(month => ({ period: month, value: rateAt(month) })),
       rateHistory: calendarWindow(period).map(month => ({ period: month, value: rateAt(month) })),
     };
   });
+  if (!basketMetricId) return rows;
+
+  const comparisonMonth = (month: string) => mode === "mom"
+    ? previousContributionMonth(month)
+    : `${Number(month.slice(0, 4)) - 1}-${month.slice(5, 7)}`;
+  const levelAt = (metricId: string, month: string) => {
+    const point = metrics[metricId]?.history.find(item => item.date.slice(0, 7) === month);
+    return point?.rawValue != null && Number.isFinite(point.rawValue) && point.rawValue > 0 ? point.rawValue : null;
+  };
+  const months = calendarWindow(period);
+  const contributionValues = new Map(rows.map(row => [row.id, new Map<string, number | null>()]));
+  const otherRateValues = new Map<string, number | null>();
+  const otherContributionValues = new Map<string, number | null>();
+
+  for (const month of months) {
+    const baseMonth = comparisonMonth(month);
+    const basketNow = levelAt(basketMetricId, month);
+    const basketBase = levelAt(basketMetricId, baseMonth);
+    const componentNow = rows.map(row => levelAt(row.metricId!, month));
+    const componentBase = rows.map(row => levelAt(row.metricId!, baseMonth));
+    const completeLevels = basketNow != null && basketBase != null &&
+      componentNow.every(value => value != null) && componentBase.every(value => value != null);
+    if (!completeLevels) {
+      rows.forEach(row => contributionValues.get(row.id)!.set(month, null));
+      otherRateValues.set(month, null);
+      otherContributionValues.set(month, null);
+      continue;
+    }
+
+    const nowValues = componentNow as number[];
+    const baseValues = componentBase as number[];
+    const otherNow = basketNow! - nowValues.reduce((sum, value) => sum + value, 0);
+    const otherBase = basketBase! - baseValues.reduce((sum, value) => sum + value, 0);
+    if (otherNow <= 0 || otherBase <= 0) {
+      rows.forEach(row => contributionValues.get(row.id)!.set(month, null));
+      otherRateValues.set(month, null);
+      otherContributionValues.set(month, null);
+      continue;
+    }
+
+    rows.forEach((row, index) => {
+      contributionValues.get(row.id)!.set(month, (nowValues[index] - baseValues[index]) / basketBase! * 100);
+    });
+    otherContributionValues.set(month, (otherNow - otherBase) / basketBase! * 100);
+    otherRateValues.set(month, (otherNow / otherBase - 1) * 100);
+  }
+
+  const withContributions: ReleaseDriverRow[] = rows.map(row => {
+    const effectHistory = months.map(month => ({ period: month, value: contributionValues.get(row.id)!.get(month) ?? null }));
+    return { ...row, current: effectHistory.at(-1)?.value ?? null, effectHistory };
+  });
+  const otherRateHistory = months.map(month => ({ period: month, value: otherRateValues.get(month) ?? null }));
+  const otherEffectHistory = months.map(month => ({ period: month, value: otherContributionValues.get(month) ?? null }));
+  withContributions.push({
+    id: `${basketMetricId}-other-included-categories`,
+    label: "Other included categories (derived)",
+    weight: null,
+    weightNote: "Derived as selected Census basket sales less the displayed categories.",
+    rate: otherRateHistory.at(-1)?.value ?? null,
+    current: otherEffectHistory.at(-1)?.value ?? null,
+    previous: otherRateHistory.at(-2)?.value ?? null,
+    classification: "unclassified",
+    history: otherRateHistory,
+    rateHistory: otherRateHistory,
+    effectHistory: otherEffectHistory,
+  });
+  return withContributions;
 }

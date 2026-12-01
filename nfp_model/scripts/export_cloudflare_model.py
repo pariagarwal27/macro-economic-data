@@ -14,6 +14,7 @@ from train_lightgbm_failure_fixes import prune_correlated_features
 
 
 ROOT = Path(__file__).resolve().parents[1]
+ARTIFACT_VERSION = "2026-11-06-revised-no-indeed-pruned-v1"
 RESULTS = ROOT / "results/lightgbm_failure_fixes_2026-11-06"
 OUTPUT = ROOT / "results/nfp-cloudflare-model.json"
 
@@ -52,6 +53,8 @@ def main() -> None:
 
     output = {
         "model": "revised_no_indeed_pruned",
+        "artifact_version": ARTIFACT_VERSION,
+        "artifact_schema_version": 1,
         "model_status": "experimental; historical test did not beat consensus",
         "training_window": config["window"],
         "training_rows": int(len(training)),

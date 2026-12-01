@@ -264,7 +264,7 @@ const SOURCE_DASHBOARD: Record<Region, Record<SourceMacroCategory, IndicatorSpec
     n("gasoline", "Gasoline Stations", "us-retail-gasoline"),
     n("food-beverage", "Food & Beverage", "us-retail-food-beverage"),
     n("general-merchandise", "General Merchandise", "us-retail-general-merchandise"),
-    n("nonstore", "Nonstore (Online)", "us-retail-nonstore"),
+    n("nonstore", "Non-store retailers", "us-retail-nonstore"),
     n("food-services", "Food Services", "us-retail-food-services"),
     n("total", "Total", "us-retail-sales-total"),
     n("total-ex-auto-gas", "Total ex Autos & Gas", "us-retail-total-ex-auto-gas"),
@@ -438,8 +438,8 @@ const SOURCE_DASHBOARD: Record<Region, Record<SourceMacroCategory, IndicatorSpec
       {
         id: "uk-core-card", metricId: "uk-core-cpi-yoy", yoyMetricId: "uk-core-cpi-yoy", momMetricId: "uk-core-cpi-mom", title: "Core Inflation",
         components: [
-          n("core-cpi", "Core CPI", "uk-core-cpi-yoy"),
-          n("core-cpih", "Core CPIH", "uk-core-cpih-yoy"),
+          n("core-cpi", "Core CPI", "uk-core-cpi-yoy", undefined, "uk-core-cpi-mom"),
+          n("core-cpih", "Core CPIH", "uk-core-cpih-yoy", undefined, "uk-core-cpih-mom"),
         ],
       },
       {
@@ -682,7 +682,7 @@ const SOURCE_DASHBOARD: Record<Region, Record<SourceMacroCategory, IndicatorSpec
     components: [
       n("food-stores", "Food Stores", "uk-retail-food-stores"),
       n("non-food-stores", "Non-Food Stores", "uk-retail-non-food-stores"),
-      n("non-store", "Non-Store (Online)", "uk-retail-nonstore"),
+      n("non-store", "Non-store retailers", "uk-retail-nonstore"),
       n("automotive-fuel", "Automotive Fuel", "uk-retail-automotive-fuel"),
       n("headline", "Headline Retail Sales", "uk-retail-sales-total-ex-fuel"),
       n("ex-fuel", "Retail Sales ex Fuel", "uk-retail-sales-ex-fuel"),
@@ -762,12 +762,13 @@ const SOURCE_DASHBOARD: Record<Region, Record<SourceMacroCategory, IndicatorSpec
         components: [
           n("level", "Employment Level", "uk-employment-level"),
           n("rate", "Employment Rate", "uk-employment-rate"),
-          n("change", "Employment Change", "uk-employment-change"),
+          n("change", "Employment Change", "uk-lfs-employment-change"),
+          n("change-3m", "Three-Month Change", "uk-lfs-employment-change-3m3m"),
           n("employee-jobs", "Employee Jobs", "uk-employee-jobs"),
         ],
       },
       {
-        id: "uk-inactivity-card", metricId: "uk-inactivity-rate", title: "Economic Inactivity",
+        id: "uk-inactivity-card", metricId: "uk-inactivity-rate", title: "Inactivity Rate",
         components: [
           n("rate", "Inactivity Rate (ages 16–64)", "uk-inactivity-rate"),
           n("inactive", "Inactive Persons (ages 16–64)", "uk-inactive-persons"),
@@ -788,7 +789,7 @@ const SOURCE_DASHBOARD: Record<Region, Record<SourceMacroCategory, IndicatorSpec
         components: [
           n("vacancies", "Total Vacancies", "uk-vacancies"),
           n("vacancy-rate", "Vacancy Rate", "uk-vacancy-rate"),
-          n("vacancy-change", "Vacancy Change", "uk-vacancy-change"),
+          n("vacancy-change", "Vacancy Change (3 months)", "uk-vacancy-change"),
         ],
       },
       {
@@ -1207,7 +1208,7 @@ export const DASHBOARD: Record<Region, Record<MacroCategory, IndicatorSpec[]>> =
           .map((node) => ({ ...node, children: node.children?.map((child) => ({ ...child })) }));
         employmentCard.components = [
           ...(employmentCard.components ?? []),
-          { id: "economic-inactivity", label: inactivityCard.title ?? "Economic Inactivity", metricId: inactivityCard.metricId, children: inactivityDetails },
+          { id: "economic-inactivity", label: inactivityCard.title ?? "Inactivity Rate", metricId: inactivityCard.metricId, children: inactivityDetails },
         ];
         categories.labour = categories.labour.filter((spec) => spec.id !== inactivityCard.id);
       }

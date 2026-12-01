@@ -1,0 +1,79 @@
+[
+  {
+    "file": "ghcnd-stations.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt",
+    "sha256": "437ee87f0343bcad408a492cf7a02163fb69255364c541b4006d5d76055d0dc3",
+    "bytes": 11441526,
+    "captured_at": "2026-11-16T10:09:17.477373+00:00"
+  },
+  {
+    "file": "USW00094728.dly",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094728.dly",
+    "sha256": "3fffec0ae26315190fe5481c09f421b2f9935a20679545e92b0183d820845d95",
+    "bytes": 4810320,
+    "captured_at": "2026-11-16T10:09:23.970028+00:00"
+  },
+  {
+    "file": "USW00014739.dly",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00014739.dly",
+    "sha256": "6098559ea6c791c6701c150c842c2b9831b28d956f36af86f8f8f1257a8b8fb4",
+    "bytes": 5206950,
+    "captured_at": "2026-11-16T10:09:30.654715+00:00"
+  },
+  {
+    "file": "USW00094846.dly",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094846.dly",
+    "sha256": "bbeda347efbb5fd1c6618083ff99f05822177fbea9f990ea515da862bcc18ae5",
+    "bytes": 4516830,
+    "captured_at": "2026-11-16T10:09:36.659256+00:00"
+  },
+  {
+    "file": "USW00013743.dly",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00013743.dly",
+    "sha256": "5b9acaec56c2d7a5eb15da9e363ca4963d61ce95f3c9c6fa60f41582c661fa1a",
+    "bytes": 5101920,
+    "captured_at": "2026-11-16T10:09:43.443522+00:00"
+  },
+  {
+    "file": "USW00013739.dly",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00013739.dly",
+    "sha256": "c481dcf17aa28ba46d4e0c660ef6913fceedddcfc4bb2e9b7976335a4086e05b",
+    "bytes": 4817070,
+    "captured_at": "2026-11-16T10:09:51.229008+00:00"
+  },
+  {
+    "file": "USW00094847.dly",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094847.dly",
+    "sha256": "85c222aad97bc115aa0ba30cba08015e9155464dca9a93ba5e0b8096b85cf3bc",
+    "bytes": 4601880,
+    "captured_at": "2026-11-16T10:09:57.919607+00:00"
+  },
+  {
+    "file": "USW00003017.dly",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00003017.dly",
+    "sha256": "9d541e5593258e036de98d9c28982f84e04e127bebb6a4a39218e7f343aec04e",
+    "bytes": 2203200,
+    "captured_at": "2026-11-16T10:10:02.932363+00:00"
+  },
+  {
+    "file": "USW00014922.dly",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00014922.dly",
+    "sha256": "4ea4b106c35450083380c8f837966f97f2cda71fe8a0d7622d71a37ed073f931",
+    "bytes": 5091660,
+    "captured_at": "2026-11-16T10:10:09.550811+00:00"
+  },
+  {
+    "file": "USW00013874.dly",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00013874.dly",
+    "sha256": "607834962f1f26f1de3fcfe1a7299828edb6b1d971a00316d8c973e250bff8ca",
+    "bytes": 4938300,
+    "captured_at": "2026-11-16T10:10:16.107766+00:00"
+  },
+  {
+    "file": "USW00024233.dly",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00024233.dly",
+    "sha256": "b2af3470b978c437ef586ab3469757167eae33865ad49b1b1acc289c9beae9b1",
+    "bytes": 4413420,
+    "captured_at": "2026-11-16T10:10:22.206624+00:00"
+  }
+]

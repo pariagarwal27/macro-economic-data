@@ -1,5 +1,5 @@
 import { METRICS } from "../src/catalog/metrics";
-import { SOURCE_REGISTRY, assertRegistryIsValid, isUsCpiMetric } from "../src/ingest/source-registry";
+import { SOURCE_REGISTRY, assertRegistryIsValid, isExcludedFromDashboardReleasePolling, isUsCpiMetric } from "../src/ingest/source-registry";
 import { getEconomicCalendarRows } from "../src/lib/economic-calendar-db";
 import { LIVE_MAP } from "../src/catalog/live-map";
 import { DASHBOARD } from "../src/components/macro-ui-hierarchy";
@@ -9,6 +9,10 @@ const UNDERLYING_CPI = [
   "us-sticky-cpi", "us-core-sticky-cpi", "us-flexible-cpi",
   "us-cleveland-median-cpi", "us-cleveland-trimmed-cpi",
 ];
+const DISPLAYED_UNDERLYING_MEASURES = [
+  "us-sticky-cpi", "us-core-sticky-cpi", "us-cleveland-median-pce",
+  "us-dallas-trimmed-mean-pce", "us-cleveland-median-cpi",
+];
 
 async function main() {
   assertRegistryIsValid();
@@ -16,7 +20,7 @@ async function main() {
   const catalog = new Set(METRICS.map((m) => m.id));
   const registry = new Set(SOURCE_REGISTRY.map((m) => m.metricId));
   const intentionallyUnrouted = [...catalog].filter((id) => !registry.has(id) && isUsCpiMetric(id));
-  const missing = [...catalog].filter((id) => !registry.has(id) && !isUsCpiMetric(id));
+  const missing = [...catalog].filter((id) => !registry.has(id) && !isUsCpiMetric(id) && !isExcludedFromDashboardReleasePolling(id));
   const duplicates = SOURCE_REGISTRY.length - registry.size;
 
   const calendar = await getEconomicCalendarRows();
@@ -36,7 +40,7 @@ async function main() {
     return route?.provider !== expected || metric?.source === "fred" || registryRow?.source === "fred";
   });
   const cpiCard = DASHBOARD.US.prices.find(spec => spec.id === "us-cpi-card");
-  const missingUnderlyingUi = UNDERLYING_CPI.filter(id => !cpiCard?.chartMetricIds?.includes(id));
+  const missingUnderlyingUi = DISPLAYED_UNDERLYING_MEASURES.filter(id => !cpiCard?.chartMetricIds?.includes(id));
   const derivedScheduleCount = cpiUnderlyingScheduleRows({ nextReleaseDate: "2026-11-12", nextReleaseAt: null }).length;
 
   console.log(JSON.stringify({
@@ -49,6 +53,7 @@ async function main() {
     metricsWithoutCalendarEntry: noCalendar,
     registryBySource: counts,
     underlyingCpiMetrics: UNDERLYING_CPI.length,
+    displayedUnderlyingMeasures: DISPLAYED_UNDERLYING_MEASURES.length,
     invalidUnderlyingOfficialRoutes: badUnderlyingRoutes,
     underlyingMetricsMissingFromUiRequest: missingUnderlyingUi,
     cpiLinkedUnderlyingCalendarRows: derivedScheduleCount,

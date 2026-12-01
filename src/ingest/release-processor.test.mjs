@@ -65,5 +65,21 @@ test("new release records the previous observation for calendar history", async 
   ]);
   const latestGdp = await client.execute({ sql: "SELECT date,value,is_latest FROM observations WHERE metric_id=? ORDER BY id DESC LIMIT 1", args: ["ea-gdp-qoq"] });
   assert.deepEqual(latestGdp.rows[0], { date: "2026-07-01", value: 0.2, is_latest: 1 });
+
+  await client.execute({
+    sql: "INSERT INTO observations(metric_id,date,value,is_latest) VALUES(?,?,?,1)",
+    args: [metricId, "2026-12-01", 7.07],
+  });
+  const scheduled = {
+    metricId,
+    scheduledAt: "2027-01-20T09:00:00Z",
+    result: { periodDate: "2026-12-01", value: 7.07, releasedAt: "2027-01-20T09:00:05Z" },
+  };
+  assert.equal((await processFetchedRelease(scheduled)).reason, "no-new-release");
+  assert.equal((await processFetchedRelease({ ...scheduled, expectedPeriodDate: "2027-01-01" })).updated, false);
+  const publication = { ...scheduled, expectedPeriodDate: "2026-12-01" };
+  const recorded = await processFetchedRelease(publication);
+  assert.equal(recorded.updated, true, "a confirmed new reference period can already exist in observations");
+  assert.equal((await processFetchedRelease(publication)).releaseId, recorded.releaseId);
   client.close();
 });

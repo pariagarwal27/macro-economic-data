@@ -1,0 +1,4010 @@
+{
+  "source": "investing",
+  "timezone": "GMT (calendar display)",
+  "range": {
+    "from": "2026-01-01",
+    "to": "2026-12-31"
+  },
+  "rows": [
+    {
+      "date": "2026-01-02",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Manufacturing PMI (Dec)",
+      "actual": "48.8",
+      "forecast": "49.2",
+      "previous": "49.6",
+      "source_event_id": "201-548812-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-01-02",
+      "time": "09:00",
+      "country": "EA",
+      "event": "M3 Money Supply (YoY) (Nov)",
+      "actual": "3.0%",
+      "forecast": "2.7%",
+      "previous": "2.8%",
+      "source_event_id": "198-537965-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-01-02",
+      "time": "09:00",
+      "country": "EA",
+      "event": "Loans to Non Financial Corporations (Nov)",
+      "actual": "3.1%",
+      "forecast": null,
+      "previous": "2.9%",
+      "source_event_id": "1901-537966-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-01-02",
+      "time": "09:00",
+      "country": "EA",
+      "event": "M3 Money Supply (Nov)",
+      "actual": "17,189.3B",
+      "forecast": null,
+      "previous": "17,085.8B",
+      "source_event_id": "2234-537970-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-01-02",
+      "time": "09:00",
+      "country": "EA",
+      "event": "Private Sector Loans (YoY) (Nov)",
+      "actual": "2.9%",
+      "forecast": "2.8%",
+      "previous": "2.8%",
+      "source_event_id": "382-538628-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-01-05",
+      "time": "20:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "157.5K",
+      "forecast": null,
+      "previous": "159.9K",
+      "source_event_id": "1611-539267-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-01-06",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Services PMI (Dec)",
+      "actual": "52.4",
+      "forecast": "52.6",
+      "previous": "53.6",
+      "source_event_id": "272-548890-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-01-06",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Composite PMI (Dec)",
+      "actual": "51.5",
+      "forecast": "51.9",
+      "previous": "52.8",
+      "source_event_id": "1491-549406-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-01-07",
+      "time": "08:30",
+      "country": "EA",
+      "event": "HCOB Eurozone Construction PMI (MoM) (Dec)",
+      "actual": "47.4",
+      "forecast": null,
+      "previous": "45.4",
+      "source_event_id": "2109-549671-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-01-07",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI (YoY) (Dec)",
+      "actual": "2.0%",
+      "forecast": "2.0%",
+      "previous": "2.1%",
+      "source_event_id": "68-538192-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-01-07",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Core CPI (YoY) (Dec)",
+      "actual": "2.3%",
+      "forecast": "2.4%",
+      "previous": "2.4%",
+      "source_event_id": "317-538954-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-01-07",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI (MoM) (Dec)",
+      "actual": "0.2%",
+      "forecast": null,
+      "previous": "-0.3%",
+      "source_event_id": "928-538956-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-01-07",
+      "time": "10:00",
+      "country": "EA",
+      "event": "HICP ex Energy & Food (YoY) (Dec)",
+      "actual": "2.3%",
+      "forecast": "2.4%",
+      "previous": "2.4%",
+      "source_event_id": "1900-538187-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-01-07",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI, n.s.a (Dec)",
+      "actual": "129.56",
+      "forecast": null,
+      "previous": "129.33",
+      "source_event_id": "1897-538189-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-01-07",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Core CPI (MoM) (Dec)",
+      "actual": "0.3%",
+      "forecast": null,
+      "previous": "-0.5%",
+      "source_event_id": "922-538955-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-01-07",
+      "time": "10:00",
+      "country": "EA",
+      "event": "HICP ex Energy and Food (MoM) (Dec)",
+      "actual": "0.2%",
+      "forecast": null,
+      "previous": "-0.4%",
+      "source_event_id": "1899-538957-EuropeanUnion-7"
+    },
+    {
+      "date": "2026-01-08",
+      "time": "08:30",
+      "country": "EA",
+      "event": "ECB's De Guindos Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1790-539321-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-01-08",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Unemployment Rate (Nov)",
+      "actual": "6.3%",
+      "forecast": "6.4%",
+      "previous": "6.4%",
+      "source_event_id": "299-538248-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-01-08",
+      "time": "10:00",
+      "country": "EA",
+      "event": "PPI (YoY) (Nov)",
+      "actual": "-1.7%",
+      "forecast": "-1.9%",
+      "previous": "-0.5%",
+      "source_event_id": "935-538241-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-01-08",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Consumer Inflation Expectation (Dec)",
+      "actual": "26.7",
+      "forecast": null,
+      "previous": "24.3",
+      "source_event_id": "920-538242-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-01-08",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Business Climate (Dec)",
+      "actual": "-0.56",
+      "forecast": null,
+      "previous": "-0.66",
+      "source_event_id": "918-538243-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-01-08",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Selling Price Expectations (Dec)",
+      "actual": "10.9",
+      "forecast": null,
+      "previous": "9.9",
+      "source_event_id": "1572-538244-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-01-08",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Business and Consumer Survey (Dec)",
+      "actual": "96.7",
+      "forecast": "97.0",
+      "previous": "97.1",
+      "source_event_id": "534-538245-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-01-08",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Industrial Sentiment (Dec)",
+      "actual": "-9.0",
+      "forecast": "-9.1",
+      "previous": "-9.3",
+      "source_event_id": "919-538246-EuropeanUnion-7"
+    },
+    {
+      "date": "2026-01-08",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Services Sentiment (Dec)",
+      "actual": "5.6",
+      "forecast": "5.9",
+      "previous": "5.8",
+      "source_event_id": "1418-538247-EuropeanUnion-8"
+    },
+    {
+      "date": "2026-01-08",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Consumer Confidence (Dec)",
+      "actual": "-13.1",
+      "forecast": "-14.6",
+      "previous": "-12.8",
+      "source_event_id": "49-538249-EuropeanUnion-9"
+    },
+    {
+      "date": "2026-01-08",
+      "time": "10:00",
+      "country": "EA",
+      "event": "PPI (MoM) (Nov)",
+      "actual": "0.5%",
+      "forecast": "0.4%",
+      "previous": "0.1%",
+      "source_event_id": "237-538250-EuropeanUnion-10"
+    },
+    {
+      "date": "2026-01-09",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Retail Sales (YoY) (Nov)",
+      "actual": "2.3%",
+      "forecast": "1.6%",
+      "previous": "1.9%",
+      "source_event_id": "936-538363-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-01-09",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Retail Sales (MoM) (Nov)",
+      "actual": "0.2%",
+      "forecast": "0.1%",
+      "previous": "0.3%",
+      "source_event_id": "255-538364-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-01-09",
+      "time": "12:45",
+      "country": "EA",
+      "event": "ECB's Lane Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1971-539322-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-01-09",
+      "time": "20:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "162.8K",
+      "forecast": null,
+      "previous": "157.5K",
+      "source_event_id": "1611-539397-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-01-12",
+      "time": "08:50",
+      "country": "EA",
+      "event": "ECB's De Guindos Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1790-539912-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-01-12",
+      "time": "09:30",
+      "country": "EA",
+      "event": "Sentix Investor Confidence (Jan)",
+      "actual": "-1.8",
+      "forecast": "-5.1",
+      "previous": "-6.2",
+      "source_event_id": "268-539343-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-01-14",
+      "time": "08:15",
+      "country": "EA",
+      "event": "ECB's De Guindos Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1790-539914-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-01-15",
+      "time": "09:00",
+      "country": "EA",
+      "event": "ECB Economic Bulletin",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "318-539635-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-01-15",
+      "time": "09:00",
+      "country": "EA",
+      "event": "ECB's De Guindos Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1790-539915-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-01-15",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Trade Balance (Nov)",
+      "actual": "9.9B",
+      "forecast": "14.8B",
+      "previous": "17.9B",
+      "source_event_id": "287-538722-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-01-15",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Industrial Production (MoM) (Nov)",
+      "actual": "0.7%",
+      "forecast": "0.5%",
+      "previous": "0.7%",
+      "source_event_id": "160-538724-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-01-15",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Industrial Production (YoY) (Nov)",
+      "actual": "2.5%",
+      "forecast": "2.0%",
+      "previous": "1.7%",
+      "source_event_id": "931-538723-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-01-15",
+      "time": "11:00",
+      "country": "EA",
+      "event": "Reserve Assets Total",
+      "actual": "1,776.14B",
+      "forecast": null,
+      "previous": "1,754.63B",
+      "source_event_id": "1903-542267-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-01-15",
+      "time": "12:30",
+      "country": "EA",
+      "event": "ECB Publishes Account of Monetary Policy Meeting",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1610-539641-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-01-16",
+      "time": "20:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "132.7K",
+      "forecast": null,
+      "previous": "162.8K",
+      "source_event_id": "1611-539884-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-01-19",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI (YoY) (Dec)",
+      "actual": "1.9%",
+      "forecast": "2.0%",
+      "previous": "2.1%",
+      "source_event_id": "68-538891-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-01-19",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Core CPI (YoY) (Dec)",
+      "actual": "2.3%",
+      "forecast": "2.3%",
+      "previous": "2.4%",
+      "source_event_id": "317-538886-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-01-19",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI (MoM) (Dec)",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "-0.3%",
+      "source_event_id": "928-538890-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-01-19",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Eurogroup Meetings",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1643-540084-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-01-19",
+      "time": "10:00",
+      "country": "EA",
+      "event": "HICP ex Energy and Food (MoM) (Dec)",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "-0.4%",
+      "source_event_id": "1899-538884-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-01-19",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI ex Tobacco (MoM) (Dec)",
+      "actual": "0.2%",
+      "forecast": null,
+      "previous": "-0.3%",
+      "source_event_id": "938-538885-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-01-19",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Core CPI (MoM) (Dec)",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "-0.5%",
+      "source_event_id": "922-538887-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-01-19",
+      "time": "10:00",
+      "country": "EA",
+      "event": "HICP ex Energy & Food (YoY) (Dec)",
+      "actual": "2.3%",
+      "forecast": "2.3%",
+      "previous": "2.4%",
+      "source_event_id": "1900-538888-EuropeanUnion-7"
+    },
+    {
+      "date": "2026-01-19",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI ex Tobacco (YoY) (Dec)",
+      "actual": "1.9%",
+      "forecast": null,
+      "previous": "2.1%",
+      "source_event_id": "939-538889-EuropeanUnion-8"
+    },
+    {
+      "date": "2026-01-19",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI, n.s.a (Dec)",
+      "actual": "129.54",
+      "forecast": "129.56",
+      "previous": "129.30",
+      "source_event_id": "1897-540079-EuropeanUnion-9"
+    },
+    {
+      "date": "2026-01-20",
+      "time": "08:00",
+      "country": "EA",
+      "event": "Current Account (Nov)",
+      "actual": "8.6B",
+      "forecast": "20.3B",
+      "previous": "26.7B",
+      "source_event_id": "78-538961-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-01-20",
+      "time": "08:00",
+      "country": "EA",
+      "event": "Current Account n.s.a. (Nov)",
+      "actual": "12.6B",
+      "forecast": null,
+      "previous": "33.0B",
+      "source_event_id": "1054-538962-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-01-20",
+      "time": "10:00",
+      "country": "EA",
+      "event": "ZEW Economic Sentiment (Jan)",
+      "actual": "40.8",
+      "forecast": "36.7",
+      "previous": "33.7",
+      "source_event_id": "310-538975-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-01-20",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Construction Output (MoM) (Nov)",
+      "actual": "-1.06%",
+      "forecast": null,
+      "previous": "1.66%",
+      "source_event_id": "1896-538977-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-01-20",
+      "time": "10:00",
+      "country": "EA",
+      "event": "ECOFIN Meetings",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "2142-540220-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-01-21",
+      "time": "07:30",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-540280-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-01-21",
+      "time": "16:45",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-540284-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-01-22",
+      "time": "12:30",
+      "country": "EA",
+      "event": "ECB Publishes Account of Monetary Policy Meeting",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1610-540108-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-01-22",
+      "time": "15:00",
+      "country": "EA",
+      "event": "Consumer Confidence (Jan)",
+      "actual": "-12.4",
+      "forecast": "-13.0",
+      "previous": "-13.2",
+      "source_event_id": "49-540624-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-01-23",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Manufacturing PMI (Jan)",
+      "actual": "49.4",
+      "forecast": "49.1",
+      "previous": "48.8",
+      "source_event_id": "201-548814-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-01-23",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Services PMI (Jan)",
+      "actual": "51.9",
+      "forecast": "52.6",
+      "previous": "52.4",
+      "source_event_id": "272-548894-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-01-23",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Composite PMI (Jan)",
+      "actual": "51.5",
+      "forecast": "51.6",
+      "previous": "51.5",
+      "source_event_id": "1491-549409-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-01-23",
+      "time": "10:00",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-540292-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-01-23",
+      "time": "20:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "111.7K",
+      "forecast": null,
+      "previous": "132.7K",
+      "source_event_id": "1611-540388-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-01-27",
+      "time": "17:00",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-540851-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-01-28",
+      "time": "10:00",
+      "country": "EA",
+      "event": "ECB's Elderson Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1998-540852-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-01-28",
+      "time": "18:00",
+      "country": "EA",
+      "event": "ECB's Schnabel Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1982-540853-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-01-29",
+      "time": "09:00",
+      "country": "EA",
+      "event": "Loans to Non Financial Corporations (Dec)",
+      "actual": "3.0%",
+      "forecast": null,
+      "previous": "3.1%",
+      "source_event_id": "1901-539660-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-01-29",
+      "time": "09:00",
+      "country": "EA",
+      "event": "M3 Money Supply (YoY) (Dec)",
+      "actual": "2.8%",
+      "forecast": "3.0%",
+      "previous": "3.0%",
+      "source_event_id": "198-539661-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-01-29",
+      "time": "09:00",
+      "country": "EA",
+      "event": "M3 Money Supply (Dec)",
+      "actual": "17,230.7B",
+      "forecast": null,
+      "previous": "17,189.3B",
+      "source_event_id": "2234-539665-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-01-29",
+      "time": "09:00",
+      "country": "EA",
+      "event": "Private Sector Loans (YoY) (Dec)",
+      "actual": "3.0%",
+      "forecast": "2.9%",
+      "previous": "2.9%",
+      "source_event_id": "382-540554-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-01-29",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Consumer Confidence (Jan)",
+      "actual": "-12.4",
+      "forecast": "-12.4",
+      "previous": "-13.1",
+      "source_event_id": "49-540555-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-01-29",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Consumer Inflation Expectation (Jan)",
+      "actual": "24.1",
+      "forecast": null,
+      "previous": "26.7",
+      "source_event_id": "920-540556-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-01-29",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Industrial Sentiment (Jan)",
+      "actual": "-6.8",
+      "forecast": "-8.1",
+      "previous": "-8.5",
+      "source_event_id": "919-540557-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-01-29",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Selling Price Expectations (Jan)",
+      "actual": "10.0",
+      "forecast": null,
+      "previous": "10.8",
+      "source_event_id": "1572-540558-EuropeanUnion-7"
+    },
+    {
+      "date": "2026-01-29",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Services Sentiment (Jan)",
+      "actual": "7.2",
+      "forecast": "6.0",
+      "previous": "5.8",
+      "source_event_id": "1418-540559-EuropeanUnion-8"
+    },
+    {
+      "date": "2026-01-29",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Business Climate (Jan)",
+      "actual": "-0.41",
+      "forecast": null,
+      "previous": "-0.56",
+      "source_event_id": "918-540620-EuropeanUnion-9"
+    },
+    {
+      "date": "2026-01-29",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Business and Consumer Survey (Jan)",
+      "actual": "99.4",
+      "forecast": "97.0",
+      "previous": "97.2",
+      "source_event_id": "534-540621-EuropeanUnion-10"
+    },
+    {
+      "date": "2026-01-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "GDP (YoY) (Q4)",
+      "actual": "1.3%",
+      "forecast": "1.2%",
+      "previous": "1.4%",
+      "source_event_id": "925-539810-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-01-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "GDP (QoQ) (Q4)",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.3%",
+      "source_event_id": "120-539812-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-01-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Unemployment Rate (Dec)",
+      "actual": "6.2%",
+      "forecast": "6.3%",
+      "previous": "6.3%",
+      "source_event_id": "299-539814-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-01-30",
+      "time": "20:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "132.1K",
+      "forecast": null,
+      "previous": "111.7K",
+      "source_event_id": "1611-540834-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-02-02",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Manufacturing PMI (Jan)",
+      "actual": "49.5",
+      "forecast": "49.4",
+      "previous": "48.8",
+      "source_event_id": "201-548815-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-03",
+      "time": "09:00",
+      "country": "EA",
+      "event": "ECB Bank Lending Survey",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1843-541145-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-04",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Services PMI (Jan)",
+      "actual": "51.6",
+      "forecast": "51.9",
+      "previous": "52.4",
+      "source_event_id": "272-548892-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-04",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Composite PMI (Jan)",
+      "actual": "51.3",
+      "forecast": "51.5",
+      "previous": "51.5",
+      "source_event_id": "1491-549408-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-02-04",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI (YoY) (Jan)",
+      "actual": "1.7%",
+      "forecast": "1.7%",
+      "previous": "2.0%",
+      "source_event_id": "68-540147-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-02-04",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Core CPI (YoY) (Jan)",
+      "actual": "2.2%",
+      "forecast": "2.3%",
+      "previous": "2.3%",
+      "source_event_id": "317-541010-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-02-04",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI (MoM) (Jan)",
+      "actual": "-0.5%",
+      "forecast": null,
+      "previous": "0.2%",
+      "source_event_id": "928-541013-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-02-04",
+      "time": "10:00",
+      "country": "EA",
+      "event": "HICP ex Energy & Food (YoY) (Jan)",
+      "actual": "2.2%",
+      "forecast": null,
+      "previous": "2.3%",
+      "source_event_id": "1900-540148-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-02-04",
+      "time": "10:00",
+      "country": "EA",
+      "event": "PPI (YoY) (Dec)",
+      "actual": "-2.1%",
+      "forecast": "-2.3%",
+      "previous": "-1.4%",
+      "source_event_id": "935-540150-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-02-04",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI, n.s.a (Jan)",
+      "actual": "100.08",
+      "forecast": null,
+      "previous": "100.63",
+      "source_event_id": "1897-540155-EuropeanUnion-7"
+    },
+    {
+      "date": "2026-02-04",
+      "time": "10:00",
+      "country": "EA",
+      "event": "PPI (MoM) (Dec)",
+      "actual": "-0.3%",
+      "forecast": "-0.3%",
+      "previous": "0.7%",
+      "source_event_id": "237-540156-EuropeanUnion-8"
+    },
+    {
+      "date": "2026-02-04",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Core CPI (MoM) (Jan)",
+      "actual": "2.3%",
+      "forecast": null,
+      "previous": "0.3%",
+      "source_event_id": "922-541011-EuropeanUnion-9"
+    },
+    {
+      "date": "2026-02-04",
+      "time": "10:00",
+      "country": "EA",
+      "event": "HICP ex Energy and Food (MoM) (Jan)",
+      "actual": "2.3%",
+      "forecast": null,
+      "previous": "0.2%",
+      "source_event_id": "1899-541012-EuropeanUnion-10"
+    },
+    {
+      "date": "2026-02-05",
+      "time": "08:30",
+      "country": "EA",
+      "event": "HCOB Eurozone Construction PMI (MoM) (Jan)",
+      "actual": "45.3",
+      "forecast": null,
+      "previous": "47.4",
+      "source_event_id": "2109-549670-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-05",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Retail Sales (YoY) (Dec)",
+      "actual": "1.3%",
+      "forecast": "1.6%",
+      "previous": "2.4%",
+      "source_event_id": "936-540241-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-02-05",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Retail Sales (MoM) (Dec)",
+      "actual": "-0.5%",
+      "forecast": "-0.2%",
+      "previous": "0.1%",
+      "source_event_id": "255-540242-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-02-05",
+      "time": "13:15",
+      "country": "EA",
+      "event": "Deposit Facility Rate (Feb)",
+      "actual": "2.00%",
+      "forecast": "2.00%",
+      "previous": "2.00%",
+      "source_event_id": "1655-540254-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-02-05",
+      "time": "13:15",
+      "country": "EA",
+      "event": "ECB Interest Rate Decision (Feb)",
+      "actual": "2.15%",
+      "forecast": "2.15%",
+      "previous": "2.15%",
+      "source_event_id": "164-540255-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-02-05",
+      "time": "13:15",
+      "country": "EA",
+      "event": "ECB Marginal Lending Facility",
+      "actual": "2.40%",
+      "forecast": null,
+      "previous": "2.40%",
+      "source_event_id": "1744-541031-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-02-05",
+      "time": "13:15",
+      "country": "EA",
+      "event": "ECB Monetary Policy Statement",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1845-541146-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-02-05",
+      "time": "13:45",
+      "country": "EA",
+      "event": "ECB Press Conference",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "396-541032-EuropeanUnion-7"
+    },
+    {
+      "date": "2026-02-05",
+      "time": "15:15",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-541347-EuropeanUnion-8"
+    },
+    {
+      "date": "2026-02-06",
+      "time": "20:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "163.4K",
+      "forecast": null,
+      "previous": "132.1K",
+      "source_event_id": "1611-541327-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-09",
+      "time": "09:30",
+      "country": "EA",
+      "event": "Sentix Investor Confidence (Feb)",
+      "actual": "4.2",
+      "forecast": "-0.2",
+      "previous": "-1.8",
+      "source_event_id": "268-540444-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-09",
+      "time": "12:00",
+      "country": "EA",
+      "event": "ECB's Lane Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1971-541890-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-02-09",
+      "time": "16:00",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-541891-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-02-11",
+      "time": "17:00",
+      "country": "EA",
+      "event": "ECB's Schnabel Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1982-541893-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-11",
+      "time": "17:50",
+      "country": "EA",
+      "event": "ECB Supervisory Board Member Tuominen Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "2022-541894-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-02-12",
+      "time": "12:30",
+      "country": "EA",
+      "event": "ECB's Schnabel Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1982-542195-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-12",
+      "time": "18:30",
+      "country": "EA",
+      "event": "ECB's Lane Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1971-541896-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-02-13",
+      "time": "10:00",
+      "country": "EA",
+      "event": "GDP (YoY) (Q4)",
+      "actual": "1.3%",
+      "forecast": "1.3%",
+      "previous": "1.4%",
+      "source_event_id": "925-540796-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-13",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Trade Balance (Dec)",
+      "actual": "12.6B",
+      "forecast": "11.8B",
+      "previous": "9.3B",
+      "source_event_id": "287-540798-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-02-13",
+      "time": "10:00",
+      "country": "EA",
+      "event": "GDP (QoQ) (Q4)",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.3%",
+      "source_event_id": "120-540799-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-02-13",
+      "time": "10:00",
+      "country": "EA",
+      "event": "ECB's De Guindos Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1790-542301-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-02-13",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Employment Overall (Q4)",
+      "actual": "172,516.6K",
+      "forecast": null,
+      "previous": "172,210.4K",
+      "source_event_id": "1898-540797-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-02-13",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Employment Change (QoQ) (Q4)",
+      "actual": "0.2%",
+      "forecast": "0.1%",
+      "previous": "0.2%",
+      "source_event_id": "96-541540-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-02-13",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Employment Change (YoY) (Q4)",
+      "actual": "0.7%",
+      "forecast": "0.6%",
+      "previous": "0.6%",
+      "source_event_id": "924-541541-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-02-13",
+      "time": "12:00",
+      "country": "EA",
+      "event": "ECB's De Guindos Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1790-542302-EuropeanUnion-7"
+    },
+    {
+      "date": "2026-02-13",
+      "time": "20:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "180.3K",
+      "forecast": null,
+      "previous": "163.4K",
+      "source_event_id": "1611-541875-EuropeanUnion-8"
+    },
+    {
+      "date": "2026-02-14",
+      "time": "16:30",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-541899-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-15",
+      "time": "09:30",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-541898-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-16",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Industrial Production (MoM) (Dec)",
+      "actual": "-1.4%",
+      "forecast": "-1.5%",
+      "previous": "0.3%",
+      "source_event_id": "160-540903-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-16",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Eurogroup Meetings",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1643-542197-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-02-16",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Industrial Production (YoY) (Dec)",
+      "actual": "1.2%",
+      "forecast": "1.2%",
+      "previous": "2.2%",
+      "source_event_id": "931-540902-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-02-16",
+      "time": "11:00",
+      "country": "EA",
+      "event": "Reserve Assets Total",
+      "actual": "1,987.13B",
+      "forecast": null,
+      "previous": "1,776.14B",
+      "source_event_id": "1903-542268-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-02-17",
+      "time": "10:00",
+      "country": "EA",
+      "event": "ZEW Economic Sentiment (Feb)",
+      "actual": "39.4",
+      "forecast": "45.7",
+      "previous": "40.8",
+      "source_event_id": "310-540952-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-17",
+      "time": "10:00",
+      "country": "EA",
+      "event": "ECOFIN Meetings",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "2142-542248-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-02-18",
+      "time": "17:00",
+      "country": "EA",
+      "event": "ECB's Schnabel Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1982-542376-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-19",
+      "time": "09:00",
+      "country": "EA",
+      "event": "ECB Economic Bulletin",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "318-542252-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-19",
+      "time": "09:00",
+      "country": "EA",
+      "event": "Current Account (Dec)",
+      "actual": "14.6B",
+      "forecast": "9.8B",
+      "previous": "8.9B",
+      "source_event_id": "78-541157-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-02-19",
+      "time": "09:00",
+      "country": "EA",
+      "event": "Current Account n.s.a. (Dec)",
+      "actual": "34.6B",
+      "forecast": null,
+      "previous": "12.9B",
+      "source_event_id": "1054-541158-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-02-19",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Construction Output (MoM) (Dec)",
+      "actual": "0.88%",
+      "forecast": null,
+      "previous": "-1.54%",
+      "source_event_id": "1896-541160-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-02-19",
+      "time": "11:30",
+      "country": "EA",
+      "event": "ECB's De Guindos Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1790-542377-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-02-19",
+      "time": "15:00",
+      "country": "EA",
+      "event": "Consumer Confidence (Feb)",
+      "actual": "-12.2",
+      "forecast": "-12.0",
+      "previous": "-12.4",
+      "source_event_id": "49-541186-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-02-20",
+      "time": "00:00",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-542375-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-20",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Manufacturing PMI (Feb)",
+      "actual": "50.8",
+      "forecast": "49.9",
+      "previous": "49.5",
+      "source_event_id": "201-548816-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-02-20",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Services PMI (Feb)",
+      "actual": "51.8",
+      "forecast": "51.9",
+      "previous": "51.6",
+      "source_event_id": "272-548893-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-02-20",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Composite PMI (Feb)",
+      "actual": "51.9",
+      "forecast": "51.5",
+      "previous": "51.3",
+      "source_event_id": "1491-549410-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-02-20",
+      "time": "20:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "174.5K",
+      "forecast": null,
+      "previous": "180.3K",
+      "source_event_id": "1611-542355-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-02-23",
+      "time": "17:30",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-542673-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-24",
+      "time": "16:00",
+      "country": "EA",
+      "event": "ECB Supervisory Board Member Tuominen Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "2022-542920-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-24",
+      "time": "17:45",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-542919-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-02-25",
+      "time": "08:00",
+      "country": "EA",
+      "event": "European Central Bank Non-monetary Policy Meeting",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "2014-542685-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-25",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI (YoY) (Jan)",
+      "actual": "1.7%",
+      "forecast": "1.7%",
+      "previous": "1.9%",
+      "source_event_id": "68-541585-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-02-25",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Core CPI (YoY) (Jan)",
+      "actual": "2.2%",
+      "forecast": "2.2%",
+      "previous": "2.3%",
+      "source_event_id": "317-541582-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-02-25",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI (MoM) (Jan)",
+      "actual": "-0.6%",
+      "forecast": "-0.5%",
+      "previous": "0.2%",
+      "source_event_id": "928-541586-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-02-25",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Core CPI (MoM) (Jan)",
+      "actual": "-1.1%",
+      "forecast": "2.3%",
+      "previous": "0.3%",
+      "source_event_id": "922-541579-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-02-25",
+      "time": "10:00",
+      "country": "EA",
+      "event": "HICP ex Energy and Food (MoM) (Jan)",
+      "actual": "-0.8%",
+      "forecast": "2.3%",
+      "previous": "0.2%",
+      "source_event_id": "1899-541580-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-02-25",
+      "time": "10:00",
+      "country": "EA",
+      "event": "HICP ex Energy & Food (YoY) (Jan)",
+      "actual": "2.1%",
+      "forecast": "2.2%",
+      "previous": "2.3%",
+      "source_event_id": "1900-541581-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-02-25",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI ex Tobacco (MoM) (Jan)",
+      "actual": "-0.6%",
+      "forecast": null,
+      "previous": "0.2%",
+      "source_event_id": "938-541583-EuropeanUnion-7"
+    },
+    {
+      "date": "2026-02-25",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI ex Tobacco (YoY) (Jan)",
+      "actual": "1.6%",
+      "forecast": null,
+      "previous": "1.9%",
+      "source_event_id": "939-541584-EuropeanUnion-8"
+    },
+    {
+      "date": "2026-02-25",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI, n.s.a (Jan)",
+      "actual": "100.05",
+      "forecast": "100.08",
+      "previous": "129.54",
+      "source_event_id": "1897-542556-EuropeanUnion-9"
+    },
+    {
+      "date": "2026-02-26",
+      "time": "08:30",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-542767-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-02-26",
+      "time": "09:00",
+      "country": "EA",
+      "event": "M3 Money Supply (YoY) (Jan)",
+      "actual": "3.3%",
+      "forecast": "2.9%",
+      "previous": "2.8%",
+      "source_event_id": "198-541661-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-02-26",
+      "time": "09:00",
+      "country": "EA",
+      "event": "Loans to Non Financial Corporations (Jan)",
+      "actual": "2.8%",
+      "forecast": "3.1%",
+      "previous": "3.0%",
+      "source_event_id": "1901-541662-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-02-26",
+      "time": "09:00",
+      "country": "EA",
+      "event": "M3 Money Supply (Jan)",
+      "actual": "17,344.7B",
+      "forecast": null,
+      "previous": "17,230.7B",
+      "source_event_id": "2234-541959-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-02-26",
+      "time": "09:00",
+      "country": "EA",
+      "event": "Private Sector Loans (YoY) (Jan)",
+      "actual": "3.0%",
+      "forecast": "3.1%",
+      "previous": "3.0%",
+      "source_event_id": "382-542566-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-02-26",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Selling Price Expectations (Feb)",
+      "actual": "11.5",
+      "forecast": null,
+      "previous": "10.3",
+      "source_event_id": "1572-541670-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-02-26",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Consumer Inflation Expectation (Feb)",
+      "actual": "25.8",
+      "forecast": null,
+      "previous": "24.2",
+      "source_event_id": "920-541671-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-02-26",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Industrial Sentiment (Feb)",
+      "actual": "-7.1",
+      "forecast": "-6.1",
+      "previous": "-6.8",
+      "source_event_id": "919-541672-EuropeanUnion-7"
+    },
+    {
+      "date": "2026-02-26",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Business and Consumer Survey (Feb)",
+      "actual": "98.3",
+      "forecast": "99.8",
+      "previous": "99.3",
+      "source_event_id": "534-541673-EuropeanUnion-8"
+    },
+    {
+      "date": "2026-02-26",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Services Sentiment (Feb)",
+      "actual": "5.0",
+      "forecast": "7.5",
+      "previous": "7.2",
+      "source_event_id": "1418-541674-EuropeanUnion-9"
+    },
+    {
+      "date": "2026-02-26",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Consumer Confidence (Feb)",
+      "actual": "-12.2",
+      "forecast": "-12.2",
+      "previous": "-12.4",
+      "source_event_id": "49-541675-EuropeanUnion-10"
+    },
+    {
+      "date": "2026-02-26",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Business Climate (Feb)",
+      "actual": "-0.36",
+      "forecast": null,
+      "previous": "-0.38",
+      "source_event_id": "918-541676-EuropeanUnion-11"
+    },
+    {
+      "date": "2026-02-27",
+      "time": "20:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "156.9K",
+      "forecast": null,
+      "previous": "174.5K",
+      "source_event_id": "1611-542891-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-02",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Manufacturing PMI (Feb)",
+      "actual": "50.8",
+      "forecast": "50.8",
+      "previous": "49.5",
+      "source_event_id": "201-548817-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-02",
+      "time": "09:15",
+      "country": "EA",
+      "event": "ECB's Elderson Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1998-543397-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-03-02",
+      "time": "14:00",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-543303-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-03-03",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI (YoY) (Feb)",
+      "actual": "1.9%",
+      "forecast": "1.7%",
+      "previous": "1.7%",
+      "source_event_id": "68-542030-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-03",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI (MoM) (Feb)",
+      "actual": "0.7%",
+      "forecast": null,
+      "previous": "-0.6%",
+      "source_event_id": "928-543216-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-03-03",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Core CPI (YoY) (Feb)",
+      "actual": "2.4%",
+      "forecast": "2.2%",
+      "previous": "2.2%",
+      "source_event_id": "317-543217-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-03-03",
+      "time": "10:00",
+      "country": "EA",
+      "event": "HICP ex Energy & Food (YoY) (Feb)",
+      "actual": "2.3%",
+      "forecast": null,
+      "previous": "2.2%",
+      "source_event_id": "1900-542029-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-03-03",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI, n.s.a (Feb)",
+      "actual": "100.72",
+      "forecast": null,
+      "previous": "100.06",
+      "source_event_id": "1897-542034-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-03-03",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Core CPI (MoM) (Feb)",
+      "actual": "0.8%",
+      "forecast": null,
+      "previous": "-1.1%",
+      "source_event_id": "922-543218-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-03-03",
+      "time": "10:00",
+      "country": "EA",
+      "event": "HICP ex Energy and Food (MoM) (Feb)",
+      "actual": "0.7%",
+      "forecast": null,
+      "previous": "-0.8%",
+      "source_event_id": "1899-543219-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-03-04",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Services PMI (Feb)",
+      "actual": "51.9",
+      "forecast": "51.8",
+      "previous": "51.8",
+      "source_event_id": "272-548895-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-04",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Composite PMI (Feb)",
+      "actual": "51.9",
+      "forecast": "51.9",
+      "previous": "51.9",
+      "source_event_id": "1491-549411-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-03-04",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Unemployment Rate (Jan)",
+      "actual": "6.1%",
+      "forecast": "6.2%",
+      "previous": "6.2%",
+      "source_event_id": "299-542147-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-03-04",
+      "time": "10:00",
+      "country": "EA",
+      "event": "PPI (YoY) (Jan)",
+      "actual": "-2.1%",
+      "forecast": "-2.7%",
+      "previous": "-2.0%",
+      "source_event_id": "935-542148-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-03-04",
+      "time": "10:00",
+      "country": "EA",
+      "event": "PPI (MoM) (Jan)",
+      "actual": "0.7%",
+      "forecast": "0.2%",
+      "previous": "-0.3%",
+      "source_event_id": "237-542151-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-03-04",
+      "time": "13:30",
+      "country": "EA",
+      "event": "ECB's De Guindos Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1790-543399-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-03-05",
+      "time": "08:30",
+      "country": "EA",
+      "event": "HCOB Eurozone Construction PMI (MoM) (Feb)",
+      "actual": "46.0",
+      "forecast": null,
+      "previous": "45.3",
+      "source_event_id": "2109-542218-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-05",
+      "time": "08:50",
+      "country": "EA",
+      "event": "ECB's De Guindos Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1790-543400-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-03-05",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Retail Sales (YoY) (Jan)",
+      "actual": "2.0%",
+      "forecast": "1.7%",
+      "previous": "1.8%",
+      "source_event_id": "936-542223-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-03-05",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Retail Sales (MoM) (Jan)",
+      "actual": "-0.1%",
+      "forecast": "0.3%",
+      "previous": "0.2%",
+      "source_event_id": "255-542224-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-03-05",
+      "time": "12:30",
+      "country": "EA",
+      "event": "ECB Publishes Account of Monetary Policy Meeting",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1610-543234-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-03-05",
+      "time": "17:00",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-543317-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-03-06",
+      "time": "10:00",
+      "country": "EA",
+      "event": "GDP (QoQ) (Q4)",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.3%",
+      "source_event_id": "120-542297-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-06",
+      "time": "10:00",
+      "country": "EA",
+      "event": "GDP (YoY) (Q4)",
+      "actual": "1.2%",
+      "forecast": "1.3%",
+      "previous": "1.4%",
+      "source_event_id": "925-543126-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-03-06",
+      "time": "10:00",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-543402-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-03-06",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Employment Change (YoY) (Q4)",
+      "actual": "0.7%",
+      "forecast": "0.7%",
+      "previous": "0.6%",
+      "source_event_id": "924-542295-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-03-06",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Employment Overall (Q4)",
+      "actual": "172,571.6K",
+      "forecast": "172,516.6K",
+      "previous": "170,411.4K",
+      "source_event_id": "1898-542298-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-03-06",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Employment Change (QoQ) (Q4)",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.2%",
+      "source_event_id": "96-542299-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-03-06",
+      "time": "17:00",
+      "country": "EA",
+      "event": "ECB's Schnabel Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1982-543403-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-03-06",
+      "time": "20:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "136.5K",
+      "forecast": null,
+      "previous": "156.9K",
+      "source_event_id": "1611-543375-EuropeanUnion-7"
+    },
+    {
+      "date": "2026-03-09",
+      "time": "09:30",
+      "country": "EA",
+      "event": "Sentix Investor Confidence (Mar)",
+      "actual": "-3.1",
+      "forecast": "-3.1",
+      "previous": "4.2",
+      "source_event_id": "268-542426-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-09",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Eurogroup Meetings",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1643-543665-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-03-09",
+      "time": "10:30",
+      "country": "EA",
+      "event": "ECB's Elderson Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1998-543823-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-03-10",
+      "time": "10:00",
+      "country": "EA",
+      "event": "ECOFIN Meetings",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "2142-543666-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-11",
+      "time": "08:30",
+      "country": "EA",
+      "event": "ECB's De Guindos Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1790-543825-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-11",
+      "time": "15:10",
+      "country": "EA",
+      "event": "ECB's Schnabel Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1982-543826-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-03-13",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Industrial Production (MoM) (Jan)",
+      "actual": "-1.5%",
+      "forecast": "0.6%",
+      "previous": "-0.6%",
+      "source_event_id": "160-542819-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-13",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Industrial Production (YoY) (Jan)",
+      "actual": "-1.2%",
+      "forecast": "1.4%",
+      "previous": "2.2%",
+      "source_event_id": "931-542818-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-03-13",
+      "time": "19:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "105.1K",
+      "forecast": null,
+      "previous": "136.5K",
+      "source_event_id": "1611-543806-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-03-16",
+      "time": "11:00",
+      "country": "EA",
+      "event": "Reserve Assets Total",
+      "actual": "2,046.00B",
+      "forecast": null,
+      "previous": "1,987.13B",
+      "source_event_id": "1903-544323-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-17",
+      "time": "10:00",
+      "country": "EA",
+      "event": "ZEW Economic Sentiment (Mar)",
+      "actual": "-8.5",
+      "forecast": "26.5",
+      "previous": "39.4",
+      "source_event_id": "310-543021-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-17",
+      "time": "18:00",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-544350-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-03-18",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI (YoY) (Feb)",
+      "actual": "1.9%",
+      "forecast": "1.9%",
+      "previous": "1.7%",
+      "source_event_id": "68-543258-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-18",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Core CPI (YoY) (Feb)",
+      "actual": "2.4%",
+      "forecast": "2.4%",
+      "previous": "2.2%",
+      "source_event_id": "317-543255-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-03-18",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI (MoM) (Feb)",
+      "actual": "0.6%",
+      "forecast": "0.7%",
+      "previous": "-0.6%",
+      "source_event_id": "928-543259-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-03-18",
+      "time": "10:00",
+      "country": "EA",
+      "event": "HICP ex Energy and Food (MoM) (Feb)",
+      "actual": "0.6%",
+      "forecast": "0.7%",
+      "previous": "-0.8%",
+      "source_event_id": "1899-543252-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-03-18",
+      "time": "10:00",
+      "country": "EA",
+      "event": "HICP ex Energy & Food (YoY) (Feb)",
+      "actual": "2.3%",
+      "forecast": "2.3%",
+      "previous": "2.1%",
+      "source_event_id": "1900-543253-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-03-18",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Core CPI (MoM) (Feb)",
+      "actual": "0.8%",
+      "forecast": "0.8%",
+      "previous": "-1.1%",
+      "source_event_id": "922-543254-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-03-18",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI ex Tobacco (MoM) (Feb)",
+      "actual": "0.6%",
+      "forecast": null,
+      "previous": "-0.6%",
+      "source_event_id": "938-543256-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-03-18",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI ex Tobacco (YoY) (Feb)",
+      "actual": "1.8%",
+      "forecast": null,
+      "previous": "1.6%",
+      "source_event_id": "939-543257-EuropeanUnion-7"
+    },
+    {
+      "date": "2026-03-18",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI, n.s.a (Feb)",
+      "actual": "100.71",
+      "forecast": "100.72",
+      "previous": "100.05",
+      "source_event_id": "1897-544064-EuropeanUnion-8"
+    },
+    {
+      "date": "2026-03-19",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Wages in euro zone (YoY) (Q4)",
+      "actual": "3.00%",
+      "forecast": null,
+      "previous": "3.20%",
+      "source_event_id": "1577-543250-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-19",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Euro Summit",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1644-544504-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-03-19",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Labor Cost Index (YoY) (Q4)",
+      "actual": "3.30%",
+      "forecast": null,
+      "previous": "3.40%",
+      "source_event_id": "187-543249-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-03-19",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Construction Output (MoM) (Jan)",
+      "actual": "-0.09%",
+      "forecast": null,
+      "previous": "0.67%",
+      "source_event_id": "1896-543251-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-03-19",
+      "time": "13:15",
+      "country": "EA",
+      "event": "Deposit Facility Rate (Mar)",
+      "actual": "2.00%",
+      "forecast": "2.00%",
+      "previous": "2.00%",
+      "source_event_id": "1655-543272-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-03-19",
+      "time": "13:15",
+      "country": "EA",
+      "event": "ECB Interest Rate Decision (Mar)",
+      "actual": "2.15%",
+      "forecast": "2.15%",
+      "previous": "2.15%",
+      "source_event_id": "164-543273-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-03-19",
+      "time": "13:15",
+      "country": "EA",
+      "event": "ECB Marginal Lending Facility",
+      "actual": "2.40%",
+      "forecast": null,
+      "previous": "2.40%",
+      "source_event_id": "1744-544081-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-03-19",
+      "time": "13:15",
+      "country": "EA",
+      "event": "ECB Monetary Policy Statement",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1845-544173-EuropeanUnion-7"
+    },
+    {
+      "date": "2026-03-19",
+      "time": "13:45",
+      "country": "EA",
+      "event": "ECB Press Conference",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "396-544080-EuropeanUnion-8"
+    },
+    {
+      "date": "2026-03-19",
+      "time": "15:15",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-544526-EuropeanUnion-9"
+    },
+    {
+      "date": "2026-03-20",
+      "time": "09:00",
+      "country": "EA",
+      "event": "Current Account (Jan)",
+      "actual": "37.9B",
+      "forecast": "17.2B",
+      "previous": "14.6B",
+      "source_event_id": "78-543333-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-20",
+      "time": "09:00",
+      "country": "EA",
+      "event": "Current Account n.s.a. (Jan)",
+      "actual": "13.0B",
+      "forecast": null,
+      "previous": "34.6B",
+      "source_event_id": "1054-543334-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-03-20",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Trade Balance (Jan)",
+      "actual": "-1.9B",
+      "forecast": "12.8B",
+      "previous": "11.2B",
+      "source_event_id": "287-543335-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-03-20",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Euro Summit",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1644-544229-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-03-20",
+      "time": "19:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "21.1K",
+      "forecast": null,
+      "previous": "105.1K",
+      "source_event_id": "1611-544283-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-03-23",
+      "time": "15:00",
+      "country": "EA",
+      "event": "Consumer Confidence (Mar)",
+      "actual": "-16.3",
+      "forecast": "-15.0",
+      "previous": "-12.3",
+      "source_event_id": "49-543457-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-23",
+      "time": "16:00",
+      "country": "EA",
+      "event": "ECB's Lane Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1971-544785-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-03-24",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Manufacturing PMI (Mar)",
+      "actual": "51.4",
+      "forecast": "49.4",
+      "previous": "50.8",
+      "source_event_id": "201-543514-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-24",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Services PMI (Mar)",
+      "actual": "50.1",
+      "forecast": "51.1",
+      "previous": "51.9",
+      "source_event_id": "272-543515-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-03-24",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Composite PMI (Mar)",
+      "actual": "50.5",
+      "forecast": "51.0",
+      "previous": "51.9",
+      "source_event_id": "1491-543516-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-03-24",
+      "time": "15:45",
+      "country": "EA",
+      "event": "ECB's Lane Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1971-544786-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "08:45",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-544660-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "09:15",
+      "country": "EA",
+      "event": "ECB's Lane Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1971-544787-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "14:30",
+      "country": "EA",
+      "event": "ECB Supervisory Board Member Tuominen Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "2022-544791-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "09:00",
+      "country": "EA",
+      "event": "ECB's De Guindos Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1790-544788-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "09:00",
+      "country": "EA",
+      "event": "Loans to Non Financial Corporations (Feb)",
+      "actual": "2.9%",
+      "forecast": null,
+      "previous": "2.8%",
+      "source_event_id": "1901-543683-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "09:00",
+      "country": "EA",
+      "event": "M3 Money Supply (YoY) (Feb)",
+      "actual": "3.0%",
+      "forecast": "3.3%",
+      "previous": "3.3%",
+      "source_event_id": "198-543685-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "09:00",
+      "country": "EA",
+      "event": "M3 Money Supply (Feb)",
+      "actual": "17,369.5B",
+      "forecast": null,
+      "previous": "17,344.7B",
+      "source_event_id": "2234-543689-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "09:00",
+      "country": "EA",
+      "event": "Private Sector Loans (YoY) (Feb)",
+      "actual": "3.0%",
+      "forecast": "3.1%",
+      "previous": "3.0%",
+      "source_event_id": "382-544445-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-03-27",
+      "time": "07:45",
+      "country": "EA",
+      "event": "ECB Supervisory Board Member Tuominen Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "2022-544789-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-27",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Eurogroup Meetings",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1643-545117-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-03-27",
+      "time": "16:00",
+      "country": "EA",
+      "event": "ECB's Schnabel Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1982-544790-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-03-27",
+      "time": "19:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "9.3K",
+      "forecast": null,
+      "previous": "21.1K",
+      "source_event_id": "1611-544773-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-03-28",
+      "time": "10:00",
+      "country": "EA",
+      "event": "ECOFIN Meetings",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "2142-544542-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Selling Price Expectations (Mar)",
+      "actual": "19.7",
+      "forecast": null,
+      "previous": "12.3",
+      "source_event_id": "1572-543868-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Consumer Inflation Expectation (Mar)",
+      "actual": "43.4",
+      "forecast": null,
+      "previous": "26.2",
+      "source_event_id": "920-543869-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-03-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Business and Consumer Survey (Mar)",
+      "actual": "96.6",
+      "forecast": "96.5",
+      "previous": "98.2",
+      "source_event_id": "534-543870-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-03-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Industrial Sentiment (Mar)",
+      "actual": "-7.0",
+      "forecast": "-9.0",
+      "previous": "-7.2",
+      "source_event_id": "919-543871-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-03-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Services Sentiment (Mar)",
+      "actual": "4.9",
+      "forecast": "4.0",
+      "previous": "5.0",
+      "source_event_id": "1418-543872-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-03-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Business Climate (Mar)",
+      "actual": "-0.27",
+      "forecast": null,
+      "previous": "-0.36",
+      "source_event_id": "918-543874-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-03-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Consumer Confidence (Mar)",
+      "actual": "-16.3",
+      "forecast": "-16.3",
+      "previous": "-16.3",
+      "source_event_id": "49-544923-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-03-31",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI (YoY) (Mar)",
+      "actual": "2.5%",
+      "forecast": "2.6%",
+      "previous": "1.9%",
+      "source_event_id": "68-543963-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-03-31",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Core CPI (YoY) (Mar)",
+      "actual": "2.3%",
+      "forecast": "2.4%",
+      "previous": "2.4%",
+      "source_event_id": "317-544941-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-03-31",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI (MoM) (Mar)",
+      "actual": "1.2%",
+      "forecast": null,
+      "previous": "0.6%",
+      "source_event_id": "928-544943-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-03-31",
+      "time": "10:00",
+      "country": "EA",
+      "event": "HICP ex Energy & Food (YoY) (Mar)",
+      "actual": "2.2%",
+      "forecast": null,
+      "previous": "2.3%",
+      "source_event_id": "1900-543965-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-03-31",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI, n.s.a (Mar)",
+      "actual": "101.96",
+      "forecast": null,
+      "previous": "100.71",
+      "source_event_id": "1897-543970-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-03-31",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Core CPI (MoM) (Mar)",
+      "actual": "0.8%",
+      "forecast": null,
+      "previous": "0.8%",
+      "source_event_id": "922-544942-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-03-31",
+      "time": "10:00",
+      "country": "EA",
+      "event": "HICP ex Energy and Food (MoM) (Mar)",
+      "actual": "0.7%",
+      "forecast": null,
+      "previous": "0.6%",
+      "source_event_id": "1899-544944-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-04-01",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Manufacturing PMI (Mar)",
+      "actual": "51.6",
+      "forecast": "51.4",
+      "previous": "50.8",
+      "source_event_id": "201-544113-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-01",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Unemployment Rate (Feb)",
+      "actual": "6.2%",
+      "forecast": "6.1%",
+      "previous": "6.1%",
+      "source_event_id": "299-544118-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-04-02",
+      "time": "09:00",
+      "country": "EA",
+      "event": "ECB Economic Bulletin",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "318-545167-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-03",
+      "time": "20:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "0.5K",
+      "forecast": null,
+      "previous": "9.3K",
+      "source_event_id": "1611-545197-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-07",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Services PMI (Mar)",
+      "actual": "50.2",
+      "forecast": "50.1",
+      "previous": "51.9",
+      "source_event_id": "272-544375-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-07",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Composite PMI (Mar)",
+      "actual": "50.7",
+      "forecast": "50.5",
+      "previous": "51.9",
+      "source_event_id": "1491-544376-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-04-07",
+      "time": "09:30",
+      "country": "EA",
+      "event": "Sentix Investor Confidence (Apr)",
+      "actual": "-19.2",
+      "forecast": "-7.5",
+      "previous": "-3.1",
+      "source_event_id": "268-544322-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-04-08",
+      "time": "08:00",
+      "country": "EA",
+      "event": "European Central Bank Non-monetary Policy Meeting",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "2014-545365-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-08",
+      "time": "08:30",
+      "country": "EA",
+      "event": "HCOB Eurozone Construction PMI (MoM) (Mar)",
+      "actual": "44.6",
+      "forecast": null,
+      "previous": "46.0",
+      "source_event_id": "2109-544491-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-04-08",
+      "time": "10:00",
+      "country": "EA",
+      "event": "PPI (YoY) (Feb)",
+      "actual": "-3.0%",
+      "forecast": "-3.0%",
+      "previous": "-2.0%",
+      "source_event_id": "935-544499-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-04-08",
+      "time": "10:00",
+      "country": "EA",
+      "event": "PPI (MoM) (Feb)",
+      "actual": "-0.7%",
+      "forecast": "-0.6%",
+      "previous": "0.8%",
+      "source_event_id": "237-544500-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-04-08",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Retail Sales (YoY) (Feb)",
+      "actual": "1.7%",
+      "forecast": "1.6%",
+      "previous": "2.1%",
+      "source_event_id": "936-544501-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-04-08",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Retail Sales (MoM) (Feb)",
+      "actual": "-0.2%",
+      "forecast": "-0.2%",
+      "previous": "0.0%",
+      "source_event_id": "255-544502-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-04-10",
+      "time": "11:00",
+      "country": "EA",
+      "event": "ECB's De Guindos Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1790-545654-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-10",
+      "time": "20:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "-7.5K",
+      "forecast": null,
+      "previous": "0.5K",
+      "source_event_id": "1611-545637-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-04-13",
+      "time": "11:00",
+      "country": "EA",
+      "event": "ECB's De Guindos Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1790-546175-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-13",
+      "time": "13:15",
+      "country": "EA",
+      "event": "ECB's De Guindos Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1790-546165-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-04-14",
+      "time": "15:00",
+      "country": "EA",
+      "event": "ECB's Lane Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1971-546247-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-14",
+      "time": "16:30",
+      "country": "EA",
+      "event": "ECB's Lane Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1971-546167-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-04-14",
+      "time": "22:00",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-546082-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-04-15",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Industrial Production (MoM) (Feb)",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "-0.8%",
+      "source_event_id": "160-545009-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-15",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Industrial Production (YoY) (Feb)",
+      "actual": "-0.6%",
+      "forecast": "-1.0%",
+      "previous": "-0.6%",
+      "source_event_id": "931-545008-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-04-15",
+      "time": "11:00",
+      "country": "EA",
+      "event": "Reserve Assets Total (Mar)",
+      "actual": "1,908.13B",
+      "forecast": null,
+      "previous": "2,045.81B",
+      "source_event_id": "1903-545011-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-04-15",
+      "time": "20:30",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-546164-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-04-15",
+      "time": "21:00",
+      "country": "EA",
+      "event": "ECB's Schnabel Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1982-546261-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-04-16",
+      "time": "04:40",
+      "country": "EA",
+      "event": "ECB's Lane Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1971-546170-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-16",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI (YoY) (Mar)",
+      "actual": "2.6%",
+      "forecast": "2.5%",
+      "previous": "1.9%",
+      "source_event_id": "68-545114-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-04-16",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Core CPI (YoY) (Mar)",
+      "actual": "2.3%",
+      "forecast": "2.3%",
+      "previous": "2.4%",
+      "source_event_id": "317-545113-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-04-16",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI (MoM) (Mar)",
+      "actual": "1.3%",
+      "forecast": "1.2%",
+      "previous": "0.6%",
+      "source_event_id": "928-545115-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-04-16",
+      "time": "10:00",
+      "country": "EA",
+      "event": "HICP ex Energy and Food (MoM) (Mar)",
+      "actual": "0.7%",
+      "forecast": "0.7%",
+      "previous": "0.6%",
+      "source_event_id": "1899-545108-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-04-16",
+      "time": "10:00",
+      "country": "EA",
+      "event": "HICP ex Energy & Food (YoY) (Mar)",
+      "actual": "2.2%",
+      "forecast": "2.2%",
+      "previous": "2.3%",
+      "source_event_id": "1900-545109-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-04-16",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI ex Tobacco (MoM) (Mar)",
+      "actual": "1.3%",
+      "forecast": null,
+      "previous": "0.6%",
+      "source_event_id": "938-545110-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-04-16",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Core CPI (MoM) (Mar)",
+      "actual": "0.8%",
+      "forecast": "0.8%",
+      "previous": "0.8%",
+      "source_event_id": "922-545111-EuropeanUnion-7"
+    },
+    {
+      "date": "2026-04-16",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI ex Tobacco (YoY) (Mar)",
+      "actual": "2.5%",
+      "forecast": null,
+      "previous": "1.8%",
+      "source_event_id": "939-545112-EuropeanUnion-8"
+    },
+    {
+      "date": "2026-04-16",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI, n.s.a (Mar)",
+      "actual": "101.99",
+      "forecast": "101.96",
+      "previous": "100.71",
+      "source_event_id": "1897-545813-EuropeanUnion-9"
+    },
+    {
+      "date": "2026-04-16",
+      "time": "10:15",
+      "country": "EA",
+      "event": "ECB Supervisory Board Member Tuominen Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "2022-546171-EuropeanUnion-10"
+    },
+    {
+      "date": "2026-04-16",
+      "time": "12:30",
+      "country": "EA",
+      "event": "ECB Publishes Account of Monetary Policy Meeting",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1610-545932-EuropeanUnion-11"
+    },
+    {
+      "date": "2026-04-16",
+      "time": "14:00",
+      "country": "EA",
+      "event": "ECB's Schnabel Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1982-546172-EuropeanUnion-12"
+    },
+    {
+      "date": "2026-04-16",
+      "time": "19:30",
+      "country": "EA",
+      "event": "ECB's Lane Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1971-546174-EuropeanUnion-13"
+    },
+    {
+      "date": "2026-04-17",
+      "time": "09:00",
+      "country": "EA",
+      "event": "Current Account (Feb)",
+      "actual": "24.9B",
+      "forecast": "29.8B",
+      "previous": "40.4B",
+      "source_event_id": "78-545176-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-17",
+      "time": "09:00",
+      "country": "EA",
+      "event": "Current Account n.s.a. (Feb)",
+      "actual": "21.1B",
+      "forecast": null,
+      "previous": "15.4B",
+      "source_event_id": "1054-545177-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-04-17",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Trade Balance (Feb)",
+      "actual": "11.5B",
+      "forecast": "11.7B",
+      "previous": "-1.0B",
+      "source_event_id": "287-545175-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-04-17",
+      "time": "20:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "26.0K",
+      "forecast": null,
+      "previous": "-7.5K",
+      "source_event_id": "1611-546139-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-04-20",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Construction Output (MoM) (Feb)",
+      "actual": "-1.90%",
+      "forecast": null,
+      "previous": "-1.33%",
+      "source_event_id": "1896-545242-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-20",
+      "time": "17:40",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-546608-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-04-21",
+      "time": "08:00",
+      "country": "EA",
+      "event": "ECB's De Guindos Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1790-546609-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-21",
+      "time": "10:00",
+      "country": "EA",
+      "event": "ZEW Economic Sentiment (Apr)",
+      "actual": "-20.4",
+      "forecast": "-12.7",
+      "previous": "-8.5",
+      "source_event_id": "310-545280-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-04-22",
+      "time": "08:00",
+      "country": "EA",
+      "event": "ECB's Elderson Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1998-546610-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-22",
+      "time": "08:40",
+      "country": "EA",
+      "event": "ECB's Lane Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1971-546611-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-04-22",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Government Budget to GDP (2025)",
+      "actual": "-2.9%",
+      "forecast": null,
+      "previous": "-3.0%",
+      "source_event_id": "2146-546315-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-04-22",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Government Debt to GDP (2025)",
+      "actual": "87.8%",
+      "forecast": null,
+      "previous": "87.0%",
+      "source_event_id": "2147-546316-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-04-22",
+      "time": "14:15",
+      "country": "EA",
+      "event": "ECB's Lane Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1971-546612-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-04-22",
+      "time": "15:00",
+      "country": "EA",
+      "event": "Consumer Confidence (Apr)",
+      "actual": "-20.6",
+      "forecast": "-18.0",
+      "previous": "-16.4",
+      "source_event_id": "49-545453-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-04-22",
+      "time": "18:30",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-546501-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-04-23",
+      "time": "08:00",
+      "country": "EA",
+      "event": "European Central Bank Non-monetary Policy Meeting",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "2014-546410-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-23",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Services PMI (Apr)",
+      "actual": "47.4",
+      "forecast": "49.8",
+      "previous": "50.2",
+      "source_event_id": "272-545525-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-04-23",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Manufacturing PMI (Apr)",
+      "actual": "52.2",
+      "forecast": "50.9",
+      "previous": "51.6",
+      "source_event_id": "201-545526-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-04-23",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Composite PMI (Apr)",
+      "actual": "48.6",
+      "forecast": "50.2",
+      "previous": "50.7",
+      "source_event_id": "1491-545527-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-04-23",
+      "time": "11:00",
+      "country": "EA",
+      "event": "European Central Bank Non-monetary Policy Meeting",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "2014-546767-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-04-24",
+      "time": "20:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "41.3K",
+      "forecast": null,
+      "previous": "26.0K",
+      "source_event_id": "1611-546588-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-27",
+      "time": "18:30",
+      "country": "EA",
+      "event": "ECB's Schnabel Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1982-547095-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-28",
+      "time": "09:00",
+      "country": "EA",
+      "event": "ECB Bank Lending Survey",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1843-547008-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-28",
+      "time": "18:30",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-547096-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-04-29",
+      "time": "09:00",
+      "country": "EA",
+      "event": "Loans to Non Financial Corporations (Mar)",
+      "actual": "3.2%",
+      "forecast": null,
+      "previous": "2.9%",
+      "source_event_id": "1901-545838-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-29",
+      "time": "09:00",
+      "country": "EA",
+      "event": "M3 Money Supply (YoY) (Mar)",
+      "actual": "3.2%",
+      "forecast": "3.1%",
+      "previous": "3.0%",
+      "source_event_id": "198-545840-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-04-29",
+      "time": "09:00",
+      "country": "EA",
+      "event": "M3 Money Supply (Mar)",
+      "actual": "17,446.5B",
+      "forecast": null,
+      "previous": "17,369.5B",
+      "source_event_id": "2234-545843-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-04-29",
+      "time": "09:00",
+      "country": "EA",
+      "event": "Private Sector Loans (YoY) (Mar)",
+      "actual": "3.0%",
+      "forecast": "3.1%",
+      "previous": "3.0%",
+      "source_event_id": "382-546795-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-04-29",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Consumer Inflation Expectation (Apr)",
+      "actual": "49.1",
+      "forecast": null,
+      "previous": "43.5",
+      "source_event_id": "920-545847-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-04-29",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Business Climate (Apr)",
+      "actual": "-0.28",
+      "forecast": null,
+      "previous": "-0.27",
+      "source_event_id": "918-545850-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-04-29",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Selling Price Expectations (Apr)",
+      "actual": "31.1",
+      "forecast": null,
+      "previous": "20.8",
+      "source_event_id": "1572-545851-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-04-29",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Business and Consumer Survey (Apr)",
+      "actual": "93.0",
+      "forecast": "95.2",
+      "previous": "96.2",
+      "source_event_id": "534-545852-EuropeanUnion-7"
+    },
+    {
+      "date": "2026-04-29",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Industrial Sentiment (Apr)",
+      "actual": "-7.7",
+      "forecast": "-7.2",
+      "previous": "-7.0",
+      "source_event_id": "919-545853-EuropeanUnion-8"
+    },
+    {
+      "date": "2026-04-29",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Services Sentiment (Apr)",
+      "actual": "0.9",
+      "forecast": "3.5",
+      "previous": "4.1",
+      "source_event_id": "1418-545854-EuropeanUnion-9"
+    },
+    {
+      "date": "2026-04-29",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Consumer Confidence (Apr)",
+      "actual": "-20.6",
+      "forecast": "-20.6",
+      "previous": "-16.3",
+      "source_event_id": "49-545858-EuropeanUnion-10"
+    },
+    {
+      "date": "2026-04-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI (YoY) (Apr)",
+      "actual": "3.0%",
+      "forecast": "3.0%",
+      "previous": "2.6%",
+      "source_event_id": "68-545987-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-04-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Unemployment Rate (Mar)",
+      "actual": "6.2%",
+      "forecast": "6.2%",
+      "previous": "6.3%",
+      "source_event_id": "299-545985-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-04-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "GDP (QoQ) (Q1)",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.2%",
+      "source_event_id": "120-545986-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-04-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "GDP (YoY) (Q1)",
+      "actual": "0.8%",
+      "forecast": "0.9%",
+      "previous": "1.2%",
+      "source_event_id": "925-545988-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-04-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Core CPI (YoY) (Apr)",
+      "actual": "2.2%",
+      "forecast": "2.2%",
+      "previous": "2.3%",
+      "source_event_id": "317-546869-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-04-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI (MoM) (Apr)",
+      "actual": "1.0%",
+      "forecast": null,
+      "previous": "1.3%",
+      "source_event_id": "928-546873-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-04-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "HICP ex Energy & Food (YoY) (Apr)",
+      "actual": "2.1%",
+      "forecast": null,
+      "previous": "2.2%",
+      "source_event_id": "1900-545989-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-04-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "CPI, n.s.a (Apr)",
+      "actual": "103.05",
+      "forecast": null,
+      "previous": "101.99",
+      "source_event_id": "1897-545992-EuropeanUnion-7"
+    },
+    {
+      "date": "2026-04-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Core CPI (MoM) (Apr)",
+      "actual": "0.9%",
+      "forecast": null,
+      "previous": "0.8%",
+      "source_event_id": "922-546870-EuropeanUnion-8"
+    },
+    {
+      "date": "2026-04-30",
+      "time": "10:00",
+      "country": "EA",
+      "event": "HICP ex Energy and Food (MoM) (Apr)",
+      "actual": "0.8%",
+      "forecast": null,
+      "previous": "0.7%",
+      "source_event_id": "1899-546872-EuropeanUnion-9"
+    },
+    {
+      "date": "2026-04-30",
+      "time": "13:15",
+      "country": "EA",
+      "event": "ECB Interest Rate Decision (Apr)",
+      "actual": "2.15%",
+      "forecast": "2.15%",
+      "previous": "2.15%",
+      "source_event_id": "164-545657-EuropeanUnion-10"
+    },
+    {
+      "date": "2026-04-30",
+      "time": "13:15",
+      "country": "EA",
+      "event": "Deposit Facility Rate (Apr)",
+      "actual": "2.00%",
+      "forecast": "2.00%",
+      "previous": "2.00%",
+      "source_event_id": "1655-546017-EuropeanUnion-11"
+    },
+    {
+      "date": "2026-04-30",
+      "time": "13:15",
+      "country": "EA",
+      "event": "ECB Marginal Lending Facility",
+      "actual": "2.40%",
+      "forecast": null,
+      "previous": "2.40%",
+      "source_event_id": "1744-546884-EuropeanUnion-12"
+    },
+    {
+      "date": "2026-04-30",
+      "time": "13:15",
+      "country": "EA",
+      "event": "ECB Monetary Policy Statement",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1845-546940-EuropeanUnion-13"
+    },
+    {
+      "date": "2026-04-30",
+      "time": "13:45",
+      "country": "EA",
+      "event": "ECB Press Conference",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "396-546886-EuropeanUnion-14"
+    },
+    {
+      "date": "2026-04-30",
+      "time": "16:15",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-547098-EuropeanUnion-15"
+    },
+    {
+      "date": "2026-05-01",
+      "time": "20:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "35.7K",
+      "forecast": null,
+      "previous": "41.3K",
+      "source_event_id": "1611-547084-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-05-04",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Manufacturing PMI (Apr)",
+      "actual": "52.2",
+      "forecast": "52.2",
+      "previous": "51.6",
+      "source_event_id": "201-546223-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-05-04",
+      "time": "09:30",
+      "country": "EA",
+      "event": "Sentix Investor Confidence (May)",
+      "actual": "-16.4",
+      "forecast": "-20.9",
+      "previous": "-19.2",
+      "source_event_id": "268-546225-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-05-04",
+      "time": "11:00",
+      "country": "EA",
+      "event": "Eurogroup Meetings",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1643-547386-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-05-04",
+      "time": "13:30",
+      "country": "EA",
+      "event": "ECB's De Guindos Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1790-547575-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-05-05",
+      "time": "11:00",
+      "country": "EA",
+      "event": "ECOFIN Meetings",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "2142-547389-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-05-05",
+      "time": "13:30",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-547553-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-05-05",
+      "time": "13:30",
+      "country": "EA",
+      "event": "ECB's De Guindos Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1790-547559-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-05-05",
+      "time": "16:40",
+      "country": "EA",
+      "event": "ECB's Lane Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1971-547600-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-05-06",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Services PMI (Apr)",
+      "actual": "47.6",
+      "forecast": "47.4",
+      "previous": "50.2",
+      "source_event_id": "272-546350-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-05-06",
+      "time": "09:00",
+      "country": "EA",
+      "event": "HCOB Eurozone Composite PMI (Apr)",
+      "actual": "48.8",
+      "forecast": "48.6",
+      "previous": "50.7",
+      "source_event_id": "1491-546351-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-05-06",
+      "time": "10:00",
+      "country": "EA",
+      "event": "PPI (YoY) (Mar)",
+      "actual": "2.1%",
+      "forecast": "1.8%",
+      "previous": "-3.0%",
+      "source_event_id": "935-546358-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-05-06",
+      "time": "10:00",
+      "country": "EA",
+      "event": "PPI (MoM) (Mar)",
+      "actual": "3.4%",
+      "forecast": "3.3%",
+      "previous": "-0.6%",
+      "source_event_id": "237-546359-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-05-06",
+      "time": "16:30",
+      "country": "EA",
+      "event": "ECB's Lane Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1971-547570-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-05-07",
+      "time": "08:15",
+      "country": "EA",
+      "event": "ECB's De Guindos Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1790-547562-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-05-07",
+      "time": "08:30",
+      "country": "EA",
+      "event": "HCOB Eurozone Construction PMI (MoM) (Apr)",
+      "actual": "41.7",
+      "forecast": null,
+      "previous": "44.6",
+      "source_event_id": "2109-546423-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-05-07",
+      "time": "09:00",
+      "country": "EA",
+      "event": "ECB's Lane Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1971-547561-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-05-07",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Retail Sales (YoY) (Mar)",
+      "actual": "1.2%",
+      "forecast": "1.0%",
+      "previous": "1.3%",
+      "source_event_id": "936-546438-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-05-07",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Retail Sales (MoM) (Mar)",
+      "actual": "-0.1%",
+      "forecast": "-0.3%",
+      "previous": "-0.3%",
+      "source_event_id": "255-546439-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-05-07",
+      "time": "13:00",
+      "country": "EA",
+      "event": "ECB's Elderson Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1998-547563-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-05-07",
+      "time": "13:40",
+      "country": "EA",
+      "event": "ECB's Lane Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1971-547564-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-05-07",
+      "time": "18:00",
+      "country": "EA",
+      "event": "ECB's Schnabel Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1982-547565-EuropeanUnion-7"
+    },
+    {
+      "date": "2026-05-08",
+      "time": "08:00",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-547555-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-05-08",
+      "time": "08:05",
+      "country": "EA",
+      "event": "ECB's De Guindos Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1790-547566-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-05-08",
+      "time": "17:00",
+      "country": "EA",
+      "event": "ECB's Schnabel Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1982-547567-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-05-08",
+      "time": "20:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "32.2K",
+      "forecast": null,
+      "previous": "35.7K",
+      "source_event_id": "1611-547540-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-05-12",
+      "time": "10:00",
+      "country": "EA",
+      "event": "ZEW Economic Sentiment (May)",
+      "actual": "-9.1",
+      "forecast": "-21.6",
+      "previous": "-20.4",
+      "source_event_id": "310-546738-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-05-12",
+      "time": "11:40",
+      "country": "EA",
+      "event": "ECB's Elderson Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1998-548074-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-05-13",
+      "time": "10:00",
+      "country": "EA",
+      "event": "GDP (QoQ) (Q1)",
+      "actual": "0.1%",
+      "forecast": "0.1%",
+      "previous": "0.2%",
+      "source_event_id": "120-546731-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-05-13",
+      "time": "10:00",
+      "country": "EA",
+      "event": "GDP (YoY) (Q1)",
+      "actual": "0.8%",
+      "forecast": "0.8%",
+      "previous": "1.2%",
+      "source_event_id": "925-546732-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-05-13",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Industrial Production (MoM) (Mar)",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.2%",
+      "source_event_id": "160-546733-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-05-13",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Employment Overall (Q1)",
+      "actual": "176,412.0K",
+      "forecast": null,
+      "previous": "172,613.0K",
+      "source_event_id": "1898-546730-EuropeanUnion-3"
+    },
+    {
+      "date": "2026-05-13",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Industrial Production (YoY) (Mar)",
+      "actual": "-2.1%",
+      "forecast": "-1.7%",
+      "previous": "-0.8%",
+      "source_event_id": "931-546735-EuropeanUnion-4"
+    },
+    {
+      "date": "2026-05-13",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Employment Change (YoY) (Q1)",
+      "actual": "0.5%",
+      "forecast": null,
+      "previous": "0.7%",
+      "source_event_id": "924-547706-EuropeanUnion-5"
+    },
+    {
+      "date": "2026-05-13",
+      "time": "10:00",
+      "country": "EA",
+      "event": "Employment Change (QoQ) (Q1)",
+      "actual": "0.1%",
+      "forecast": "0.0%",
+      "previous": "0.2%",
+      "source_event_id": "96-547707-EuropeanUnion-6"
+    },
+    {
+      "date": "2026-05-13",
+      "time": "20:00",
+      "country": "EA",
+      "event": "ECB's Lane Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1971-548075-EuropeanUnion-7"
+    },
+    {
+      "date": "2026-05-13",
+      "time": "20:15",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-548071-EuropeanUnion-8"
+    },
+    {
+      "date": "2026-05-14",
+      "time": "10:15",
+      "country": "EA",
+      "event": "ECB President Lagarde Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1965-548078-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-05-15",
+      "time": "09:00",
+      "country": "EA",
+      "event": "ECB Economic Bulletin",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "318-547816-EuropeanUnion-0"
+    },
+    {
+      "date": "2026-05-15",
+      "time": "11:00",
+      "country": "EA",
+      "event": "Reserve Assets Total (Apr)",
+      "actual": "1,888.23B",
+      "forecast": null,
+      "previous": "1,908.12B",
+      "source_event_id": "1903-547030-EuropeanUnion-1"
+    },
+    {
+      "date": "2026-05-15",
+      "time": "20:30",
+      "country": "EA",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "40.2K",
+      "forecast": null,
+      "previous": "32.2K",
+      "source_event_id": "1611-548059-EuropeanUnion-2"
+    },
+    {
+      "date": "2026-05-18",
+      "time": "08:30",
+      "country": "EA",
+      "event": "ECB's Elderson Speaks",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source_event_id": "1998-548676-EuropeanUnion-0"
+    }
+  ]
+}

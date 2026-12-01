@@ -61,11 +61,12 @@ export function buildReleaseOpenings(updates: readonly ReleaseUpdate[], now = Da
 
   // On US release days, open the headline CPI/PCE or payrolls card in
   // preference to other metrics published in the same update batch.
+  const priorityUsCards = ["us-cpi-card", "us-core-cpi-card", "us-pce-card", "us-core-pce-card", "us-payrolls-card"];
   const hasPriorityUsRelease = openings.some(opening => opening.region === "US" &&
-    ["us-cpi-card", "us-pce-card", "us-payrolls-card"].includes(dashboardReleaseTarget(opening.metricId)?.cardId ?? ""));
+    priorityUsCards.includes(dashboardReleaseTarget(opening.metricId)?.cardId ?? ""));
   if (!hasPriorityUsRelease) return openings;
   return openings.filter(opening => opening.region !== "US" ||
-    ["us-cpi-card", "us-pce-card", "us-payrolls-card"].includes(dashboardReleaseTarget(opening.metricId)?.cardId ?? ""));
+    priorityUsCards.includes(dashboardReleaseTarget(opening.metricId)?.cardId ?? ""));
 }
 
 export function enqueueReleaseOpenings(queue: ReleaseOpening[], openings: readonly ReleaseOpening[], seen: Set<string>): ReleaseOpening[] {
@@ -78,14 +79,16 @@ export function enqueueReleaseOpenings(queue: ReleaseOpening[], openings: readon
   return result;
 }
 
-export function mergeReleaseUpdates<T extends { history: Array<{ date: string; value: number }>; displayReleasedAt?: string | null }>(metrics: Record<string, T>, updates: readonly ReleaseUpdate[]): Record<string, T> {
+export function mergeReleaseUpdates<T extends { history: Array<{ date: string; value: number; releasedAt?: string | null }>; displayReleasedAt?: string | null }>(metrics: Record<string, T>, updates: readonly ReleaseUpdate[]): Record<string, T> {
   let result = metrics;
   for (const update of updates) {
     const metric = result[update.metricId];
     if (!metric || !Number.isFinite(update.value) || (metric.displayReleasedAt && metric.displayReleasedAt > update.releasedAt)) continue;
+    const saved = metric.history.find(point => point.date === update.periodDate);
+    if (saved?.releasedAt && Date.parse(saved.releasedAt) >= Date.parse(update.releasedAt)) continue;
     if (result === metrics) result = { ...metrics };
     const history = metric.history.filter(point => point.date !== update.periodDate);
-    history.push({ date: update.periodDate, value: update.value });
+    history.push({ date: update.periodDate, value: update.value, releasedAt: update.releasedAt });
     history.sort((a, b) => a.date.localeCompare(b.date));
     result[update.metricId] = { ...metric, history, displayReleasedAt: !metric.displayReleasedAt || update.releasedAt > metric.displayReleasedAt ? update.releasedAt : metric.displayReleasedAt };
   }

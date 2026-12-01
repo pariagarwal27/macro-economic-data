@@ -1,8 +1,12 @@
-import modelJson from "../../nfp_model/results/nfp-cloudflare-model.json";
+import modelJson from "../../nfp_model/results/unified_main_nfp/runtime.json";
+import selectedModel from "../../nfp_model/results/unified_main_nfp/selection.json";
 import { forecastForNfpReleaseDate } from "./nfp-forecast";
+import { nfpCutoff } from "./nfp-input-contract";
 
 type ModelNode = {
   split_feature?: number;
+  default_left?: boolean;
+  missing_type?: string;
   threshold?: number | string;
   decision_type?: string;
   left_child?: ModelNode;
@@ -14,13 +18,10 @@ type NfpModel = {
   model: string;
   model_status: string;
   selected_features: string[];
-  surprise_multiplier: number;
-  initial_score: number;
-  medians: Array<number | null>;
-  scale_mean: number[];
-  scale_scale: number[];
+  threshold: number;
+  artifact_sha256: string;
   trees: Array<{ tree_structure: ModelNode }>;
-  probe: { values: Record<string, number>; prediction: number };
+  probes: Array<{ values: Record<string, number | null>; probability: number }>;
 };
 
 export type NfpModelRelease = {
@@ -43,48 +44,51 @@ export type NfpForecastSnapshot = {
   targetMonth: string;
   releaseAt: string;
   asOf: string;
-  status: "awaiting-consensus" | "experimental";
+  status: "awaiting-consensus" | "awaiting-inputs" | "experimental";
   model: string;
   modelStatus: string;
   consensus: number | null;
-  predictedSurprise: number;
+  predictedSurprise: null;
+  probabilityBeat: number | null;
+  direction: "Beat" | "Miss" | null;
   forecast: number | null;
   featureCount: number;
   featureTotal: number;
   inputs: Record<string, number | null>;
   sourceReleaseCount: number;
+  missingFeatures: string[];
 };
 
 const MODEL = modelJson as NfpModel;
-const SURPRISE_WEIGHT = 1.0;
+if (MODEL.model !== selectedModel.modelId || MODEL.threshold !== selectedModel.threshold || MODEL.selected_features.length !== selectedModel.featureCount) {
+  throw new Error("Frozen NFP model does not match dashboard selection");
+}
+export const NFP_MODEL_ID = MODEL.model;
+export const NFP_MODEL_HASH = MODEL.artifact_sha256;
+export const NFP_MODEL_THRESHOLD = MODEL.threshold;
 
 function walkTree(node: ModelNode, values: number[]): number {
   if (node.leaf_value != null) return node.leaf_value;
   const feature = node.split_feature;
-  const threshold = Number(node.threshold);
-  if (feature == null || !Number.isFinite(threshold) || !node.left_child || !node.right_child) return 0;
-  const left = node.decision_type?.includes("<=") ?? true;
-  const goesLeft = left ? values[feature] <= threshold : values[feature] > threshold;
-  return walkTree(goesLeft ? node.left_child : node.right_child, values);
+  if (feature == null || !node.left_child || !node.right_child) throw new Error("Invalid frozen NFP tree");
+  let value = values[feature];
+  if (Number.isNaN(value)) {
+    if (node.missing_type === "NaN") return walkTree(node.default_left ? node.left_child : node.right_child, values);
+    value = 0;
+  }
+  if (node.missing_type === "Zero" && Math.abs(value) <= 1e-35) return walkTree(node.default_left ? node.left_child : node.right_child, values);
+  return walkTree(value <= Number(node.threshold) ? node.left_child : node.right_child, values);
 }
 
-export function predictNfpSurprise(values: Readonly<Record<string, number | null | undefined>>) {
-  const featureCount = MODEL.selected_features.length;
-  const provided = MODEL.selected_features.map(feature => {
+export function predictNfpDirection(values: Readonly<Record<string, number | null | undefined>>) {
+  const inputs = MODEL.selected_features.map(feature => {
     const value = values[feature];
-    return value != null && Number.isFinite(value) ? value : null;
+    return value != null && Number.isFinite(value) ? value : NaN;
   });
-  const covered = provided.filter(value => value != null).length;
-  const transformed = [
-    ...provided.map((value, index) => value ?? MODEL.medians[index] ?? 0),
-    ...provided.map(value => value == null ? 1 : 0),
-  ].map((value, index) => (value - MODEL.scale_mean[index]) / (MODEL.scale_scale[index] || 1));
-
-  const prediction = MODEL.initial_score + MODEL.trees.reduce(
-    (total, tree) => total + walkTree(tree.tree_structure, transformed),
-    0,
-  );
-  return { prediction, featureCount: covered, featureTotal: featureCount };
+  const logit = MODEL.trees.reduce((sum, tree) => sum + walkTree(tree.tree_structure, inputs), 0);
+  const probabilityBeat = 1 / (1 + Math.exp(-logit));
+  return { probabilityBeat, direction: probabilityBeat >= MODEL.threshold ? "Beat" as const : "Miss" as const,
+    featureCount: inputs.filter(Number.isFinite).length, featureTotal: inputs.length };
 }
 
 function month(date: string) {
@@ -317,6 +321,33 @@ function buildFeatureValues(
   setIsmEmploymentFeatures("us-ism-manufacturing-employment", "ism_mfg");
   setIsmEmploymentFeatures("us-ism-services-employment", "ism_services");
 
+  const firstPrints = [...new Set(nfp.filter(row => row.period < targetMonth).map(row => row.period))]
+    .map(period => releaseForMonth(nfp, period, true)!).sort((a, b) => Date.parse(a.releasedAt) - Date.parse(b.releasedAt));
+  const surprises = firstPrints.flatMap(row => {
+    const expected = row.expectedValue ?? consensusFromEvents(calendarEvents, row.releasedAt, "us-nfp");
+    return expected == null ? [] : [row.value - expected];
+  }).filter(value => value !== 0);
+  for (const window of [1, 3, 6, 12, 24]) {
+    const recent = surprises.slice(-window);
+    setFeature(features, `prior_beat_rate_${window}`, recent.length ? recent.filter(v => v > 0).length / recent.length : null);
+    setFeature(features, `prior_surprise_mean_${window}`, mean(recent));
+  }
+  for (const window of [6, 12]) {
+    const recent = surprises.slice(-window); const average = mean(recent);
+    setFeature(features, `prior_surprise_sd_${window}`, recent.length > 1 && average != null ? Math.sqrt(recent.reduce((sum, v) => sum + (v - average) ** 2, 0) / (recent.length - 1)) : null);
+  }
+  const lastSign = surprises.length ? Number(surprises.at(-1)! > 0) : null;
+  let streak = 0;
+  for (const value of [...surprises].reverse()) { if (Number(value > 0) !== lastSign) break; streak++; }
+  setFeature(features, "prior_sign", lastSign);
+  setFeature(features, "prior_sign_streak", lastSign == null ? null : streak);
+  const releaseMonth = new Date(releaseAt).getUTCMonth() + 1;
+  setFeature(features, "release_month_sin", Math.sin(2 * Math.PI * releaseMonth / 12));
+  setFeature(features, "release_month_cos", Math.cos(2 * Math.PI * releaseMonth / 12));
+  for (const prefix of ["initial", "continuing"]) {
+    const avg = features[`${prefix}_claims_4week_avg`]; const latest = features[`${prefix}_claims_latest`];
+    setFeature(features, `${prefix}_claims_relative_to_4w`, avg && latest != null ? latest / avg - 1 : null);
+  }
   const modelReleaseAt = nfpReleaseDateForTarget(targetMonth, releaseAt);
   setFeature(features, "current_consensus", consensusFromEvents(calendarEvents, modelReleaseAt, "us-nfp"));
   setFeature(features, "ism_mfg_pmi_latest", latestMetricValue(rows, "us-ism-manufacturing-pmi", releaseAt));
@@ -344,30 +375,38 @@ export function forecastNfpForRelease(input: {
 }): NfpForecastSnapshot {
   const asOf = Date.parse(input.asOf);
   if (!Number.isFinite(asOf)) throw new Error("Invalid forecast timestamp");
-  const eligibleReleases = input.releases.filter(row => Date.parse(row.releasedAt) <= asOf);
-  const eligibleEvents = input.calendarEvents.filter(row => !row.importedAt || Date.parse(row.importedAt) <= asOf);
+  if (asOf >= Date.parse(input.releaseAt)) throw new Error("Forecast generation is closed at release");
+  const cutoff = Date.parse(nfpCutoff(input.releaseAt, input.asOf));
+  const eligibleReleases = input.releases.filter(row => Date.parse(row.releasedAt) <= cutoff);
+  const eligibleEvents = input.calendarEvents.filter(row => row.importedAt != null && Date.parse(row.importedAt) <= cutoff);
   const inputs = buildFeatureValues(input.targetMonth, input.releaseAt, eligibleReleases, eligibleEvents);
-  const result = predictNfpSurprise(inputs);
+  const result = predictNfpDirection(inputs);
+  const ready = consensusReady(inputs) && result.featureCount === result.featureTotal;
   const consensus = inputs.current_consensus;
   return {
     targetMonth: input.targetMonth,
     releaseAt: input.releaseAt,
     asOf: input.asOf,
-    status: consensus == null ? "awaiting-consensus" : "experimental",
+    status: consensus == null ? "awaiting-consensus" : ready ? "experimental" : "awaiting-inputs",
     model: MODEL.model,
     modelStatus: MODEL.model_status,
     consensus,
-    predictedSurprise: result.prediction * SURPRISE_WEIGHT,
-    forecast: consensus == null ? null : consensus + result.prediction * SURPRISE_WEIGHT,
+    predictedSurprise: null,
+    probabilityBeat: ready ? result.probabilityBeat : null,
+    direction: ready ? result.direction : null,
+    forecast: null,
     featureCount: result.featureCount,
     featureTotal: result.featureTotal,
     inputs,
     sourceReleaseCount: eligibleReleases.length,
+    missingFeatures: MODEL.selected_features.filter(name => inputs[name] == null),
   };
 }
 
 export function nfpLiveModelProbe() {
-  return predictNfpSurprise(MODEL.probe.values).prediction;
+  return predictNfpDirection(MODEL.probes[0].values).probabilityBeat;
 }
 
 export { forecastForNfpReleaseDate };
+
+function consensusReady(inputs: Record<string, number | null>) { return inputs.current_consensus != null; }

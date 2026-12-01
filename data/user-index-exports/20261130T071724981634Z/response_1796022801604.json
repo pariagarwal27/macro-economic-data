@@ -1,0 +1,2255 @@
+{
+  "count": 321,
+  "page": 1,
+  "total_pages": 1,
+  "page_size": 1000,
+  "results": [
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2026-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 150.458,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2026-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 150.31,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2026-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 150.072,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2026-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 147.699,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2026-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 146.844,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2026-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 148.007,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2026-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 146.902,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2026-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 146.909,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2026-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 146.61,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2026-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 146.906,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2025-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 146.331,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2025-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 147.786,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2025-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 146.884,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2025-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 146.923,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2025-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 146.893,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2025-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 146.916,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2025-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 146.768,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2025-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 146.647,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2025-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 146.84,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2025-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 146.445,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2025-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 146.084,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2024-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 145.646,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2024-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 145.67,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2024-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 146.12,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2024-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 146.352,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2024-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 146.423,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2024-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 146.362,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2024-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 146.203,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2024-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 146.302,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2024-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 146.306,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2024-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 146.024,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2024-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 145.957,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2024-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 145.37,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2023-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 144.761,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2023-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 144.635,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2023-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 145.011,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2023-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 145.079,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2023-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 144.973,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2023-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 145.078,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2023-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 145.166,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2023-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 145.519,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2023-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 145.691,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2023-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 145.666,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2023-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 145.388,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2023-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 145.332,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2022-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 144.857,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2022-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 144.698,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2022-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 143.677,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2022-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 143.588,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2022-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 143.519,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2022-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 143.346,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2022-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 143.603,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2022-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 143.421,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2022-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 143.462,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2022-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 143.658,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2022-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 143.89,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2022-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 143.87,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2021-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 143.756,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2021-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 143.668,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2021-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 143.631,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2021-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 143.379,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2021-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 142.924,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2021-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 142.641,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2021-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 142.433,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2021-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 142.293,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2021-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 141.982,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2021-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 141.438,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2021-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 141.655,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2021-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 141.544,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2020-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 141.454,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2020-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 141.316,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2020-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 141.132,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2020-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 140.96,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2020-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 141.226,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2020-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 141.049,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2020-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 139.523,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2020-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 139.634,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2020-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 139.617,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2020-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 139.348,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2020-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 139.231,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2020-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 139.118,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2019-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 138.719,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2019-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 138.669,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2019-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 138.157,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2019-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 138.026,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2019-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 138.075,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2019-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 137.88,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2019-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 137.631,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2019-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 137.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2019-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 137.432,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2019-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 137.233,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2019-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 137.151,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2019-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 137.024,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2018-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 136.817,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2018-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 136.708,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2018-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 137.387,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2018-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 137.483,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2018-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 137.258,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2018-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 137.07,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2018-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 136.844,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2018-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 136.585,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2018-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 136.198,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2018-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 136.19,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2018-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 136.314,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2018-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 136.594,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2017-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 136.532,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2017-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 136.449,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2017-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 136.113,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2017-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 135.777,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2017-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 135.614,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2017-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 135.692,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2017-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 135.826,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2017-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 135.886,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2017-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 136.017,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2017-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 136.392,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2017-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 138.776,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2017-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 139.017,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2016-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 138.944,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2016-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 138.813,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2016-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 138.63,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2016-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 138.817,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2016-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 139.28,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2016-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 139.16,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2016-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 139.197,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2016-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 139.255,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2016-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 139.452,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2016-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 139.392,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2016-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 139.213,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2016-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 139.445,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2015-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 139.268,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2015-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 139.235,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2015-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 138.926,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2015-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 138.681,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2015-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 138.237,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2015-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 138.002,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2015-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 137.789,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2015-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 137.692,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2015-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 137.82,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2015-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 137.644,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2015-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 137.538,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2015-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 137.608,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2014-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 137.364,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2014-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 137.437,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2014-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 137.606,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2014-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 138.038,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2014-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 138.069,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2014-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 137.893,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2014-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 137.661,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2014-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 137.529,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2014-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 137.381,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2014-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 137.161,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2014-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 137.034,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2014-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 136.997,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2013-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 136.844,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2013-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 136.578,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2013-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 136.418,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2013-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 136.203,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2013-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 135.946,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2013-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 135.745,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2013-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 135.575,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2013-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 135.563,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2013-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 135.411,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2013-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 135.67,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2013-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 135.501,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2013-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 135.177,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2012-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 134.693,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2012-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 134.489,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2012-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 134.319,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2012-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 134.06,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2012-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 133.811,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2012-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 133.954,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2012-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 133.957,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2012-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 133.849,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2012-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 133.469,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2012-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 133.289,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2012-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 133.185,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2012-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 133.062,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2011-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 132.645,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2011-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 132.446,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2011-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 132.243,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2011-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 131.925,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2011-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 131.748,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2011-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 131.308,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2011-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 131.207,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2011-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 131.063,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2011-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 130.918,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2011-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 130.805,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2011-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 130.702,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2011-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 130.584,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2010-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 130.42,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2010-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 130.548,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2010-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 130.376,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2010-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 130.408,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2010-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 130.289,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2010-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 130.112,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2010-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 129.939,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2010-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 129.776,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2010-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 129.686,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2010-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 129.439,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2010-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 129.136,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2010-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 128.956,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2009-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 128.686,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2009-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 128.429,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2009-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 128.431,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2009-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 128.204,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2009-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.819,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2009-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.574,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2009-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 127.256,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2009-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 127.03,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2009-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 126.659,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2009-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 126.433,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2009-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 126.229,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2009-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 125.995,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2008-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 125.691,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2008-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 125.287,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2008-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 124.952,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2008-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 124.671,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2008-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 124.427,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2008-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 124.132,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2008-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 123.573,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2008-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 122.922,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2008-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 122.467,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2008-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 122.059,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2008-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 121.769,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2008-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 121.592,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2007-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 121.238,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2007-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 120.867,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2007-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 120.773,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2007-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 120.384,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2007-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 120.107,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2007-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.777,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2007-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 119.513,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2007-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 119.407,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2007-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 118.742,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2007-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 118.47,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2007-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 117.967,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2007-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 117.631,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2006-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 117.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2006-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 117.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2006-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 117.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2006-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 117.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2006-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 117.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2006-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 117.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2006-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 116.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2006-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 116.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2006-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 116.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2006-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 115.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2006-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 115.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2006-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 115.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2005-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 115,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2005-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 114.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2005-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 114.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2005-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 114.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2005-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 113.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2005-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 113.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2005-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 113.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2005-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 113.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2005-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 113.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2005-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 113,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2005-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 112.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2005-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 112.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2004-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 112.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2004-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 112.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2004-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 111.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2004-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 112,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2004-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 111.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2004-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 111.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2004-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 111.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2004-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 111.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2004-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 111.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2004-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 111.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2004-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 111.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2004-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 110.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2003-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 110.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2003-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 110.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2003-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 110.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2003-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 110.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2003-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 110,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2003-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 109.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2003-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 109.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2003-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 109.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2003-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 109.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2003-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 109.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2003-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 109.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2003-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 109.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2002-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 109,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2002-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 108.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2002-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 108.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2002-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 108.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2002-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 108.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2002-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 108.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2002-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 107.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2002-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 107.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2002-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 106.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2002-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 106.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2002-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 107.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2002-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 107,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2001-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 106.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2001-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 106.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2001-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 106.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2001-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 105.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2001-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 105.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2001-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 105.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2001-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 105,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2001-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 104.6,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2001-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 104.5,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2001-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 104.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2001-02-28T00:00:00",
+      "releasedate": null,
+      "actual": 103.9,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2001-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 103.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2000-12-31T00:00:00",
+      "releasedate": null,
+      "actual": 103.4,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2000-11-30T00:00:00",
+      "releasedate": null,
+      "actual": 102.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2000-10-31T00:00:00",
+      "releasedate": null,
+      "actual": 103,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2000-09-30T00:00:00",
+      "releasedate": null,
+      "actual": 102.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2000-08-31T00:00:00",
+      "releasedate": null,
+      "actual": 102.8,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2000-07-31T00:00:00",
+      "releasedate": null,
+      "actual": 102.7,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2000-06-30T00:00:00",
+      "releasedate": null,
+      "actual": 102.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2000-05-31T00:00:00",
+      "releasedate": null,
+      "actual": 102.3,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2000-04-30T00:00:00",
+      "releasedate": null,
+      "actual": 102.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2000-03-31T00:00:00",
+      "releasedate": null,
+      "actual": 102.1,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2000-02-29T00:00:00",
+      "releasedate": null,
+      "actual": 102.2,
+      "estimates": null
+    },
+    {
+      "qhcode": "US CPI Education and Communication SA_1M",
+      "date": "2000-01-31T00:00:00",
+      "releasedate": null,
+      "actual": 102.6,
+      "estimates": null
+    }
+  ]
+}

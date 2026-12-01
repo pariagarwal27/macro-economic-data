@@ -1,0 +1,5 @@
+target_month,release_date,bls_first_print_thousands,database_target_actual_thousands,match,source_url,evidence_type
+2024-08,2024-09-06,142,142,true,https://www.bls.gov/news.release/archives/empsit_09062024.pdf,official_archived_release_reviewed_2026-11-16
+2024-09,2024-10-04,254,254,true,https://www.bls.gov/news.release/archives/empsit_10042024.htm,official_archived_release_reviewed_2026-11-16
+2024-10,2024-11-01,12,12,true,https://www.bls.gov/news.release/archives/empsit_11012024.htm,official_archived_release_reviewed_2026-11-16
+2024-11,2024-12-06,227,227,true,https://www.bls.gov/news.release/archives/empsit_12062024.htm,official_archived_release_reviewed_2026-11-16

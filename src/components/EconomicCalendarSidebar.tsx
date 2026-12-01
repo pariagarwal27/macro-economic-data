@@ -1,6 +1,6 @@
 "use client";
 
-import { CalendarDays } from "lucide-react";
+import { CalendarDays, Clock3 } from "lucide-react";
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import { compareCalendarMetricEvents, filterReleaseDiaryEvents, type CalendarRegionFilter } from "@/lib/economic-calendar-view";
 import { formatLiveSourceLabel } from "@/lib/live-source-label";
@@ -43,6 +43,14 @@ type CalendarPayload = {
   recentEvents: CalendarEvent[];
   week: Record<string, CalendarEvent[]>;
   lastUpdated: string | null;
+  calendarRefreshStatus?: {
+    lastAttemptAt: string | null;
+    lastSuccessAt: string | null;
+    status: "running" | "partial" | "success" | "failed" | null;
+    lastError: string | null;
+    failedFetchers: string[];
+    sourceErrorCount: number;
+  } | null;
   consensusUpdatedAt: string | null;
   allEvents: CalendarEvent[];
   nextReleaseEvents: CalendarEvent[];
@@ -148,8 +156,17 @@ export function EconomicCalendarSidebar({ onReleaseSelect, active = true }: { ac
   const [payload, setPayload] = useState<CalendarPayload | null>(initialPayload);
   const [loading, setLoading] = useState(initialPayload == null);
   const [error, setError] = useState("");
+  const [clockNow, setClockNow] = useState<Date | null>(null);
   const announced = useRef(new Set<string>());
   const requestInFlight = useRef(false);
+
+  useEffect(() => {
+    if (!active) return;
+    const updateClock = () => setClockNow(new Date());
+    updateClock();
+    const timer = window.setInterval(updateClock, 1_000);
+    return () => window.clearInterval(timer);
+  }, [active]);
 
   const load = useCallback(async () => {
     if (requestInFlight.current) return;
@@ -166,30 +183,61 @@ export function EconomicCalendarSidebar({ onReleaseSelect, active = true }: { ac
       }
 
       const now = Date.now();
+      const eventsByReleaseTime = new Map<string, Map<string, CalendarEvent>>();
       for (const event of data.allEvents ?? []) {
-        if (event.scheduledAt) {
-          const remaining = Date.parse(event.scheduledAt) - now;
-          const stage = remaining > 60_000 && remaining <= 120_000
-            ? "2m"
-            : remaining > 0 && remaining <= 60_000
-              ? "1m"
-              : null;
-          const key = `${event.metricId}:${event.scheduledAt}:${stage}`;
-          if (stage && !announced.current.has(key)) {
-            announced.current.add(key);
-            window.dispatchEvent(new CustomEvent("macrohub:release-notice", {
-              detail: {
-                kind: "reminder",
-                metricId: event.metricId,
-                metricName: event.metricName,
-                region: event.region,
-                stage,
-                secondsRemaining: Math.max(1, Math.ceil(remaining / 1000)),
-              },
-            }));
-          }
-        }
+        if (!event.scheduledAt) continue;
+        const metricsAtTime = eventsByReleaseTime.get(event.scheduledAt) ?? new Map<string, CalendarEvent>();
+        metricsAtTime.set(event.metricId, event);
+        eventsByReleaseTime.set(event.scheduledAt, metricsAtTime);
+      }
 
+      for (const [scheduledAt, groupedEvents] of eventsByReleaseTime) {
+        const events = [...groupedEvents.values()].sort((a, b) => regionOrder(a.region) - regionOrder(b.region) || a.metricName.localeCompare(b.metricName));
+        const remaining = Date.parse(scheduledAt) - now;
+        const stage = remaining > 60_000 && remaining <= 120_000
+          ? "2m"
+          : remaining > 0 && remaining <= 60_000
+            ? "1m"
+            : null;
+        if (!stage) continue;
+
+        const metrics = events.map(event => ({
+          metricId: event.metricId,
+          metricName: event.metricName,
+          region: event.region,
+          forecastLabel: formatCalendarValue(event, event.forecast, "forecast"),
+          previousLabel: formatCalendarValue(event, event.previous, "previous"),
+        }));
+        const key = `${scheduledAt}:${stage}:${metrics.map(metric => metric.metricId).sort().join(",")}`;
+        if (announced.current.has(key)) continue;
+        announced.current.add(key);
+
+        const firstEvent = events[0];
+        window.dispatchEvent(new CustomEvent("macrohub:release-notice", {
+          detail: {
+            kind: "reminder",
+            metricId: firstEvent.metricId,
+            metricName: firstEvent.metricName,
+            region: firstEvent.region,
+            metrics,
+            stage,
+            secondsRemaining: Math.max(1, Math.ceil(remaining / 1000)),
+            scheduledAt,
+            releaseDateLabel: new Date(scheduledAt).toLocaleDateString("en-GB", {
+              timeZone: DISPLAY_TIME_ZONE,
+              weekday: "short",
+              day: "2-digit",
+              month: "short",
+              year: "numeric",
+            }),
+            releaseTimeLabel: firstEvent.scheduledTimeLabel || new Date(scheduledAt).toLocaleTimeString("en-GB", {
+              timeZone: DISPLAY_TIME_ZONE,
+              hour: "2-digit",
+              minute: "2-digit",
+              hourCycle: "h23",
+            }),
+          },
+        }));
       }
 
       setPayload(data);
@@ -265,7 +313,24 @@ export function EconomicCalendarSidebar({ onReleaseSelect, active = true }: { ac
           </div>
 
           <h2>Release Diary</h2>
-          <p className="economic-calendar-subtitle">Official data. At a glance.</p>
+          <div className="economic-calendar-subtitle-row">
+            <p className="economic-calendar-subtitle">Official data. At a glance.</p>
+            <div className="economic-calendar-clock" aria-label="Current London time">
+              <div className="economic-calendar-clock-line">
+                <Clock3 size={13} aria-hidden="true" />
+                <time dateTime={clockNow?.toISOString()}>
+                  {clockNow?.toLocaleTimeString("en-GB", {
+                    timeZone: DISPLAY_TIME_ZONE,
+                    hour: "2-digit",
+                    minute: "2-digit",
+                    second: "2-digit",
+                    hourCycle: "h23",
+                  }) ?? "--:--:--"}
+                </time>
+              </div>
+              <span>London</span>
+            </div>
+          </div>
         </div>
 
       </div>
@@ -326,9 +391,11 @@ export function EconomicCalendarSidebar({ onReleaseSelect, active = true }: { ac
         </>
       )}
 
-      {payload && (payload.lastUpdated || payload.consensusUpdatedAt) && (
+      {payload && (payload.lastUpdated || payload.consensusUpdatedAt || payload.calendarRefreshStatus) && (
         <div className="economic-calendar-footer">
           {payload.lastUpdated && <><span className="economic-calendar-footer-label">Calendar schedule last synced</span>{" "}{formatLastUpdated(payload.lastUpdated)}</>}
+          {payload.calendarRefreshStatus?.status === "partial" && <div>Some schedules could not be confirmed; previous dates were kept where available.</div>}
+          {payload.calendarRefreshStatus?.status === "failed" && <div>The latest refresh failed; showing the last successful schedule.</div>}
           <div>ShowMyTrades consensus last fetched {payload.consensusUpdatedAt ? formatLastUpdated(payload.consensusUpdatedAt) : "not yet synced"}.</div>
         </div>
       )}

@@ -1,5 +1,6 @@
 import { executeSql } from "@/db";
 import { RELEASE_PROCESSING_LEASE_MS } from "./release-logging";
+import { sanitizeErrorMessage } from "@/lib/sanitize-error";
 
 let tableReady: Promise<void> | null = null;
 
@@ -148,14 +149,15 @@ export async function markReleaseRetry(
       WHERE
         metric_id = ?
         AND scheduled_at = ?
+        AND status != 'processed'
     `,
     args: [
-      error ?? null,
+      error == null ? null : sanitizeErrorMessage(error),
       metricId,
       scheduledAt,
     ],
   });
-  await executeSql({ sql: "UPDATE release_poll_state SET status = 'retry' WHERE metric_id = ? AND scheduled_at = ?", args: [metricId, scheduledAt] });
+  await executeSql({ sql: "UPDATE release_poll_state SET status = 'retry' WHERE metric_id = ? AND scheduled_at = ? AND status != 'processed'", args: [metricId, scheduledAt] });
 }
 
 export async function markReleaseExpired(metricId: string, scheduledAt: string) {

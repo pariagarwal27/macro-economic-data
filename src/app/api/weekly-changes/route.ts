@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { METRICS } from "@/catalog/metrics";
 import { DASHBOARD, type Region } from "@/components/macro-ui-hierarchy";
 import { getSeriesHistories } from "@/data/dashboard";
+import { countryComparisonMetricIds } from "@/lib/weekly-country-comparison";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
@@ -18,14 +19,16 @@ export async function GET() {
       if (spec.momMetricId) topLevelIds.add(spec.momMetricId);
     }
   }
-  const metrics = METRICS.filter(metric => topLevelIds.has(metric.id) && !["daily", "hourly"].includes(metric.frequency));
+  const metrics = METRICS.filter(metric =>
+    (topLevelIds.has(metric.id) || countryComparisonMetricIds.has(metric.id)) &&
+    !["daily", "hourly"].includes(metric.frequency));
   const histories = await getSeriesHistories(metrics.map(metric => metric.id), 36);
-  const rows = metrics.flatMap(metric => {
+  const allReadings = metrics.flatMap(metric => {
     const data = histories[metric.id];
     const history = data?.history ?? [];
     const current = history.at(-1);
     const previous = history.at(-2);
-    if (!current || !previous || current.value === previous.value) return [];
+    if (!current || !previous) return [];
     return [{
       id: metric.id, region: metric.region, category: metric.category,
       name: metric.name, shortName: metric.shortName, unit: metric.unit,
@@ -36,6 +39,8 @@ export async function GET() {
       releasedAt: data?.displayReleasedAt ?? null,
     }];
   });
+  const rows = allReadings.filter(row => topLevelIds.has(row.id) && row.change !== 0);
+  const comparisonReadings = allReadings.filter(row => countryComparisonMetricIds.has(row.id));
   const byId = new Map(rows.map(row => [row.id, row]));
   const pairs: { region: Region; label: string; yoy: typeof rows[number] | null; mom: typeof rows[number] | null }[] = [];
   const addPair = (region: Region, label: string, yoyId: string, momId: string) => {
@@ -52,5 +57,5 @@ export async function GET() {
   addPair("UK", "CPIH", "uk-cpih-yoy", "uk-cpih-mom");
   addPair("EA", "HICP", "ea-hicp-yoy", "ea-hicp-mom");
   addPair("EA", "Core HICP", "ea-core-hicp-yoy", "ea-core-hicp-mom");
-  return NextResponse.json({ rows, ratePairs: pairs }, { headers: { "Cache-Control": "no-store" } });
+  return NextResponse.json({ rows, ratePairs: pairs, comparisonReadings }, { headers: { "Cache-Control": "no-store" } });
 }
