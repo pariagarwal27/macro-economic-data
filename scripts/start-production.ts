@@ -23,6 +23,7 @@ const services: Service[] = [
   { name: "next", args: ["run", "start"], critical: true, restartCount: 0 },
   { name: "release-worker", args: ["run", "release:worker"], critical: false, restartCount: 0 },
   { name: "calendar-worker", args: ["run", "calendar:worker"], critical: false, restartCount: 0 },
+  { name: "fetch-audit-worker", args: ["run", "fetch:audit"], critical: false, restartCount: 0 },
 ];
 if (process.env.LSEG_WORKER_AUTOSTART === "1") {
   services.push({ name: "lseg-worker", args: ["run", "release:lseg"], critical: false, restartCount: 0 });
