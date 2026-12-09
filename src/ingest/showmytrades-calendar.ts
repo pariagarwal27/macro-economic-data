@@ -1,6 +1,7 @@
 import { getClient } from "@/db";
 import { mapInvestingEvent } from "@/catalog/investing-map";
 import { parseInvestingNumber } from "@/ingest/investing-calendar";
+import { METRICS } from '../catalog/metrics';
 
 const CURRENCIES: Record<string, string> = {
   USD: "US", GBP: "UK", EUR: "EA", JPY: "JP", AUD: "AU",
@@ -16,7 +17,7 @@ type SourceEvent = {
 };
 
 const SHOWMYTRADES_SERIES_METRICS: Record<string, string> = {
-  "usd-nonfarm-payrolls": "us-payrolls-level",
+  "usd-nonfarm-payrolls": "us-nfp",
   "usd-unemployment-rate": "us-unemployment",
   "usd-average-hourly-earnings-mom": "us-ahe-mom",
   "usd-average-hourly-earnings-yoy": "us-ahe",
@@ -64,7 +65,8 @@ export function resolveShowMyTradesMetric(metricId: string | null, eventName: st
   if (EURO_AREA_MEMBER_SUFFIX.test(eventName) && EURO_AREA_PRICE_INDEX.test(eventName)) return null;
   if (normalizedName.includes("excluding bonus") || normalizedName.includes("excl bonus")) return "uk-awe-regular-yoy";
   if (normalizedName.includes("including bonus") || normalizedName.includes("incl bonus")) return "uk-awe-total-yoy";
-  if (metricId === "us-nfp") return "us-payrolls-level";
+  if (metricId === "us-nfp" || (metricId === "us-payrolls-level" &&
+    /^nonfarm payrolls$/i.test(eventName.trim()) && currency === "USD")) return "us-nfp";
   if (metricId === "us-retail-sales") return "us-retail-sales-total";
   if (metricId === "uk-retail-sales-mom") return normalizedName.includes("ex-fuel") ? "uk-retail-sales-ex-fuel" : "uk-retail-sales-total-ex-fuel";
   if (metricId === "uk-retail-sales") {
@@ -94,6 +96,7 @@ export type ShowMyTradesEvent = {
   rawForecast: string | null;
   rawPrevious: string | null;
   periodLabel: string | null;
+  periodDate: string | null;
   metricId: string | null;
 };
 
@@ -115,6 +118,15 @@ export function normalizeShowMyTradesEvent(row: SourceEvent): ShowMyTradesEvent 
   const rawForecast = rawValue(row.forecast);
   const rawPrevious = rawValue(row.previous);
   const importance = row.impact === "high" ? 3 : row.impact === "medium" ? 2 : row.impact === "low" ? 1 : 0;
+  const metricId=showMyTradesMetricId(row.id,row.title,currency,country);
+  const frequency=METRICS.find(metric=>metric.id===metricId)?.frequency;
+  let periodDate:string|null=null;
+  if(typeof row.period==='string') {
+    const candidate=/^\d{4}-(0[1-9]|1[0-2])$/.test(row.period)
+      ?frequency==='weekly'?null:row.period+'-01':/^\d{4}-\d{2}-\d{2}$/.test(row.period)?row.period:null;
+    if(candidate&&Number.isFinite(Date.parse(candidate+'T00:00:00Z'))
+      &&new Date(candidate+'T00:00:00Z').toISOString().slice(0,10)===candidate)periodDate=candidate;
+  }
   return {
     id: row.id,
     country,
@@ -129,7 +141,8 @@ export function normalizeShowMyTradesEvent(row: SourceEvent): ShowMyTradesEvent 
     rawForecast,
     rawPrevious,
     periodLabel: typeof row.period === "string" && row.period ? row.period : null,
-    metricId: showMyTradesMetricId(row.id, row.title, currency, country),
+    periodDate,
+    metricId,
   };
 }
 
@@ -155,10 +168,10 @@ export async function fetchShowMyTradesCalendar(now = new Date(), fetcher: typeo
 export async function refreshShowMyTradesCalendar(now = new Date()) {
   const { events, start, end } = await fetchShowMyTradesCalendar(now);
   const importedAt = now.toISOString();
-  const sql = `INSERT INTO calendar_events (source,country,currency,event_name,importance,released_at,actual,forecast,previous,raw_actual,raw_forecast,raw_previous,period_label,metric_id,dump_file,imported_at) VALUES ('showmytrades',?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(source,country,event_name,released_at) DO UPDATE SET currency=excluded.currency,importance=excluded.importance,actual=excluded.actual,forecast=excluded.forecast,previous=excluded.previous,raw_actual=excluded.raw_actual,raw_forecast=excluded.raw_forecast,raw_previous=excluded.raw_previous,period_label=excluded.period_label,metric_id=excluded.metric_id,dump_file=excluded.dump_file,imported_at=excluded.imported_at`;
+  const sql = `INSERT INTO calendar_events (source,country,currency,event_name,importance,released_at,actual,forecast,previous,raw_actual,raw_forecast,raw_previous,period_label,period_date,metric_id,dump_file,imported_at) VALUES ('showmytrades',?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(source,country,event_name,released_at) DO UPDATE SET currency=excluded.currency,importance=excluded.importance,actual=excluded.actual,forecast=excluded.forecast,previous=excluded.previous,raw_actual=excluded.raw_actual,raw_forecast=excluded.raw_forecast,raw_previous=excluded.raw_previous,period_label=excluded.period_label,period_date=coalesce(excluded.period_date,calendar_events.period_date),metric_id=excluded.metric_id,dump_file=excluded.dump_file,imported_at=excluded.imported_at`;
   const statements = [
     { sql: "DELETE FROM calendar_events WHERE source = 'showmytrades' AND released_at >= ? AND released_at < ?", args: [start, end] },
-    ...events.map(event => ({ sql, args: [event.country, event.currency, event.eventName, event.importance, event.releasedAt, event.actual, event.forecast, event.previous, event.rawActual, event.rawForecast, event.rawPrevious, event.periodLabel, event.metricId, "showmytrades-public-calendar-api", importedAt] })),
+    ...events.map(event => ({ sql, args: [event.country, event.currency, event.eventName, event.importance, event.releasedAt, event.actual, event.forecast, event.previous, event.rawActual, event.rawForecast, event.rawPrevious, event.periodLabel, event.periodDate, event.metricId, "showmytrades-public-calendar-api", importedAt] })),
   ];
   await getClient().batch(statements, "write");
   return { rows: events.length, forecasts: events.filter(event => event.forecast != null || event.rawForecast != null).length, mapped: events.filter(event => event.metricId != null).length, importedAt, start, end };

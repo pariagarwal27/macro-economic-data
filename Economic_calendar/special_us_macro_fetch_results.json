@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T01:24:31",
+  "fetched_at": "2026-12-09T01:34:27",
   "metrics": [
     {
       "metric_id": "us-cleveland-median-cpi",
@@ -185,13 +185,13 @@
       "metric_id": "us-gdpnow",
       "metric": "Atlanta Fed GDPNow",
       "family": "ATLANTA_GDPNOW",
-      "next_release_date": "2026-12-01",
+      "next_release_date": "2026-12-09",
       "next_release_at": null,
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
       "official_source": "https://www.atlantafed.org/research-and-data/data/gdpnow",
-      "official_evidence": "Atlanta Fed GDPNow: next update 2026-12-01"
+      "official_evidence": "Atlanta Fed GDPNow: next update 2026-12-09"
     },
     {
       "metric_id": "us-atlanta-bie-1y",
@@ -221,37 +221,37 @@
       "metric_id": "us-umich-inflation-exp-1y",
       "metric": "UMich Expected Inflation 1-Year",
       "family": "UMICH_CONSUMERS",
-      "next_release_date": "2026-12-04",
-      "next_release_at": "2026-12-04T10:00:00-05:00",
+      "next_release_date": "2026-12-18",
+      "next_release_at": "2026-12-18T10:00:00-05:00",
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
       "official_source": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
-      "official_evidence": "University of Michigan Surveys of Consumers: next data release 2026-12-04; December 04, 2026 — Michigan Consumer Survey (Preliminary)"
+      "official_evidence": "University of Michigan Surveys of Consumers: next data release 2026-12-18; December 18, 2026 — Michigan Consumer Survey (Final)"
     },
     {
       "metric_id": "us-umich-inflation-exp-5y",
       "metric": "UMich Expected Inflation 5-Year",
       "family": "UMICH_CONSUMERS",
-      "next_release_date": "2026-12-04",
-      "next_release_at": "2026-12-04T10:00:00-05:00",
+      "next_release_date": "2026-12-18",
+      "next_release_at": "2026-12-18T10:00:00-05:00",
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
       "official_source": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
-      "official_evidence": "University of Michigan Surveys of Consumers: next data release 2026-12-04; December 04, 2026 — Michigan Consumer Survey (Preliminary)"
+      "official_evidence": "University of Michigan Surveys of Consumers: next data release 2026-12-18; December 18, 2026 — Michigan Consumer Survey (Final)"
     },
     {
       "metric_id": "us-umich-sentiment",
       "metric": "University of Michigan Consumer Sentiment",
       "family": "UMICH_CONSUMERS",
-      "next_release_date": "2026-12-04",
-      "next_release_at": "2026-12-04T10:00:00-05:00",
+      "next_release_date": "2026-12-18",
+      "next_release_at": "2026-12-18T10:00:00-05:00",
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
       "official_source": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
-      "official_evidence": "University of Michigan Surveys of Consumers: next data release 2026-12-04; December 04, 2026 — Michigan Consumer Survey (Preliminary)"
+      "official_evidence": "University of Michigan Surveys of Consumers: next data release 2026-12-18; December 18, 2026 — Michigan Consumer Survey (Final)"
     },
     {
       "metric_id": "us-breakeven-1y",
@@ -365,73 +365,73 @@
       "metric_id": "us-adp-change",
       "metric": "ADP Nonfarm Private Employment Change",
       "family": "ADP_NER",
-      "next_release_date": "2026-12-02",
-      "next_release_at": "2026-12-02T08:15:00-05:00",
+      "next_release_date": "2027-01-06",
+      "next_release_at": "2027-01-06T08:15:00-05:00",
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
-      "official_source": "https://mediacenter.adp.com/2026-11-04-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-86,000-Jobs-in-October",
-      "official_evidence": "ADP National Employment Report will be released on December 2, 2026 at 8:15 a.m. ET"
+      "official_source": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November",
+      "official_evidence": "ADP National Employment Report will be released on January 6, 2027 at 8:15 a.m. ET"
     },
     {
       "metric_id": "us-adp-employment-level",
       "metric": "ADP Nonfarm Private Employment Level",
       "family": "ADP_NER",
-      "next_release_date": "2026-12-02",
-      "next_release_at": "2026-12-02T08:15:00-05:00",
+      "next_release_date": "2027-01-06",
+      "next_release_at": "2027-01-06T08:15:00-05:00",
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
-      "official_source": "https://mediacenter.adp.com/2026-11-04-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-86,000-Jobs-in-October",
-      "official_evidence": "ADP National Employment Report will be released on December 2, 2026 at 8:15 a.m. ET"
+      "official_source": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November",
+      "official_evidence": "ADP National Employment Report will be released on January 6, 2027 at 8:15 a.m. ET"
     },
     {
       "metric_id": "us-initial-jobless-claims",
       "metric": "Initial Jobless Claims",
       "family": "JOBLESS_CLAIMS",
-      "next_release_date": "2026-12-03",
-      "next_release_at": "2026-12-03T07:30:00-06:00",
+      "next_release_date": "2026-12-10",
+      "next_release_at": "2026-12-10T07:30:00-06:00",
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
       "official_source": "https://fred.stlouisfed.org/releases/calendar?rid=180&view=year&vs=2026-01-01&ve=2026-12-31&ob=rd&od=asc",
-      "official_evidence": "Federal Reserve calendar for DOL Unemployment Insurance Weekly Claims: 2026-12-03 | 7:30 am Unemployment Insurance Weekly Claims Report | All times US Central"
+      "official_evidence": "Federal Reserve calendar for DOL Unemployment Insurance Weekly Claims: 2026-12-10 | 7:30 am Unemployment Insurance Weekly Claims Report | All times US Central"
     },
     {
       "metric_id": "us-continuing-jobless-claims",
       "metric": "Continuing Jobless Claims",
       "family": "JOBLESS_CLAIMS",
-      "next_release_date": "2026-12-03",
-      "next_release_at": "2026-12-03T07:30:00-06:00",
+      "next_release_date": "2026-12-10",
+      "next_release_at": "2026-12-10T07:30:00-06:00",
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
       "official_source": "https://fred.stlouisfed.org/releases/calendar?rid=180&view=year&vs=2026-01-01&ve=2026-12-31&ob=rd&od=asc",
-      "official_evidence": "Federal Reserve calendar for DOL Unemployment Insurance Weekly Claims: 2026-12-03 | 7:30 am Unemployment Insurance Weekly Claims Report | All times US Central"
+      "official_evidence": "Federal Reserve calendar for DOL Unemployment Insurance Weekly Claims: 2026-12-10 | 7:30 am Unemployment Insurance Weekly Claims Report | All times US Central"
     },
     {
       "metric_id": "uk-oecd-cli",
       "metric": "UK OECD Composite Leading Indicator",
       "family": "OECD_CLI_BCI",
-      "next_release_date": "2026-12-07",
-      "next_release_at": "2026-12-07T12:00:00+01:00",
+      "next_release_date": "2027-01-14",
+      "next_release_at": "2027-01-14T12:00:00+01:00",
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
       "official_source": "https://www.oecd.org/en/data/datasets/oecd-composite-leading-indicators-clis.html",
-      "official_evidence": "OECD CLI/BCI dataset update date: 2026-12-07; OECD specifies 12:00 CET for CLIs, standardised BCIs and CCIs."
+      "official_evidence": "OECD CLI/BCI dataset update date: 2027-01-14; OECD specifies 12:00 CET for CLIs, standardised BCIs and CCIs."
     },
     {
       "metric_id": "uk-business-confidence",
       "metric": "UK Business Confidence",
       "family": "OECD_CLI_BCI",
-      "next_release_date": "2026-12-07",
-      "next_release_at": "2026-12-07T12:00:00+01:00",
+      "next_release_date": "2027-01-14",
+      "next_release_at": "2027-01-14T12:00:00+01:00",
       "release_deadline_at": null,
       "release_time_kind": null,
       "release_status": "official_date",
       "official_source": "https://www.oecd.org/en/data/datasets/oecd-composite-leading-indicators-clis.html",
-      "official_evidence": "OECD CLI/BCI dataset update date: 2026-12-07; OECD specifies 12:00 CET for CLIs, standardised BCIs and CCIs."
+      "official_evidence": "OECD CLI/BCI dataset update date: 2027-01-14; OECD specifies 12:00 CET for CLIs, standardised BCIs and CCIs."
     },
     {
       "metric_id": "de-unemployment-rate",
@@ -452,16 +452,16 @@
     "CLEVELAND_SOFIE": "2027-02-22",
     "ATLANTA_CPI": "2026-12-10",
     "ATLANTA_WAGE": null,
-    "ATLANTA_GDPNOW": "2026-12-01",
+    "ATLANTA_GDPNOW": "2026-12-09",
     "ATLANTA_BIE": "2026-12-23",
-    "UMICH_CONSUMERS": "2026-12-04",
+    "UMICH_CONSUMERS": "2026-12-18",
     "FED_G17": "2026-12-16",
     "FED_BREAKEVENS": null,
     "DALLAS_BUSINESS_ACTIVITY": "2026-12-28",
     "CHICAGO_CFNAI": "2026-12-21",
-    "ADP_NER": "2026-12-02",
-    "JOBLESS_CLAIMS": "2026-12-03",
-    "OECD_CLI_BCI": "2026-12-07",
+    "ADP_NER": "2027-01-06",
+    "JOBLESS_CLAIMS": "2026-12-10",
+    "OECD_CLI_BCI": "2027-01-14",
     "OECD_UNEMPLOYMENT": null
   },
   "family_status": {

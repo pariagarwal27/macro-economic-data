@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { dispatchDueReleases } from "@/ingest/release-dispatcher";
-import { refreshNfpDirection } from "@/ingest/nfp-direction";
+import { refreshNfpDirection,refreshNfpUpdatedForecast } from "@/ingest/nfp-direction";
+import {refreshNfpOutcomeEvaluations} from '@/ingest/nfp-outcome-evaluation';
 import { seedCatalog } from "@/ingest/pipeline";
 import { UK_RETAIL_RELEASE_IDS } from "@/lib/uk-retail";
 
@@ -33,15 +34,18 @@ export async function GET(request: Request) {
     const result = await dispatchDueReleases({ prepareAheadMs: 65_000, retryForMs: 45_000 });
     let nfpDirection: Awaited<ReturnType<typeof refreshNfpDirection>> | null = null;
     let nfpDirectionError: string | null = null;
+    let nfpUpdated: Awaited<ReturnType<typeof refreshNfpUpdatedForecast>> | null = null;
     try {
       // Every metric release is stored by the dispatcher first. This minute
       // poll then snapshots the NFP model if a newly stored input changed it.
+      await refreshNfpOutcomeEvaluations();
+      nfpUpdated = await refreshNfpUpdatedForecast();
       nfpDirection = await refreshNfpDirection();
     } catch (error) {
       nfpDirectionError = error instanceof Error ? error.message : String(error);
       console.error("[cron/releases] NFP direction refresh failed", error);
     }
-    return NextResponse.json({ ok: true, ...result, nfpDirection, nfpDirectionError }, { headers: { "Cache-Control": "no-store" } });
+    return NextResponse.json({ ok: true, ...result, nfpDirection, nfpUpdated, nfpDirectionError }, { headers: { "Cache-Control": "no-store" } });
   } catch (error) {
     console.error("[cron/releases]", error);
     return NextResponse.json({ ok: false, error: "Release refresh failed; see Worker logs." }, { status: 500 });

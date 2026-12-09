@@ -1,0 +1,898 @@
+{
+  "reports": 335,
+  "coverage": {
+    "before": {
+      "ism_mfg_employment_latest": 118,
+      "ism_mfg_employment_change": 117,
+      "ism_services_employment_latest": 45,
+      "ism_services_employment_change": 44
+    },
+    "after": {
+      "ism_mfg_employment_latest": 168,
+      "ism_mfg_employment_change": 168,
+      "ism_services_employment_latest": 167,
+      "ism_services_employment_change": 167
+    },
+    "sourceSha256": "d9ea6f86be4fc54bf35eaa162603e8ee79102341f8113b5db412267ebcf598fa",
+    "panelSha256": "d25094b48ceed4d4f6a54c7a46ecf7790b302bce4ad7d98c59f60d2b662cf122"
+  },
+  "storage": {
+    "database": "C:\\Users\\pari.agarwal\\Downloads\\macro_economic_data_patched\\macro_economic_data - Copy\\data\\macro-with-release-history.db",
+    "counts": {
+      "vintagesAdded": 0,
+      "releasesAdded": 0,
+      "firstReleaseFilled": 0,
+      "revision1Filled": 0,
+      "latestRevisionFilled": 0
+    },
+    "conflicts": [],
+    "lifecycleUpdatesFromBackup": [
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2016-12-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 53.1,
+            "after": 52.8
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2017-02-01T14:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 53.1,
+            "after": 52.8
+          },
+          "revised_released_at": {
+            "before": "2017-01-03T15:00:00",
+            "after": "2017-02-01T14:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2017-11-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 59.7,
+            "after": 59.2
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2018-02-01T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 59.7,
+            "after": 59.2
+          },
+          "revised_released_at": {
+            "before": "2017-12-01T15:00:00",
+            "after": "2018-02-01T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2017-12-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 57.0,
+            "after": 58.1
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2018-02-01T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 57.0,
+            "after": 58.1
+          },
+          "revised_released_at": {
+            "before": "2018-01-03T15:00:00",
+            "after": "2018-02-01T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2018-10-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 56.8,
+            "after": 56.5
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2019-02-01T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 56.8,
+            "after": 56.5
+          },
+          "revised_released_at": {
+            "before": "2018-11-01T15:00:00",
+            "after": "2019-02-01T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2018-11-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 58.4,
+            "after": 57.7
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2019-02-01T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 58.4,
+            "after": 57.7
+          },
+          "revised_released_at": {
+            "before": "2018-12-03T15:00:00",
+            "after": "2019-02-01T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2018-12-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 56.2,
+            "after": 56.0
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2019-02-01T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 56.2,
+            "after": 56.0
+          },
+          "revised_released_at": {
+            "before": "2019-01-03T15:00:00",
+            "after": "2019-02-01T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2019-10-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 47.7,
+            "after": 47.9
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2020-02-03T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 47.7,
+            "after": 47.9
+          },
+          "revised_released_at": {
+            "before": "2019-11-01T15:00:00",
+            "after": "2020-02-03T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2019-11-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 46.6,
+            "after": 46.8
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2020-02-03T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 46.6,
+            "after": 46.8
+          },
+          "revised_released_at": {
+            "before": "2019-12-02T15:00:00",
+            "after": "2020-02-03T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2019-12-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 45.1,
+            "after": 45.2
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2020-02-03T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 45.1,
+            "after": 45.2
+          },
+          "revised_released_at": {
+            "before": "2020-01-03T15:00:00",
+            "after": "2020-02-03T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2020-10-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 53.2,
+            "after": 52.1
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2021-02-01T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 53.2,
+            "after": 52.1
+          },
+          "revised_released_at": {
+            "before": "2020-11-02T15:00:00",
+            "after": "2021-02-01T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2020-11-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 48.4,
+            "after": 48.3
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2021-02-01T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 48.4,
+            "after": 48.3
+          },
+          "revised_released_at": {
+            "before": "2020-12-01T15:00:00",
+            "after": "2021-02-01T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2020-12-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 51.5,
+            "after": 51.7
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2021-02-01T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 51.5,
+            "after": 51.7
+          },
+          "revised_released_at": {
+            "before": "2021-01-05T15:00:00",
+            "after": "2021-02-01T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2021-10-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 52.0,
+            "after": 52.1
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2022-02-01T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 52.0,
+            "after": 52.1
+          },
+          "revised_released_at": {
+            "before": "2021-11-01T15:00:00",
+            "after": "2022-02-01T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2021-11-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 53.3,
+            "after": 53.0
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2022-02-01T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 53.3,
+            "after": 53.0
+          },
+          "revised_released_at": {
+            "before": "2021-12-01T15:00:00",
+            "after": "2022-02-01T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2021-12-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 54.2,
+            "after": 53.9
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2022-02-01T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 54.2,
+            "after": 53.9
+          },
+          "revised_released_at": {
+            "before": "2022-01-04T15:00:00",
+            "after": "2022-02-01T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2022-10-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 50.0,
+            "after": 49.9
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2023-02-01T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 50.0,
+            "after": 49.9
+          },
+          "revised_released_at": {
+            "before": "2022-11-01T15:00:00",
+            "after": "2023-02-01T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2022-11-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 48.4,
+            "after": 48.9
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2023-02-01T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 48.4,
+            "after": 48.9
+          },
+          "revised_released_at": {
+            "before": "2022-12-01T15:00:00",
+            "after": "2023-02-01T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2022-12-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 51.4,
+            "after": 50.8
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2023-02-01T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 51.4,
+            "after": 50.8
+          },
+          "revised_released_at": {
+            "before": "2023-01-04T15:00:00",
+            "after": "2023-02-01T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2023-10-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 46.8,
+            "after": 47.1
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2024-02-01T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 46.8,
+            "after": 47.1
+          },
+          "revised_released_at": {
+            "before": "2023-11-01T15:00:00",
+            "after": "2024-02-01T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2023-11-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 45.8,
+            "after": 46.1
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2024-02-01T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 45.8,
+            "after": 46.1
+          },
+          "revised_released_at": {
+            "before": "2023-12-01T15:00:00",
+            "after": "2024-02-01T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2023-12-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 48.1,
+            "after": 47.5
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2024-02-01T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 48.1,
+            "after": 47.5
+          },
+          "revised_released_at": {
+            "before": "2024-01-03T15:00:00",
+            "after": "2024-02-01T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2024-10-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 44.4,
+            "after": 44.8
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2025-02-03T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 44.4,
+            "after": 44.8
+          },
+          "revised_released_at": {
+            "before": "2024-11-01T15:00:00",
+            "after": "2025-02-03T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2024-12-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 45.3,
+            "after": 45.4
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2025-02-03T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 45.3,
+            "after": 45.4
+          },
+          "revised_released_at": {
+            "before": "2025-01-03T15:00:00",
+            "after": "2025-02-03T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2025-10-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 46.0,
+            "after": 45.8
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2026-02-02T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 46.0,
+            "after": 45.8
+          },
+          "revised_released_at": {
+            "before": "2025-11-03T15:00:00",
+            "after": "2026-02-02T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2025-11-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 44.0,
+            "after": 44.1
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2026-02-02T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 44.0,
+            "after": 44.1
+          },
+          "revised_released_at": {
+            "before": "2025-12-01T15:00:00",
+            "after": "2026-02-02T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-manufacturing-employment",
+        "period": "2025-12-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 44.9,
+            "after": 44.8
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2026-02-02T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 44.9,
+            "after": 44.8
+          },
+          "revised_released_at": {
+            "before": "2026-01-05T15:00:00",
+            "after": "2026-02-02T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-services-employment",
+        "period": "2019-10-01",
+        "changes": {
+          "first_release_value": {
+            "before": null,
+            "after": 53.7
+          },
+          "first_release_at": {
+            "before": null,
+            "after": "2019-11-05T15:00:00+00:00"
+          },
+          "revision_1_value": {
+            "before": null,
+            "after": 53.9
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2020-02-05T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": null,
+            "after": 53.9
+          },
+          "revised_released_at": {
+            "before": null,
+            "after": "2020-02-05T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-services-employment",
+        "period": "2019-11-01",
+        "changes": {
+          "first_release_value": {
+            "before": null,
+            "after": 55.5
+          },
+          "first_release_at": {
+            "before": null,
+            "after": "2019-12-04T15:00:00+00:00"
+          },
+          "revision_1_value": {
+            "before": null,
+            "after": 54.9
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2020-02-05T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": null,
+            "after": 54.9
+          },
+          "revised_released_at": {
+            "before": null,
+            "after": "2020-02-05T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-services-employment",
+        "period": "2019-12-01",
+        "changes": {
+          "first_release_value": {
+            "before": null,
+            "after": 55.2
+          },
+          "first_release_at": {
+            "before": null,
+            "after": "2020-01-07T15:00:00+00:00"
+          },
+          "revision_1_value": {
+            "before": null,
+            "after": 54.8
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2020-02-05T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": null,
+            "after": 54.8
+          },
+          "revised_released_at": {
+            "before": null,
+            "after": "2020-02-05T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-services-employment",
+        "period": "2022-09-01",
+        "changes": {
+          "first_release_value": {
+            "before": null,
+            "after": 53.0
+          },
+          "first_release_at": {
+            "before": null,
+            "after": "2022-10-05T14:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": null,
+            "after": 53.0
+          },
+          "revised_released_at": {
+            "before": null,
+            "after": "2022-10-05T14:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-services-employment",
+        "period": "2022-10-01",
+        "changes": {
+          "first_release_value": {
+            "before": null,
+            "after": 49.1
+          },
+          "first_release_at": {
+            "before": null,
+            "after": "2022-11-03T14:00:00+00:00"
+          },
+          "revision_1_value": {
+            "before": null,
+            "after": 49.2
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2023-02-03T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": null,
+            "after": 49.2
+          },
+          "revised_released_at": {
+            "before": null,
+            "after": "2023-02-03T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-services-employment",
+        "period": "2022-11-01",
+        "changes": {
+          "first_release_value": {
+            "before": null,
+            "after": 51.5
+          },
+          "first_release_at": {
+            "before": null,
+            "after": "2022-12-05T15:00:00+00:00"
+          },
+          "revision_1_value": {
+            "before": null,
+            "after": 50.6
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2023-02-03T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": null,
+            "after": 50.6
+          },
+          "revised_released_at": {
+            "before": null,
+            "after": "2023-02-03T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-services-employment",
+        "period": "2022-12-01",
+        "changes": {
+          "revision_1_at": {
+            "before": "2023-04-05T14:00:00+00:00",
+            "after": "2023-02-03T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-services-employment",
+        "period": "2024-10-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 53.0,
+            "after": 52.2
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2025-02-05T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 53.0,
+            "after": 52.2
+          },
+          "revised_released_at": {
+            "before": "2024-11-05T15:00:00",
+            "after": "2025-02-05T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-services-employment",
+        "period": "2024-12-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 51.4,
+            "after": 51.3
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2025-02-05T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 51.4,
+            "after": 51.3
+          },
+          "revised_released_at": {
+            "before": "2025-01-07T15:00:00",
+            "after": "2025-02-05T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-services-employment",
+        "period": "2025-10-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 48.2,
+            "after": 48.1
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2026-02-04T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 48.2,
+            "after": 48.1
+          },
+          "revised_released_at": {
+            "before": "2025-11-05T15:00:00",
+            "after": "2026-02-04T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-services-employment",
+        "period": "2025-11-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 48.9,
+            "after": 48.7
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2026-02-04T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 48.9,
+            "after": 48.7
+          },
+          "revised_released_at": {
+            "before": "2025-12-03T15:00:00",
+            "after": "2026-02-04T15:00:00+00:00"
+          }
+        }
+      },
+      {
+        "metric": "us-ism-services-employment",
+        "period": "2025-12-01",
+        "changes": {
+          "revision_1_value": {
+            "before": 52.0,
+            "after": 51.7
+          },
+          "revision_1_at": {
+            "before": null,
+            "after": "2026-02-04T15:00:00+00:00"
+          },
+          "final_revision_value": {
+            "before": 52.0,
+            "after": 51.7
+          },
+          "revised_released_at": {
+            "before": "2026-01-07T15:00:00",
+            "after": "2026-02-04T15:00:00+00:00"
+          }
+        }
+      }
+    ],
+    "capturedAt": "2026-12-08T10:38:19.096155+00:00",
+    "policy": "Existing conflicting first-release cells retained; official dated revisions flow through the existing release-lifecycle triggers and all changed cells are audited against backup. Consensus never inferred from ISM. Retrospective captures are not verified pre-release captures."
+  }
+}

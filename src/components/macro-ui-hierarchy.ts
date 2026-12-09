@@ -978,6 +978,8 @@ const SOURCE_DASHBOARD: Record<Region, Record<SourceMacroCategory, IndicatorSpec
       {
   id: "ea-retail-sales-card",
   metricId: "ea-retail-sales-total-ex-motor-vehicles",
+  yoyMetricId: "ea-retail-sales-yoy",
+  chartMetricIds: ["ea-retail-sales-ex-fuel-yoy"],
   title: "Retail Sales",
   components: [
     n("food-drinks-tobacco", "Food / Drinks / Tobacco", "ea-retail-food-drinks-tobacco"),

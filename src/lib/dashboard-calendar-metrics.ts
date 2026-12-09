@@ -41,6 +41,18 @@ export function getDashboardCalendarMetrics() {
     displayed.add(id);
     titles.set(id, name);
   }
+  // PMI readings live under card components and need explicit calendar rows.
+  for (const [id, name] of [
+    ['uk-sp-global-manufacturing-pmi', 'UK S&P Global Manufacturing PMI'],
+    ['uk-sp-global-services-pmi', 'UK S&P Global Services PMI'],
+    ['uk-sp-global-composite-pmi', 'UK S&P Global Composite PMI'],
+    ['ea-sp-global-manufacturing-pmi', 'Euro Area S&P Global Manufacturing PMI'],
+    ['ea-sp-global-services-pmi', 'Euro Area S&P Global Services PMI'],
+    ['ea-sp-global-composite-pmi', 'Euro Area S&P Global Composite PMI'],
+  ]) {
+    displayed.add(id);
+    titles.set(id, name);
+  }
   // Keep both in the release diary rather than only the card's primary metric.
   for (const id of ['us-initial-claims', 'us-continuing-claims']) {
     displayed.add(id);
@@ -59,6 +71,30 @@ export function getDashboardCalendarMetrics() {
   }
   displayed.add('us-adp-change');
   titles.set('us-adp-change', 'ADP Nonfarm Private Employment Change');
+  // The payrolls card uses the level as its primary metric, but the monthly
+  // NFP change is the headline Employment Situation release.
+  displayed.add('us-nfp');
+  titles.set('us-nfp', 'Nonfarm Payrolls Change');
+  displayed.add('us-umich-sentiment');
+  titles.set('us-umich-sentiment', 'UMich Consumer Sentiment');
+  for (const [id, name] of [
+    ['ea-retail-sales', 'Euro Area Retail Sales YoY'],
+    ['ea-retail-sales-mom', 'Euro Area Retail Sales MoM'],
+  ]) {
+    displayed.add(id);
+    titles.set(id, name);
+  }
+  // The PMI card's sector readings are component metrics, not card roots.
+  // Register them so their scheduled releases and available consensus appear.
+  for (const [id, name] of [
+    ['us-ism-manufacturing-pmi', 'US ISM Manufacturing PMI'],
+    ['us-ism-services-pmi', 'US ISM Services PMI'],
+    ['us-sp-global-manufacturing-pmi', 'US S&P Global Manufacturing PMI'],
+    ['us-sp-global-services-pmi', 'US S&P Global Services PMI'],
+  ]) {
+    displayed.add(id);
+    titles.set(id, name);
+  }
   for (const [id, name] of [
     ['us-ppi-final-demand', 'Headline PPI YoY'],
     ['us-ppi-final-demand-mom', 'Headline PPI MoM'],

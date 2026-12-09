@@ -1,1 +1,1 @@
-data/macro-with-release-history.db filter=lfs diff=lfs merge=lfs -text
+data/macro-with-release-history.seed.db filter=lfs diff=lfs merge=lfs -text

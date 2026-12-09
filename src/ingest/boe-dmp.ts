@@ -25,6 +25,7 @@ export type DmpWageSeries =
   | "DMP_WAGE_EXPECTED_1M";
 
 let cachedXlsx: { url: string; buf: Buffer; at: number } | null = null;
+let pendingFreshDmpXlsx: Promise<Buffer> | null = null;
 const CACHE_MS = 10 * 60 * 1000;
 type BoeDailyInflationSeries = "UK_INFL_COMP_5Y" | "UK_INFL_COMP_10Y" | "UK_INFL_COMP_5Y5Y";
 type BoeDailyInflationCurve = Record<BoeDailyInflationSeries, RawPoint[]>;
@@ -488,31 +489,41 @@ export async function fetchBoeAgentsPaySettlement(): Promise<RawPoint[]> {
 }
 async function loadLatestDmpXlsx(): Promise<Buffer> {
   const now = Date.now();
-  if (!isFreshReleaseFetch() && cachedXlsx && now - cachedXlsx.at < CACHE_MS) return cachedXlsx.buf;
-  const urls = await resolveLatestDmpMonthlyXlsxUrls();
-  let lastError: unknown;
-  for (const url of urls) {
-    try {
-      const res = await fetch(url, { cache: "no-store", headers: { "User-Agent": "macro-economy-tracker/1.0", Accept: "*/*" } });
-      if (!res.ok) {
-        lastError = new Error(`BoE DMP xlsx ${res.status}: ${url}`);
-        continue;
-      }
-      const buf = Buffer.from(await res.arrayBuffer());
-      const workbook = XLSX.read(buf, { type: "buffer" });
-      if (!workbook.SheetNames.length) throw new Error(`BoE DMP workbook is empty: ${url}`);
-      cachedXlsx = { url, buf, at: now };
-      return buf;
-    } catch (error) {
-      lastError = error;
+  const fresh = isFreshReleaseFetch();
+  if (!fresh && cachedXlsx && now - cachedXlsx.at < CACHE_MS) return cachedXlsx.buf;
+  if (fresh && pendingFreshDmpXlsx) return pendingFreshDmpXlsx;
+  const download = (async () => {
+    const urls = await resolveLatestDmpMonthlyXlsxUrls();
+    let lastError: unknown;
+    for (const url of urls) {
+      try {
+        const res = await fetch(url, { cache: "no-store", signal: AbortSignal.timeout(10_000), headers: { "User-Agent": "macro-economy-tracker/1.0", Accept: "*/*" } });
+        if (!res.ok) {
+          lastError = new Error(`BoE DMP xlsx ${res.status}: ${url}`);
+          continue;
+        }
+        const buf = Buffer.from(await res.arrayBuffer());
+        const workbook = XLSX.read(buf, { type: "buffer" });
+        if (!workbook.SheetNames.length) throw new Error(`BoE DMP workbook is empty: ${url}`);
+        cachedXlsx = { url, buf, at: Date.now() };
+        return buf;
+      } catch (error) { lastError = error; }
     }
-  }
-  throw lastError instanceof Error ? lastError : new Error("BoE DMP workbook could not be downloaded");
+    throw lastError instanceof Error ? lastError : new Error("BoE DMP workbook could not be downloaded");
+  })();
+  if (fresh) pendingFreshDmpXlsx = download;
+  try { return await download; }
+  finally { if (pendingFreshDmpXlsx === download) pendingFreshDmpXlsx = null; }
 }
 
 async function resolveLatestDmpMonthlyXlsxUrls(): Promise<string[]> {
+  const now = new Date();
   const pages = [
-    currentDmpIndex(),
+    // Pages are named for the survey month, which can precede publication.
+    // Include the last published page while the next release is a placeholder.
+    ...[0, -1, -2].map(offset => currentDmpIndex(
+      new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + offset, 1)),
+    )),
     "https://www.bankofengland.co.uk/decision-maker-panel",
     "https://decisionmakerpanel.co.uk/data/",
     "https://decisionmakerpanel.co.uk/data/data-archive/",
@@ -541,7 +552,8 @@ async function resolveLatestDmpMonthlyXlsxUrls(): Promise<string[]> {
 
   for (const page of pages) {
     try {
-      const html = await fetchText(page);
+      const html = await fetchText(page, 5_000);
+      const previousCount = candidates.length;
 
       const matches = [
         ...html.matchAll(
@@ -563,6 +575,12 @@ async function resolveLatestDmpMonthlyXlsxUrls(): Promise<string[]> {
           month,
         });
       }
+      // Survey pages are ordered newest first. Once an official page has
+      // its workbook, lower-priority archives must not delay release capture.
+      const survey = page.match(/\/decision-maker-panel\/(\d{4})\/([a-z]+)-\d{4}$/);
+      if (survey && candidates.slice(previousCount).some(item =>
+        item.year === Number(survey[1]) && item.month === monthNumber[survey[2]],
+      )) break;
     } catch {
       // Try the next page.
     }
@@ -1379,8 +1397,8 @@ function dedupe(points: RawPoint[]): RawPoint[] {
   return [...map.entries()].sort((a,b) => a[0].localeCompare(b[0])).map(([date,value]) => ({date,value}));
 }
 function absolutizeBoEUrl(href: string): string { return new URL(href, "https://www.bankofengland.co.uk").toString(); }
-async function fetchText(url: string): Promise<string> {
-  const res = await fetch(url, { cache: "no-store", headers: { "User-Agent": "macro-economy-tracker/1.0", Accept: "text/html,*/*" } });
+async function fetchText(url: string, timeoutMs?: number): Promise<string> {
+  const res = await fetch(url, { cache: "no-store", signal: timeoutMs ? AbortSignal.timeout(timeoutMs) : undefined, headers: { "User-Agent": "macro-economy-tracker/1.0", Accept: "text/html,*/*" } });
   if (!res.ok) throw new Error(`BoE request ${res.status}: ${url}`);
   return res.text();
 }

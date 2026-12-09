@@ -1,0 +1,91 @@
+{
+  "kind": "monotonic_huber",
+  "center": [
+    177.0,
+    1.0,
+    -6.0,
+    51.6,
+    -0.6,
+    50.1,
+    -0.1,
+    -2.5,
+    -12.75,
+    -38.0,
+    194.33
+  ],
+  "scale": [
+    137.5,
+    83.75,
+    127.0,
+    6.424999999999997,
+    3.775,
+    7.450000000000003,
+    4.0,
+    18.25,
+    68.5,
+    241.5,
+    120.00000000000006
+  ],
+  "coefficients": [
+    2.0195858766488146,
+    0.3250829241094299,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3918195041048105,
+    -0.46187563683104177,
+    -0.07768602919847001,
+    0.0,
+    0.18119650607457344,
+    0.44249773186390995,
+    0.44249773186390995,
+    0.4420936323232899,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.18839194527738018
+  ],
+  "features": [
+    "adp_current_change",
+    "adp_current_surprise",
+    "adp_change_from_previous",
+    "ism_services_employment_latest",
+    "ism_services_employment_change",
+    "ism_mfg_employment_latest",
+    "ism_mfg_employment_change",
+    "initial_claims_4week_change",
+    "continuing_claims_4week_change",
+    "jolts_hires_change",
+    "average_previous_3_months"
+  ],
+  "trainingN": 120,
+  "lastTrainingRelease": "2026-10-02",
+  "selection": {
+    "kind": "monotonic_huber",
+    "margin": null,
+    "rejectedActive": {
+      "kind": "employment_calibration",
+      "margin": 0.65,
+      "earlier25": {
+        "n": 25,
+        "correct": 18,
+        "accuracy": 0.72,
+        "missesCaught": 2,
+        "misses": 5,
+        "falseAlarms": 4,
+        "balancedAccuracy": 0.6000000000000001
+      },
+      "overrides": 1
+    },
+    "reason": "No active earlier-25 candidate met incumbent accuracy and miss recall; retain incumbent"
+  },
+  "status": "research_only_not_promoted",
+  "sourceSha256": "d25094b48ceed4d4f6a54c7a46ecf7790b302bce4ad7d98c59f60d2b662cf122",
+  "target": "first-release NFP level in thousands; then compare with contemporaneous consensus"
+}

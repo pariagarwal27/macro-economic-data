@@ -58,6 +58,7 @@ import { investingToCatalogScale } from "@/catalog/investing-map";
 import { forecastForNfpReleaseDate, selectUpcomingNfpForecast } from "@/lib/nfp-forecast";
 import { getEconomicCalendarRows } from "@/lib/economic-calendar-db";
 import { getDashboardCalendarMetrics } from "@/lib/dashboard-calendar-metrics";
+import { calendarDisplayValue } from "@/lib/calendar-display-value";
 
 /** Prefer release row for the latest observation period; ignore other periods' calendar dates. */
 function pickDisplayRelease(
@@ -200,8 +201,6 @@ export async function getReleaseTape(opts?: {
 
   let events = filtered.map((r) => {
     const scale = r.metricId ? investingToCatalogScale(r.metricId) : 1;
-    const scaleVal = (v: number | null) =>
-      v != null && Number.isFinite(v) ? round(v * scale) : null;
     const eventKind = classifyCalendarEvent(r.eventName);
     const tapeRegion = calendarCountryToRegion(r.country);
     const scheduledRelease = r.metricId && r.periodDate
@@ -209,9 +208,9 @@ export async function getReleaseTape(opts?: {
       : r.metricId
         ? releaseByMetric.get(r.metricId)
         : undefined;
-    const forecast = scaleVal(scheduledRelease?.expectedValue ?? r.forecast);
-    const actual = scaleVal(scheduledRelease?.value ?? r.actual);
-    const previous = scaleVal(scheduledRelease?.priorPeriodValue ?? r.previous);
+    const forecast = calendarDisplayValue(scheduledRelease?.expectedValue, r.forecast, scale);
+    const actual = calendarDisplayValue(scheduledRelease?.value, r.actual, scale);
+    const previous = calendarDisplayValue(scheduledRelease?.priorPeriodValue, r.previous, scale);
     const status = r.metricId ? (scheduledRelease ? "released" : "upcoming") : (actual != null ? "released" : "upcoming");
     const stage = releaseStageFromNote(scheduledRelease?.notes);
     const displayShortName = stage === "flash" || stage === "estimate"

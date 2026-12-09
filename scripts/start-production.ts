@@ -20,7 +20,7 @@ const spawnOptions = {
 
 type Service = { name: string; args: string[]; critical: boolean; restartCount: number };
 const services: Service[] = [
-  { name: "next", args: ["run", "start"], critical: true, restartCount: 0 },
+  ...(process.env.MACRO_SKIP_DASHBOARD==='1'?[]:[{ name: "next", args: ["run", "start", "--", "-H", "127.0.0.1"], critical: true, restartCount: 0 }]),
   { name: "release-worker", args: ["run", "release:worker"], critical: false, restartCount: 0 },
   { name: "calendar-worker", args: ["run", "calendar:worker"], critical: false, restartCount: 0 },
   { name: "fetch-audit-worker", args: ["run", "fetch:audit"], critical: false, restartCount: 0 },

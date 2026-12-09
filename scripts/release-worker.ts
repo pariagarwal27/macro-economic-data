@@ -47,7 +47,8 @@ async function main() {
   };
 
   const { dispatchDueReleases } = await import("../src/ingest/release-dispatcher");
-  const { refreshNfpDirection } = await import("../src/ingest/nfp-direction");
+  const { refreshNfpDirection,refreshNfpUpdatedForecast } = await import("../src/ingest/nfp-direction");
+  const {refreshNfpOutcomeEvaluations}=await import('../src/ingest/nfp-outcome-evaluation');
   const { refreshPublishedDolClaims } = await import("../src/ingest/dol-claims-catchup");
 
   let nextClaimsCheck = 0;
@@ -95,6 +96,8 @@ async function main() {
     forecastRunning = true;
     lastForecastAttempt = Date.now();
     try {
+      await refreshNfpOutcomeEvaluations();
+      await refreshNfpUpdatedForecast();
       await refreshNfpDirection();
     } catch (error) {
       logReleaseEvent({ event: "nfp_direction_refresh_failed", error: error instanceof Error ? error.message : String(error) });

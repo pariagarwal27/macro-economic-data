@@ -1,9 +1,37 @@
 {
+  "selected_candidate": "nfp_adp_breadth_hybrid_43_of_58",
+  "selected_candidate_status": "final_full_shadow_model",
+  "selected_candidate_performance": "43/58 correct (74.1%) across the repeatedly inspected 2021-12 to 2026-09 replay; 24/33 (72.7%) in the later 2024-01 to 2026-09 segment.",
+  "selected_candidate_recipe": "Frozen 56-input LightGBM plus prior-only miss-risk overrides, a 12-release outcome-majority correction, then a frozen ADP-industry logistic correction on Beat calls for the later test segment.",
+  "selected_candidate_artifact": "results/later_adp_breadth_correction.csv",
+  "selected_candidate_evaluation": "scripts/evaluate_later_adp_breadth.py",
+  "selected_candidate_limitations": [
+    "The 43/58 result is a repeatedly inspected retrospective replay, not a prospective accuracy estimate.",
+    "The ADP correction used only 13 eligible training releases and was applied only to the later 33-release segment.",
+    "The scheduled live worker now captures and persists all ten ADP industry values with publication date, capture time, source URL, and SHA-256, then uses the values in the live correction.",
+    "Historical consensus and predictor vintages are not fully verified at their forecast cutoffs.",
+    "The current dashboard evidence contract is not ready, so production forecasts remain disabled.",
+    "Historical parity reuses original chronological LightGBM scores and conditional reconstructed feature vintages; this is not an independent holdout or a live data extraction test."
+  ],
+  "selected_candidate_artifact_sha256": "6ec658eed9dcb9e01db949cc9298886b961714150dab484ee644e91264d8effd",
+  "adp_correction_artifact": "results/adp_breadth_override.json",
+  "adp_correction_artifact_sha256": "87b7200571f1e953b5d0964211ed8fe46a5be1981cbadeeac8f2d09008cfe93f",
+  "selected_candidate_live_runtime": "Full shared scorer: frozen LightGBM, similar-month vote bucket override, frozen claims filter, fitted agreement correction, trailing 12-outcome majority, and fixed ADP filter. All stages reproduced on 58 archived chronological LightGBM scores, 43 correct. Future calls use the current frozen LightGBM and the final fitted correction state.",
+  "live_active_model": "nfp_adp_breadth_hybrid_43_of_58",
+  "live_active_model_sha256": "6ec658eed9dcb9e01db949cc9298886b961714150dab484ee644e91264d8effd",
   "active_model": "unified_main_lgbm_56_inputs",
   "artifact_sha256": "56a3832b83b94f5c13d606ff32be4e7fbed86c235d6ef6e56c853436e667a674",
   "candidate_promoted": true,
   "shadow_allowed": true,
   "production_allowed": false,
   "dashboard_evidence_contract": "not_ready",
-  "performance_scope": "Frozen selected model: historical accuracy 65.5% (38/58), correct beats 34/39, correct misses 4/19. Full-history walk-forward accuracy 55.5% (111/200). Reused historical evaluation; future accuracy is not established."
+  "performance_scope": "Frozen selected model: historical accuracy 65.5% (38/58), correct beats 34/39, correct misses 4/19. Full-history walk-forward accuracy 55.5% (111/200). Reused historical evaluation; future accuracy is not established.",
+  "full_correction_artifact": "results/full_direction_corrections.json",
+  "replay_parity": {
+    "releases": 58,
+    "correct": 43,
+    "stage_matches": 290,
+    "base_scores": "original chronological scores"
+  },
+  "artifact_hash_format": "sha256-recursively-sorted-json-v1"
 }

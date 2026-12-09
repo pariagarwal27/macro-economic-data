@@ -1,0 +1,123 @@
+{
+  "listings": [
+    {
+      "url": "https://www.prnewswire.com/news/institute-for-supply-management/?page=1&pagesize=100",
+      "sha256": "a53fc70c17b2143448b1a5a69411c00fc893b40da83d07228e771596ecaa03bf",
+      "matching": 64
+    },
+    {
+      "url": "https://www.prnewswire.com/news/institute-for-supply-management/?page=2&pagesize=100",
+      "sha256": "a605da579da4c245ee51340e29d07d3063923e192e2da7a7f34d0f6fd8ef953a",
+      "matching": 51
+    },
+    {
+      "url": "https://www.prnewswire.com/news/institute-for-supply-management/?page=3&pagesize=100",
+      "sha256": "c2833f86741da80b56a2499fa63fb56811f88194d0d9df2fa168ffc0590093b1",
+      "matching": 50
+    },
+    {
+      "url": "https://www.prnewswire.com/news/institute-for-supply-management/?page=4&pagesize=100",
+      "sha256": "40fb922bc3b57dab1e791631963dd1e5d54ead1d2a08d067384b0fa67db58031",
+      "matching": 64
+    },
+    {
+      "url": "https://www.prnewswire.com/news/institute-for-supply-management/?page=5&pagesize=100",
+      "sha256": "2dea0972fa645e5cfa08dd7ed9bf4236203a1477f8dfac701222bd8dd395e9b3",
+      "matching": 72
+    },
+    {
+      "url": "https://www.prnewswire.com/news/institute-for-supply-management/?page=6&pagesize=100",
+      "sha256": "cb70832607a0e37385e92f431eb5a17f9406f8f8aa11d9d9fb5c9d4d52a522b8",
+      "matching": 46
+    },
+    {
+      "url": "https://www.prnewswire.com/news/institute-for-supply-management/?page=7&pagesize=100",
+      "sha256": "e44ab6be2becfa95bb6135d75f400a997de0401dae958df82935ad74c5dbee5d",
+      "matching": 0
+    },
+    {
+      "url": "https://www.prnewswire.com/news/institute-for-supply-management/?page=8&pagesize=100",
+      "sha256": "78001b4dbfe700f00ceb53dcf598620e157b38a2127adff75b31d9f07dd4e56a",
+      "matching": 0
+    },
+    {
+      "url": "https://www.prnewswire.com/news/institute-for-supply-management/?page=9&pagesize=100",
+      "sha256": "0fe0d6f53f943b9da751fa8e42c06746d13a04c43d0165d19d18a51415abd411",
+      "matching": 0
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.prnewswire.com/news-releases/institute-for-supply-management-makes-annual-adjustments-to-seasonal-factors-for-ism-manufacturing-pmi-and-diffusion-indexes-and-ism-non-manufacturing-nmi-and-diffusion-indexes-242576861.html",
+      "error": "Report month cannot be resolved"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ism-appoints-susan-spence-as-chair-of-ism-manufacturing-pmi-business-survey-committee-302452779.html",
+      "error": "Report month cannot be resolved"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ism-honors-manufacturing-pmi-outgoing-chair-and-welcomes-new-leader-to-support-economic-reports-302356164.html",
+      "error": "Report month cannot be resolved"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ism-makes-annual-adjustments-to-seasonal-factors-for-ism-manufacturing-pmi-and-diffusion-indexes-and-ism-non-manufacturing-nmi-and-diffusion-indexes-300027422.html",
+      "error": "Report month cannot be resolved"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ism-makes-annual-adjustments-to-seasonal-factors-for-ism-manufacturing-pmi-and-diffusion-indexes-and-ism-non-manufacturing-nmi-and-diffusion-indexes-300212172.html",
+      "error": "Report month cannot be resolved"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ism-makes-annual-adjustments-to-seasonal-factors-for-ism-manufacturing-pmi-and-diffusion-indexes-and-ism-non-manufacturing-nmi-and-diffusion-indexes-300395035.html",
+      "error": "Report month cannot be resolved"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ism-makes-annual-adjustments-to-seasonal-factors-for-ism-manufacturing-pmi-and-diffusion-indexes-and-ism-services-pmi-and-diffusion-indexes-301216777.html",
+      "error": "Report month cannot be resolved"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ism-makes-annual-adjustments-to-seasonal-factors-for-ism-manufacturing-pmi-and-diffusion-indexes-and-ism-services-pmi-and-diffusion-indexes-301731188.html",
+      "error": "Report month cannot be resolved"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ism-makes-annual-adjustments-to-seasonal-factors-for-ism-manufacturing-pmi-and-diffusion-indexes-and-ism-services-pmi-and-diffusion-indexes-302042277.html",
+      "error": "Report month cannot be resolved"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ism-makes-annual-adjustments-to-seasonal-factors-for-ism-manufacturing-pmi-and-diffusion-indexes-and-ism-services-pmi-and-diffusion-indexes-302360299.html",
+      "error": "Report month cannot be resolved"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ism-makes-annual-adjustments-to-seasonal-factors-for-ism-manufacturing-pmi-and-diffusion-indexes-and-ism-services-pmi-and-diffusion-indexes-302674150.html",
+      "error": "Report month cannot be resolved"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ism-makes-annual-adjustments-to-seasonal-factors-for-manufacturing-pmi-non-manufacturing-nmi-and-diffusion-indexes-300588800.html",
+      "error": "Report month cannot be resolved"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ism-makes-annual-adjustments-to-seasonal-factors-for-manufacturing-pmi-non-manufacturing-nmi-and-diffusion-indexes-300779837.html",
+      "error": "Report month cannot be resolved"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ism-makes-annual-adjustments-to-seasonal-factors-for-manufacturing-pmi-non-manufacturing-nmi-and-diffusion-indexes-300992545.html",
+      "error": "Report month cannot be resolved"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ism-makes-annual-adjustments-to-seasonal-factors-for-manufacturing-pmi-services-pmi-and-diffusion-indexes-301464999.html",
+      "error": "Report month cannot be resolved"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/may-2014-manufacturing-ism-report-on-business-correction-261547971.html",
+      "error": "No unambiguous current employment table"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/services-pmi-formerly-non-manufacturing-nmi-at-58-1-301106674.html",
+      "error": "Report month cannot be resolved"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/us-department-of-commerce-makes-annual-adjustments-to-seasonal-factors-for-ism-manufacturing-pmi-and-diffusion-indexes-and-ism-non-manufacturing-nmi-and-diffusion-indexes-188664291.html",
+      "error": "Report month cannot be resolved"
+    }
+  ]
+}

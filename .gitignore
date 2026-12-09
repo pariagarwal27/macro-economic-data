@@ -16,10 +16,13 @@
 # next.js
 /.next/
 /.next-dev/
+/.next-recovered*/
+/.next-nfp-production*/
 /out/
 
 # production
 /build
+/output/
 
 # misc
 .DS_Store
@@ -47,6 +50,7 @@ yarn-error.log*
 next-env.d.ts
 
 # local database
+/data/macro-with-release-history.db
 *.db-journal
 *.db-wal
 *.db-shm
@@ -91,6 +95,10 @@ next-env.d.ts
 /data/macro-original-before-release-history.db
 /Economic_calendar/economic_calendar_backup_before_refresh.db
 /data/*.log
+/data/daily-fetch-audit-state.json
+/data/dmp-calendar-refresh-state.json*
+/data/tmp*/
+/julianday
 /data/*.png
 /data/*consensus-refresh-state.json*
 /nfp_model/nfp_new.sqlite3

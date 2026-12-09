@@ -1,0 +1,2312 @@
+[
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2012-05-01",
+    "value": 54.0,
+    "releasedAt": "2012-06-01T14:00:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=7"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2012-06-01",
+    "value": 52.5,
+    "releasedAt": "2012-07-02T12:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=7"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2012-07-01",
+    "value": 51.4,
+    "releasedAt": "2012-08-01T12:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=7"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2012-08-01",
+    "value": 51.5,
+    "releasedAt": "2012-09-04T12:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=7"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2012-09-01",
+    "value": 51.1,
+    "releasedAt": "2012-10-01T12:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=7"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2012-10-01",
+    "value": 51.0,
+    "releasedAt": "2012-11-01T12:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=7"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2012-11-01",
+    "value": 52.8,
+    "releasedAt": "2012-12-03T13:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=7"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2012-12-01",
+    "value": 54.0,
+    "releasedAt": "2013-01-02T13:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2013-01-01",
+    "value": 55.8,
+    "releasedAt": "2013-02-01T13:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2013-02-01",
+    "value": 54.3,
+    "releasedAt": "2013-03-01T13:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2013-03-01",
+    "value": 54.6,
+    "releasedAt": "2013-04-01T12:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2013-04-01",
+    "value": 52.1,
+    "releasedAt": "2013-05-01T12:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2013-05-01",
+    "value": 52.3,
+    "releasedAt": "2013-06-03T12:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2013-06-01",
+    "value": 51.9,
+    "releasedAt": "2013-07-01T12:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2013-07-01",
+    "value": 53.7,
+    "releasedAt": "2013-08-01T12:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2013-08-01",
+    "value": 53.1,
+    "releasedAt": "2013-09-03T12:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2013-09-01",
+    "value": 52.8,
+    "releasedAt": "2013-10-01T12:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2013-10-01",
+    "value": 51.8,
+    "releasedAt": "2013-11-01T13:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2013-11-01",
+    "value": 54.7,
+    "releasedAt": "2013-12-02T13:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2013-12-01",
+    "value": 55.0,
+    "releasedAt": "2014-01-02T13:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2014-01-01",
+    "value": 53.7,
+    "releasedAt": "2014-02-03T13:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2014-02-01",
+    "value": 57.1,
+    "releasedAt": "2014-03-03T13:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2014-03-01",
+    "value": 55.5,
+    "releasedAt": "2014-04-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2014-04-01",
+    "value": 55.4,
+    "releasedAt": "2014-05-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2014-05-01",
+    "value": 57.5,
+    "releasedAt": "2014-06-02T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2014-06-01",
+    "value": 57.3,
+    "releasedAt": "2014-07-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2014-07-01",
+    "value": 55.8,
+    "releasedAt": "2014-08-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2014-08-01",
+    "value": 57.9,
+    "releasedAt": "2014-09-02T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2014-09-01",
+    "value": 57.5,
+    "releasedAt": "2014-10-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2014-10-01",
+    "value": 55.9,
+    "releasedAt": "2014-11-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2014-11-01",
+    "value": 54.8,
+    "releasedAt": "2014-12-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2014-12-01",
+    "value": 53.9,
+    "releasedAt": "2015-01-02T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2015-01-01",
+    "value": 53.9,
+    "releasedAt": "2015-02-02T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2015-02-01",
+    "value": 55.1,
+    "releasedAt": "2015-03-02T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2015-03-01",
+    "value": 55.7,
+    "releasedAt": "2015-04-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2015-04-01",
+    "value": 54.1,
+    "releasedAt": "2015-05-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2015-05-01",
+    "value": 54.0,
+    "releasedAt": "2015-06-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2015-06-01",
+    "value": 53.6,
+    "releasedAt": "2015-07-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2015-07-01",
+    "value": 53.8,
+    "releasedAt": "2015-08-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2015-08-01",
+    "value": 53.0,
+    "releasedAt": "2015-09-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2015-09-01",
+    "value": 53.1,
+    "releasedAt": "2015-10-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2015-10-01",
+    "value": 54.1,
+    "releasedAt": "2015-11-02T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2015-11-01",
+    "value": 52.8,
+    "releasedAt": "2015-12-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2015-12-01",
+    "value": 51.2,
+    "releasedAt": "2016-01-04T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2016-01-01",
+    "value": 52.4,
+    "releasedAt": "2016-02-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2016-02-01",
+    "value": 51.3,
+    "releasedAt": "2016-03-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2016-03-01",
+    "value": 51.5,
+    "releasedAt": "2016-04-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2016-04-01",
+    "value": 50.8,
+    "releasedAt": "2016-05-02T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2016-05-01",
+    "value": 50.7,
+    "releasedAt": "2016-06-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2016-06-01",
+    "value": 51.3,
+    "releasedAt": "2016-07-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2016-07-01",
+    "value": 52.9,
+    "releasedAt": "2016-08-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2016-08-01",
+    "value": 52.0,
+    "releasedAt": "2016-09-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2016-09-01",
+    "value": 51.5,
+    "releasedAt": "2016-10-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2016-10-01",
+    "value": 53.4,
+    "releasedAt": "2016-11-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2016-11-01",
+    "value": 54.1,
+    "releasedAt": "2016-12-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2016-12-01",
+    "value": 54.3,
+    "releasedAt": "2017-01-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2017-01-01",
+    "value": 55.0,
+    "releasedAt": "2017-02-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2017-02-01",
+    "value": 54.2,
+    "releasedAt": "2017-03-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2017-03-01",
+    "value": 53.3,
+    "releasedAt": "2017-04-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2017-04-01",
+    "value": 52.8,
+    "releasedAt": "2017-05-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2017-05-01",
+    "value": 52.7,
+    "releasedAt": "2017-06-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2017-06-01",
+    "value": 52.0,
+    "releasedAt": "2017-07-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2017-07-01",
+    "value": 53.3,
+    "releasedAt": "2017-08-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2017-08-01",
+    "value": 52.8,
+    "releasedAt": "2017-09-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2017-09-01",
+    "value": 53.1,
+    "releasedAt": "2017-10-02T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2017-10-01",
+    "value": 54.6,
+    "releasedAt": "2017-11-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2017-11-01",
+    "value": 53.9,
+    "releasedAt": "2017-12-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2017-12-01",
+    "value": 55.1,
+    "releasedAt": "2018-01-02T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2018-01-01",
+    "value": 55.5,
+    "releasedAt": "2018-02-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2018-02-01",
+    "value": 55.3,
+    "releasedAt": "2018-03-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2018-03-01",
+    "value": 55.6,
+    "releasedAt": "2018-04-02T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2018-04-01",
+    "value": 56.5,
+    "releasedAt": "2018-05-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2018-05-01",
+    "value": 56.4,
+    "releasedAt": "2018-06-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2018-06-01",
+    "value": 55.4,
+    "releasedAt": "2018-07-02T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2018-07-01",
+    "value": 55.3,
+    "releasedAt": "2018-08-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2018-08-01",
+    "value": 54.7,
+    "releasedAt": "2018-09-04T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2018-09-01",
+    "value": 55.6,
+    "releasedAt": "2018-10-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2018-10-01",
+    "value": 55.7,
+    "releasedAt": "2018-11-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2018-11-01",
+    "value": 55.3,
+    "releasedAt": "2018-12-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2018-12-01",
+    "value": 53.8,
+    "releasedAt": "2019-01-02T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2019-01-01",
+    "value": 54.9,
+    "releasedAt": "2019-02-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2019-02-01",
+    "value": 53.0,
+    "releasedAt": "2019-03-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2019-03-01",
+    "value": 52.4,
+    "releasedAt": "2019-04-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2019-04-01",
+    "value": 52.6,
+    "releasedAt": "2019-05-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2019-05-01",
+    "value": 50.5,
+    "releasedAt": "2019-06-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2019-06-01",
+    "value": 50.6,
+    "releasedAt": "2019-07-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2019-07-01",
+    "value": 50.4,
+    "releasedAt": "2019-08-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2019-08-01",
+    "value": 50.3,
+    "releasedAt": "2019-09-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2019-09-01",
+    "value": 51.1,
+    "releasedAt": "2019-10-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2019-10-01",
+    "value": 51.3,
+    "releasedAt": "2019-11-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2019-11-01",
+    "value": 52.6,
+    "releasedAt": "2019-12-02T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2019-12-01",
+    "value": 52.4,
+    "releasedAt": "2020-01-02T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2020-01-01",
+    "value": 51.9,
+    "releasedAt": "2020-02-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2020-02-01",
+    "value": 50.7,
+    "releasedAt": "2020-03-02T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2020-03-01",
+    "value": 48.5,
+    "releasedAt": "2020-04-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2020-04-01",
+    "value": 36.1,
+    "releasedAt": "2020-05-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2020-05-01",
+    "value": 39.8,
+    "releasedAt": "2020-06-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2020-06-01",
+    "value": 49.8,
+    "releasedAt": "2020-07-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2020-07-01",
+    "value": 50.9,
+    "releasedAt": "2020-08-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2020-08-01",
+    "value": 53.1,
+    "releasedAt": "2020-09-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2020-09-01",
+    "value": 53.2,
+    "releasedAt": "2020-10-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2020-10-01",
+    "value": 53.4,
+    "releasedAt": "2020-11-02T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2020-11-01",
+    "value": 56.7,
+    "releasedAt": "2020-12-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2020-12-01",
+    "value": 57.1,
+    "releasedAt": "2021-01-04T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2021-01-01",
+    "value": 59.2,
+    "releasedAt": "2021-02-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2021-02-01",
+    "value": 58.6,
+    "releasedAt": "2021-03-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2021-03-01",
+    "value": 59.1,
+    "releasedAt": "2021-04-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2021-04-01",
+    "value": 60.5,
+    "releasedAt": "2021-05-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2021-05-01",
+    "value": 62.1,
+    "releasedAt": "2021-06-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2021-06-01",
+    "value": 62.1,
+    "releasedAt": "2021-07-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2021-07-01",
+    "value": 63.4,
+    "releasedAt": "2021-08-02T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2021-08-01",
+    "value": 61.1,
+    "releasedAt": "2021-09-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2021-09-01",
+    "value": 60.7,
+    "releasedAt": "2021-10-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2021-10-01",
+    "value": 58.4,
+    "releasedAt": "2021-11-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2021-11-01",
+    "value": 58.3,
+    "releasedAt": "2021-12-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2021-12-01",
+    "value": 57.7,
+    "releasedAt": "2022-01-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2022-01-01",
+    "value": 55.5,
+    "releasedAt": "2022-02-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2022-02-01",
+    "value": 57.3,
+    "releasedAt": "2022-03-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2022-03-01",
+    "value": 58.8,
+    "releasedAt": "2022-04-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2022-04-01",
+    "value": 59.2,
+    "releasedAt": "2022-05-02T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2022-05-01",
+    "value": 57.0,
+    "releasedAt": "2022-06-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2022-06-01",
+    "value": 52.7,
+    "releasedAt": "2022-07-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2022-07-01",
+    "value": 52.2,
+    "releasedAt": "2022-08-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2022-08-01",
+    "value": 51.5,
+    "releasedAt": "2022-09-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2022-09-01",
+    "value": 52.0,
+    "releasedAt": "2022-10-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2022-10-01",
+    "value": 50.4,
+    "releasedAt": "2022-11-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2022-11-01",
+    "value": 47.7,
+    "releasedAt": "2022-12-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2022-12-01",
+    "value": 46.2,
+    "releasedAt": "2023-01-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2023-01-01",
+    "value": 46.9,
+    "releasedAt": "2023-02-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2023-02-01",
+    "value": 47.3,
+    "releasedAt": "2023-03-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2023-03-01",
+    "value": 49.2,
+    "releasedAt": "2023-04-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2023-04-01",
+    "value": 50.2,
+    "releasedAt": "2023-05-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2023-05-01",
+    "value": 48.4,
+    "releasedAt": "2023-06-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2023-06-01",
+    "value": 46.3,
+    "releasedAt": "2023-07-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2023-07-01",
+    "value": 49.0,
+    "releasedAt": "2023-08-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2023-08-01",
+    "value": 47.9,
+    "releasedAt": "2023-09-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2023-09-01",
+    "value": 49.8,
+    "releasedAt": "2023-10-02T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2023-10-01",
+    "value": 50.0,
+    "releasedAt": "2023-11-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2023-11-01",
+    "value": 49.4,
+    "releasedAt": "2023-12-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2023-12-01",
+    "value": 47.9,
+    "releasedAt": "2024-01-02T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2024-01-01",
+    "value": 50.7,
+    "releasedAt": "2024-02-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2024-02-01",
+    "value": 52.2,
+    "releasedAt": "2024-03-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2024-03-01",
+    "value": 51.9,
+    "releasedAt": "2024-04-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2024-04-01",
+    "value": 50.0,
+    "releasedAt": "2024-05-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2024-05-01",
+    "value": 51.3,
+    "releasedAt": "2024-06-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2024-06-01",
+    "value": 51.6,
+    "releasedAt": "2024-07-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2024-07-01",
+    "value": 49.6,
+    "releasedAt": "2024-08-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2024-08-01",
+    "value": 47.9,
+    "releasedAt": "2024-09-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2024-09-01",
+    "value": 47.3,
+    "releasedAt": "2024-10-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2024-10-01",
+    "value": 48.5,
+    "releasedAt": "2024-11-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2024-11-01",
+    "value": 49.7,
+    "releasedAt": "2024-12-02T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2024-12-01",
+    "value": 49.4,
+    "releasedAt": "2025-01-02T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2025-01-01",
+    "value": 51.2,
+    "releasedAt": "2025-02-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2025-02-01",
+    "value": 52.7,
+    "releasedAt": "2025-03-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2025-03-01",
+    "value": 49.8,
+    "releasedAt": "2025-04-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2025-04-01",
+    "value": 50.2,
+    "releasedAt": "2025-05-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2025-05-01",
+    "value": 52.0,
+    "releasedAt": "2025-06-02T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2025-06-01",
+    "value": 52.9,
+    "releasedAt": "2025-07-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2025-07-01",
+    "value": 49.5,
+    "releasedAt": "2025-08-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2025-08-01",
+    "value": 53.0,
+    "releasedAt": "2025-09-02T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2025-09-01",
+    "value": 52.0,
+    "releasedAt": "2025-10-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2025-10-01",
+    "value": 52.5,
+    "releasedAt": "2025-11-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2025-11-01",
+    "value": 52.2,
+    "releasedAt": "2025-12-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2025-12-01",
+    "value": 51.8,
+    "releasedAt": "2026-01-02T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2026-01-01",
+    "value": 52.4,
+    "releasedAt": "2026-02-02T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2026-02-01",
+    "value": 51.6,
+    "releasedAt": "2026-03-02T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2026-03-01",
+    "value": 52.3,
+    "releasedAt": "2026-04-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2026-04-01",
+    "value": 54.5,
+    "releasedAt": "2026-05-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2026-05-01",
+    "value": 55.1,
+    "releasedAt": "2026-06-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2026-06-01",
+    "value": 55.7,
+    "releasedAt": "2026-07-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2026-07-01",
+    "value": 53.9,
+    "releasedAt": "2026-08-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2026-08-01",
+    "value": 53.9,
+    "releasedAt": "2026-09-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2026-09-01",
+    "value": 55.9,
+    "releasedAt": "2026-10-01T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-manufacturing-pmi",
+    "periodDate": "2026-11-01",
+    "value": 53.8,
+    "releasedAt": "2026-12-01T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-manufacturing-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2013-11-01",
+    "value": 55.9,
+    "releasedAt": "2013-12-04T13:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2013-12-01",
+    "value": 55.7,
+    "releasedAt": "2014-01-06T13:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2014-01-01",
+    "value": 56.7,
+    "releasedAt": "2014-02-05T13:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2014-02-01",
+    "value": 53.3,
+    "releasedAt": "2014-03-05T13:58:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2014-03-01",
+    "value": 55.3,
+    "releasedAt": "2014-04-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2014-04-01",
+    "value": 55.0,
+    "releasedAt": "2014-05-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2014-05-01",
+    "value": 58.1,
+    "releasedAt": "2014-06-04T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2014-06-01",
+    "value": 61.0,
+    "releasedAt": "2014-07-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2014-07-01",
+    "value": 60.8,
+    "releasedAt": "2014-08-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2014-08-01",
+    "value": 59.5,
+    "releasedAt": "2014-09-04T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2014-09-01",
+    "value": 58.9,
+    "releasedAt": "2014-10-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2014-10-01",
+    "value": 57.1,
+    "releasedAt": "2014-11-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2014-11-01",
+    "value": 56.2,
+    "releasedAt": "2014-12-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2014-12-01",
+    "value": 53.3,
+    "releasedAt": "2015-01-06T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=6"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2015-01-01",
+    "value": 54.2,
+    "releasedAt": "2015-02-04T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2015-02-01",
+    "value": 57.1,
+    "releasedAt": "2015-03-04T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2015-03-01",
+    "value": 59.2,
+    "releasedAt": "2015-04-06T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2015-04-01",
+    "value": 57.4,
+    "releasedAt": "2015-05-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2015-05-01",
+    "value": 56.2,
+    "releasedAt": "2015-06-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2015-06-01",
+    "value": 54.8,
+    "releasedAt": "2015-07-06T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2015-07-01",
+    "value": 55.7,
+    "releasedAt": "2015-08-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2015-08-01",
+    "value": 56.1,
+    "releasedAt": "2015-09-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2015-09-01",
+    "value": 55.1,
+    "releasedAt": "2015-10-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2015-10-01",
+    "value": 54.8,
+    "releasedAt": "2015-11-04T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2015-11-01",
+    "value": 56.1,
+    "releasedAt": "2015-12-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2015-12-01",
+    "value": 54.3,
+    "releasedAt": "2016-01-06T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2016-01-01",
+    "value": 53.2,
+    "releasedAt": "2016-02-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2016-02-01",
+    "value": 49.7,
+    "releasedAt": "2016-03-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2016-03-01",
+    "value": 51.3,
+    "releasedAt": "2016-04-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2016-04-01",
+    "value": 52.8,
+    "releasedAt": "2016-05-04T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2016-05-01",
+    "value": 51.3,
+    "releasedAt": "2016-06-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2016-06-01",
+    "value": 51.4,
+    "releasedAt": "2016-07-06T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2016-07-01",
+    "value": 51.4,
+    "releasedAt": "2016-08-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2016-08-01",
+    "value": 51.0,
+    "releasedAt": "2016-09-02T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2016-09-01",
+    "value": 52.3,
+    "releasedAt": "2016-10-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2016-10-01",
+    "value": 54.8,
+    "releasedAt": "2016-11-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2016-11-01",
+    "value": 54.6,
+    "releasedAt": "2016-12-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2016-12-01",
+    "value": 53.9,
+    "releasedAt": "2017-01-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2017-01-01",
+    "value": 55.6,
+    "releasedAt": "2017-02-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=5"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2017-02-01",
+    "value": 53.8,
+    "releasedAt": "2017-03-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2017-03-01",
+    "value": 52.8,
+    "releasedAt": "2017-04-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2017-04-01",
+    "value": 53.1,
+    "releasedAt": "2017-05-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2017-05-01",
+    "value": 53.6,
+    "releasedAt": "2017-06-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2017-06-01",
+    "value": 54.2,
+    "releasedAt": "2017-07-06T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2017-07-01",
+    "value": 54.7,
+    "releasedAt": "2017-08-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2017-08-01",
+    "value": 56.0,
+    "releasedAt": "2017-09-06T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2017-09-01",
+    "value": 55.3,
+    "releasedAt": "2017-10-04T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2017-10-01",
+    "value": 55.3,
+    "releasedAt": "2017-11-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2017-11-01",
+    "value": 54.5,
+    "releasedAt": "2017-12-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2017-12-01",
+    "value": 53.7,
+    "releasedAt": "2018-01-04T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2018-01-01",
+    "value": 53.3,
+    "releasedAt": "2018-02-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2018-02-01",
+    "value": 55.9,
+    "releasedAt": "2018-03-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2018-03-01",
+    "value": 54.0,
+    "releasedAt": "2018-04-04T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2018-04-01",
+    "value": 54.6,
+    "releasedAt": "2018-05-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2018-05-01",
+    "value": 56.8,
+    "releasedAt": "2018-06-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2018-06-01",
+    "value": 56.5,
+    "releasedAt": "2018-07-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2018-07-01",
+    "value": 56.0,
+    "releasedAt": "2018-08-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2018-08-01",
+    "value": 54.8,
+    "releasedAt": "2018-09-06T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2018-09-01",
+    "value": 53.5,
+    "releasedAt": "2018-10-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2018-10-01",
+    "value": 54.8,
+    "releasedAt": "2018-11-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2018-11-01",
+    "value": 54.7,
+    "releasedAt": "2018-12-06T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2018-12-01",
+    "value": 54.4,
+    "releasedAt": "2019-01-04T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2019-01-01",
+    "value": 54.2,
+    "releasedAt": "2019-02-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2019-02-01",
+    "value": 56.0,
+    "releasedAt": "2019-03-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=4"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2019-03-01",
+    "value": 55.3,
+    "releasedAt": "2019-04-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2019-04-01",
+    "value": 53.0,
+    "releasedAt": "2019-05-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2019-05-01",
+    "value": 50.9,
+    "releasedAt": "2019-06-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2019-06-01",
+    "value": 51.5,
+    "releasedAt": "2019-07-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2019-07-01",
+    "value": 53.0,
+    "releasedAt": "2019-08-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2019-08-01",
+    "value": 50.7,
+    "releasedAt": "2019-09-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2019-09-01",
+    "value": 50.9,
+    "releasedAt": "2019-10-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2019-10-01",
+    "value": 50.6,
+    "releasedAt": "2019-11-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2019-11-01",
+    "value": 51.6,
+    "releasedAt": "2019-12-04T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2019-12-01",
+    "value": 52.8,
+    "releasedAt": "2020-01-06T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2020-01-01",
+    "value": 53.4,
+    "releasedAt": "2020-02-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2020-02-01",
+    "value": 49.4,
+    "releasedAt": "2020-03-04T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2020-03-01",
+    "value": 39.8,
+    "releasedAt": "2020-04-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2020-04-01",
+    "value": 26.7,
+    "releasedAt": "2020-05-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2020-05-01",
+    "value": 37.5,
+    "releasedAt": "2020-06-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2020-06-01",
+    "value": 47.9,
+    "releasedAt": "2020-07-06T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2020-07-01",
+    "value": 50.0,
+    "releasedAt": "2020-08-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2020-08-01",
+    "value": 55.0,
+    "releasedAt": "2020-09-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2020-09-01",
+    "value": 54.6,
+    "releasedAt": "2020-10-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2020-10-01",
+    "value": 56.9,
+    "releasedAt": "2020-11-04T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2020-11-01",
+    "value": 58.4,
+    "releasedAt": "2020-12-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2020-12-01",
+    "value": 54.8,
+    "releasedAt": "2021-01-06T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2021-01-01",
+    "value": 58.3,
+    "releasedAt": "2021-02-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2021-02-01",
+    "value": 59.8,
+    "releasedAt": "2021-03-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2021-03-01",
+    "value": 60.4,
+    "releasedAt": "2021-04-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=3"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2021-04-01",
+    "value": 64.7,
+    "releasedAt": "2021-05-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2021-05-01",
+    "value": 70.4,
+    "releasedAt": "2021-06-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2021-06-01",
+    "value": 64.6,
+    "releasedAt": "2021-07-06T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2021-07-01",
+    "value": 59.9,
+    "releasedAt": "2021-08-04T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2021-08-01",
+    "value": 55.1,
+    "releasedAt": "2021-09-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2021-09-01",
+    "value": 54.9,
+    "releasedAt": "2021-10-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2021-10-01",
+    "value": 58.7,
+    "releasedAt": "2021-11-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2021-11-01",
+    "value": 58.0,
+    "releasedAt": "2021-12-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2021-12-01",
+    "value": 57.6,
+    "releasedAt": "2022-01-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2022-01-01",
+    "value": 51.2,
+    "releasedAt": "2022-02-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2022-02-01",
+    "value": 56.5,
+    "releasedAt": "2022-03-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2022-03-01",
+    "value": 58.0,
+    "releasedAt": "2022-04-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2022-04-01",
+    "value": 55.6,
+    "releasedAt": "2022-05-04T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2022-05-01",
+    "value": 53.4,
+    "releasedAt": "2022-06-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2022-06-01",
+    "value": 52.7,
+    "releasedAt": "2022-07-06T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2022-07-01",
+    "value": 47.3,
+    "releasedAt": "2022-08-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2022-08-01",
+    "value": 43.7,
+    "releasedAt": "2022-09-06T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2022-09-01",
+    "value": 49.3,
+    "releasedAt": "2022-10-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2022-10-01",
+    "value": 47.8,
+    "releasedAt": "2022-11-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2022-11-01",
+    "value": 46.2,
+    "releasedAt": "2022-12-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2022-12-01",
+    "value": 44.7,
+    "releasedAt": "2023-01-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2023-01-01",
+    "value": 46.8,
+    "releasedAt": "2023-02-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2023-02-01",
+    "value": 50.6,
+    "releasedAt": "2023-03-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2023-03-01",
+    "value": 52.6,
+    "releasedAt": "2023-04-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2023-04-01",
+    "value": 53.6,
+    "releasedAt": "2023-05-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi/history?page=2"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2023-05-01",
+    "value": 54.9,
+    "releasedAt": "2023-06-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2023-06-01",
+    "value": 54.4,
+    "releasedAt": "2023-07-06T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2023-07-01",
+    "value": 52.3,
+    "releasedAt": "2023-08-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2023-08-01",
+    "value": 50.5,
+    "releasedAt": "2023-09-06T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2023-09-01",
+    "value": 50.1,
+    "releasedAt": "2023-10-04T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2023-10-01",
+    "value": 50.6,
+    "releasedAt": "2023-11-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2023-11-01",
+    "value": 50.8,
+    "releasedAt": "2023-12-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2023-12-01",
+    "value": 51.4,
+    "releasedAt": "2024-01-04T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2024-01-01",
+    "value": 52.5,
+    "releasedAt": "2024-02-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2024-02-01",
+    "value": 52.3,
+    "releasedAt": "2024-03-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2024-03-01",
+    "value": 51.7,
+    "releasedAt": "2024-04-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2024-04-01",
+    "value": 51.3,
+    "releasedAt": "2024-05-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2024-05-01",
+    "value": 54.8,
+    "releasedAt": "2024-06-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2024-06-01",
+    "value": 55.3,
+    "releasedAt": "2024-07-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2024-07-01",
+    "value": 55.0,
+    "releasedAt": "2024-08-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2024-08-01",
+    "value": 55.7,
+    "releasedAt": "2024-09-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2024-09-01",
+    "value": 55.2,
+    "releasedAt": "2024-10-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2024-10-01",
+    "value": 55.0,
+    "releasedAt": "2024-11-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2024-11-01",
+    "value": 56.1,
+    "releasedAt": "2024-12-04T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2024-12-01",
+    "value": 56.8,
+    "releasedAt": "2025-01-06T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2025-01-01",
+    "value": 52.9,
+    "releasedAt": "2025-02-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2025-02-01",
+    "value": 51.0,
+    "releasedAt": "2025-03-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2025-03-01",
+    "value": 54.4,
+    "releasedAt": "2025-04-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2025-04-01",
+    "value": 50.8,
+    "releasedAt": "2025-05-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2025-05-01",
+    "value": 53.7,
+    "releasedAt": "2025-06-04T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2025-06-01",
+    "value": 52.9,
+    "releasedAt": "2025-07-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2025-07-01",
+    "value": 55.7,
+    "releasedAt": "2025-08-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2025-08-01",
+    "value": 54.5,
+    "releasedAt": "2025-09-04T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2025-09-01",
+    "value": 54.2,
+    "releasedAt": "2025-10-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2025-10-01",
+    "value": 54.8,
+    "releasedAt": "2025-11-05T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2025-11-01",
+    "value": 54.1,
+    "releasedAt": "2025-12-03T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2025-12-01",
+    "value": 52.5,
+    "releasedAt": "2026-01-06T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2026-01-01",
+    "value": 52.7,
+    "releasedAt": "2026-02-04T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2026-02-01",
+    "value": 51.7,
+    "releasedAt": "2026-03-04T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2026-03-01",
+    "value": 49.8,
+    "releasedAt": "2026-04-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2026-04-01",
+    "value": 51.0,
+    "releasedAt": "2026-05-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2026-05-01",
+    "value": 50.7,
+    "releasedAt": "2026-06-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2026-06-01",
+    "value": 51.2,
+    "releasedAt": "2026-07-06T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2026-07-01",
+    "value": 54.6,
+    "releasedAt": "2026-08-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2026-08-01",
+    "value": 56.5,
+    "releasedAt": "2026-09-03T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2026-09-01",
+    "value": 58.8,
+    "releasedAt": "2026-10-05T13:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  },
+  {
+    "metricId": "us-sp-global-services-pmi",
+    "periodDate": "2026-10-01",
+    "value": 58.8,
+    "releasedAt": "2026-11-04T14:45:00+00:00",
+    "sourceUrl": "https://www.mql5.com/en/economic-calendar/united-states/markit-services-pmi"
+  }
+]

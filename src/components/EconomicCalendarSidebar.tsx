@@ -7,6 +7,8 @@ import { formatLiveSourceLabel } from "@/lib/live-source-label";
 import { getClientJsonCache, refreshClientJson } from "@/lib/client-json-cache";
 import { formatClaimsCount } from "@/lib/claims-display";
 import { formatLaborChange, isLaborChangeMetric } from "@/lib/labor-period-change";
+import { NfpPredictionRow } from './NfpPredictionRow';
+import type { NfpCalendarPrediction } from '../lib/nfp-calendar-prediction';
 
 type CalendarEvent = {
   metricId: string;
@@ -34,6 +36,7 @@ type CalendarEvent = {
 };
 
 type CalendarPayload = {
+  nfpPrediction?: NfpCalendarPrediction | null;
   today: string;
   weekStart: string;
   weekEnd: string;
@@ -110,6 +113,16 @@ function formatValue(value: number | null, unit: string) {
 }
 
 function formatCalendarValue(event: CalendarEvent, value: number | null, column: "previous" | "forecast" | "actual") {
+  // ADP publishes the month-over-month job change directly. Unlike payroll
+  // level series, its calendar values must not be differenced a second time.
+  if (event.metricId === "us-adp-change") {
+    return formatLaborChange(value, { id: event.metricId, unit: event.unit });
+  }
+  // Participation is a published rate; the dashboard shows its level, not a
+  // month-over-month point change.
+  if (event.metricId === "us-participation") {
+    return formatValue(value, event.unit);
+  }
   if (isLaborChangeMetric(event.metricId)) {
     const change = column === "previous"
       ? event.previousChange
@@ -385,6 +398,7 @@ export function EconomicCalendarSidebar({ onReleaseSelect, active = true }: { ac
       ) : (
         <>
           {tab !== "all" && <div className="release-diary-window-note">{tab === "upcoming" ? "Today and next 7 days" : "Last 7 days · Published releases"}</div>}
+          {tab==='upcoming'&&(country==='ALL'||country==='US')&&payload?.nfpPrediction&&<NfpPredictionRow prediction={payload.nfpPrediction}/>}
           {tab === "all"
             ? <AllMetricsDiary events={allMetricEvents} onSelect={onReleaseSelect} emptyText={emptyText} />
             : <CalendarDiary groups={diaryGroups} onSelect={onReleaseSelect} emptyText={emptyText} />}

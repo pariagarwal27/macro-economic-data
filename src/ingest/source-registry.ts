@@ -1,3 +1,4 @@
+import { PMI_METRIC_IDS } from "./pmi-official";
 import { METRICS } from "@/catalog/metrics";
 import { LIVE_MAP } from "@/catalog/live-map";
 import { UK_RETAIL_RELEASE_IDS } from "@/lib/uk-retail";
@@ -9,7 +10,8 @@ export type AdapterName =
   | "lseg"
   | "pipeline"
   | "philadelphia"
-  | "ism";
+  | "ism"
+  | "pmi";
 
 export type MetricSourceConfig = {
   metricId: string;
@@ -37,10 +39,14 @@ const EXCLUDED_FROM_DASHBOARD_RELEASE_POLLING = new Set([
 
 // Authoritative LSEG routes supplied for the project. The 15 PCE-family
 // routes are deliberately excluded from this array and are routed to BEA.
-// PMI series use LSEG Economic Indicators in the local runtime.
+// PMI release polling uses public ISM and S&P Global reports.
 const OFFICIAL_US_LABOR_METRICS = new Set(METRICS.filter(metric =>
-  metric.id.startsWith("us-jolts-") || ["us-unemployment", "us-ahe", "us-ahe-mom"].includes(metric.id)
+  metric.id.startsWith("us-jolts-") ||
+  (metric.releaseName === "Employment Situation" &&
+    (LIVE_MAP[metric.id]?.provider === "bls" || metric.source === 'bls')) ||
+  ["us-unemployment", "us-ahe", "us-ahe-mom"].includes(metric.id)
 ).map(metric => metric.id));
+const OFFICIAL_EA_RETAIL_METRICS = new Set(["ea-retail-sales", "ea-retail-sales-mom"]);
 
 const OFFICIAL_UK_ONS_METRICS = new Set([
   ...UK_LABOUR_COMPONENT_IDS,
@@ -107,6 +113,8 @@ const LSEG: MetricSourceConfig[] = [
   ["ea-retail-sales-mom","EURSL=ECI"],
 ].filter(([metricId]) =>
   !OFFICIAL_US_LABOR_METRICS.has(metricId) &&
+  !OFFICIAL_EA_RETAIL_METRICS.has(metricId) &&
+  metricId !== 'us-umich-sentiment' &&
   !OFFICIAL_UK_ONS_METRICS.has(metricId) &&
   METRICS.find((metric) => metric.id === metricId)?.source !== "census"
 ).map(([metricId, sourceId]) => ({
@@ -198,7 +206,7 @@ const ISM_COMPONENTS: MetricSourceConfig[] = [
 }));
 
 export const SOURCE_REGISTRY: MetricSourceConfig[] = [
-  ...LSEG.filter((x) => !EXCLUDED_FROM_DASHBOARD_RELEASE_POLLING.has(x.metricId)).map((x) => ({
+  ...LSEG.filter((x) => !PMI_METRIC_IDS.includes(x.metricId as typeof PMI_METRIC_IDS[number]) && !EXCLUDED_FROM_DASHBOARD_RELEASE_POLLING.has(x.metricId)).map((x) => ({
     ...x,
     releaseStrategy: "scheduled-poll" as const,
     pollSeconds: 5,
@@ -207,6 +215,13 @@ export const SOURCE_REGISTRY: MetricSourceConfig[] = [
   ...UMICH_EXPECTATIONS,
   ...CATALOG_FALLBACK,
   ...ISM_COMPONENTS,
+  ...PMI_METRIC_IDS.map(metricId => ({
+    metricId, adapter: "pmi" as const,
+    source: (metricId.startsWith("us-ism-") ? "ism" : "spglobal") as "ism" | "spglobal",
+    sourceId: metricId,
+    releaseStrategy: "scheduled-poll" as const, pollSeconds: 30,
+    notes: metricId.startsWith("us-ism-") ? "Official ISM reports" : "Official S&P Global PMI releases",
+  })),
 ];
 
 export const SOURCE_REGISTRY_MAP = new Map(
@@ -226,6 +241,11 @@ export function getSourceConfig(metricId: string) {
     releaseStrategy: "release-day-poll" as const,
     pollSeconds: 15,
     notes: "Official Census MARTS retail series; refresh components with the headline release.",
+  };
+  if (metricId === 'us-umich-sentiment') return {
+    metricId, adapter: 'pipeline' as const, source: 'umich', sourceId: 'UMCSENT',
+    releaseStrategy: 'release-day-poll' as const, pollSeconds: 15,
+    notes: 'Official University of Michigan release page',
   };
   // These chart measures are one ONS release family, including the legacy
   // headline MoM alias that otherwise routes to a separate LSEG feed.

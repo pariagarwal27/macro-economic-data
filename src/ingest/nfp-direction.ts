@@ -1,9 +1,11 @@
+import { capturedNfpInputs, initializeNfpCapture } from "./nfp-capture";
+import { initializeNfpInputHistory,readNfpInputHistory } from './nfp-input-history';
+import { nfpCutoff } from '../lib/nfp-input-contract';
+import { refreshOfficialNfpDocuments } from './nfp-official-document';
 import { createHash } from "node:crypto";
 import { and, asc, desc, eq, inArray, lte } from "drizzle-orm";
 import { executeSql, getDb } from "@/db";
-import { calendarEvents, nfpDirectionRuns, observations, releases } from "@/db/schema";
-import { mergeNfpStoredHistory } from "@/lib/nfp-stored-history";
-import { getEconomicCalendarRows } from "@/lib/economic-calendar-db";
+import { calendarEvents, nfpDirectionRuns } from "@/db/schema";
 import {
   NFP_MODEL_ID,
   NFP_MODEL_HASH,
@@ -13,15 +15,10 @@ import {
 } from "@/lib/nfp-direction-live-model";
 import { isNfpForecastWindow, type NfpCalendarEvent, type NfpModelRelease } from "@/lib/nfp-live-model";
 import { getNextNfpForecastWindow } from "@/ingest/nfp-forecast";
+import { predictNfpNumber, NFP_NUMERIC_HASH } from '../lib/nfp-numeric-model';
+import {saveUpdatedNfpRun} from './nfp-updated-runs';
+import {assessNfpForecastQuality,NFP_PUBLICATION_POLICY_VERSION} from '../lib/nfp-forecast-quality';
 
-const SOURCE_METRICS = [
-  "us-nfp", "us-adp-change", "us-initial-claims", "us-continuing-claims",
-  "us-jolts-openings", "us-jolts-hires", "us-jolts-hires-level", "us-jolts-quits",
-  "us-jolts-quits-level", "us-jolts-layoffs", "us-jolts-layoffs-level",
-  "us-jolts-total-separations-rate", "us-jolts-total-separations", "us-payrolls-level",
-  "us-temp-help", "us-private-payrolls", "us-avg-workweek", "us-ism-manufacturing-pmi",
-  "us-ism-services-pmi", "us-ism-manufacturing-employment", "us-ism-services-employment",
-] as const;
 const CONSENSUS_METRICS = ["us-nfp", "us-adp-change"] as const;
 const MODEL_ID = NFP_MODEL_ID;
 
@@ -62,12 +59,14 @@ async function ensureNfpDirectionSchema() {
   await directionSchemaReady;
 }
 
-function snapshotHash(snapshot: NfpDirectionSnapshot, releasesInput: NfpModelRelease[], events: NfpCalendarEvent[]) {
+function snapshotHash(snapshot: NfpDirectionSnapshot, releasesInput: NfpModelRelease[], events: NfpCalendarEvent[], adpIndustry: Awaited<ReturnType<typeof capturedNfpInputs>>["adpIndustry"]) {
   return createHash("sha256").update(JSON.stringify({
     targetMonth: snapshot.targetMonth,
     releaseAt: snapshot.releaseAt,
     model: snapshot.model,
     modelHash: NFP_MODEL_HASH,
+    numericModelHash: NFP_NUMERIC_HASH,
+    publicationPolicy:NFP_PUBLICATION_POLICY_VERSION,
     status: snapshot.status,
     consensus: snapshot.consensus,
     probabilityAbove: snapshot.probabilityAbove,
@@ -76,16 +75,16 @@ function snapshotHash(snapshot: NfpDirectionSnapshot, releasesInput: NfpModelRel
     inputs: snapshot.inputs,
     releases: releasesInput,
     events,
+    adpIndustry,
   })).digest("hex");
 }
 
 /** Record a shadow direction signal during the week before the scheduled NFP release. */
-export async function refreshNfpDirection(now = new Date()) {
-  const readiness = nfpDirectionReadiness();
-  if (!readiness.shadowAllowed) return { active: false, reason: readiness.reason };
-  if (!readiness.verifiedInputsReady) return { active: false, reason: readiness.reason };
-  await ensureNfpDirectionSchema();
-
+export async function refreshNfpDirection(asOf?: Date,inputMode:'frozen'|'updated-pre-release'='frozen') {
+  const updated=inputMode==='updated-pre-release';
+  let now = asOf ?? new Date();
+  await initializeNfpInputHistory();
+  await initializeNfpCapture();
   const window = await getNextNfpForecastWindow(now);
   if (!window) return { active: false, reason: "No upcoming NFP release is scheduled." };
   if (!isNfpForecastWindow(window.releaseAt, now)) {
@@ -93,33 +92,24 @@ export async function refreshNfpDirection(now = new Date()) {
   }
   const targetMonth = window.targetMonth;
   if (!targetMonth) return { active: false, reason: "Could not determine the payroll target month.", releaseAt: window.releaseAt };
+  const sourceCapture=!asOf&&Date.now()<Date.parse(updated?window.releaseAt:nfpCutoff(window.releaseAt))
+    ?await refreshOfficialNfpDocuments(targetMonth):null;
+
+  let captured = await capturedNfpInputs(targetMonth, window.releaseAt, now,updated);
+  if (!asOf) {
+    // Captures made during this pass are only eligible for a snapshot created
+    // after their recorded capture time. Re-read once with that later timestamp.
+    now = new Date();
+    captured = await capturedNfpInputs(targetMonth, window.releaseAt, now,updated);
+  }
+  const readiness = nfpDirectionReadiness();
+  if (!readiness.shadowAllowed) return { active: false, reason: readiness.reason };
+  await ensureNfpDirectionSchema();
 
   const db = getDb();
-  const storedReleases = await db.select({
-    metricId: releases.metricId,
-    periodDate: releases.periodDate,
-    releasedAt: releases.releasedAt,
-    value: releases.value,
-    expectedValue: releases.expectedValue,
-  }).from(releases).where(and(
-    inArray(releases.metricId, [...SOURCE_METRICS]),
-    lte(releases.releasedAt, now.toISOString()),
-    lte(releases.releasedAt, window.releaseAt),
-  )).orderBy(asc(releases.releasedAt)) as NfpModelRelease[];
-
-  const storedObservations = await db.select({
-    metricId: observations.metricId,
-    periodDate: observations.date,
-    releasedAt: observations.releasedAt,
-    value: observations.value,
-  }).from(observations).where(and(
-    inArray(observations.metricId, [...SOURCE_METRICS]),
-    eq(observations.isLatest, true),
-    lte(observations.releasedAt, now.toISOString()),
-    lte(observations.releasedAt, window.releaseAt),
-  )).orderBy(desc(observations.releasedAt));
-  const releaseRows = mergeNfpStoredHistory(storedReleases,
-    storedObservations.filter((row): row is typeof row & { releasedAt: string } => row.releasedAt != null), now.toISOString());
+  const releaseRows = await readNfpInputHistory(updated?now.toISOString():nfpCutoff(window.releaseAt,now.toISOString()));
+  if(updated&&releaseRows.some(r=>r.metricId==='us-nfp'&&r.periodDate.slice(0,7)===targetMonth))
+    return {active:false,reason:'Target NFP result is already present; forecast closed.'};
 
   const events = await db.select({
     metricId: calendarEvents.metricId,
@@ -129,25 +119,44 @@ export async function refreshNfpDirection(now = new Date()) {
     importedAt: calendarEvents.importedAt,
   }).from(calendarEvents).where(and(
     inArray(calendarEvents.metricId, [...CONSENSUS_METRICS]),
-    eq(calendarEvents.source, "investing"),
+    inArray(calendarEvents.source, ["investing","showmytrades"]),
     lte(calendarEvents.releasedAt, window.releaseAt),
   )).orderBy(asc(calendarEvents.releasedAt)) as NfpCalendarEvent[];
 
+  releaseRows.push(...captured.releases);
+  const priorCaptures=(await executeSql({sql:`SELECT * FROM nfp_consensus_capture WHERE release_at<?
+    ORDER BY imported_at DESC,captured_at DESC,rowid DESC`,args:[window.releaseAt]})).rows;
+  const chosen=new Set<string>();
+  const frozenPastEvents:NfpCalendarEvent[]=[];
+  for(const row of priorCaptures) {
+    const releaseAt=String(row.release_at),period=String(row.period),key=releaseAt+':'+period;
+    if(!/^\d{4}-\d{2}/.test(period)||chosen.has(key)
+      ||Date.parse(String(row.captured_at))>Date.parse(nfpCutoff(releaseAt)))continue;
+    chosen.add(key);frozenPastEvents.push({metricId:'us-nfp',source:String(row.source),releasedAt:releaseAt,
+      forecast:Number(row.forecast),importedAt:String(row.captured_at),periodDate:period});
+  }
+  const modelEvents = [...events.filter(event => event.metricId !== "us-nfp"),...frozenPastEvents,...captured.events];
   const snapshot = forecastNfpDirectionForRelease({
     targetMonth,
     releaseAt: window.releaseAt,
     asOf: now.toISOString(),
     releases: releaseRows,
-    calendarEvents: events,
+    calendarEvents: modelEvents,
+    adpIndustry: captured.adpIndustry,
+    inputMode,
   });
-  const eligibleEvents = events.filter(event => !event.importedAt || Date.parse(event.importedAt) <= now.getTime());
-  const inputHash = snapshotHash(snapshot, releaseRows, eligibleEvents);
+  const eligibleEvents = modelEvents.filter(event => !event.importedAt || Date.parse(event.importedAt) <= now.getTime());
+  const inputHash = snapshotHash(snapshot, releaseRows, eligibleEvents, captured.adpIndustry);
+  if(updated){
+    const saved=await saveUpdatedNfpRun(snapshot,inputHash,releaseRows,eligibleEvents);
+    return {active:true,inserted:saved.inserted,snapshot,sourceCapture};
+  }
   const prior = await db.select({ id: nfpDirectionRuns.id }).from(nfpDirectionRuns).where(and(
     eq(nfpDirectionRuns.targetMonth, targetMonth),
     eq(nfpDirectionRuns.modelId, MODEL_ID),
     eq(nfpDirectionRuns.inputHash, inputHash),
   )).limit(1);
-  if (prior.length) return { active: true, inserted: false, snapshot };
+  if (prior.length) return { active: true, inserted: false, snapshot, sourceCapture };
 
   try {
     await db.insert(nfpDirectionRuns).values({
@@ -165,11 +174,19 @@ export async function refreshNfpDirection(now = new Date()) {
       inputHash,
       inputsJson: JSON.stringify({
         modelHash: NFP_MODEL_HASH,
+        numericEstimate: snapshot.status==='experimental'&&snapshot.consensus!=null
+          ?predictNfpNumber(snapshot.inputs,snapshot.consensus):null,
+        forecastQuality:assessNfpForecastQuality(snapshot.inputs,snapshot.correctionTrace?.baseScore,
+          snapshot.status==='experimental'&&snapshot.consensus!=null?predictNfpNumber(snapshot.inputs,snapshot.consensus):null),
+        adpMissProbability: snapshot.adpMissProbability,
+        correctionApplied: snapshot.correctionApplied,
+        correctionTrace: snapshot.correctionTrace,
         features: snapshot.inputs,
         sourceReleaseCount: snapshot.sourceReleaseCount,
         releases: releaseRows,
         calendarEvents: eligibleEvents,
-        provenance: "experimental shadow: historical vintages and consensus cutoffs are conditional; latest stored observations may include revisions and source publication evidence is not fully verified",
+        adpIndustry: captured.adpIndustry,
+        provenance: "experimental shadow: ADP industry report is source-hashed and captured before the forecast cutoff; other historical vintages and predictor source publication evidence are not fully verified",
       }),
       createdAt: snapshot.asOf,
     });
@@ -180,14 +197,19 @@ export async function refreshNfpDirection(now = new Date()) {
       eq(nfpDirectionRuns.inputHash, inputHash),
     )).limit(1);
     if (!retry.length) throw error;
-    return { active: true, inserted: false, snapshot };
+    return { active: true, inserted: false, snapshot, sourceCapture };
   }
-  return { active: true, inserted: true, snapshot };
+  return { active: true, inserted: true, snapshot, sourceCapture };
+}
+
+/** Current-data sidebar scenario; the frozen forecast retains its original cutoff. */
+export function refreshNfpUpdatedForecast(asOf?:Date){
+  return refreshNfpDirection(asOf,'updated-pre-release');
 }
 
 export async function getLatestNfpDirection(targetMonth?: string): Promise<StoredNfpDirection | null> {
   const readiness=nfpDirectionReadiness();
-  if (!readiness.shadowAllowed || !readiness.verifiedInputsReady) return null;
+  if (!readiness.shadowAllowed) return null;
   await ensureNfpDirectionSchema();
   const db = getDb();
   const query = db.select({
@@ -217,5 +239,9 @@ export async function getLatestNfpDirection(targetMonth?: string): Promise<Store
   previousDay.setUTCDate(previousDay.getUTCDate() - 1);
   const isFinalDay = nyDate(new Date()) === previousDay.toISOString().slice(0, 10);
   const { inputsJson: _inputsJson, ...fields } = row;
-  return { ...fields, status: row.status as NfpDirectionSnapshot["status"], directionCall: row.directionCall as NfpDirectionSnapshot["directionCall"], isFinalDay };
+  const storedInputs=JSON.parse(row.inputsJson);
+  return { ...fields, status: row.status as NfpDirectionSnapshot["status"], directionCall: row.directionCall as NfpDirectionSnapshot["directionCall"],
+    adpMissProbability:storedInputs.adpMissProbability ?? null, correctionApplied:Boolean(storedInputs.correctionApplied),
+    correctionTrace:storedInputs.correctionTrace ?? null,
+    adpIndustry:storedInputs.adpIndustry ?? null, isFinalDay };
 }

@@ -1,0 +1,40 @@
+{
+  "archiveReports": 335,
+  "ledgerRows": 1603,
+  "preReleaseFeatureSelections": 335,
+  "all58CoverageBefore": {
+    "ism_services_employment_latest": 45,
+    "ism_services_employment_change": 44,
+    "ism_mfg_employment_latest": 58,
+    "ism_mfg_employment_change": 58
+  },
+  "all58CoverageAfter": {
+    "ism_services_employment_latest": 58,
+    "ism_services_employment_change": 58,
+    "ism_mfg_employment_latest": 58,
+    "ism_mfg_employment_change": 58
+  },
+  "nonIsmInputsUnchanged": true,
+  "novemberExcluded": true,
+  "archiveHashesMatch": true,
+  "databaseValuesMatch": true,
+  "allSourceTimesPass": true,
+  "repeatRunAddsZeroRows": true,
+  "incumbentMissCallsPreserved": true,
+  "remainingGap": "Pre-October 2012 original monthly reports were not recovered from the publisher archive; remaining older panel gaps stay missing. Published revisions are not backdated to fill them.",
+  "missingOriginalMonthlyReports2012OctTo2026Oct": {
+    "services": [
+      "2014-04",
+      "2015-07",
+      "2016-11",
+      "2017-03",
+      "2020-07"
+    ],
+    "manufacturing": [
+      "2013-02",
+      "2014-04",
+      "2015-07",
+      "2016-10"
+    ]
+  }
+}

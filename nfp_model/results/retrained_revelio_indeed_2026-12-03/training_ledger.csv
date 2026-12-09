@@ -1,0 +1,233 @@
+month,variant,training_n,indeed_training_n,revelio_training_n,used_added_features
+2021-12,baseline,120,23,0,[]
+2021-12,plus_indeed,120,23,0,[]
+2021-12,plus_revelio,120,23,0,[]
+2021-12,plus_both,120,23,0,[]
+2022-01,baseline,120,24,0,[]
+2022-01,plus_indeed,120,24,0,[]
+2022-01,plus_revelio,120,24,0,[]
+2022-01,plus_both,120,24,0,[]
+2022-02,baseline,120,25,0,[]
+2022-02,plus_indeed,120,25,0,[]
+2022-02,plus_revelio,120,25,0,[]
+2022-02,plus_both,120,25,0,[]
+2022-03,baseline,120,26,0,[]
+2022-03,plus_indeed,120,26,0,[]
+2022-03,plus_revelio,120,26,0,[]
+2022-03,plus_both,120,26,0,[]
+2022-04,baseline,120,27,0,[]
+2022-04,plus_indeed,120,27,0,[]
+2022-04,plus_revelio,120,27,0,[]
+2022-04,plus_both,120,27,0,[]
+2022-05,baseline,120,28,0,[]
+2022-05,plus_indeed,120,28,0,[]
+2022-05,plus_revelio,120,28,0,[]
+2022-05,plus_both,120,28,0,[]
+2022-06,baseline,120,29,0,[]
+2022-06,plus_indeed,120,29,0,[]
+2022-06,plus_revelio,120,29,0,[]
+2022-06,plus_both,120,29,0,[]
+2022-07,baseline,120,30,0,[]
+2022-07,plus_indeed,120,30,0,['indeed_latest_index_revised']
+2022-07,plus_revelio,120,30,0,[]
+2022-07,plus_both,120,30,0,['indeed_latest_index_revised']
+2022-08,baseline,120,31,0,[]
+2022-08,plus_indeed,120,31,0,[]
+2022-08,plus_revelio,120,31,0,[]
+2022-08,plus_both,120,31,0,[]
+2022-09,baseline,120,32,0,[]
+2022-09,plus_indeed,120,32,0,['indeed_reference_week_avg_revised']
+2022-09,plus_revelio,120,32,0,[]
+2022-09,plus_both,120,32,0,['indeed_reference_week_avg_revised']
+2022-10,baseline,120,33,0,[]
+2022-10,plus_indeed,120,33,0,[]
+2022-10,plus_revelio,120,33,0,[]
+2022-10,plus_both,120,33,0,[]
+2022-11,baseline,120,34,0,[]
+2022-11,plus_indeed,120,34,0,['indeed_latest_index_revised']
+2022-11,plus_revelio,120,34,0,[]
+2022-11,plus_both,120,34,0,['indeed_latest_index_revised']
+2022-12,baseline,120,35,0,[]
+2022-12,plus_indeed,120,35,0,[]
+2022-12,plus_revelio,120,35,0,[]
+2022-12,plus_both,120,35,0,[]
+2023-01,baseline,120,36,0,[]
+2023-01,plus_indeed,120,36,0,[]
+2023-01,plus_revelio,120,36,0,[]
+2023-01,plus_both,120,36,0,[]
+2023-02,baseline,120,37,0,[]
+2023-02,plus_indeed,120,37,0,['indeed_latest_index_revised']
+2023-02,plus_revelio,120,37,0,[]
+2023-02,plus_both,120,37,0,['indeed_latest_index_revised']
+2023-03,baseline,120,38,0,[]
+2023-03,plus_indeed,120,38,0,[]
+2023-03,plus_revelio,120,38,0,[]
+2023-03,plus_both,120,38,0,[]
+2023-04,baseline,120,39,0,[]
+2023-04,plus_indeed,120,39,0,[]
+2023-04,plus_revelio,120,39,0,[]
+2023-04,plus_both,120,39,0,[]
+2023-05,baseline,120,40,0,[]
+2023-05,plus_indeed,120,40,0,[]
+2023-05,plus_revelio,120,40,0,[]
+2023-05,plus_both,120,40,0,[]
+2023-06,baseline,120,41,0,[]
+2023-06,plus_indeed,120,41,0,[]
+2023-06,plus_revelio,120,41,0,[]
+2023-06,plus_both,120,41,0,[]
+2023-07,baseline,120,42,0,[]
+2023-07,plus_indeed,120,42,0,['indeed_latest_index_revised']
+2023-07,plus_revelio,120,42,0,[]
+2023-07,plus_both,120,42,0,['indeed_latest_index_revised']
+2023-08,baseline,120,43,0,[]
+2023-08,plus_indeed,120,43,0,"['indeed_latest_index_revised', 'indeed_latest_28d_change_revised']"
+2023-08,plus_revelio,120,43,0,[]
+2023-08,plus_both,120,43,0,"['indeed_latest_index_revised', 'indeed_latest_28d_change_revised']"
+2023-09,baseline,120,44,0,[]
+2023-09,plus_indeed,120,44,0,[]
+2023-09,plus_revelio,120,44,0,[]
+2023-09,plus_both,120,44,0,[]
+2023-10,baseline,120,45,0,[]
+2023-10,plus_indeed,120,45,0,[]
+2023-10,plus_revelio,120,45,0,[]
+2023-10,plus_both,120,45,0,[]
+2023-11,baseline,120,46,0,[]
+2023-11,plus_indeed,120,46,0,['indeed_latest_28d_change_revised']
+2023-11,plus_revelio,120,46,0,[]
+2023-11,plus_both,120,46,0,['indeed_latest_28d_change_revised']
+2023-12,baseline,120,47,0,[]
+2023-12,plus_indeed,120,47,0,"['indeed_reference_week_avg_revised', 'indeed_previous_reference_week_avg_revised', 'indeed_latest_28d_change_revised']"
+2023-12,plus_revelio,120,47,0,[]
+2023-12,plus_both,120,47,0,"['indeed_reference_week_avg_revised', 'indeed_previous_reference_week_avg_revised', 'indeed_latest_28d_change_revised']"
+2024-01,baseline,120,48,0,[]
+2024-01,plus_indeed,120,48,0,"['indeed_latest_index_revised', 'indeed_latest_28d_change_revised']"
+2024-01,plus_revelio,120,48,0,[]
+2024-01,plus_both,120,48,0,"['indeed_latest_index_revised', 'indeed_latest_28d_change_revised']"
+2024-02,baseline,120,49,0,[]
+2024-02,plus_indeed,120,49,0,['indeed_latest_index_revised']
+2024-02,plus_revelio,120,49,0,[]
+2024-02,plus_both,120,49,0,['indeed_latest_index_revised']
+2024-03,baseline,120,50,0,[]
+2024-03,plus_indeed,120,50,0,"['indeed_reference_week_avg_revised', 'indeed_latest_index_revised', 'indeed_month_avg_change_revised']"
+2024-03,plus_revelio,120,50,0,[]
+2024-03,plus_both,120,50,0,"['indeed_reference_week_avg_revised', 'indeed_latest_index_revised', 'indeed_month_avg_change_revised']"
+2024-04,baseline,120,51,0,[]
+2024-04,plus_indeed,120,51,0,"['indeed_reference_week_avg_revised', 'indeed_latest_28d_change_revised']"
+2024-04,plus_revelio,120,51,0,[]
+2024-04,plus_both,120,51,0,"['indeed_reference_week_avg_revised', 'indeed_latest_28d_change_revised']"
+2024-05,baseline,120,52,0,[]
+2024-05,plus_indeed,120,52,0,"['indeed_reference_week_avg_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised']"
+2024-05,plus_revelio,120,52,0,[]
+2024-05,plus_both,120,52,0,"['indeed_reference_week_avg_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised']"
+2024-06,baseline,120,53,0,[]
+2024-06,plus_indeed,120,53,0,"['indeed_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2024-06,plus_revelio,120,53,0,[]
+2024-06,plus_both,120,53,0,"['indeed_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2024-07,baseline,120,54,0,[]
+2024-07,plus_indeed,120,54,0,"['indeed_reference_week_avg_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2024-07,plus_revelio,120,54,0,[]
+2024-07,plus_both,120,54,0,"['indeed_reference_week_avg_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2024-08,baseline,120,55,0,[]
+2024-08,plus_indeed,120,55,0,"['indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_target_month_avg_revised', 'indeed_month_avg_change_revised']"
+2024-08,plus_revelio,120,55,0,[]
+2024-08,plus_both,120,55,0,"['indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_target_month_avg_revised', 'indeed_month_avg_change_revised']"
+2024-09,baseline,120,56,0,[]
+2024-09,plus_indeed,120,56,0,"['indeed_reference_week_avg_revised', 'indeed_latest_index_revised']"
+2024-09,plus_revelio,120,56,0,[]
+2024-09,plus_both,120,56,0,"['indeed_reference_week_avg_revised', 'indeed_latest_index_revised']"
+2024-10,baseline,120,57,0,[]
+2024-10,plus_indeed,120,57,0,"['indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_month_avg_change_revised']"
+2024-10,plus_revelio,120,57,0,[]
+2024-10,plus_both,120,57,0,"['indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_month_avg_change_revised']"
+2024-11,baseline,120,58,0,[]
+2024-11,plus_indeed,120,58,0,"['indeed_reference_week_avg_revised', 'indeed_previous_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2024-11,plus_revelio,120,58,0,[]
+2024-11,plus_both,120,58,0,"['indeed_reference_week_avg_revised', 'indeed_previous_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2024-12,baseline,120,59,0,[]
+2024-12,plus_indeed,120,59,0,"['indeed_reference_week_avg_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2024-12,plus_revelio,120,59,0,[]
+2024-12,plus_both,120,59,0,"['indeed_reference_week_avg_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2025-01,baseline,120,60,0,[]
+2025-01,plus_indeed,120,60,0,"['indeed_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_28d_change_revised']"
+2025-01,plus_revelio,120,60,0,[]
+2025-01,plus_both,120,60,0,"['indeed_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_28d_change_revised']"
+2025-02,baseline,120,61,0,[]
+2025-02,plus_indeed,120,61,0,"['indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2025-02,plus_revelio,120,61,0,[]
+2025-02,plus_both,120,61,0,"['indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2025-03,baseline,120,62,0,[]
+2025-03,plus_indeed,120,62,0,"['indeed_previous_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2025-03,plus_revelio,120,62,0,[]
+2025-03,plus_both,120,62,0,"['indeed_previous_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2025-04,baseline,120,63,0,[]
+2025-04,plus_indeed,120,63,0,"['indeed_reference_week_avg_revised', 'indeed_previous_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2025-04,plus_revelio,120,63,0,[]
+2025-04,plus_both,120,63,0,"['indeed_reference_week_avg_revised', 'indeed_previous_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2025-05,baseline,120,64,0,[]
+2025-05,plus_indeed,120,64,0,"['indeed_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_target_month_avg_revised', 'indeed_month_avg_change_revised']"
+2025-05,plus_revelio,120,64,0,[]
+2025-05,plus_both,120,64,0,"['indeed_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_target_month_avg_revised', 'indeed_month_avg_change_revised']"
+2025-06,baseline,120,65,0,[]
+2025-06,plus_indeed,120,65,0,"['indeed_reference_week_avg_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2025-06,plus_revelio,120,65,0,[]
+2025-06,plus_both,120,65,0,"['indeed_reference_week_avg_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2025-07,baseline,120,66,0,[]
+2025-07,plus_indeed,120,66,0,"['indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2025-07,plus_revelio,120,66,0,[]
+2025-07,plus_both,120,66,0,"['indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2025-08,baseline,120,67,0,[]
+2025-08,plus_indeed,120,67,0,"['indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_month_avg_change_revised']"
+2025-08,plus_revelio,120,67,0,[]
+2025-08,plus_both,120,67,0,"['indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_month_avg_change_revised']"
+2025-09,baseline,120,68,0,[]
+2025-09,plus_indeed,120,68,0,"['indeed_reference_week_change_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2025-09,plus_revelio,120,68,0,[]
+2025-09,plus_both,120,68,0,"['indeed_reference_week_change_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2025-10,baseline,120,69,1,[]
+2025-10,plus_indeed,120,69,1,"['indeed_reference_week_change_revised', 'indeed_month_avg_change_revised']"
+2025-10,plus_revelio,120,69,1,[]
+2025-10,plus_both,120,69,1,"['indeed_reference_week_change_revised', 'indeed_month_avg_change_revised']"
+2025-11,baseline,120,69,1,[]
+2025-11,plus_indeed,120,69,1,"['indeed_reference_week_change_revised', 'indeed_month_avg_change_revised']"
+2025-11,plus_revelio,120,69,1,[]
+2025-11,plus_both,120,69,1,"['indeed_reference_week_change_revised', 'indeed_month_avg_change_revised']"
+2025-12,baseline,120,71,3,[]
+2025-12,plus_indeed,120,71,3,['indeed_reference_week_change_revised']
+2025-12,plus_revelio,120,71,3,[]
+2025-12,plus_both,120,71,3,['indeed_reference_week_change_revised']
+2026-01,baseline,120,72,4,[]
+2026-01,plus_indeed,120,72,4,"['indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_month_avg_change_revised']"
+2026-01,plus_revelio,120,72,4,[]
+2026-01,plus_both,120,72,4,"['indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_month_avg_change_revised']"
+2026-02,baseline,120,73,5,[]
+2026-02,plus_indeed,120,73,5,"['indeed_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2026-02,plus_revelio,120,73,5,[]
+2026-02,plus_both,120,73,5,"['indeed_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2026-03,baseline,120,74,6,[]
+2026-03,plus_indeed,120,74,6,"['indeed_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2026-03,plus_revelio,120,74,6,[]
+2026-03,plus_both,120,74,6,"['indeed_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_index_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2026-04,baseline,120,75,7,[]
+2026-04,plus_indeed,120,75,7,"['indeed_reference_week_change_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2026-04,plus_revelio,120,75,7,[]
+2026-04,plus_both,120,75,7,"['indeed_reference_week_change_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2026-05,baseline,120,76,8,[]
+2026-05,plus_indeed,120,76,8,"['indeed_reference_week_change_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2026-05,plus_revelio,120,76,8,[]
+2026-05,plus_both,120,76,8,"['indeed_reference_week_change_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2026-06,baseline,120,77,9,[]
+2026-06,plus_indeed,120,77,9,"['indeed_reference_week_change_revised', 'indeed_month_avg_change_revised']"
+2026-06,plus_revelio,120,77,9,[]
+2026-06,plus_both,120,77,9,"['indeed_reference_week_change_revised', 'indeed_month_avg_change_revised']"
+2026-07,baseline,120,78,10,[]
+2026-07,plus_indeed,120,78,10,"['indeed_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2026-07,plus_revelio,120,78,10,[]
+2026-07,plus_both,120,78,10,"['indeed_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2026-08,baseline,120,79,11,[]
+2026-08,plus_indeed,120,79,11,"['indeed_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2026-08,plus_revelio,120,79,11,[]
+2026-08,plus_both,120,79,11,"['indeed_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2026-09,baseline,120,80,12,[]
+2026-09,plus_indeed,120,80,12,"['indeed_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"
+2026-09,plus_revelio,120,80,12,[]
+2026-09,plus_both,120,80,12,"['indeed_reference_week_avg_revised', 'indeed_reference_week_change_revised', 'indeed_latest_28d_change_revised', 'indeed_month_avg_change_revised']"

@@ -358,7 +358,11 @@ def main():
     print("\n=== DATABASE LOAD ===\n")
 
     try:
-        ok, secs, output, err = run_script(LOAD_SCRIPT)
+        ok, secs, output, err = run_script(LOAD_SCRIPT, {
+            # Retry-only merges contain cached outputs from untouched sources.
+            # They must not undo an intervening hourly DMP schedule correction.
+            'CALENDAR_PRESERVE_DMP_SCHEDULES': '1' if retry_only and 'fetch_boe_calendar.py' not in fetchers_to_run else '0',
+        })
 
     except subprocess.TimeoutExpired:
         ok = False

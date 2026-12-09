@@ -50,14 +50,21 @@ export async function processFetchedRelease(input: {
   const forecast = scheduledAt ? await executeRead({
     sql: `SELECT forecast FROM calendar_events
       WHERE metric_id = ? AND forecast IS NOT NULL
+        AND source IN ('investing','showmytrades') AND julianday(imported_at)<=julianday(?)
         AND (period_date = ? OR period_date IS NULL)
         AND (julianday(released_at) = julianday(?)
              OR (length(?) = 10 AND substr(released_at, 1, 10) = ? AND period_date = ?))
       ORDER BY period_date IS NULL, imported_at DESC LIMIT 1`,
-    args: [input.metricId, input.result.periodDate, scheduledAt, scheduledAt, scheduledAt, input.result.periodDate],
+    args: [input.metricId,scheduledAt, input.result.periodDate, scheduledAt, scheduledAt, scheduledAt, input.result.periodDate],
   }) : null;
   const expectedValue = forecast?.rows[0]?.forecast;
-  const calendarConsensus = typeof expectedValue === "number"
+  const frozenForecast=scheduledAt?await executeRead({sql:`SELECT value FROM metric_event_consensus_history
+    WHERE metric_id=? AND (reference_period=? OR reference_period IS NULL)
+      AND julianday(release_at)=julianday(?) AND julianday(captured_at)<=julianday(release_at)
+    ORDER BY reference_period IS NULL,captured_at DESC,id DESC LIMIT 1`,
+    args:[input.metricId,input.result.periodDate,scheduledAt]}):null;
+  const frozenValue=frozenForecast?.rows[0]?.value;
+  const calendarConsensus = typeof frozenValue==='number'?frozenValue:typeof expectedValue === "number"
     ? investingForecastToMetricValue(input.metricId, expectedValue) : null;
 
   const metric = await db

@@ -60,9 +60,9 @@ SP_PATTERNS = {
     "uk-sp-global-manufacturing-pmi": re.compile(r"\bS&P Global UK Manufacturing PMI\b", re.I),
     "uk-sp-global-services-pmi": re.compile(r"\bS&P Global UK Services PMI\b", re.I),
     "uk-sp-global-composite-pmi": re.compile(r"\bS&P Global UK (?:Composite PMI|Composite Output PMI)\b", re.I),
-    "ea-sp-global-manufacturing-pmi": re.compile(r"\bS&P Global (?:Eurozone|Euro Area) Manufacturing PMI\b", re.I),
-    "ea-sp-global-services-pmi": re.compile(r"\bS&P Global (?:Eurozone|Euro Area) Services PMI\b", re.I),
-    "ea-sp-global-composite-pmi": re.compile(r"\bS&P Global (?:Eurozone|Euro Area) (?:Composite PMI|Composite Output PMI)\b", re.I),
+    "ea-sp-global-manufacturing-pmi": re.compile(r"\b(?:S&P Global|HCOB) (?:Eurozone|Euro Area) Manufacturing PMI\b", re.I),
+    "ea-sp-global-services-pmi": re.compile(r"\b(?:S&P Global|HCOB) (?:Eurozone|Euro Area) Services PMI\b", re.I),
+    "ea-sp-global-composite-pmi": re.compile(r"\b(?:S&P Global|HCOB) (?:Eurozone|Euro Area) (?:Composite PMI|Composite Output PMI)\b", re.I),
 }
 
 def fetch(url: str) -> str:
@@ -170,6 +170,26 @@ def parse_ism_nyfed(today: date | None = None) -> dict[str, dict]:
     return out
 
 
+def ism_announced_manufacturing_fallback(today: date | None = None) -> dict[str, dict]:
+    """Retain ISM's explicitly announced next report date if both calendars fail.
+
+    The November 2026 manufacturing report names the January 5, 2027
+    publication at 10:00 ET. This dated fallback expires after publication.
+    """
+    today = today or date.today()
+    release_date = date(2027, 1, 5)
+    if today > release_date:
+        return {}
+    source = "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
+    return {"us-ism-manufacturing-pmi": {
+        "next_release": release_date.isoformat(),
+        "next_release_at": combine_date_time(release_date, "10:00", "America/New_York"),
+        "status": "official_date",
+        "official_source": source,
+        "official_evidence": "ISM November 2026 manufacturing report explicitly announces its next publication for January 5, 2027 at 10:00 a.m. ET.",
+    }}
+
+
 def parse_sp() -> dict[str, dict]:
     html = fetch(SP_URL)
     soup = BeautifulSoup(html, "html.parser")
@@ -198,12 +218,14 @@ def parse_sp() -> dict[str, dict]:
         end = headings[index + 1].start() if index + 1 < len(headings) else len(text)
         for entry in entry_pattern.finditer(text[match.end():end]):
             utc_time, title = entry.group(1), " ".join(entry.group(2).split())
-            if "flash" in title.lower():
-                continue
             hour, minute = map(int, utc_time.split(":"))
             if hour > 23 or minute > 59:
                 continue
             matched = {metric_id for metric_id, pattern in SP_PATTERNS.items() if pattern.search(title)}
+            if "flash" in title.lower():
+                for prefix, region in (("us", r"US|United States"), ("uk", "UK"), ("ea", r"Eurozone|Euro Area")):
+                    if re.search(rf"\b(?:{region})\s+PMI\b", title, re.I):
+                        matched.update(metric_id for metric_id in METRICS if metric_id.startswith(f"{prefix}-sp-global-"))
             # The final Eurozone Composite release contains its Services
             # Business Activity index; UK Services includes Composite.
             if "ea-sp-global-composite-pmi" in matched:
@@ -238,6 +260,8 @@ def main():
     if len(ism) < 2:
         fallback = parse_ism_nyfed()
         for metric_id, item in fallback.items():
+            ism.setdefault(metric_id, item)
+        for metric_id, item in ism_announced_manufacturing_fallback().items():
             ism.setdefault(metric_id, item)
 
     try:

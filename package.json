@@ -3,6 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "nfp:worker": "tsx scripts/nfp-live-worker.ts",
+    "check:nfp-full-model": "node scripts/check-nfp-full-model.cjs",
     "dev": "tsx scripts/dev-all.ts",
     "build": "next build",
     "start": "next start",
@@ -12,6 +14,7 @@
     "backfill": "tsx scripts/ingest.ts backfill",
     "backfill:pce-card": "tsx scripts/backfill-pce-card.ts",
     "backfill:pmi": "tsx scripts/backfill-pmi.ts",
+    "backfill:ea-pmi": "py scripts/fetch-ea-sp-pmi-history.py && tsx scripts/import-ea-sp-pmi-history.ts",
     "refresh": "tsx scripts/ingest.ts refresh",
     "simulate:releases": "tsx scripts/simulate-release-updates.ts",
     "capture:investing": "tsx scripts/capture-investing-month.ts",
@@ -53,7 +56,8 @@
     "recharts": "^3.10.1",
     "tsx": "^4.23.15",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
-    "zod": "^4.6.7"
+    "zod": "^4.6.7",
+    "pdf-parse": "^2.4.5"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
@@ -65,7 +69,6 @@
     "drizzle-kit": "^0.31.10",
     "eslint": "^9",
     "eslint-config-next": "^15.5.27",
-    "pdf-parse": "^2.4.5",
     "playwright": "^1.63.0",
     "tailwindcss": "^4",
     "typescript": "^5"

@@ -1,3 +1,4 @@
+import { PMI_METRIC_IDS, expectedPmiPeriod } from "./pmi-official";
 import { executeSql } from "@/db";
 import {
   getEconomicCalendarRows,
@@ -28,7 +29,7 @@ import {
   CPI_CALENDAR_DEPENDENT_METRIC_IDS,
   cpiReleaseCandidates,
 } from "./cpi-release-schedule";
-import { isOnScheduledReleaseDay, isRecoverableFedMetric, isRecoverablePublicMetric, retryableHistoricalSchedules } from "./release-schedule-retries";
+import { isOnScheduledReleaseDay, isRecoverableFedMetric, isRecoverableUsEmploymentMetric, recoveryDaysForMetric, retryableHistoricalSchedules } from "./release-schedule-retries";
 import { createReleaseAttemptRunner } from "./release-attempt-runner";
 import { retailReleaseCandidates, UK_RETAIL_RELEASE_IDS, expectedUkRetailReleasePeriod } from "@/lib/uk-retail";
 import { persistUkRetailHistory } from "./uk-retail-history";
@@ -49,7 +50,7 @@ function withinCandidateFetchWindow(metricId: string, scheduledAt: string, now =
     now,
     lead,
     timeZone,
-    isRecoverableFedMetric(metricId) ? 7 : isRecoverablePublicMetric(metricId) ? 3 : 0,
+    recoveryDaysForMetric(metricId),
   );
 }
 const attemptRunner = createReleaseAttemptRunner();
@@ -115,6 +116,27 @@ type Candidate = {
   releaseStage?: ReleaseStage;
   expectedPeriodDate?: string;
 };
+
+function dmpSurveyPeriod(row: ScheduledCalendarRow): string | undefined {
+  if (!row.metricId.startsWith('uk-dmp-') || !row.officialSource) return undefined;
+  const match = row.officialSource.match(/^https:\/\/www\.bankofengland\.co\.uk\/decision-maker-panel\/(\d{4})\/([a-z]+)-(\d{4})\/?$/i);
+  if (!match || match[1] !== match[3]) return undefined;
+  const month = ['january', 'february', 'march', 'april', 'may', 'june',
+    'july', 'august', 'september', 'october', 'november', 'december'].indexOf(match[2].toLowerCase()) + 1;
+  return month ? `${match[1]}-${String(month).padStart(2, '0')}-01` : undefined;
+}
+
+function missedUsReleasePeriod(row: ScheduledCalendarRow): string | undefined {
+  if ((row.metricId.startsWith('us-umich-inflation-exp-') || row.metricId === 'us-umich-sentiment') && row.nextReleaseDate) {
+    return `${row.nextReleaseDate.slice(0, 7)}-01`;
+  }
+  if (row.family !== 'Employment Situation' && row.family !== 'SCE') return undefined;
+  if (!row.metricId.startsWith('us-') || !row.nextReleaseDate) return undefined;
+  const date = new Date(`${row.nextReleaseDate.slice(0, 7)}-01T00:00:00Z`);
+  if (!Number.isFinite(date.getTime())) return undefined;
+  date.setUTCMonth(date.getUTCMonth() - 1);
+  return date.toISOString().slice(0, 10);
+}
 
 const PCE_RELEASE_METRICS = [
   "us-pce", "us-pce-yoy", "us-pce-mom",
@@ -212,8 +234,10 @@ async function buildCandidates(now: Date, prepareAheadMs = 0): Promise<Candidate
       // key for the next release.
       scheduledAt: row.nextReleaseAt ?? row.nextReleaseDate!.slice(0, 10),
       mode: "scheduled",
-      releaseStage: eurostatScheduledReleaseStage(row.metricId, row.officialEvidence),
-      expectedPeriodDate: eurostatExpectedPublicationPeriod(row.metricId, row.nextReleaseAt ?? row.nextReleaseDate!.slice(0, 10)),
+      releaseStage: PMI_METRIC_IDS.includes(row.metricId as typeof PMI_METRIC_IDS[number])
+        ? (/flash/i.test(row.officialEvidence ?? "") ? "flash" : "final")
+        : eurostatScheduledReleaseStage(row.metricId, row.officialEvidence),
+      expectedPeriodDate: dmpSurveyPeriod(row) ?? missedUsReleasePeriod(row) ?? eurostatExpectedPublicationPeriod(row.metricId, row.nextReleaseAt ?? row.nextReleaseDate!.slice(0, 10)),
     });
   }
 
@@ -321,7 +345,11 @@ async function processCandidate(candidate: Candidate) {
       (candidate.metricId === "ea-gdp-qoq" || candidate.metricId === "ea-gdp-yoy")
       ? fetchEurostatGdpFlashRelease(candidate.metricId, candidate.expectedPeriodDate, candidate.scheduledAt)
           .then(result => result ?? fetchMetricFromOfficialSource(candidate.metricId))
-      : fetchMetricFromOfficialSource(candidate.metricId);
+      : fetchMetricFromOfficialSource(candidate.metricId, undefined,
+          PMI_METRIC_IDS.includes(candidate.metricId as typeof PMI_METRIC_IDS[number])
+            ? { expectedPeriod: expectedPmiPeriod(candidate.scheduledAt, candidate.releaseStage === "flash"),
+                flash: candidate.releaseStage === "flash", scheduledAt: candidate.scheduledAt }
+            : undefined);
     logReleaseEvent({ event: "attempt_started", ...context, at: new Date(fetchStartedMs).toISOString(), action: "fetch_official_source",
       schedulingDelayMs: exactReleaseTimestamp(candidate.scheduledAt) == null ? null : Math.max(0, fetchStartedMs - exactReleaseTimestamp(candidate.scheduledAt)!),
     });
@@ -341,7 +369,9 @@ async function processCandidate(candidate: Candidate) {
     const expectedRetail = isUkRetail ? expectedUkRetailReleasePeriod(candidate.scheduledAt) : null;
     const result = fetched && ((isUkRetail && fetched.periodDate !== expectedRetail) ||
       (expectedPce && fetched.periodDate < expectedPce) ||
-      (candidate.expectedPeriodDate && fetched.periodDate < candidate.expectedPeriodDate)) ? null : fetched;
+      (candidate.expectedPeriodDate && (candidate.metricId.startsWith('uk-dmp-')
+        ? fetched.periodDate !== candidate.expectedPeriodDate
+        : fetched.periodDate < candidate.expectedPeriodDate))) ? null : fetched;
     const sourceFetchMs = Date.now() - fetchStartedMs;
 
     logReleaseEvent({
@@ -399,7 +429,10 @@ async function processCandidate(candidate: Candidate) {
       scheduledAt: candidate.scheduledAt,
       // UK retail already passed the exact reference-month check above.
       // Its history write includes the latest observation before this call.
-      expectedPeriodDate: expectedRetail ?? (expectedPce === result.periodDate ? expectedPce : undefined),
+      expectedPeriodDate: PMI_METRIC_IDS.includes(candidate.metricId as typeof PMI_METRIC_IDS[number])
+        ? expectedPmiPeriod(candidate.scheduledAt, candidate.releaseStage === "flash")
+        : expectedRetail ?? ((candidate.metricId.startsWith('uk-dmp-') || candidate.metricId.startsWith('us-nyfed-sce-') || candidate.metricId.startsWith('us-umich-') || isRecoverableUsEmploymentMetric(candidate.metricId)) ? candidate.expectedPeriodDate : undefined)
+          ?? (expectedPce === result.periodDate ? expectedPce : undefined),
       result: {
         periodDate: result.periodDate,
         value: result.value,

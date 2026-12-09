@@ -112,15 +112,37 @@ def archive_calendar(conn):
     conn.execute("CREATE TABLE IF NOT EXISTS calendar_history AS SELECT *, COALESCE(next_release_at,next_release_date) AS scheduled_key FROM calendar WHERE 0")
     conn.execute("CREATE UNIQUE INDEX IF NOT EXISTS calendar_history_event ON calendar_history(metric_id,scheduled_key)")
     conn.execute("INSERT OR REPLACE INTO calendar_history SELECT *, COALESCE(next_release_at,next_release_date) FROM calendar WHERE next_release_date IS NOT NULL AND (status != 'daily_series' OR status IS NULL)")
+    # A changed time on the same DMP survey page supersedes the old schedule.
+    # Keep distinct survey months, rather than retrying both timing versions.
+    conn.execute("""DELETE FROM calendar_history WHERE family='DMP' AND EXISTS (
+        SELECT 1 FROM calendar c WHERE c.metric_id=calendar_history.metric_id
+          AND c.official_source=calendar_history.official_source
+          AND c.official_source GLOB 'https://www.bankofengland.co.uk/decision-maker-panel/[12][0-9][0-9][0-9]/*-[12][0-9][0-9][0-9]'
+          AND COALESCE(c.next_release_at,c.next_release_date) IS NOT NULL
+          AND calendar_history.scheduled_key != COALESCE(c.next_release_at,c.next_release_date))""")
 
 
 def retain_confirmed_schedule(incoming, prior):
-    if incoming.get("status") != "source_error" or not prior.get("next_release_date"):
+    if not prior.get("next_release_date"):
+        return incoming
+    dmp = (incoming.get('metric_id') or '').startswith('uk-dmp-')
+    same_survey = incoming.get('official_source') == prior.get('official_source')
+    keep_dmp = dmp and (
+        not incoming.get('next_release_date') or
+        (incoming['next_release_date'] < prior['next_release_date'] and not same_survey) or
+        (same_survey and incoming['next_release_date'] == prior['next_release_date'] and
+         prior.get('release_time_kind') == 'exact' and incoming.get('release_time_kind') != 'exact')
+    )
+    if incoming.get('status') != 'source_error' and not keep_dmp:
         return incoming
     retained = dict(incoming)
     for key in ("next_release_date", "next_release_at", "release_deadline_at", "release_time_kind", "official_source", "updated_at"):
         retained[key] = prior.get(key)
-    retained["official_evidence"] = "Latest provider fetch failed; retaining the last confirmed schedule. " + (prior.get("official_evidence") or "")
+    retained['official_evidence'] = prior.get('official_evidence')
+    if incoming.get('status') == 'source_error':
+        retained['official_evidence'] = 'Latest provider fetch failed; retaining the last confirmed schedule. ' + (prior.get('official_evidence') or '')
+    elif prior.get('status'):
+        retained['status'] = prior['status']
     return retained
 
 
@@ -215,6 +237,8 @@ def main():
         for item in valid:
             rid = canonical_metric_id(item["metric_id"])
             if rid:
+                if os.environ.get('CALENDAR_PRESERVE_DMP_SCHEDULES') == '1' and rid.startswith('uk-dmp-') and rid in existing_rows:
+                    continue
                 item = dict(item)
                 item["metric_id"] = rid
                 incoming[rid] = item
@@ -222,7 +246,7 @@ def main():
         for rid, row in existing_rows.items():
             if rid in incoming:
                 incoming[rid] = retain_confirmed_schedule(incoming[rid], {
-                    "next_release_date":row[4], "next_release_at":row[5],
+                    "next_release_date":row[4], "next_release_at":row[5], "status":row[6],
                     "official_source":row[7], "official_evidence":row[8], "updated_at":row[9],
                     "release_deadline_at":row[10], "release_time_kind":row[11],
                 })
@@ -338,6 +362,7 @@ def main():
 
                 updated += 1
 
+        archive_calendar(conn)
         conn.commit()
 
         total = conn.execute(

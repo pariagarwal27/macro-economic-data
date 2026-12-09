@@ -17,9 +17,12 @@ The home page intentionally contains only the three country choices. Each countr
 
 ## Fresh clone setup
 
-The integrated SQLite database is stored with Git LFS. Install Git LFS before
-cloning, or run `git lfs pull` in an existing clone. A database file that begins
-with `version https://git-lfs.github.com/spec/v1` is only an LFS pointer.
+An immutable SQLite seed is stored with Git LFS. Install Git LFS before cloning,
+or run `git lfs pull` in an existing clone. On first use, the app copies that
+seed to `data/macro-with-release-history.db`. That live database is ignored by
+Git, so automatic updates do not create new LFS objects. Existing local data is
+never overwritten. A seed file that begins with
+`version https://git-lfs.github.com/spec/v1` is only an LFS pointer.
 
 On Windows with Node.js, Python, Git LFS, and internet access:
 
@@ -64,6 +67,8 @@ npm run dev
 - `calendar_events`: scheduled/released calendar events and metric mappings
 - `ingest_runs`: ingestion audit trail
 - `source_handles`: optional source reference metadata
+
+The dashboard's main `metric_period_values` table receives pre-release consensus, confirmed first releases, the first chronological revision, and the latest published value. `metric_consensus_history` and `metric_event_consensus_history` retain forecast snapshots; the latter can wait for an official release to identify an unknown reference period. Consensus freezes once a first release exists. `metric_release_vintages` retains subsequent publications, including unchanged scheduled revisions. First releases are never replaced by later revisions, and revision 1 stays empty until a revision is observed. Stale backfills cannot roll the latest value backward. Ambiguous reference periods are exposed in `unresolved_consensus_periods` rather than assigned guessed dates. Database triggers cover every collector writing the shared calendar, releases, and observation tables; `ensureSchema` reinstalls them atomically on startup. `scripts/install-main-release-lifecycle.ts` installs/reconciles the current database and writes an audit under `data/reports/main-release-lifecycle/`.
 
 ## Commands
 
@@ -125,3 +130,9 @@ npm run refresh -- EA
 ```
 
 A country filter (`US`, `UK`, or `EA`) is supported by the ingestion script. Individual metric filters such as `us-cpi` or `us-pce` are also supported.
+
+The release worker started by `npm run dev` or `npm run start:all`, and the standalone `npm run nfp:worker`, check NFP inputs every minute during the forecast window. Database triggers copy every updated NFP predictor observation or release into `nfp_input_history`; ADP industry reports, CES sector changes and consensus vintages are archived in their source-specific capture tables. Each changed input snapshot is saved append-only in the direction or updated-forecast run table, while identical snapshots are deduplicated. The economic-calendar card is shown only on the scheduled NFP release date in New York time and uses the frozen forecast cutoff from the previous day. It stays visible past the scheduled release time until the official target-month NFP result is stored, then disappears; saved predictions remain available for later analysis. The sidebar refreshes every ten seconds. This local service requires the computer and workers to remain running.
+
+Windows startup is installed with `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install-local-dashboard-task.ps1`. The current-user `MacroEconomyLocalDashboard` task launches hidden at Windows sign-in, using the production build recorded in `data/reports/nfp-local/startup-config.json`. Its supervisor starts the dashboard, release worker (including automatic NFP updates) and calendar worker, restarts failed workers, and keeps fetching on battery. A project-specific mutex prevents duplicate startup instances. If port 3000 is already occupied, workers still start. Task settings and live verification are recorded in `data/reports/nfp-local/startup-verification.json`; startup logs and health metadata are alongside it. After building a newer production directory, rerun the installer with `-BuildDirectory <directory>`. Startup requires signing in, and fetching requires the machine to be awake with network access.
+
+After an NFP release, workers score the final saved pre-release update against the archived official BLS B-1 headline. `nfp_forecast_evaluations` retains the failed or successful call, actual first print, source hash, numeric error, consensus error and original features; `nfp_outcome_documents` retains the report. Evaluation never rewrites old forecasts or relabels a revised outcome as the first print. New publications qualify a weak classifier when multiple labor indicators conflict, and withhold the model's point estimate when its chronological numeric error has not beaten consensus. Raw scores remain saved for evaluation. The November 2026 audit and rejected candidate replays are in `data/reports/nfp-failure-2026-11`; no direction replacement has been promoted from that post-mortem.

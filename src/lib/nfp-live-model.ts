@@ -1,4 +1,4 @@
-import modelJson from "../../nfp_model/results/unified_main_nfp/runtime.json";
+import {baseRuntime as modelJson} from './nfp-frozen-artifacts';
 import selectedModel from "../../nfp_model/results/unified_main_nfp/selection.json";
 import { forecastForNfpReleaseDate } from "./nfp-forecast";
 import { nfpCutoff } from "./nfp-input-contract";
@@ -30,6 +30,10 @@ export type NfpModelRelease = {
   releasedAt: string;
   value: number;
   expectedValue?: number | null;
+  capturedAt?: string;
+  sourceUrl?: string | null;
+  evidenceStatus?: string;
+  historyId?: number;
 };
 
 export type NfpCalendarEvent = {
@@ -38,6 +42,16 @@ export type NfpCalendarEvent = {
   releasedAt: string;
   forecast: number | null;
   importedAt?: string | null;
+  periodDate?: string | null;
+};
+
+export type NfpAdpIndustryCapture = {
+  period: string;
+  releaseDate: string;
+  sourceUrl: string;
+  capturedAt: string;
+  sourceSha256: string;
+  values: Record<string,number>;
 };
 
 export type NfpForecastSnapshot = {
@@ -57,6 +71,9 @@ export type NfpForecastSnapshot = {
   inputs: Record<string, number | null>;
   sourceReleaseCount: number;
   missingFeatures: string[];
+  adpMissProbability?: number | null;
+  correctionApplied?: boolean;
+  adpIndustry?: NfpAdpIndustryCapture | null;
 };
 
 const MODEL = modelJson as NfpModel;
@@ -124,7 +141,7 @@ function validReleases(releases: readonly NfpModelRelease[]) {
 
 function releaseForMonth(releases: readonly (NfpModelRelease & { period: string })[], period: string, first = false) {
   return releases.filter(row => row.period === period)
-    .sort((left, right) => Date.parse(left.releasedAt) - Date.parse(right.releasedAt))[first ? 0 : -1];
+    .sort((left, right) => Date.parse(left.releasedAt) - Date.parse(right.releasedAt)).at(first ? 0 : -1);
 }
 
 function seriesRows(releases: readonly (NfpModelRelease & { period: string })[], metricId: string) {
@@ -140,15 +157,16 @@ function setFeature(features: Record<string, number | null>, key: string, value:
   features[key] = value == null || !Number.isFinite(value) ? null : value;
 }
 
-function consensusFromEvents(events: readonly NfpCalendarEvent[], releaseAt: string, metricId: string) {
+function consensusFromEvents(events: readonly NfpCalendarEvent[], releaseAt: string, metricId: string, targetMonth?:string) {
   const releaseTimestamp = Date.parse(releaseAt);
   const matches = events.filter(event => event.metricId === metricId
     && event.forecast != null && Number.isFinite(event.forecast)
+    && (!targetMonth||!event.periodDate||event.periodDate.slice(0,7)===targetMonth)
     && Date.parse(event.releasedAt) <= releaseTimestamp
     && (metricId === "us-nfp"
       ? event.releasedAt.slice(0, 10) === releaseAt.slice(0, 10)
       : releaseTimestamp - Date.parse(event.releasedAt) <= 7 * 86_400_000)
-    && (!event.source || event.source === "investing"));
+    && (!event.source || event.source === "investing" || event.source === "showmytrades"));
   const selected = matches.sort((left, right) => Date.parse(right.importedAt ?? "") - Date.parse(left.importedAt ?? ""))[0];
   return selected?.forecast == null ? null : Number((selected.forecast / 1_000).toFixed(3));
 }
@@ -163,6 +181,14 @@ function buildFeatureValues(
   const features: Record<string, number | null> = Object.fromEntries(MODEL.selected_features.map(name => [name, null]));
   const nfp = seriesRows(rows, "us-nfp");
   const previousPeriods = [-1, -2, -3].map(offset => monthOffset(targetMonth, offset));
+  for (const [metric, feature] of [["leisure", "ces_prev_leisure_hospitality"], ["financial", "ces_prev_financial"],
+    ['construction','ces_prev_construction'],['education_health','ces_prev_education_health'],
+    ['government','ces_prev_government'],['information','ces_prev_information'],['manufacturing','ces_prev_manufacturing'],
+    ['mining_logging','ces_prev_mining_logging'],['other_services','ces_prev_other_services'],
+    ['professional_business','ces_prev_professional_business'],['trade_transport_utilities','ces_prev_trade_transport_utilities']]) {
+    const prior = releaseForMonth(seriesRows(rows, "nfp-sector-" + metric), previousPeriods[0], true);
+    setFeature(features, feature, prior?.value);
+  }
   const nfpFirst = previousPeriods.map(period => releaseForMonth(nfp, period, true));
   const previousNfp = nfpFirst.map(release => release?.value ?? null);
   setFeature(features, "previous_nfp", previousNfp[0]);
@@ -172,17 +198,17 @@ function buildFeatureValues(
 
   const surpriseHistory = [...nfp].sort((left, right) => left.period.localeCompare(right.period))
     .map(release => {
-      const expected = release.expectedValue ?? consensusFromEvents(calendarEvents, release.releasedAt, "us-nfp");
+      const expected = release.expectedValue ?? consensusFromEvents(calendarEvents, release.releasedAt, "us-nfp",release.period);
       return expected == null ? null : release.value - expected;
     });
   const previousSurprises = previousPeriods.map(period => {
     const release = releaseForMonth(nfp, period, true);
     if (!release) return null;
-    const expected = release.expectedValue ?? consensusFromEvents(calendarEvents, release.releasedAt, "us-nfp");
+    const expected = release.expectedValue ?? consensusFromEvents(calendarEvents, release.releasedAt, "us-nfp",release.period);
     return expected == null ? null : release.value - expected;
   });
   const previousConsensus = nfpFirst[0]?.expectedValue
-    ?? (nfpFirst[0] ? consensusFromEvents(calendarEvents, nfpFirst[0].releasedAt, "us-nfp") : null);
+    ?? (nfpFirst[0] ? consensusFromEvents(calendarEvents, nfpFirst[0].releasedAt, "us-nfp",nfpFirst[0].period) : null);
   setFeature(features, "previous_consensus", previousConsensus);
   setFeature(features, "previous_surprise", previousSurprises[0]);
   setFeature(features, "surprise_lag_1", previousSurprises[0]);
@@ -308,9 +334,10 @@ function buildFeatureValues(
   setFeature(features, "ces_aggregate_weekly_hours_change_3m_avg", mean(hoursValues.slice(-3).map(row => row.change)));
 
   const setIsmEmploymentFeatures = (metricId: string, prefix: "ism_mfg" | "ism_services") => {
-    const history = seriesRows(rows, metricId)
-      .filter(row => row.period <= targetMonth)
-      .sort((left, right) => left.period.localeCompare(right.period));
+    const series = seriesRows(rows, metricId).filter(row => row.period <= targetMonth);
+    // Repeated captures and revisions are vintages of a month, not extra months.
+    const history = [...new Set(series.map(row => row.period))].sort()
+      .map(period => releaseForMonth(series, period)!);
     const latest = history.at(-1);
     const previous = history.at(-2);
     setFeature(features, `${prefix}_employment_latest`, latest?.value);
@@ -324,9 +351,15 @@ function buildFeatureValues(
   const firstPrints = [...new Set(nfp.filter(row => row.period < targetMonth).map(row => row.period))]
     .map(period => releaseForMonth(nfp, period, true)!).sort((a, b) => Date.parse(a.releasedAt) - Date.parse(b.releasedAt));
   const surprises = firstPrints.flatMap(row => {
-    const expected = row.expectedValue ?? consensusFromEvents(calendarEvents, row.releasedAt, "us-nfp");
+    const expected = row.expectedValue ?? consensusFromEvents(calendarEvents, row.releasedAt, "us-nfp",row.period);
     return expected == null ? [] : [row.value - expected];
   }).filter(value => value !== 0);
+  const knownOutcomes = firstPrints.flatMap(row => {
+    const expected = row.expectedValue ?? consensusFromEvents(calendarEvents,row.releasedAt,"us-nfp",row.period);
+    return expected == null ? [] : [Number(row.value > expected)];
+  }).slice(-12);
+  setFeature(features,"prior_outcome_beat_rate_12",knownOutcomes.length===12
+    ?knownOutcomes.reduce((sum,value)=>sum+value,0)/12:null);
   for (const window of [1, 3, 6, 12, 24]) {
     const recent = surprises.slice(-window);
     setFeature(features, `prior_beat_rate_${window}`, recent.length ? recent.filter(v => v > 0).length / recent.length : null);
@@ -349,9 +382,11 @@ function buildFeatureValues(
     setFeature(features, `${prefix}_claims_relative_to_4w`, avg && latest != null ? latest / avg - 1 : null);
   }
   const modelReleaseAt = nfpReleaseDateForTarget(targetMonth, releaseAt);
-  setFeature(features, "current_consensus", consensusFromEvents(calendarEvents, modelReleaseAt, "us-nfp"));
+  setFeature(features, "current_consensus", consensusFromEvents(calendarEvents, modelReleaseAt, "us-nfp",targetMonth));
   setFeature(features, "ism_mfg_pmi_latest", latestMetricValue(rows, "us-ism-manufacturing-pmi", releaseAt));
   setFeature(features, "ism_services_pmi_latest", latestMetricValue(rows, "us-ism-services-pmi", releaseAt));
+  setFeature(features,'ism_services_business_activity',latestMetricValue(rows,'us-ism-services-business-activity',releaseAt));
+  setFeature(features,'ism_services_new_orders',latestMetricValue(rows,'us-ism-services-new-orders',releaseAt));
   return features;
 }
 
@@ -372,12 +407,14 @@ export function forecastNfpForRelease(input: {
   asOf: string;
   releases: readonly NfpModelRelease[];
   calendarEvents: readonly NfpCalendarEvent[];
+  inputMode?: 'frozen' | 'updated-pre-release';
 }): NfpForecastSnapshot {
   const asOf = Date.parse(input.asOf);
   if (!Number.isFinite(asOf)) throw new Error("Invalid forecast timestamp");
   if (asOf >= Date.parse(input.releaseAt)) throw new Error("Forecast generation is closed at release");
-  const cutoff = Date.parse(nfpCutoff(input.releaseAt, input.asOf));
-  const eligibleReleases = input.releases.filter(row => Date.parse(row.releasedAt) <= cutoff);
+  const cutoff = input.inputMode==='updated-pre-release'?asOf:Date.parse(nfpCutoff(input.releaseAt, input.asOf));
+  const eligibleReleases = input.releases.filter(row => Date.parse(row.releasedAt) <= cutoff
+    && (row.capturedAt==null||Date.parse(row.capturedAt)<=cutoff));
   const eligibleEvents = input.calendarEvents.filter(row => row.importedAt != null && Date.parse(row.importedAt) <= cutoff);
   const inputs = buildFeatureValues(input.targetMonth, input.releaseAt, eligibleReleases, eligibleEvents);
   const result = predictNfpDirection(inputs);

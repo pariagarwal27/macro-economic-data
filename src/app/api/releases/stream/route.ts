@@ -28,7 +28,7 @@ export async function GET(request: Request) {
           cursor = batch.cursor;
           if (changed) controller.enqueue(encoder.encode(`id: ${cursor}\ndata: ${JSON.stringify(batch)}\n\n`));
           else if (++heartbeat >= 8) { controller.enqueue(encoder.encode(": keepalive\n\n")); heartbeat = 0; }
-          if (!batch.hasMore) await new Promise(resolve => setTimeout(resolve, 2_500));
+          if (!batch.hasMore) await new Promise(resolve => setTimeout(resolve, 500));
         }
         if (!stopped) controller.close();
       } catch (error) {

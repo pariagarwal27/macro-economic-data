@@ -179,6 +179,44 @@ export const INVESTING_EVENT_RULES: InvestingEventRule[] = [
   },
 
   // ─── US jobs ────────────────────────────────────────────────
+  // ─── US PMI ─────────────────────────────────────────────────
+  {
+    metricId: "us-sp-global-manufacturing-pmi",
+    currencies: ["USD"],
+    pattern: /\bmanufacturing\s+pmi\b/,
+    reject: /\bism\b|\boutput\b/,
+  },
+  {
+    metricId: "us-sp-global-services-pmi",
+    currencies: ["USD"],
+    pattern: /\bservices\s+pmi\b/,
+    reject: /\bism\b|\bbusiness activity\b/,
+  },
+  {
+    metricId: "us-ism-manufacturing-pmi",
+    currencies: ["USD"],
+    pattern: /\bism\b.*\bmanufacturing\b.*\bpmi\b|\bmanufacturing\b.*\bpmi\b.*\bism\b/,
+  },
+  {
+    metricId: "us-ism-services-pmi",
+    currencies: ["USD"],
+    pattern: /\bism\b.*\bservices\b.*\bpmi\b|\bservices\b.*\bpmi\b.*\bism\b/,
+  },
+  {
+    metricId: "uk-sp-global-manufacturing-pmi",
+    currencies: ["GBP"],
+    pattern: /\bmanufacturing\s+pmi\b/,
+  },
+  {
+    metricId: "uk-sp-global-services-pmi",
+    currencies: ["GBP"],
+    pattern: /\bservices\s+pmi\b/,
+  },
+  {
+    metricId: "uk-sp-global-composite-pmi",
+    currencies: ["GBP"],
+    pattern: /\bcomposite\s+pmi\b/,
+  },
   {
     metricId: "us-nfp",
     currencies: ["USD"],

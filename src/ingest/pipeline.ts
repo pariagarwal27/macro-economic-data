@@ -117,6 +117,7 @@ import {
   fetchAtlantaBieSeries,
   fetchClevelandSofieSeries,
   fetchUmichReleaseSeries,
+  fetchUmichSentimentRelease,
   fetchUmichInflationExpectations,
 } from "./us-expectations";
 
@@ -283,6 +284,8 @@ export async function ensureSchema(): Promise<void> {
   await ensureColumn("releases", "expected_value", "REAL");
   await normalizeLatestObservations(client);
   await ensureReleaseHistory(client);
+  const { initializeNfpInputHistory } = await import('./nfp-input-history');
+  await initializeNfpInputHistory();
 }
 
 export async function seedCatalog(opts?: {
@@ -1320,6 +1323,13 @@ async function loadLiveRaw(
 export async function fetchOfficialLatestFromPipeline(metricId: string) {
   const metric = METRICS.find((m) => m.id === metricId);
   if (!metric) throw new Error(`Unknown metric ${metricId}`);
+
+  if (metricId === 'us-umich-sentiment') {
+    const latest = (await fetchUmichSentimentRelease()).at(-1);
+    return latest ? { periodDate: latest.date, value: latest.value,
+      releaseStage: latest.releaseStage, releasedAt: new Date().toISOString(),
+      note: 'Official University of Michigan consumer sentiment release page' } : null;
+  }
 
   // UMich's public release page is updated on release day. Its downloadable
   // time-series archive is embargoed until four weeks after the final release,
