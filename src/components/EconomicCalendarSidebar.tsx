@@ -7,6 +7,8 @@ import { formatLiveSourceLabel } from "@/lib/live-source-label";
 import { getClientJsonCache, refreshClientJson } from "@/lib/client-json-cache";
 import { formatClaimsCount } from "@/lib/claims-display";
 import { formatLaborChange, isLaborChangeMetric } from "@/lib/labor-period-change";
+import { NfpPredictionRow } from './NfpPredictionRow';
+import type { NfpCalendarPrediction } from '../lib/nfp-calendar-prediction';
 
 type CalendarEvent = {
   metricId: string;
@@ -34,6 +36,7 @@ type CalendarEvent = {
 };
 
 type CalendarPayload = {
+  nfpPrediction?: NfpCalendarPrediction | null;
   today: string;
   weekStart: string;
   weekEnd: string;
@@ -110,6 +113,16 @@ function formatValue(value: number | null, unit: string) {
 }
 
 function formatCalendarValue(event: CalendarEvent, value: number | null, column: "previous" | "forecast" | "actual") {
+  // ADP publishes the month-over-month job change directly. Unlike payroll
+  // level series, its calendar values must not be differenced a second time.
+  if (event.metricId === "us-adp-change") {
+    return formatLaborChange(value, { id: event.metricId, unit: event.unit });
+  }
+  // Participation is a published rate; the dashboard shows its level, not a
+  // month-over-month point change.
+  if (event.metricId === "us-participation") {
+    return formatValue(value, event.unit);
+  }
   if (isLaborChangeMetric(event.metricId)) {
     const change = column === "previous"
       ? event.previousChange
@@ -385,6 +398,7 @@ export function EconomicCalendarSidebar({ onReleaseSelect, active = true }: { ac
       ) : (
         <>
           {tab !== "all" && <div className="release-diary-window-note">{tab === "upcoming" ? "Today and next 7 days" : "Last 7 days · Published releases"}</div>}
+          {tab==='upcoming'&&(country==='ALL'||country==='US')&&payload?.nfpPrediction&&<NfpPredictionRow prediction={payload.nfpPrediction}/>}
           {tab === "all"
             ? <AllMetricsDiary events={allMetricEvents} onSelect={onReleaseSelect} emptyText={emptyText} />
             : <CalendarDiary groups={diaryGroups} onSelect={onReleaseSelect} emptyText={emptyText} />}
@@ -452,7 +466,7 @@ function CalendarDiary({ groups, onSelect, emptyText }: {
 }) {
   if (!groups.length) return <div className="economic-calendar-list release-diary"><div className="economic-calendar-empty">{emptyText}</div></div>;
   return <div className="economic-calendar-list release-diary">
-    <div className="release-diary-head" aria-hidden="true"><span>Date &amp; time</span><span>Release</span><span>Previous / change</span><span>Forecast / change</span><span>Actual / change</span><span>Status</span></div>
+    <div className="release-diary-head" aria-hidden="true"><span>Date &amp; time</span><span>Release</span><span>Previous</span><span>Forecast</span><span>Actual</span><span>Status</span></div>
     {groups.map((group, groupIndex) => <section className="release-diary-group" key={`${group.date}-${groupIndex}`}>
       <h3>{group.date}</h3>
       {group.events.map((event, index) => {

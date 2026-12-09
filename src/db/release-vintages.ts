@@ -49,6 +49,10 @@ export const releaseVintageStatements = [
   `DROP TRIGGER IF EXISTS record_first_metric_vintage_1`,
   `DROP TRIGGER IF EXISTS record_first_metric_vintage_v2_0`,
   `DROP TRIGGER IF EXISTS record_first_metric_vintage_v2_1`,
+  `DROP TRIGGER IF EXISTS record_first_metric_vintage_v3_0`,
+  `DROP TRIGGER IF EXISTS record_first_metric_vintage_v3_1`,
+  `DROP TRIGGER IF EXISTS record_first_metric_vintage_v4_0`,
+  `DROP TRIGGER IF EXISTS record_first_metric_vintage_v4_1`,
   ...["INSERT", "UPDATE OF first_release_value, first_release_at"].map((event, index) => `
     CREATE TRIGGER IF NOT EXISTS record_first_metric_vintage_v3_${index}
     AFTER ${event} ON metric_period_values
@@ -56,8 +60,7 @@ export const releaseVintageStatements = [
       ${index === 1 ? "AND OLD.first_release_value IS NULL" : ""}
     BEGIN
       UPDATE metric_period_values
-      SET revision_1_value = COALESCE(revision_1_value, round(NEW.first_release_value, 1)),
-          final_revision_value = COALESCE(final_revision_value, round(NEW.first_release_value, 1)),
+      SET final_revision_value = COALESCE(final_revision_value, round(NEW.first_release_value, 1)),
           revised_released_at = COALESCE(revised_released_at, NEW.first_release_at)
       WHERE metric_id = NEW.metric_id AND reference_period = NEW.reference_period;
       INSERT INTO metric_release_vintages
@@ -129,5 +132,5 @@ export async function ensureReleaseVintages(client: Client) {
       if (!updated.rows.some((row) => row.name === name)) throw error;
     }
   }
-  for (const sql of releaseVintageStatements) await client.execute(sql);
+  await client.batch(releaseVintageStatements,'write');
 }

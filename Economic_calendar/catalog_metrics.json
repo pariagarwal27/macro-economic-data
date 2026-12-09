@@ -2341,6 +2341,24 @@
       "official_url": "https://ec.europa.eu/eurostat/web/short-term-business-statistics"
     },
     {
+      "id": "ea-retail-sales-yoy",
+      "name": "Euro Area Retail Trade YoY",
+      "source": "eurostat",
+      "frequency": "monthly",
+      "region": "EA",
+      "release_name": "Retail Trade",
+      "official_url": "https://ec.europa.eu/eurostat/web/retail-trade"
+    },
+    {
+      "id": "ea-retail-sales-ex-fuel-yoy",
+      "name": "Euro Area Retail Trade ex Fuel YoY",
+      "source": "eurostat",
+      "frequency": "monthly",
+      "region": "EA",
+      "release_name": "Retail Trade",
+      "official_url": "https://ec.europa.eu/eurostat/web/retail-trade"
+    },
+    {
       "id": "ea-esi",
       "name": "Euro Area Economic Sentiment",
       "source": "eurostat",

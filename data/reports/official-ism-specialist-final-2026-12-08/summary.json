@@ -1,0 +1,150 @@
+{
+  "selection": {
+    "kind": "monotonic_huber",
+    "margin": null,
+    "rejectedActive": {
+      "kind": "employment_calibration",
+      "margin": 0.65,
+      "earlier25": {
+        "n": 25,
+        "correct": 18,
+        "accuracy": 0.72,
+        "missesCaught": 2,
+        "misses": 5,
+        "falseAlarms": 4,
+        "balancedAccuracy": 0.6000000000000001
+      },
+      "overrides": 1
+    },
+    "reason": "No active earlier-25 candidate met incumbent accuracy and miss recall; retain incumbent"
+  },
+  "results": {
+    "all58": {
+      "incumbent": {
+        "n": 58,
+        "correct": 43,
+        "accuracy": 0.7413793103448276,
+        "missesCaught": 11,
+        "misses": 19,
+        "falseAlarms": 7,
+        "balancedAccuracy": 0.6997300944669366
+      },
+      "candidate": {
+        "n": 58,
+        "correct": 43,
+        "accuracy": 0.7413793103448276,
+        "missesCaught": 11,
+        "misses": 19,
+        "falseAlarms": 7,
+        "balancedAccuracy": 0.6997300944669366
+      },
+      "activeChallenger": {
+        "n": 58,
+        "correct": 41,
+        "accuracy": 0.7068965517241379,
+        "missesCaught": 11,
+        "misses": 19,
+        "falseAlarms": 9,
+        "balancedAccuracy": 0.6740890688259109
+      },
+      "correctGains": 0,
+      "correctLosses": 0,
+      "numericMae": {
+        "consensus": 80.56896551724138,
+        "monotonic_huber": 117.70305746234467,
+        "ridge_level": 704.2375268507728
+      }
+    },
+    "earlier25": {
+      "incumbent": {
+        "n": 25,
+        "correct": 19,
+        "accuracy": 0.76,
+        "missesCaught": 2,
+        "misses": 5,
+        "falseAlarms": 3,
+        "balancedAccuracy": 0.625
+      },
+      "candidate": {
+        "n": 25,
+        "correct": 19,
+        "accuracy": 0.76,
+        "missesCaught": 2,
+        "misses": 5,
+        "falseAlarms": 3,
+        "balancedAccuracy": 0.625
+      },
+      "activeChallenger": {
+        "n": 25,
+        "correct": 18,
+        "accuracy": 0.72,
+        "missesCaught": 2,
+        "misses": 5,
+        "falseAlarms": 4,
+        "balancedAccuracy": 0.6000000000000001
+      },
+      "correctGains": 0,
+      "correctLosses": 0,
+      "numericMae": {
+        "consensus": 100.8,
+        "monotonic_huber": 151.75875739953975,
+        "ridge_level": 886.409107055791
+      }
+    },
+    "later33": {
+      "incumbent": {
+        "n": 33,
+        "correct": 24,
+        "accuracy": 0.7272727272727273,
+        "missesCaught": 9,
+        "misses": 14,
+        "falseAlarms": 4,
+        "balancedAccuracy": 0.7161654135338347
+      },
+      "candidate": {
+        "n": 33,
+        "correct": 24,
+        "accuracy": 0.7272727272727273,
+        "missesCaught": 9,
+        "misses": 14,
+        "falseAlarms": 4,
+        "balancedAccuracy": 0.7161654135338347
+      },
+      "activeChallenger": {
+        "n": 33,
+        "correct": 23,
+        "accuracy": 0.696969696969697,
+        "missesCaught": 9,
+        "misses": 14,
+        "falseAlarms": 5,
+        "balancedAccuracy": 0.6898496240601504
+      },
+      "correctGains": 0,
+      "correctLosses": 0,
+      "numericMae": {
+        "consensus": 65.24242424242425,
+        "monotonic_huber": 91.90328478265145,
+        "ridge_level": 566.2287539681835
+      }
+    }
+  },
+  "later33AccuracyGainCI95": [
+    0.0,
+    0.0
+  ],
+  "promotionQualified": false,
+  "sourceSha256": "d25094b48ceed4d4f6a54c7a46ecf7790b302bce4ad7d98c59f60d2b662cf122",
+  "trainingDataEnd": "2026-09",
+  "employmentAvailability": {
+    "ism_services_employment_latest": 167,
+    "ism_services_employment_change": 167,
+    "ism_mfg_employment_latest": 168,
+    "ism_mfg_employment_change": 168
+  },
+  "limitations": [
+    "All 58 were repeatedly inspected previously; the later 33 are a reused diagnostic, not an untouched holdout.",
+    "November outcome, snapshot, and features were not read for fitting, selection or scoring.",
+    "Missing employment history is imputed from earlier training rows with explicit missing flags; values are not fabricated.",
+    "No live model is modified by this research script."
+  ]
+}

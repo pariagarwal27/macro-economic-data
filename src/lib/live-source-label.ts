@@ -23,6 +23,8 @@ const SOURCE_LABELS: Record<string, string> = {
   ons: "ONS",
   philadelphia: "Philadelphia Fed",
   pmi_scrape: "PMI release source",
+  ism: "Institute for Supply Management (ISM)",
+  spglobal: "S&P Global",
   umich: "University of Michigan",
 };
 

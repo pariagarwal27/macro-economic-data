@@ -1,5 +1,6 @@
 import type { Client } from "@libsql/client";
 import { ensureReleaseVintages, metricPeriodValuesSql } from "./release-vintages";
+import { ensureReleaseLifecycle } from './release-lifecycle';
 
 export const revisedDashboardValuesSql = `CREATE VIEW IF NOT EXISTS revised_dashboard_values AS
   SELECT rowid AS id, metric_id, reference_period AS date, final_revision_value AS value,
@@ -20,6 +21,8 @@ export const releaseHistoryStatements = [
   `CREATE INDEX IF NOT EXISTS source_release_metric_period_idx
     ON source_release_records(metric_id, reference_period, released_at)`,
   `CREATE TABLE IF NOT EXISTS imported_release_history_metrics (metric_id TEXT PRIMARY KEY)`,
+  `DROP TRIGGER IF EXISTS mirror_current_observation_0`,
+  `DROP TRIGGER IF EXISTS mirror_current_observation_1`,
   ...["INSERT", "UPDATE OF value, raw_value, released_at, vintage_date, is_latest"].map((event, index) => `
     CREATE TRIGGER IF NOT EXISTS mirror_current_observation_${index}
     AFTER ${event} ON observations WHEN NEW.is_latest = 1
@@ -34,7 +37,9 @@ export const releaseHistoryStatements = [
         revised_released_at = excluded.revised_released_at,
         revised_vintage_date = excluded.revised_vintage_date,
         source_raw_value = excluded.source_raw_value,
-        source_observation_id = excluded.source_observation_id;
+        source_observation_id = excluded.source_observation_id
+      WHERE metric_period_values.revised_released_at IS NULL
+        OR julianday(excluded.revised_released_at)>=julianday(metric_period_values.revised_released_at);
     END`),
   ...["INSERT", "UPDATE OF expected_value, value"].map((event, index) => `
     CREATE TRIGGER IF NOT EXISTS capture_release_history_${index}
@@ -82,6 +87,7 @@ export async function ensureReleaseHistory(client: Client) {
   if (existing.rows.some((row) => row.name === "revised_value")) {
     throw new Error("Run python scripts/migrate-final-revision.py to upgrade the release history table");
   }
-  for (const sql of releaseHistoryStatements) await client.execute(sql);
+  await client.batch(releaseHistoryStatements,'write');
   await ensureReleaseVintages(client);
+  await ensureReleaseLifecycle(client);
 }

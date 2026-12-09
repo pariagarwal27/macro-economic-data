@@ -1,0 +1,44 @@
+{
+  "model": {
+    "coefficients": [
+      0.3654637485695052,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "features": [
+      "adp_current_surprise",
+      "ism_services_employment_latest",
+      "ism_services_employment_change",
+      "ism_mfg_employment_change",
+      "current_consensus",
+      "continuing_claims_4week_change"
+    ],
+    "trainingN": 58
+  },
+  "developmentModel": {
+    "coefficients": [
+      0.7372669043673504,
+      0.0,
+      0.0,
+      0.0,
+      0.19881299531233307,
+      0.0,
+      0.0
+    ],
+    "features": [
+      "adp_current_surprise",
+      "ism_services_employment_latest",
+      "ism_services_employment_change",
+      "ism_mfg_employment_change",
+      "current_consensus",
+      "continuing_claims_4week_change"
+    ],
+    "trainingN": 25
+  },
+  "status": "research_only_not_promoted",
+  "threshold": 0.65
+}

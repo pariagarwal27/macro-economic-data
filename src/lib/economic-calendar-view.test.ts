@@ -233,3 +233,18 @@ test("all-metrics does not reuse a published date or invent a next date when no 
   assert.equal(result.nextReleaseEvents[0].scheduleType, "source-error", "A stale calendar is not evidence that the next publication is unannounced");
   assert.equal(result.allEvents[0].status, "released");
 });
+
+
+test("upcoming payroll previous uses the dashboard observation and its monthly change", () => {
+  const id = "us-payrolls-level";
+  const metric = getDashboardCalendarMetrics().find(item => item.id === id)!;
+  const schedule = [{ metricId: id, metricName: metric.name, source: "BLS", family: "EMPLOYMENT", nextReleaseDate: "2026-12-04", nextReleaseAt: "2026-12-04T13:30:00Z", status: "official_date", officialSource: null, updatedAt: null }];
+  const result = buildEconomicCalendar(schedule, [], [metric], new Date("2026-12-04T12:00:00Z"), {
+    latestValues: new Map([[id, 159293]]),
+    latestPeriodChanges: new Map([[id, 165]]),
+    previousValues: new Map([[id + ":2026-12-04", 249]]),
+  });
+  const event = result.allEvents.find(item => item.metricId === id)!;
+  assert.equal(event.previous, 159293);
+  assert.equal(event.previousChange, 165);
+});

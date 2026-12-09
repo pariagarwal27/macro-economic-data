@@ -50,20 +50,6 @@ export const LIVE_MAP: Record<string, LiveSeriesRef> = {
   "us-cleveland-median-cpi-mom": { provider: "cleveland_cpi", seriesId: "us-cleveland-median-cpi-mom" },
   "us-cleveland-trimmed-cpi": { provider: "cleveland_cpi", seriesId: "us-cleveland-trimmed-cpi" },
   "us-cleveland-trimmed-cpi-mom": { provider: "cleveland_cpi", seriesId: "us-cleveland-trimmed-cpi-mom" },
-  // ---------------------------------------------------------------------------
-  // LSEG Economic Indicators — PMI survey readings (local Workspace session)
-  // ---------------------------------------------------------------------------
-  "us-ism-manufacturing-pmi": { provider: "lseg", seriesId: "USPMI=ECI" },
-  "us-ism-services-pmi": { provider: "lseg", seriesId: "USNPMI=ECI" },
-  "us-sp-global-manufacturing-pmi": { provider: "lseg", seriesId: "USMPMF=ECI" },
-  "us-sp-global-services-pmi": { provider: "lseg", seriesId: "USMPSF=ECI" },
-  "uk-sp-global-manufacturing-pmi": { provider: "lseg", seriesId: "GBPMIM=ECI" },
-  "uk-sp-global-services-pmi": { provider: "lseg", seriesId: "GBPMIS=ECI" },
-  "uk-sp-global-composite-pmi": { provider: "lseg", seriesId: "GBCPMI=ECI" },
-  "ea-sp-global-manufacturing-pmi": { provider: "lseg", seriesId: "EUPMI=ECI" },
-  "ea-sp-global-services-pmi": { provider: "lseg", seriesId: "EUPMIS=ECI" },
-  "ea-sp-global-composite-pmi": { provider: "lseg", seriesId: "EUPMIP=ECI" },
-
   // Euro-area zero-coupon HICP inflation swaps / inflation compensation.
   // The 5y5y observation is the LSEG middle-rate forward series; market data
   // requires the local Workspace bridge configured in LSEG_WORKER_URL.
@@ -118,7 +104,7 @@ export const LIVE_MAP: Record<string, LiveSeriesRef> = {
   },
   "us-temp-help": {
     provider: "bls",
-    seriesId: "CES5613200001",
+    seriesId: "CES6056132001",
   },
     // ---------------------------------------------------------------------------
   // New York Fed — Survey of Consumer Expectations
@@ -804,6 +790,8 @@ export const LIVE_MAP: Record<string, LiveSeriesRef> = {
     provider: "eurostat",
     seriesId: "ei_isrr_m",
   },
+  "ea-retail-sales-yoy": { provider: "eurostat", seriesId: "ea_retail_sales_yoy_ca" },
+  "ea-retail-sales-ex-fuel-yoy": { provider: "eurostat", seriesId: "ea_retail_sales_ex_fuel_yoy_ca" },
   "ea-esi": {
     provider: "eurostat",
     seriesId: "ei_bssi_esi",

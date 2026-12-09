@@ -1,3 +1,4 @@
+import { fetchOfficialPmi } from "./pmi-official";
 import { getSourceConfig } from "./source-registry";
 import { fetchLsegLatest } from "./adapters/lseg";
 import { fetchPhiladelphiaLatest } from "./philadelphia";
@@ -17,20 +18,25 @@ type OfficialReleaseResult = {
 
 export async function fetchMetricFromOfficialSource(
   metricId: string,
-  signal?: AbortSignal
+  signal?: AbortSignal,
+  pmiRelease?: { expectedPeriod?: string; flash: boolean; scheduledAt?: string },
 ): Promise<OfficialReleaseResult | null> {
-  return withFreshReleaseFetch(() => fetchMetricFromOfficialSourceUncached(metricId, signal));
+  return withFreshReleaseFetch(() => fetchMetricFromOfficialSourceUncached(metricId, signal, pmiRelease));
 }
 
 async function fetchMetricFromOfficialSourceUncached(
   metricId: string,
-  signal?: AbortSignal
+  signal?: AbortSignal,
+  pmiRelease?: { expectedPeriod?: string; flash: boolean; scheduledAt?: string },
 ): Promise<OfficialReleaseResult | null> {
   const config = getSourceConfig(metricId);
   if (!config) throw new Error(`No source registry entry for ${metricId}`);
 
   let result: OfficialReleaseResult | null;
   switch (config.adapter) {
+    case "pmi":
+      result = await fetchOfficialPmi(metricId, signal, pmiRelease?.expectedPeriod, pmiRelease?.flash, pmiRelease?.scheduledAt);
+      break;
     case "lseg":
       result = await fetchLsegLatest(config.sourceId, signal);
       break;

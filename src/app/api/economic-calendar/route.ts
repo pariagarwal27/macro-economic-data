@@ -12,12 +12,12 @@ import { getCompletedCalendarReleases } from "@/ingest/release-state";
 import { applyTransform } from "@/ingest/transforms";
 import { cpiUnderlyingScheduleRows } from "@/ingest/cpi-release-schedule";
 import { getActiveLiveSource } from "@/ingest/source-registry";
-import { PCE_RATE_SOURCES } from "@/lib/pce-release";
 import { canonicalPceCalendarActuals } from "@/lib/pce-calendar";
-import { canonicalCpiCalendarActuals, CPI_RATE_SOURCES } from "@/lib/cpi-calendar";
+import { canonicalCpiCalendarActuals } from "@/lib/cpi-calendar";
 import { releaseStageFromNote } from "@/ingest/release-stages";
 import { missingEurostatGdpScheduleFallbacks } from "@/ingest/eurostat-release-schedules";
 import { isLaborChangeMetric } from "@/lib/labor-period-change";
+import { getNfpCalendarPrediction } from '@/ingest/nfp-calendar-prediction';
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
@@ -47,19 +47,21 @@ export async function GET() {
     const windowEnd = new Date(now.getTime() + 86_400_000).toISOString();
     const forecastEnd = new Date(now.getTime() + 9 * 86_400_000).toISOString();
     // Accept forecasts from the legacy Investing.com import and ShowMyTrades.
-    const forecastRows = await getDb().select({ metricId: calendarEvents.metricId, eventName: calendarEvents.eventName, country: calendarEvents.country, currency: calendarEvents.currency, source: calendarEvents.source, releasedAt: calendarEvents.releasedAt, forecast: calendarEvents.forecast })
+    const forecastRows = await getDb().select({ metricId: calendarEvents.metricId, eventName: calendarEvents.eventName, country: calendarEvents.country, currency: calendarEvents.currency, source: calendarEvents.source, releasedAt: calendarEvents.releasedAt, forecast: calendarEvents.forecast, previous: calendarEvents.previous })
       .from(calendarEvents)
       .where(and(inArray(calendarEvents.source, ["investing", "showmytrades"]), gte(calendarEvents.importedAt, new Date(now.getTime() - 48 * 3600000).toISOString()), gte(calendarEvents.releasedAt, windowStart), lt(calendarEvents.releasedAt, forecastEnd)))
       .orderBy(desc(calendarEvents.importedAt));
     const forecasts = new Map<string, number>();
+    const previousValues = new Map<string, number>();
     for (const row of forecastRows) {
       const metricId = row.source === "showmytrades" ? resolveShowMyTradesMetric(row.metricId, row.eventName, row.currency, row.country) : row.metricId;
-      if (!metricId || row.forecast == null || !Number.isFinite(row.forecast)) continue;
       const date = new Date(row.releasedAt);
       if (!Number.isFinite(date.getTime())) continue;
       const day = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit" }).format(date);
       const key = `${metricId}:${day}`;
-      if (!forecasts.has(key)) forecasts.set(key, investingForecastToMetricValue(metricId, row.forecast));
+      if (!metricId) continue;
+      if (row.forecast != null && Number.isFinite(row.forecast) && !forecasts.has(key)) forecasts.set(key, investingForecastToMetricValue(metricId, row.forecast));
+      if (row.previous != null && Number.isFinite(row.previous) && !previousValues.has(key)) previousValues.set(key, investingForecastToMetricValue(metricId, row.previous));
     }
     const latestConsensusSync = await getDb().select({ importedAt: calendarEvents.importedAt })
       .from(calendarEvents)
@@ -77,10 +79,12 @@ export async function GET() {
       ...row,
       releaseStage: releaseStageFromNote(row.notes),
     }));
-    const latestRows = await getDb().select({ metricId: releases.metricId, periodDate: releases.periodDate, releasedAt: releases.releasedAt, value: releases.value })
-      .from(releases)
-      .where(inArray(releases.metricId, catalog.map(metric => metric.id)))
-      .orderBy(desc(releases.periodDate), desc(releases.releasedAt));
+    // Use the same current, revision-aware observation history as dashboard charts.
+    // Calendar feed previous fields and release records can lag revised dashboard values.
+    const latestRows = await getDb().select({ metricId: revisedDashboardValues.metricId, periodDate: revisedDashboardValues.date, value: revisedDashboardValues.value })
+      .from(revisedDashboardValues)
+      .where(inArray(revisedDashboardValues.metricId, catalog.map(metric => metric.id)))
+      .orderBy(desc(revisedDashboardValues.date));
     const latestValues = new Map<string, number | null>();
     const releaseHistory = new Map<string, { periodDate: string; value: number | null }[]>();
     for (const row of latestRows) {
@@ -108,7 +112,7 @@ export async function GET() {
     const derivedRates = catalog.filter(metric =>
       (metric.transform === "pct_change_mom" || metric.transform === "pct_change_yoy") &&
       metric.frequency !== "daily" && metric.frequency !== "hourly" && metric.unit === "percent" &&
-      (latestValues.get(metric.id) == null || metric.id in PCE_RATE_SOURCES || metric.id in CPI_RATE_SOURCES),
+      latestValues.get(metric.id) == null, // Preserve the dashboard's published value and revisions when present.
     );
     const sourceByRate = new Map(derivedRates.flatMap(metric => {
       const source = METRICS.find(candidate => candidate.id !== metric.id && candidate.unit === "index" &&
@@ -144,13 +148,14 @@ export async function GET() {
     for (const completion of completions) if (completion.actual && !stagedActuals.some(item=>item.id===completion.actual!.id)) stagedActuals.push(completion.actual);
     const canonicalPce = canonicalPceCalendarActuals(stagedActuals, completions, historyById);
     const canonicalCpi = canonicalCpiCalendarActuals(canonicalPce.actuals, canonicalPce.completions, historyById);
-    const calendar = buildEconomicCalendar(schedule, canonicalCpi.actuals, catalog, now, {history,completions:canonicalCpi.completions,latestValues,latestPeriodChanges,releaseHistory,forecasts});
+    const calendar = buildEconomicCalendar(schedule, canonicalCpi.actuals, catalog, now, {history,completions:canonicalCpi.completions,latestValues,latestPeriodChanges,releaseHistory,forecasts,previousValues});
     const calendarRefreshStatus = await getEconomicCalendarRefreshStatus();
     return NextResponse.json({
       ...calendar,
       lastUpdated: calendarRefreshStatus?.lastSuccessAt ?? calendar.lastUpdated,
       calendarRefreshStatus,
       consensusUpdatedAt: latestConsensusSync[0]?.importedAt ?? null,
+      nfpPrediction: await getNfpCalendarPrediction(now),
     }, {
       headers: { "Cache-Control": "no-store" },
     });

@@ -142,7 +142,7 @@ export function isWithinPastAndNextSevenCalendarDays(scheduledDate: string | nul
   return scheduleType === "scheduled" && !!scheduledDate && scheduledDate >= addDays(today, -6) && scheduledDate <= addDays(today, 7);
 }
 
-export function buildEconomicCalendar(schedule: ScheduledCalendarRow[], actuals: CalendarActual[], catalog: (MetricDef & { liveSource?: string | null })[], now = new Date(), options: { history?: ScheduledCalendarRow[]; completions?: CalendarCompletion[]; latestValues?: ReadonlyMap<string, number | null>; latestPeriodChanges?: ReadonlyMap<string, number | null>; releaseHistory?: CalendarReleaseHistory; forecasts?: ReadonlyMap<string, number> } = {}) {
+export function buildEconomicCalendar(schedule: ScheduledCalendarRow[], actuals: CalendarActual[], catalog: (MetricDef & { liveSource?: string | null })[], now = new Date(), options: { history?: ScheduledCalendarRow[]; completions?: CalendarCompletion[]; latestValues?: ReadonlyMap<string, number | null>; latestPeriodChanges?: ReadonlyMap<string, number | null>; releaseHistory?: CalendarReleaseHistory; forecasts?: ReadonlyMap<string, number>; previousValues?: ReadonlyMap<string, number> } = {}) {
   const today = dayKey(now);
   const weekday = new Date(`${today}T12:00:00Z`).getUTCDay();
   const weekStart = addDays(today, -((weekday + 6) % 7));
@@ -185,7 +185,9 @@ export function buildEconomicCalendar(schedule: ScheduledCalendarRow[], actuals:
       const actualMs = Date.parse(item.releasedAt);
       return actualMs >= startMs && actualMs < nextMs && actualMs <= now.getTime() && actualMs-startMs<=8*86_400_000;
     }).sort((a, b) => Date.parse(b.releasedAt) - Date.parse(a.releasedAt))[0] : undefined;
-    const releaseStage = actual?.releaseStage ?? eurostatScheduledReleaseStage(metric.id, row?.officialEvidence);
+    const releaseStage = actual?.releaseStage ??
+      (metric.id.includes('-sp-global-') && /\bFlash\b/i.test(row?.officialEvidence ?? '')
+        ? 'flash' : eurostatScheduledReleaseStage(metric.id, row?.officialEvidence));
     const metricName = calendarMetricDisplayName(metric);
     const stagedMetricName = releaseStage === "flash" || releaseStage === "estimate"
       ? `${metricName} (${releaseStage === "flash" ? "Flash estimate" : "Estimate"})`
@@ -207,7 +209,7 @@ export function buildEconomicCalendar(schedule: ScheduledCalendarRow[], actuals:
         ? actual.priorPeriodValue ?? (actual.periodDate
           ? options.releaseHistory?.get(metric.id)?.find(item => item.periodDate < actual.periodDate!)?.value ?? null
           : null)
-        : options.latestValues?.get(metric.id) ?? null,
+        : options.latestValues?.get(metric.id) ?? (scheduledDate ? options.previousValues?.get(metric.id + ":" + scheduledDate) : null) ?? null,
       previousChange: options.latestPeriodChanges?.get(metric.id) ?? null,
       releasedAt: scheduledAt,
       actualReleasedAt: actual?.releasedAt ?? null, officialSource: row?.officialSource ?? metric.officialUrl,

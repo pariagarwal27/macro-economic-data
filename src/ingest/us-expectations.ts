@@ -451,6 +451,28 @@ const UMICH_EXPECTATIONS_CSV_URL =
   "https://www.sca.isr.umich.edu/files/tbmpx1px5.csv";
 const UMICH_RELEASE_URL = "https://www.sca.isr.umich.edu/";
 
+export async function fetchUmichSentimentRelease(): Promise<RawPoint[]> {
+  const response = await fetch(UMICH_RELEASE_URL, {
+    headers: { Accept: 'text/html', 'User-Agent': 'Mozilla/5.0 MacroHub/1.0' },
+    cache: 'no-store',
+  });
+  if (!response.ok) throw new Error(`University of Michigan release page failed: HTTP ${response.status}`);
+  const $ = load(await response.text());
+  const heading = $('body').text().replace(/\s+/g, ' ').match(/(Preliminary|Final) Results for ([A-Za-z]+) (20\d{2})/i);
+  if (!heading) return [];
+  const month = new Date(`${heading[2]} 1, ${heading[3]} UTC`);
+  if (!Number.isFinite(month.getTime())) return [];
+  for (const row of $('tr').toArray()) {
+    const cells = $(row).find('td, th').toArray().map(cell => $(cell).text().trim());
+    if (!/^Index of Consumer Sentiment$/i.test(cells[0] ?? '')) continue;
+    const value = Number(cells[1]);
+    if (!Number.isFinite(value)) return [];
+    return [{ date: `${heading[3]}-${String(month.getUTCMonth() + 1).padStart(2, '0')}-01`,
+      value, releaseStage: heading[1].toLowerCase() === 'preliminary' ? 'flash' : 'final' }];
+  }
+  return [];
+}
+
 /** Read the public release summary, which is updated on release day. */
 export async function fetchUmichReleaseSeries(series: "PX1" | "PX5"): Promise<RawPoint[]> {
   const response = await fetch(UMICH_RELEASE_URL, {

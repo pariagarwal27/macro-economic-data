@@ -6,6 +6,13 @@ import { pathToFileURL } from 'node:url';
 
 export const DAY_MS = 24 * 60 * 60 * 1000;
 export const WEEK_MS = 7 * DAY_MS;
+export function dmpScheduleRefreshInterval(releaseTimes, now = Date.now()) {
+  const nearRelease = releaseTimes.some(value => {
+    const instant = Date.parse(value);
+    return Number.isFinite(instant) && instant - now <= 30 * 60_000 && now - instant <= 5 * 60_000;
+  });
+  return nearRelease ? 60_000 : 60 * 60_000;
+}
 export const refreshStatePath = () => process.env.CALENDAR_REFRESH_STATE_PATH ?? path.join(process.cwd(), 'data', 'calendar-refresh-state.json');
 export async function readRefreshState(statePath) {
   try { return JSON.parse(await readFile(statePath, 'utf8')); }

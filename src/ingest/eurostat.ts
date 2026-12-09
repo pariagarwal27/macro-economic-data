@@ -214,6 +214,14 @@ export async function fetchEurostatPreset(seriesId: string): Promise<RawPoint[]>
   }
 
   switch (seriesId) {
+    case "ea_retail_sales_yoy_ca":
+      return fetchEurostatSeries("sts_trtu_m", {
+        geo: "EA21", freq: "M", indic_bt: "VOL_SLS", nace_r2: "G47", s_adj: "CA", unit: "I21",
+      });
+    case "ea_retail_sales_ex_fuel_yoy_ca":
+      return fetchEurostatSeries("sts_trtu_m", {
+        geo: "EA21", freq: "M", indic_bt: "VOL_SLS", nace_r2: "G47_X_G473", s_adj: "CA", unit: "I21",
+      });
     case "ea_inactive_population":
       return fetchEurostatSeries("lfsq_igan", {
         geo: "EA21",

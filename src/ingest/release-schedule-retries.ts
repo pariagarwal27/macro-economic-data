@@ -93,9 +93,7 @@ export function isOnScheduledReleaseDay(metricId: string, scheduledAt: string, n
   const scheduledDate = dateOnly ?? dateInTimeZone(new Date(scheduledMs), timeZone);
   const today = dateInTimeZone(now, timeZone);
   const age = (Date.parse(today) - Date.parse(scheduledDate)) / 86_400_000;
-  const recoveryDays = isRecoverableFedMetric(metricId)
-    ? 7
-    : isRecoverablePublicMetric(metricId) ? 3 : 0;
+  const recoveryDays = recoveryDaysForMetric(metricId);
   return age >= 0 && age <= recoveryDays;
 }
 
@@ -160,5 +158,24 @@ export function isRecoverableFedMetric(id: string) {
  * refresh in the same way as the UK/Eurostat monthly source adapters.
  */
 export function isRecoverablePublicMetric(id: string) {
-  return /^(?:uk-|ea-|de-|fr-|it-|es-)/.test(id);
+  return /^(?:uk-|ea-|de-|fr-|it-|es-|us-nyfed-sce-|us-umich-(?:sentiment|inflation-exp-))/.test(id) ||
+    isRecoverableUsEmploymentMetric(id);
 }
+
+export function isRecoverableUsEmploymentMetric(id: string) {
+  return US_EMPLOYMENT_RECOVERY_IDS.has(id);
+}
+
+export function recoveryDaysForMetric(id: string) {
+  return isRecoverableFedMetric(id) || isRecoverableUsEmploymentMetric(id) || id.startsWith('us-umich-')
+    ? 7 : isRecoverablePublicMetric(id) ? 5 : 0;
+}
+
+const US_EMPLOYMENT_RECOVERY_IDS = new Set([
+  'us-nfp', 'us-ahe', 'us-ahe-mom', 'us-average-weekly-earnings',
+  'us-avg-workweek', 'us-civilian-labor-force', 'us-employment-population',
+  'us-government-payrolls', 'us-long-term-unemployed', 'us-mfg-employment',
+  'us-not-in-labor-force', 'us-participation', 'us-payrolls-level',
+  'us-private-payrolls', 'us-temp-help', 'us-u6', 'us-unemployed-persons',
+  'us-unemployment',
+]);

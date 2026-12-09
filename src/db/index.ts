@@ -4,12 +4,14 @@ import * as schema from "./schema";
 import path from "path";
 import fs from "fs";
 import { pathToFileURL } from "node:url";
+import { ensureLocalDatabase } from "./local-seed";
 
 const configuredUrl = process.env.DATABASE_URL;
 const authToken = process.env.DATABASE_AUTH_TOKEN;
 const dataDir = path.join(process.cwd(), "data");
 
 const localPath = path.join(dataDir, "macro-with-release-history.db");
+const seedPath = path.join(dataDir, "macro-with-release-history.seed.db");
 
 const url = configuredUrl ?? pathToFileURL(localPath).href;
 
@@ -20,6 +22,7 @@ export function getClient(): Client {
     if (!configuredUrl && !fs.existsSync(dataDir)) {
       fs.mkdirSync(dataDir, { recursive: true });
     }
+    if (!configuredUrl) ensureLocalDatabase(localPath, seedPath);
     client = authToken
       ? createClient({ url, authToken })
       : createClient({ url });

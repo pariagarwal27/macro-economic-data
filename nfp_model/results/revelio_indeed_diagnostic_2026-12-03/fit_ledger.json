@@ -1,0 +1,532 @@
+[
+  {
+    "variant": "plus_indeed",
+    "month": "2022-12",
+    "training_n": 12,
+    "last_training_release": "2022-12-02",
+    "score": 0.7522716268417983,
+    "coefficients": [
+      -0.002337709882242335,
+      -0.015419571605314613
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2023-01",
+    "training_n": 13,
+    "last_training_release": "2023-01-06",
+    "score": 0.7507059218693304,
+    "coefficients": [
+      0.016610514889672412,
+      -0.019736433218543802
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2023-02",
+    "training_n": 14,
+    "last_training_release": "2023-02-03",
+    "score": 0.7516688455378424,
+    "coefficients": [
+      0.011347502379059952,
+      -0.028140159617007453
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2023-03",
+    "training_n": 15,
+    "last_training_release": "2023-03-10",
+    "score": 0.7430648836318093,
+    "coefficients": [
+      -0.013196360181191136,
+      -0.04011835282703695
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2023-04",
+    "training_n": 16,
+    "last_training_release": "2023-04-07",
+    "score": 0.7457018757596829,
+    "coefficients": [
+      0.0174045434882338,
+      -0.04472917460291841
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2023-05",
+    "training_n": 17,
+    "last_training_release": "2023-05-05",
+    "score": 0.7483877778749013,
+    "coefficients": [
+      0.023377937974100142,
+      -0.03409029318350813
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2023-06",
+    "training_n": 18,
+    "last_training_release": "2023-06-02",
+    "score": 0.7525183801371055,
+    "coefficients": [
+      0.025372386431814133,
+      -0.04946576077936132
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2023-07",
+    "training_n": 19,
+    "last_training_release": "2023-07-07",
+    "score": 0.7547465541290371,
+    "coefficients": [
+      0.06064887808885049,
+      -0.0077899938636993155
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2023-08",
+    "training_n": 20,
+    "last_training_release": "2023-08-04",
+    "score": 0.7514132644665144,
+    "coefficients": [
+      0.030954883105316057,
+      0.021071945344439975
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2023-09",
+    "training_n": 21,
+    "last_training_release": "2023-09-01",
+    "score": 0.7485146956891929,
+    "coefficients": [
+      0.032469961259245,
+      0.02832545956681681
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2023-10",
+    "training_n": 22,
+    "last_training_release": "2023-10-06",
+    "score": 0.7493939833411638,
+    "coefficients": [
+      0.03845044068282727,
+      0.020755833880310347
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2023-11",
+    "training_n": 23,
+    "last_training_release": "2023-11-03",
+    "score": 0.7480862890590273,
+    "coefficients": [
+      0.010692485312574301,
+      0.06357014532420985
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2023-12",
+    "training_n": 24,
+    "last_training_release": "2023-12-08",
+    "score": 0.749136725921801,
+    "coefficients": [
+      0.01588496546207377,
+      0.06759961333720949
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2024-01",
+    "training_n": 25,
+    "last_training_release": "2024-01-05",
+    "score": 0.7476078053582964,
+    "coefficients": [
+      0.02326120769017179,
+      0.07328692644842127
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2024-02",
+    "training_n": 26,
+    "last_training_release": "2024-02-02",
+    "score": 0.756709779652803,
+    "coefficients": [
+      0.03747989112991531,
+      0.07182845525180266
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2024-03",
+    "training_n": 27,
+    "last_training_release": "2024-03-08",
+    "score": 0.7712347014343046,
+    "coefficients": [
+      0.033042717274288175,
+      0.07741588698483105
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2024-04",
+    "training_n": 28,
+    "last_training_release": "2024-04-05",
+    "score": 0.7624297136307049,
+    "coefficients": [
+      0.035968581980893956,
+      0.08428293379052405
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2024-05",
+    "training_n": 29,
+    "last_training_release": "2024-05-03",
+    "score": 0.7442323243571871,
+    "coefficients": [
+      0.06944679734336348,
+      0.029045117321114478
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2024-06",
+    "training_n": 30,
+    "last_training_release": "2024-06-07",
+    "score": 0.7536457414045682,
+    "coefficients": [
+      0.0840397418809411,
+      0.017123717201780762
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2024-07",
+    "training_n": 31,
+    "last_training_release": "2024-07-05",
+    "score": 0.765229259526968,
+    "coefficients": [
+      0.07441620399121521,
+      0.021060514194089098
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2024-08",
+    "training_n": 32,
+    "last_training_release": "2024-08-02",
+    "score": 0.7529933626955703,
+    "coefficients": [
+      0.005089732441203046,
+      0.02288089957795657
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2024-09",
+    "training_n": 33,
+    "last_training_release": "2024-09-06",
+    "score": 0.7533058379440742,
+    "coefficients": [
+      0.03163115236613571,
+      -0.02166243659842783
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2024-10",
+    "training_n": 34,
+    "last_training_release": "2024-10-04",
+    "score": 0.24211194700273977,
+    "coefficients": [
+      0.03496701111036134,
+      -0.019527669424365023
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2024-11",
+    "training_n": 35,
+    "last_training_release": "2024-11-01",
+    "score": 0.7651946385119791,
+    "coefficients": [
+      0.062324168273638125,
+      -0.0290070331222784
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2024-12",
+    "training_n": 36,
+    "last_training_release": "2024-12-06",
+    "score": 0.7512293308241904,
+    "coefficients": [
+      0.07339396081110608,
+      -0.02793229018654898
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2025-01",
+    "training_n": 37,
+    "last_training_release": "2025-01-10",
+    "score": 0.7510760807073384,
+    "coefficients": [
+      0.07214339334083852,
+      -0.01008283750512288
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2025-02",
+    "training_n": 38,
+    "last_training_release": "2025-02-07",
+    "score": 0.24847194235025236,
+    "coefficients": [
+      0.06884405165239457,
+      -0.054564264169671445
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2025-03",
+    "training_n": 39,
+    "last_training_release": "2025-03-07",
+    "score": 0.7483964823954059,
+    "coefficients": [
+      0.06726552147082317,
+      -0.06781075779456232
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2025-04",
+    "training_n": 40,
+    "last_training_release": "2025-04-04",
+    "score": 0.749029540498595,
+    "coefficients": [
+      0.06672746926325074,
+      -0.06326862092685234
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2025-05",
+    "training_n": 41,
+    "last_training_release": "2025-05-02",
+    "score": 0.7555371609297292,
+    "coefficients": [
+      0.0687900020090351,
+      -0.06527212585483824
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2025-06",
+    "training_n": 42,
+    "last_training_release": "2025-06-06",
+    "score": 0.7464989945709525,
+    "coefficients": [
+      0.06922744008264563,
+      -0.06471136450736335
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2025-07",
+    "training_n": 43,
+    "last_training_release": "2025-07-03",
+    "score": 0.7559947168290736,
+    "coefficients": [
+      0.061529510082140144,
+      -0.05732012572482397
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2025-08",
+    "training_n": 44,
+    "last_training_release": "2025-08-01",
+    "score": 0.23818938080703642,
+    "coefficients": [
+      0.02637064699985316,
+      -0.05293561503464353
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2025-09",
+    "training_n": 45,
+    "last_training_release": "2025-09-05",
+    "score": 0.2570157836574368,
+    "coefficients": [
+      0.035622975438377155,
+      -0.07141259611594915
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2025-10",
+    "training_n": 46,
+    "last_training_release": "2025-11-20",
+    "score": 0.2766188384528951,
+    "coefficients": [
+      0.0819129326352189,
+      -0.07888645716815018
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2025-11",
+    "training_n": 46,
+    "last_training_release": "2025-11-20",
+    "score": 0.2508855736819925,
+    "coefficients": [
+      0.0819129326352189,
+      -0.07888645716815018
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2025-12",
+    "training_n": 48,
+    "last_training_release": "2025-12-16",
+    "score": 0.2511738746786362,
+    "coefficients": [
+      0.08943662769495936,
+      -0.03497651107741937
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2026-01",
+    "training_n": 49,
+    "last_training_release": "2026-01-09",
+    "score": 0.2544781116186062,
+    "coefficients": [
+      0.08007733482857496,
+      -0.0534871698960737
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2026-02",
+    "training_n": 50,
+    "last_training_release": "2026-02-11",
+    "score": 0.2756233566986988,
+    "coefficients": [
+      0.12152559611861875,
+      -0.02111769069541569
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2026-03",
+    "training_n": 51,
+    "last_training_release": "2026-03-06",
+    "score": 0.7215919074481147,
+    "coefficients": [
+      0.09947950297531986,
+      -0.043868777026535064
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2026-04",
+    "training_n": 52,
+    "last_training_release": "2026-04-03",
+    "score": 0.7561621507191579,
+    "coefficients": [
+      0.07829258484644949,
+      -0.029044314225196363
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2026-05",
+    "training_n": 53,
+    "last_training_release": "2026-05-08",
+    "score": 0.7380095958233391,
+    "coefficients": [
+      0.08189166854675035,
+      -0.033118504806326485
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2026-06",
+    "training_n": 54,
+    "last_training_release": "2026-06-05",
+    "score": 0.26219910867354984,
+    "coefficients": [
+      0.07123975936103953,
+      -0.031602232675269654
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2026-07",
+    "training_n": 55,
+    "last_training_release": "2026-07-02",
+    "score": 0.2507948501424131,
+    "coefficients": [
+      0.053419987145918196,
+      -0.023774962012800598
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2026-08",
+    "training_n": 56,
+    "last_training_release": "2026-08-07",
+    "score": 0.2497901728165632,
+    "coefficients": [
+      0.04662837898645187,
+      -0.04173772647609059
+    ]
+  },
+  {
+    "variant": "plus_indeed",
+    "month": "2026-09",
+    "training_n": 57,
+    "last_training_release": "2026-09-04",
+    "score": 0.2611198257509894,
+    "coefficients": [
+      0.07246665627160356,
+      -0.017554664708369236
+    ]
+  },
+  {
+    "variant": "plus_revelio",
+    "month": "2026-09",
+    "training_n": 12,
+    "last_training_release": "2026-09-04",
+    "score": 0.26682536381134037,
+    "coefficients": [
+      -0.19777816246611638,
+      -0.013838973334008025
+    ]
+  },
+  {
+    "variant": "plus_both",
+    "month": "2026-09",
+    "training_n": 12,
+    "last_training_release": "2026-09-04",
+    "score": 0.237404724106412,
+    "coefficients": [
+      -0.09987396872725192,
+      -0.055516427280834134,
+      -0.2062653062245412,
+      -0.021678213274373054
+    ]
+  }
+]

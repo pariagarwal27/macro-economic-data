@@ -36,6 +36,15 @@ export function eurostatExpectedPublicationPeriod(metricId: string, scheduledAt:
 }
 
 export const VINTAGE_TRACKED_METRICS = new Set([
+  "us-sp-global-manufacturing-pmi",
+  "us-sp-global-services-pmi",
+  "uk-sp-global-manufacturing-pmi",
+  "uk-sp-global-services-pmi",
+  "uk-sp-global-composite-pmi",
+  "ea-sp-global-manufacturing-pmi",
+  "ea-sp-global-services-pmi",
+  "ea-sp-global-composite-pmi",
+
   "ea-gdp-yoy",
   "ea-gdp-qoq",
   "ea-hicp-yoy",

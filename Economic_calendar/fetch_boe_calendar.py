@@ -30,6 +30,7 @@ CITI_INSIGHTS_URL = "https://www.citigroup.com/global/insights/citi-institute"
 BOE_AGENTS_SITEMAP = BOE_BASE + "/sitemap/agents-summary"
 BOE_RELEASE_TIMEZONE = "Europe/London"
 BOE_PUBLICATIONS_RSS = BOE_BASE + "/rss/publications"
+BOE_UPCOMING_EVENTS = BOE_BASE + "/events/upcoming-events"
 
 # Survey publication pages can announce a date without a time.
 # Do not apply the statistical-release convention to these publications.
@@ -556,9 +557,9 @@ def fetch_latest_family_explicit_date(keyword_groups, family=None):
     return candidates[0]
 
 
-def fetch_monthly_boE_page_date(path_prefix, title_prefix, months_ahead=4, family=None):
+def fetch_monthly_boE_page_date(path_prefix, title_prefix, months_ahead=4, family=None, months_back=0):
     """
-    Inspect the current month and a few following monthly publication URLs
+    Inspect the requested past months, current month and following publication URLs
     directly. This is used for families whose future publication page can
     exist before publication and therefore does not reliably appear in the
     Latest & Upcoming listing.
@@ -570,7 +571,7 @@ def fetch_monthly_boE_page_date(path_prefix, title_prefix, months_ahead=4, famil
     today = date.today()
     candidates = []
 
-    for offset in range(months_ahead + 1):
+    for offset in range(-months_back, months_ahead + 1):
         year = today.year + (today.month - 1 + offset) // 12
         month = (today.month - 1 + offset) % 12 + 1
         month_name = date(year, month, 1).strftime("%B").lower()
@@ -608,7 +609,48 @@ def fetch_monthly_boE_page_date(path_prefix, title_prefix, months_ahead=4, famil
     return future[0]
 
 
-def apply_dmp_release_time(result):
+def fetch_dmp_event_schedule(target=None):
+    """Read one DMP survey title, its dated heading and its own time together."""
+    html = fetch_html(BOE_UPCOMING_EVENTS)
+    candidates = []
+    for link in re.finditer(r'''<a\b[^>]*href=["']([^"']+)["'][^>]*>[\s\S]*?</a>''', html, re.I):
+        title = html_to_text(link.group(0))
+        survey = re.fullmatch(r'Monthly Decision Maker Panel data\s*[-–—]?\s*([A-Za-z]+)\s+(\d{4})', title, re.I)
+        linked = urlparse(urljoin(BOE_BASE, link.group(1)))
+        if not survey or linked.hostname != 'www.bankofengland.co.uk' or not linked.path.startswith('/decision-maker-panel/'):
+            continue
+        month, year = survey.group(1).lower(), int(survey.group(2))
+        survey_date = parse_date(f'1 {month} {year}')
+        if not survey_date:
+            continue
+        canonical = f'{BOE_BASE}/decision-maker-panel/{year}/{month}-{year}'
+        if target and canonical != (target.get('source_url') or '').rstrip('/'):
+            continue
+        headings = re.findall(r'<h3\b[^>]*>([\s\S]*?)</h3>', html[:link.start()], re.I)
+        heading = html_to_text(headings[-1]) if headings else ''
+        day = re.search(r'\b(\d{1,2})\s+([A-Za-z]+)(?:\s+(\d{4}))?\b', heading)
+        if not day:
+            continue
+        event_month = parse_date(f'1 {day.group(2)} {year}')
+        if not event_month:
+            continue
+        event_year = int(day.group(3)) if day.group(3) else year + (event_month.month < survey_date.month)
+        event_date = parse_date(f'{day.group(1)} {day.group(2)} {event_year}')
+        if not event_date or event_date < date.today() or (target and event_date != target['date']):
+            continue
+        suffix = re.split(r'</(?:p|li|div)>|<a\b|<h[1-6]\b', html[link.end():], maxsplit=1, flags=re.I)[0]
+        time_match = re.match(r'^\s*\(([^)]+)\)', html_to_text(suffix))
+        release_time = extract_release_time(time_match.group(1)) if time_match else None
+        if release_time:
+            candidates.append({**(target or {}), 'date': event_date, 'source_url': canonical,
+                'title': title, 'release_time': release_time,
+                'release_at': combine_date_time(event_date, release_time, BOE_RELEASE_TIMEZONE),
+                'release_time_kind': 'exact',
+                'evidence': f"{(target or {}).get('evidence') or ''} Official events {BOE_UPCOMING_EVENTS}: {heading}; {title} ({time_match.group(1)}).".strip()})
+    return min(candidates, key=lambda item: item['date']) if candidates else None
+
+
+def apply_dmp_release_time(result, events_checked=False):
     """Enrich date-only DMP announcements with an auditable expected time.
 
     Do not apply the Bank's statistical-release convention to all surveys.
@@ -616,8 +658,18 @@ def apply_dmp_release_time(result):
     24 July, 4 September and 2 October 2026, all 09:30 Europe/London.
     A fresh DMP RSS entry updates this expectation on every schedule refresh.
     """
-    if not result or not result.get("date") or result.get("release_at"):
+    if result and result.get('release_at'):
+        return {**result, 'release_time_kind': result.get('release_time_kind') or 'exact'}
+    if not result or not result.get("date"):
         return result
+
+    # The weekly events page can confirm a time before RSS publication.
+    try:
+        event = None if events_checked else fetch_dmp_event_schedule(result)
+        if event:
+            return event
+    except requests.RequestException:
+        pass
 
     release_time = "09:30"
     basis = "DMP publications on 24 July, 4 September and 2 October 2026 at 09:30 Europe/London"
@@ -662,16 +714,26 @@ def fetch_dmp_date():
     """
     DMP:
     The Bank's current/future DMP pages can exist before publication, so
-    inspect the current month and a few following monthly URLs directly.
+    inspect the previous survey month, current month and following URLs directly.
     The page itself explicitly states the publication date.
     """
 
-    return apply_dmp_release_time(fetch_monthly_boE_page_date(
+    result = fetch_monthly_boE_page_date(
         "/decision-maker-panel",
         "Monthly Decision Maker Panel data",
         months_ahead=4,
         family="DMP",
-    ))
+        months_back=1,
+    )
+    try:
+        event = fetch_dmp_event_schedule()
+    except requests.RequestException:
+        event = None
+    same_survey = bool(event and result and event['source_url'] == result.get('source_url'))
+    if event and (not result or (event['date'] < result['date'] and not same_survey) or
+                  (event['date'] == result['date'] and not result.get('release_at'))):
+        return event
+    return apply_dmp_release_time(result, events_checked=True)
 
 
 def fetch_agents_date():

@@ -1,7 +1,7 @@
 import { spawn } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { createClient } from '@libsql/client';
-import { CalendarRefreshScheduler, hasElapsedCalendarRelease, WEEK_MS } from './calendar-refresh-scheduler.mjs';
+import { CalendarRefreshScheduler, hasElapsedCalendarRelease, WEEK_MS, dmpScheduleRefreshInterval } from './calendar-refresh-scheduler.mjs';
 import dotenv from 'dotenv';
 import path from 'node:path';
 
@@ -9,9 +9,21 @@ dotenv.config({path:['.env.local','.env'],quiet:true});
 
 let child;
 let consensusChild;
+let dmpChild;
+let dmpTimer;
 let stopping = false;
 let retryFailedFetchersOnly = false;
 const PARTIAL_RETRY_INTERVAL_MS = 60 * 60 * 1000;
+
+async function readDmpReleaseTimes() {
+  const databasePath = path.resolve(process.env.CALENDAR_DB_PATH ?? 'Economic_calendar/economic_calendar.db');
+  if (!existsSync(databasePath)) return [];
+  const client = createClient({ url: `file:${databasePath.replace(/\\/g, '/')}` });
+  try {
+    const result = await client.execute("SELECT next_release_at FROM calendar WHERE family='DMP' AND next_release_at IS NOT NULL");
+    return result.rows.map(row => String(row.next_release_at));
+  } finally { client.close(); }
+}
 
 async function readCalendarRefreshOutcome() {
   const databasePath = path.resolve(process.env.CALENDAR_DB_PATH ?? path.join(process.cwd(), 'Economic_calendar', 'economic_calendar.db'));
@@ -80,6 +92,28 @@ const scheduler = new CalendarRefreshScheduler({
   }),
   onError: error => console.error('[calendar-worker]', error.message),
 });
+// DMP announcements and times can appear on the weekly events page between
+// full-calendar refreshes. Use a separate lock/state and preserve known dates.
+const dmpScheduler = new CalendarRefreshScheduler({
+  statePath: path.join(process.cwd(), 'data', 'dmp-calendar-refresh-state.json'),
+  refreshIntervalMs: 60 * 60 * 1000,
+  retryIntervalMs: 60 * 60 * 1000,
+  isReleaseDue: async () => false,
+  run: () => new Promise((resolve, reject) => {
+    dmpChild = spawn(process.env.PYTHON_COMMAND ?? (process.platform === 'win32' ? 'python' : 'python3'),
+      ['-X', 'utf8', 'refresh_dmp_calendar.py'], {
+        cwd: path.join(process.cwd(), 'Economic_calendar'), stdio: 'inherit', windowsHide: true,
+        env: { ...process.env, CALENDAR_DB_PATH: path.resolve(process.env.CALENDAR_DB_PATH ?? 'Economic_calendar/economic_calendar.db') },
+      });
+    dmpChild.once('error', reject);
+    dmpChild.once('exit', code => {
+      dmpChild = null;
+      if (code === 0) resolve();
+      else reject(Error(`DMP schedule refresh exited ${code}`));
+    });
+  }),
+  onError: error => console.error('[dmp-calendar-worker]', error.message),
+});
 // ShowMyTrades provides a public economic-calendar API without an API key.
 const consensusScheduler = new CalendarRefreshScheduler({
   statePath: process.env.SHOWMYTRADES_CONSENSUS_REFRESH_STATE_PATH ?? path.join(process.cwd(), 'data', 'showmytrades-consensus-refresh-state.json'),
@@ -92,8 +126,24 @@ const consensusScheduler = new CalendarRefreshScheduler({
   }),
   onError: error => console.error('[showmytrades-worker]', error.message),
 });
-for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, () => { stopping = true; child?.kill(signal); consensusChild?.kill(signal); });
+for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, () => { stopping = true; clearInterval(dmpTimer); child?.kill(signal); consensusChild?.kill(signal); dmpChild?.kill(signal); });
 console.log('[calendar-worker] Weekly and post-release calendar refresh enabled; failed sources retry hourly. Checks every minute. ShowMyTrades consensus retries at most once daily.');
+console.log('[calendar-worker] DMP official dates and times refresh hourly, every minute from T-30m through T+5m.');
+async function pollDmpSchedules() {
+  if (stopping) return;
+  try {
+    const dmpInterval = dmpScheduleRefreshInterval(await readDmpReleaseTimes());
+    dmpScheduler.retryIntervalMs = dmpInterval;
+    dmpScheduler.refreshIntervalMs = dmpInterval;
+    const outcome = await dmpScheduler.tick();
+    if (outcome !== 'not-due') console.log(`[dmp-calendar-worker] ${outcome}`);
+  } catch (error) { console.error('[dmp-calendar-worker]', error.message); }
+}
+
+// Full-calendar provider requests must not block DMP schedule confirmation.
+if (process.env.CALENDAR_RUN_ONCE !== '1') dmpTimer = setInterval(() => { void pollDmpSchedules(); }, 60_000);
+await pollDmpSchedules();
+
 do {
   try {
     const outcome = await scheduler.tick();

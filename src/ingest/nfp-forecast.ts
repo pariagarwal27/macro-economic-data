@@ -1,3 +1,4 @@
+import { capturedNfpInputs, initializeNfpCapture } from "./nfp-capture";
 import { createHash } from "node:crypto";
 import { and, asc, desc, eq, inArray, lte } from "drizzle-orm";
 import { executeSql, getDb } from "@/db";
@@ -99,7 +100,7 @@ export async function getNextNfpForecastWindow(now = new Date()): Promise<NfpFor
   const db = getDb();
   const periodEvents = await db.select({ periodDate: calendarEvents.periodDate, releasedAt: calendarEvents.releasedAt,
     importedAt: calendarEvents.importedAt }).from(calendarEvents).where(and(
-      eq(calendarEvents.metricId, "us-nfp"), eq(calendarEvents.source, "investing"), lte(calendarEvents.importedAt, now.toISOString()),
+      eq(calendarEvents.metricId, "us-nfp"), inArray(calendarEvents.source, ["investing","showmytrades"]), lte(calendarEvents.importedAt, now.toISOString()),
     )).orderBy(desc(calendarEvents.importedAt));
   const targetEvent = periodEvents.find(event => Date.parse(event.releasedAt) === scheduleTime &&
     typeof event.periodDate === "string" && /^\d{4}-\d{2}(?:-\d{2})?$/.test(event.periodDate));
@@ -136,6 +137,7 @@ function stableInputHash(snapshot: NfpForecastSnapshot, releaseRows: NfpModelRel
  * revision only when the dated release, consensus, or model inputs change.
  */
 export async function refreshNfpForecast(now = new Date()) {
+  await initializeNfpCapture();
   await ensureNfpForecastSchema();
   const window = await getNextNfpForecastWindow(now);
   if (!window) return { active: false, reason: "No scheduled NFP release with an explicit target-month mapping is available." };
@@ -145,6 +147,7 @@ export async function refreshNfpForecast(now = new Date()) {
   }
   const targetMonth = window.targetMonth;
 
+  const captured = await capturedNfpInputs(targetMonth, window.releaseAt, now);
   const db = getDb();
   const storedReleases = await db
     .select({
@@ -194,14 +197,17 @@ export async function refreshNfpForecast(now = new Date()) {
     ))
     .orderBy(asc(calendarEvents.releasedAt)) as NfpCalendarEvent[];
 
+  releaseRows.push(...captured.releases);
+  const modelEvents = [...events.filter(event => event.metricId !== "us-nfp" ||
+    event.releasedAt.slice(0,10) !== window.releaseAt.slice(0,10)), ...captured.events];
   const snapshot = forecastNfpForRelease({
     targetMonth,
     releaseAt,
     asOf: now.toISOString(),
     releases: releaseRows,
-    calendarEvents: events,
+    calendarEvents: modelEvents,
   });
-  const eligibleEvents = events.filter(event => !event.importedAt || Date.parse(event.importedAt) <= now.getTime());
+  const eligibleEvents = modelEvents.filter(event => !event.importedAt || Date.parse(event.importedAt) <= now.getTime());
   const inputHash = stableInputHash(snapshot, releaseRows, eligibleEvents);
   const prior = await db
     .select({ id: nfpForecastRuns.id })

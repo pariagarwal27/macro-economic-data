@@ -119,6 +119,7 @@ type DetailPayload = {
     candidatePromoted: boolean;
     evidenceContract: string;
     model: string;
+    modelHash?: string;
     modelStatus: string;
     performanceScope: string;
     reason: string | null;
@@ -138,6 +139,16 @@ type DetailPayload = {
     threshold: number;
     featureCount: number;
     featureTotal: number;
+    adpMissProbability?: number | null;
+    correctionApplied?: boolean;
+    adpIndustry?: {
+      period: string;
+      releaseDate: string;
+      sourceUrl: string;
+      capturedAt: string;
+      sourceSha256: string;
+      values: Record<string, number>;
+    } | null;
   } | null;
   nfpDirectionWindow?: { releaseAt: string; startsAt: string; targetMonth: string } | null;
   releases?: Array<{
@@ -997,7 +1008,83 @@ function isRetailTraceMetric(metricId: string) {
   return /^(us|uk|ea)-retail-sales(?:-|$)/.test(metricId);
 }
 
+function CurrentPmiReadings({ metrics }: { metrics: Record<string, DetailPayload | undefined> }) {
+  return <span className="pmi-selector-readings pmi-selector-readings--us">{[
+    { provider: "ism", label: "ISM" },
+    { provider: "sp-global", label: "S&P Global" },
+  ].map(provider => <span className="pmi-selector-provider" key={provider.provider}>
+    <strong>{provider.label}</strong>
+    <span className="pmi-selector-provider-sectors">{["manufacturing", "services"].map(sector => {
+      const series = metrics[`us-${provider.provider}-${sector}-pmi`];
+      const latest = series?.history.at(-1);
+      return <span className="pmi-selector-sector" key={sector}>
+        <span>{sector[0].toUpperCase() + sector.slice(1)}</span><b>{latest?.value.toFixed(1) ?? "—"}</b>
+        <small>{latest ? formatChartDate(latest.date, "monthly", true) : "Awaiting data"}{series?.meta.releaseStage === "flash" && " · Flash"}</small>
+      </span>;
+    })}</span>
+  </span>)}</span>;
+}
+
+function RegionalPmiCurrentRow({ region, metrics }: { region: "uk" | "ea"; metrics: Record<string, DetailPayload | undefined> }) {
+  return <span className="pmi-selector-readings pmi-selector-readings--regional">{["manufacturing", "services", "composite"].map(sector => {
+    const payload = metrics[`${region}-sp-global-${sector}-pmi`];
+    const latest = payload?.history.at(-1);
+    return <span className="pmi-selector-sector" key={sector}><span>{sector[0].toUpperCase() + sector.slice(1)}</span><b>{latest?.value.toFixed(1) ?? "—"}</b><small>{latest ? formatChartDate(latest.date, "monthly", true) : "Awaiting data"}</small></span>;
+  })}</span>;
+}
+
+function UsPmiCharts({ allMetrics }: { allMetrics: Record<string, DetailPayload | undefined> }) {
+  return <div className="pmi-chart-grid">
+    {[{ title: "ISM", prefix: "us-ism" }, { title: "S&P Global", prefix: "us-sp-global" }].map(provider => {
+      const sectors = ["manufacturing", "services"] as const;
+      const rows = new Map<string, { date: string; manufacturing?: number; services?: number }>();
+      for (const sector of sectors) for (const point of allMetrics[`${provider.prefix}-${sector}-pmi`]?.history ?? []) {
+        const date = point.date.slice(0, 7) + "-01";
+        const row = rows.get(date) ?? { date };
+        row[sector] = point.value;
+        rows.set(date, row);
+      }
+      const data = [...rows.values()].sort((a, b) => a.date.localeCompare(b.date));
+      return <section key={provider.prefix} className="pmi-chart-panel" aria-label={`${provider.title} Manufacturing and Services PMI`}>
+        <h4>{provider.title} PMI · index points</h4>
+        {data.length ? <HistoryChartViewport dates={data.map(row => row.date)} frequency="monthly" height={320} label={`${provider.title} PMI history`}>{(width, fromYear, toYear, defaultWindow) => <ResponsiveContainer width={width} height="100%"><LineChart data={chartDataForRange(data, fromYear, toYear, defaultWindow)} margin={{ top: 12, right: 12, bottom: 5, left: 0 }}>
+          <CartesianGrid strokeDasharray="3 4" /><XAxis dataKey="date" tickFormatter={date => formatChartDate(date, "monthly", true)} minTickGap={35} /><YAxis domain={["auto", "auto"]} width={40} />
+          <Tooltip labelFormatter={date => formatChartDate(String(date), "monthly", true)} formatter={value => Number(value).toFixed(1)} /><Legend verticalAlign="top" align="left" height={32} />
+          <Line name="Manufacturing" dataKey="manufacturing" stroke="#17624f" type="monotone" strokeWidth={2.5} dot={{ r: 2.5 }} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />
+          <Line name="Services" dataKey="services" stroke="#b77935" type="monotone" strokeWidth={2.5} dot={{ r: 2.5 }} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />
+        </LineChart></ResponsiveContainer>}</HistoryChartViewport> : <p>No verified historical observations are available.</p>}
+      </section>;
+    })}
+  </div>;
+}
+
+function RegionalPmiChart({ region, allMetrics }: { region: "uk" | "ea"; allMetrics: Record<string, DetailPayload | undefined> }) {
+  const series = [
+    { key: "manufacturing", label: "Manufacturing", color: "#17624f" },
+    { key: "services", label: "Services", color: "#b77935" },
+    { key: "composite", label: "Composite", color: "#476f9d" },
+  ] as const;
+  const rows = new Map<string, { date: string; manufacturing?: number; services?: number; composite?: number }>();
+  for (const item of series) for (const point of allMetrics[`${region}-sp-global-${item.key}-pmi`]?.history ?? []) {
+    const date = point.date.slice(0, 7) + "-01";
+    const row = rows.get(date) ?? { date };
+    row[item.key] = point.value;
+    rows.set(date, row);
+  }
+  const data = [...rows.values()].sort((a, b) => a.date.localeCompare(b.date));
+  return <ChartTrace><div className="pmi-chart-panel" aria-label={`${region.toUpperCase()} S&P Global PMI`}>
+    {data.length ? <HistoryChartViewport dates={data.map(row => row.date)} frequency="monthly" height={360} label={`${region.toUpperCase()} S&P Global PMI history`}>{(width, fromYear, toYear, defaultWindow) => <ResponsiveContainer width={width} height="100%"><LineChart data={chartDataForRange(data, fromYear, toYear, defaultWindow)} margin={{ top: 12, right: 12, bottom: 5, left: 0 }}>
+      <CartesianGrid strokeDasharray="3 4" /><XAxis dataKey="date" tickFormatter={date => formatChartDate(date, "monthly", true)} minTickGap={35} /><YAxis domain={["auto", "auto"]} width={40} />
+      <Tooltip labelFormatter={date => formatChartDate(String(date), "monthly", true)} formatter={value => Number(value).toFixed(1)} /><Legend verticalAlign="top" align="left" height={32} />
+      {series.map(item => <Line key={item.key} name={item.label} dataKey={item.key} stroke={item.color} type="monotone" strokeWidth={2.5} dot={{ r: 2.5 }} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />)}
+    </LineChart></ResponsiveContainer>}</HistoryChartViewport> : <p>No verified historical observations are available.</p>}
+  </div></ChartTrace>;
+}
+
 function RateChart(props: Parameters<typeof RateChartContent>[0]) {
+  if (props.spec.id === "us-pmi-card") return <ChartTrace><UsPmiCharts allMetrics={props.allMetrics} /></ChartTrace>;
+  if (props.spec.id === "uk-pmi-card") return <RegionalPmiChart region="uk" allMetrics={props.allMetrics} />;
+  if (props.spec.id === "ea-pmi-card") return <RegionalPmiChart region="ea" allMetrics={props.allMetrics} />;
   const trace = Boolean(props.animateTrace || props.root?.meta.category === "jobs" || props.root?.meta.subcategory?.includes("expectations") || props.spec.expectationGroup || isRetailTraceMetric(props.root?.meta.id ?? props.spec.metricId));
   return <ChartTrace enabled={trace || props.animateBars} kind={props.animateBars ? "bars" : "line"}><RateChartContent {...props} animateTrace={false} /></ChartTrace>;
 }
@@ -2438,6 +2525,10 @@ function getDisplayMode(
   if (!metricId) return "normal";
 
   if (isQuarterlyGdpMetric(metricId)) return "published-growth";
+
+  // PMI readings are diffusion-index levels. Showing percentage changes of
+  // the index itself makes a move such as 54.5 to 55.5 look like "1.8% MoM".
+  if (metricId.endsWith("-pmi") || metricId.startsWith("us-ism-")) return "level";
 
   if (
     metricId === "us-atlanta-wage" ||
@@ -4044,10 +4135,13 @@ function LabourChartStudio({ category, specs, metrics, onOpen, highlightedMetric
     ...active,
     id: `${active.id}-ex-fuel-card`,
     metricId: exFuelMetric.meta.id,
+    ...(isEaRetailSales ? { yoyMetricId: "ea-retail-sales-ex-fuel-yoy" } : {}),
     title: "Retail Sales ex Fuel",
   } : null;
     const ukHeadlineYoyMetric = isUkRetailSales ? metrics["uk-retail-sales-total-yoy"] : undefined;
     const ukExFuelYoyMetric = isUkRetailSales ? metrics["uk-retail-sales-ex-fuel-yoy"] : undefined;
+    const eaHeadlineYoyMetric = isEaRetailSales ? metrics["ea-retail-sales-yoy"] : undefined;
+    const eaExFuelYoyMetric = isEaRetailSales ? metrics["ea-retail-sales-ex-fuel-yoy"] : undefined;
   const headlineRates = isRetailSales ? getCardKpis(active, metric, metrics, "detail") : null;
   const controlRates = controlGroup && controlGroupSpec ? getCardKpis(controlGroupSpec, controlGroup, metrics, "detail") : null;
   const exFuelRates = exFuelMetric && exFuelSpec ? getCardKpis(exFuelSpec, exFuelMetric, metrics, "detail") : null;
@@ -4056,12 +4150,12 @@ function LabourChartStudio({ category, specs, metrics, onOpen, highlightedMetric
   const supplementalRetailSpec = controlGroupSpec ?? exFuelSpec;
   const supplementalRetailTitle = isUsRetailSales ? "Retail Sales Control Group" : "Retail Sales ex Fuel";
   const retailRateText = (value: number | null | undefined) => value == null || !Number.isFinite(value) ? "—" : `${value > 0 ? "+" : ""}${value.toFixed(1)}%`;
-    const headlineYoyReading = isUkRetailSales
-      ? normalizeHistory(ukHeadlineYoyMetric?.history ?? []).at(-1)?.value ?? null
+    const headlineYoyReading = isUkRetailSales || isEaRetailSales
+      ? normalizeHistory((isUkRetailSales ? ukHeadlineYoyMetric : eaHeadlineYoyMetric)?.history ?? []).at(-1)?.value ?? null
       : headlineRates?.leftValue;
     const headlineThreeMonthReading = normalizeHistory(metric?.threeMonth?.history ?? []).at(-1)?.value ?? null;
-    const supplementalYoyReading = isUkRetailSales
-      ? normalizeHistory(ukExFuelYoyMetric?.history ?? []).at(-1)?.value ?? null
+    const supplementalYoyReading = isUkRetailSales || isEaRetailSales
+      ? normalizeHistory((isUkRetailSales ? ukExFuelYoyMetric : eaExFuelYoyMetric)?.history ?? []).at(-1)?.value ?? null
       : supplementalRetailRates?.leftValue;
     const supplementalThreeMonthReading = normalizeHistory(supplementalRetailMetric?.threeMonth?.history ?? []).at(-1)?.value ?? null;
     const retailThreeMonthLabel = metric?.threeMonth?.label ?? "3m/3m";
@@ -4112,19 +4206,20 @@ function LabourChartStudio({ category, specs, metrics, onOpen, highlightedMetric
             ...spec,
             id: `${spec.id}-supplemental-selector`,
             metricId: supplementalMetric.meta.id,
+            ...(spec.id === "ea-retail-sales-card" ? { yoyMetricId: "ea-retail-sales-ex-fuel-yoy" } : {}),
             title: spec.id === "us-retail-sales-card" ? "Retail Sales Control Group" : "Retail Sales ex Fuel",
           } : null;
           const supplementalKpis = supplementalMetric && supplementalSpec
             ? getCardKpis(supplementalSpec, supplementalMetric, metrics, "detail")
             : null;
         return <button key={spec.id} type="button" aria-pressed={active.id === spec.id}
-          aria-controls={chartId} className={clsx("labour-studio-selector", active.id === spec.id && "is-active", highlightedMetricId && specContainsMetric(spec, highlightedMetricId) && "is-release-highlighted")}
+          aria-controls={chartId} className={clsx("labour-studio-selector", spec.id === "us-pmi-card" && "is-us-pmi-selector", active.id === spec.id && "is-active", highlightedMetricId && specContainsMetric(spec, highlightedMetricId) && "is-release-highlighted")}
           onClick={() => {
             onSelectionChange(spec.id);
             if (category === "labour" || category === "activity") setTraceRun(run => run + 1);
           }}>
           <span className="labour-studio-name">{displayMetricTitle(spec, payload)}</span>
-            {isUsJobOpenings ? <span className="labour-studio-pair" style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: 8 }}>
+            {spec.id === "us-pmi-card" ? <CurrentPmiReadings metrics={metrics} /> : spec.id === "uk-pmi-card" || spec.id === "ea-pmi-card" ? <RegionalPmiCurrentRow region={spec.id === "uk-pmi-card" ? "uk" : "ea"} metrics={metrics} /> : isUsJobOpenings ? <span className="labour-studio-pair" style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: 8 }}>
               <span>Latest <b>{formatJobOpeningsLevel(latestJobOpenings)}</b></span>
               <span>Prior <b>{formatJobOpeningsLevel(priorJobOpenings)}</b></span>
               <span>Change <b>{formatLaborChange(jobOpeningsChange, payload?.meta ?? { id: "us-jolts-openings", unit: "thousands" })}</b></span>
@@ -4132,7 +4227,7 @@ function LabourChartStudio({ category, specs, metrics, onOpen, highlightedMetric
               <span>Headline · MoM <b>{formatReading(kpis.rightValue ?? kpis.leftValue, spec, payload)}</b></span>
               <span>{supplementalSpec.title} · MoM <b>{retailRateText(supplementalKpis.rightValue ?? supplementalKpis.leftValue)}</b></span>
             </span> : spec.id === "us-claims-card" ? <span className="labour-studio-pair"><span>Initial <b>{formatClaimsCount(latestClaimsValue(payload))}</b></span><span>Continuing <b>{formatClaimsCount(latestClaimsValue(metrics["us-continuing-claims"]))}</b></span></span> : selectorMeasures?.showPair ? <span className="labour-studio-pair"><span>{selectorMeasures.leftLabel} <b>{selectorMeasures.format(selectorMeasures.leftValue)}</b></span><span>{selectorMeasures.rightLabel} <b>{selectorMeasures.format(selectorMeasures.rightValue)}</b></span></span> : kpis.showRight ? <span className="labour-studio-pair"><span>{kpis.leftLabel} <b>{formatReading(kpis.leftValue, spec, payload)}</b></span><span>{kpis.rightLabel} <b>{formatReading(kpis.rightValue, spec, payload)}</b></span></span> : <><strong>{displaySelectedValue(kpis, spec, payload)}</strong><span className="labour-studio-measure">{kpis.leftLabel}</span></>}
-          <small className="studio-card-updated">Updated {payload?.displayReleasedAt ? formatObsDate(payload.displayReleasedAt) : "—"}</small>
+          {!spec.id.includes("pmi-card") && <small className="studio-card-updated">Updated {payload?.displayReleasedAt ? formatObsDate(payload.displayReleasedAt) : "—"}</small>}
         </button>;
       })}
     </div>
@@ -4143,15 +4238,37 @@ function LabourChartStudio({ category, specs, metrics, onOpen, highlightedMetric
     {isUsRetailSales && <p style={{ margin: "-4px 0 10px", color: "var(--muted)", fontSize: 11 }}>Control Group is calculated from Census seasonally adjusted sales: total less motor vehicles, gasoline, building materials, and food services.</p>}
     {isUkRetailSales && <p style={{ margin: "-4px 0 10px", color: "var(--muted)", fontSize: 11 }}>Retail Sales ex Fuel is the ONS all-retail volume series excluding automotive fuel.</p>}
     {isEaRetailSales && <p style={{ margin: "-4px 0 10px", color: "var(--muted)", fontSize: 11 }}>Retail Sales ex Fuel is Eurostat retail trade volume excluding automotive fuel (NACE G47_X_G473).</p>}
-    <div id={chartId} data-category={category} className={`labour-studio-stage${isRetailSales ? " is-retail-sales" : ""}`} aria-label={`${displayMetricTitle(active, metric)} chart and published readings`}>
+    <div id={chartId} data-category={category} className={`labour-studio-stage${isRetailSales ? " is-retail-sales" : ""}${active.id === "us-pmi-card" ? " is-us-pmi" : ""}${active.id === "uk-pmi-card" ? " is-uk-pmi" : ""}`} aria-label={`${displayMetricTitle(active, metric)} chart and published readings`}>
       <div className="labour-studio-plot">
-        <h3>{active.id === "us-wages-card" ? "Wage Growth — Average Hourly Earnings (AHE)" : category === "activity" && isQuarterlyGdpMetric(metric?.meta.id) ? `${displayMetricTitle(active, metric)} Growth` : displayMetricTitle(active, metric)}</h3>
-         <p>{metric ? metric.meta.frequency : "Awaiting published observations"} · {YEAR}</p>
-             <RateChart key={`${active.id}-${traceRun}`} spec={active} root={metric} allMetrics={metrics} height={isRetailSales ? 360 : category === "labour" ? 360 : 300} chartType={category === "activity" && !isRetailSales ? "bar" : "line"} comparisonMetric={isUsRetailSales ? controlGroup : isUkRetailSales || isEaRetailSales ? exFuelMetric : undefined} retailYoyMetric={ukHeadlineYoyMetric} comparisonYoyMetric={ukExFuelYoyMetric} retailMeasure={retailMeasure} onRetailMeasureChange={setRetailMeasure} showThreeMonth={showThreeMonth} animateTrace={category === "labour" || isRetailSales} animateBars={category === "activity" && isQuarterlyGdpMetric(metric?.meta.id)} />
+        {!(["us-pmi-card", "uk-pmi-card"].includes(active.id)) && <h3>{active.id === "us-wages-card" ? "Wage Growth — Average Hourly Earnings (AHE)" : category === "activity" && isQuarterlyGdpMetric(metric?.meta.id) ? `${displayMetricTitle(active, metric)} Growth` : displayMetricTitle(active, metric)}</h3>}
+         {!(["us-pmi-card", "uk-pmi-card"].includes(active.id)) && <p>{metric ? metric.meta.frequency : "Awaiting published observations"} · {YEAR}</p>}
+              <RateChart key={`${active.id}-${traceRun}`} spec={active} root={metric} allMetrics={metrics} height={isRetailSales ? 360 : category === "labour" ? 360 : 300} chartType={category === "activity" && !isRetailSales ? "bar" : "line"} comparisonMetric={isUsRetailSales ? controlGroup : isUkRetailSales || isEaRetailSales ? exFuelMetric : undefined} retailYoyMetric={ukHeadlineYoyMetric ?? eaHeadlineYoyMetric} comparisonYoyMetric={ukExFuelYoyMetric ?? eaExFuelYoyMetric} retailMeasure={retailMeasure} onRetailMeasureChange={setRetailMeasure} showThreeMonth={showThreeMonth} animateTrace={category === "labour" || isRetailSales} animateBars={category === "activity" && isQuarterlyGdpMetric(metric?.meta.id)} />
       </div>
-      <aside className={`labour-studio-reading${isRetailSales ? " is-retail-sales-reading" : ""}`}>
-        <h4>{isUkWageGrowth ? "Published wage growth" : isEaWageGrowth ? "Published wage readings" : hasThreeMonth ? "Published readings and trend" : "Published readings"}</h4>
-          {showNfpPublishedReadings ? <>
+      <aside className={`labour-studio-reading${isRetailSales ? " is-retail-sales-reading" : ""}${active.id === "us-pmi-card" ? " is-us-pmi-reading" : ""}${active.id === "uk-pmi-card" ? " is-uk-pmi-reading" : ""}`}>
+        <h4>{["us-pmi-card", "uk-pmi-card", "ea-pmi-card"].includes(active.id) ? "Published readings" : isUkWageGrowth ? "Published wage growth" : isEaWageGrowth ? "Published wage readings" : hasThreeMonth ? "Published readings and trend" : "Published readings"}</h4>
+          {active.id === "us-pmi-card" ? <div className="pmi-readings pmi-readings--us-actual-prior">{["ism", "sp-global"].map(provider =>
+            <section key={provider}><h5>{provider === "ism" ? "ISM" : "S&P Global"}</h5>
+              <div className="pmi-us-sector-grid">{["manufacturing", "services"].map(sector => {
+                const payload = metrics[`us-${provider}-${sector}-pmi`];
+                const actual = payload?.history.at(-1);
+                const previous = payload?.history.at(-2);
+                return <div className="pmi-us-sector" key={sector}>
+                  <b>{sector === "manufacturing" ? "Manufacturing" : "Services"}</b>
+                  <div className="pmi-us-values"><strong>{actual?.value.toFixed(1) ?? "—"}</strong></div>
+                  <div className="pmi-us-periods"><small>{actual ? formatChartDate(actual.date, "monthly", true) : "Awaiting reading"}{payload?.meta.releaseStage === "flash" && " · Flash"}</small></div>
+                </div>;
+              })}</div>
+            </section>)}</div> : active.id === "ea-pmi-card" ? <div className="pmi-readings"><section><h5>S&amp;P Global</h5>{["manufacturing", "services", "composite"].map(sector => {
+              const payload = metrics[`ea-sp-global-${sector}-pmi`];
+              const point = payload?.history.at(-1);
+              const release = payload?.releases?.find(row => row.periodDate === point?.date)?.releasedAt ?? payload?.displayReleasedAt;
+              return <div className="pmi-reading-row" key={sector}><span>{sector[0].toUpperCase() + sector.slice(1)}</span><b>{point?.value.toFixed(1) ?? "—"}</b><small>{point ? formatChartDate(point.date, "monthly", true) : "Awaiting reading"}{release && ` · Released ${formatObsDate(release)}`}</small></div>;
+            })}</section></div> : active.id === "uk-pmi-card" ? <div className="pmi-readings pmi-readings--uk"><section><h5>S&amp;P Global</h5><div className="pmi-history-table"><div className="pmi-history-head"><span></span><strong>Actual</strong><strong>Previous</strong></div>{["manufacturing", "services", "composite"].map(sector => {
+              const payload = metrics[`uk-sp-global-${sector}-pmi`];
+              const current = payload?.history.at(-1);
+              const previous = payload?.history.at(-2);
+              return <div className="pmi-history-row" key={sector}><b>{sector[0].toUpperCase() + sector.slice(1)}</b><span><strong>{current?.value.toFixed(1) ?? "—"}</strong><small>{current ? formatChartDate(current.date, "monthly", true) : "Awaiting reading"}</small></span><span><strong>{previous?.value.toFixed(1) ?? "—"}</strong><small>{previous ? formatChartDate(previous.date, "monthly", true) : "—"}</small></span></div>;
+            })}</div></section></div> : showNfpPublishedReadings ? <>
             <span>Latest change{nfpLatest ? ` · ${formatObsDate(nfpLatest.date)}` : ""}</span><strong>{nfpFormat(nfpLatest?.value)}</strong>
             <span>Prior change{nfpPrior ? ` · ${formatObsDate(nfpPrior.date)}` : ""}</span><strong className="labour-studio-secondary">{nfpFormat(nfpPrior?.value)}</strong>
             <dl>
@@ -4174,7 +4291,7 @@ function LabourChartStudio({ category, specs, metrics, onOpen, highlightedMetric
             <section style={{ display: "grid", gridTemplateColumns: "1fr auto", alignItems: "baseline", columnGap: 12, rowGap: 8 }} aria-label="Headline Retail Sales published reading">
               <h5 style={{ gridColumn: "1 / -1", margin: 0, fontSize: 14 }}>Headline Retail Sales</h5>
               {retailMeasure === "mom" ? <><span>MoM · {getLatestPeriodDate(metric) ? formatObsDate(getLatestPeriodDate(metric)!) : "latest"}</span><strong>{retailRateText(headlineRates?.rightValue)}</strong></> : <>
-              <span>YoY · {getLatestPeriodDate(isUkRetailSales ? ukHeadlineYoyMetric : metric) ? formatObsDate(getLatestPeriodDate(isUkRetailSales ? ukHeadlineYoyMetric : metric)!) : "latest"}</span><strong>{retailRateText(headlineYoyReading)}</strong>
+              <span>YoY · {getLatestPeriodDate(isUkRetailSales ? ukHeadlineYoyMetric : isEaRetailSales ? eaHeadlineYoyMetric : metric) ? formatObsDate(getLatestPeriodDate(isUkRetailSales ? ukHeadlineYoyMetric : isEaRetailSales ? eaHeadlineYoyMetric : metric)!) : "latest"}</span><strong>{retailRateText(headlineYoyReading)}</strong>
               <span>{retailThreeMonthLabel} · {normalizeHistory(metric?.threeMonth?.history ?? []).at(-1)?.date ? formatObsDate(normalizeHistory(metric?.threeMonth?.history ?? []).at(-1)!.date) : "latest"}</span><strong>{retailRateText(headlineThreeMonthReading)}</strong>
               </>}
               <dl style={{ gridColumn: "1 / -1", marginTop: 6 }}>
@@ -4186,7 +4303,7 @@ function LabourChartStudio({ category, specs, metrics, onOpen, highlightedMetric
             {supplementalRetailMetric && supplementalRetailRates && <section style={{ display: "grid", gridTemplateColumns: "1fr auto", alignItems: "baseline", columnGap: 12, rowGap: 8 }} aria-label={`${supplementalRetailTitle} published reading`}>
               <h5 style={{ gridColumn: "1 / -1", margin: 0, fontSize: 14 }}>{supplementalRetailTitle}</h5>
               {retailMeasure === "mom" ? <><span>MoM · {getLatestPeriodDate(supplementalRetailMetric) ? formatObsDate(getLatestPeriodDate(supplementalRetailMetric)!) : "latest"}</span><strong>{retailRateText(supplementalRetailRates.rightValue ?? supplementalRetailRates.leftValue)}</strong></> : <>
-              <span>YoY · {getLatestPeriodDate(isUkRetailSales ? ukExFuelYoyMetric : supplementalRetailMetric) ? formatObsDate(getLatestPeriodDate(isUkRetailSales ? ukExFuelYoyMetric : supplementalRetailMetric)!) : "latest"}</span><strong>{retailRateText(supplementalYoyReading)}</strong>
+              <span>YoY · {getLatestPeriodDate(isUkRetailSales ? ukExFuelYoyMetric : isEaRetailSales ? eaExFuelYoyMetric : supplementalRetailMetric) ? formatObsDate(getLatestPeriodDate(isUkRetailSales ? ukExFuelYoyMetric : isEaRetailSales ? eaExFuelYoyMetric : supplementalRetailMetric)!) : "latest"}</span><strong>{retailRateText(supplementalYoyReading)}</strong>
               <span>{supplementalThreeMonthLabel} · {normalizeHistory(supplementalRetailMetric.threeMonth?.history ?? []).at(-1)?.date ? formatObsDate(normalizeHistory(supplementalRetailMetric.threeMonth?.history ?? []).at(-1)!.date) : "latest"}</span><strong>{retailRateText(supplementalThreeMonthReading)}</strong>
               </>}
               <dl style={{ gridColumn: "1 / -1", marginTop: 6 }}>
@@ -5637,6 +5754,7 @@ function DetailDrawer({
   const allNodes = stableDetailNodes(
     spec.components?.length ? spec.components : ukPpiChildren
   );
+  const isPmiIndexCard = spec.id === "us-pmi-card";
   const retailComponentNodes = region === "US"
     ? DASHBOARD.US.activity.find((item) => item.id === "us-retail-sales-card")?.components ?? allNodes
     : region === "EA"
@@ -5657,7 +5775,7 @@ function DetailDrawer({
     nodes.forEach((node) => {
       const payload = node.metricId ? allMetrics[node.metricId] : undefined;
       const hasChildren = Boolean(node.children?.length);
-      if ((payload && (payload.meta.id !== spec.metricId || spec.id === "us-claims-card")) || hasChildren) {
+      if ((payload && (payload.meta.id !== spec.metricId || spec.id === "us-claims-card" || isPmiIndexCard || ["uk-pmi-card", "ea-pmi-card"].includes(spec.id))) || hasChildren) {
         flightDeckRows.push({ node, depth, group: group || spec.title || "Component", parentIds, hasChildren });
       }
       if (hasChildren) collectFlightDeckRows(node.children!, depth + 1, payload ? node.label : group, [...parentIds, node.id]);
@@ -6276,22 +6394,21 @@ function DetailDrawer({
             {isEaWageCard && <EaWageComponentTable allMetrics={allMetrics} onOpen={(metricId) => onComponentOpen(metricId)} />}
             {isUsJoltsCard && <UsJoltsRateComponentTable allMetrics={allMetrics} onOpen={(metricId) => onComponentOpen(metricId)} />}
             {!isUkWageCard && !isEaWageCard && !isUsJoltsCard && !isEaPpiComponentCard && !isRetailDriverCard && !spec.spfForecastComponent && flightDeckRows.length > 0 && (
-              <section className={clsx("flight-deck-field", ["us-retail-sales-card", "uk-retail-sales-card", "ea-retail-sales-card"].includes(spec.id) && "retail-weight-field")}>
+              <section className={clsx("flight-deck-field", ["us-retail-sales-card", "uk-retail-sales-card", "ea-retail-sales-card"].includes(spec.id) && "retail-weight-field", isPmiIndexCard && "pmi-index-field")}>
                 {(() => {
                   const isRetailWeightField = ["us-retail-sales-card", "uk-retail-sales-card", "ea-retail-sales-card"].includes(spec.id);
                   return <>
                 <div className="flight-deck-field-head">
-                  <div><h3>The component field</h3><p>Small multiples make the published series easy to compare</p></div>
+                  <div><h3>{isPmiIndexCard ? "PMI series" : "The component field"}</h3><p>{isPmiIndexCard ? "Published diffusion-index readings by survey" : "Small multiples make the published series easy to compare"}</p></div>
                   <span>Last 12 months · {flightDeckRows.length} series</span>
                 </div>
-                <div className="flight-deck-columns"><span>Series</span><span>Last 12 months</span><span>{isRetailWeightField ? "Official index weight" : "Weight"}</span><span>Published measures</span><span></span></div>
+                <div className="flight-deck-columns"><span>Series</span><span>Last 12 months</span>{!isPmiIndexCard && <span>{isRetailWeightField ? "Official index weight" : "Weight"}</span>}<span>{isPmiIndexCard ? "Published index" : "Published measures"}</span><span></span></div>
                 <div className="flight-deck-rows">
                   {flightDeckRows.filter(({ parentIds }) => parentIds.every((id) => open[id])).map(({ node, depth, group, hasChildren }, index) => {
                     const payload = node.metricId ? allMetrics[node.metricId] : undefined;
                     const officialWeight = isRetailWeightField ? null : getOfficialComponentWeight(node.metricId);
                     const officialRetailWeight = isRetailWeightField ? getOfficialRetailIndexWeight(node.metricId) : null;
                     const retailWeightAvailability = isRetailWeightField ? getRetailWeightAvailability(node.metricId) : null;
-                    const kpis = payload ? getMetricKpis(payload) : null;
                     const current = payload?.history?.at(-1)?.value;
                     const pair = getNodeMetricKpis(node, payload, allMetrics);
                     const miniMeasure = pair?.leftLabel === "MoM" || (pair?.leftLabel === "YoY" && pair.rightLabel === "MoM" && pair.rightValue != null)
@@ -6324,8 +6441,8 @@ function DetailDrawer({
                         <button type="button" className="flight-deck-name-copy" onClick={() => payload && setSelectedSeriesId(payload.meta.id)}><b>{node.label}</b>{payload && <small>{group}{payload.meta.unit ? ` · ${payload.meta.unit}` : ""}</small>}</button>
                       </span>
                       <span className="flight-deck-spark">{payload && miniSeries?.data.length ? <><Spark data={miniSeries.data} frequency={miniSeries.frequency} compact /><small>{trendSpan}</small></> : <small>{hasChildren ? "Select to expand category" : "Published trend unavailable"}</small>}</span>
-                      <span className="flight-deck-component-weight">{officialRetailWeight ? <a href={officialRetailWeight.source} target="_blank" rel="noreferrer" title={`${officialRetailWeight.basis}; ${officialRetailWeight.year} share of all UK retailing`}>{formatOfficialRetailIndexWeight(officialRetailWeight.value)}</a> : isRetailWeightField && retailWeightAvailability ? <a href={retailWeightAvailability.source} target="_blank" rel="noreferrer" title={retailWeightAvailability.explanation}>{retailWeightAvailability.label}</a> : officialWeight ? <a href={officialWeight.source} target="_blank" rel="noreferrer" title={`${officialWeight.basis}; share of the full basket`}>{formatOfficialComponentWeight(officialWeight.value)}</a> : <span title="No applicable published component weight is mapped">—</span>}</span>
-                      <span className="flight-deck-measures" style={{ gridColumn: "4 / 6" }}>
+                      {!isPmiIndexCard && <span className="flight-deck-component-weight">{officialRetailWeight ? <a href={officialRetailWeight.source} target="_blank" rel="noreferrer" title={`${officialRetailWeight.basis}; ${officialRetailWeight.year} share of all UK retailing`}>{formatOfficialRetailIndexWeight(officialRetailWeight.value)}</a> : isRetailWeightField && retailWeightAvailability ? <a href={retailWeightAvailability.source} target="_blank" rel="noreferrer" title={retailWeightAvailability.explanation}>{retailWeightAvailability.label}</a> : officialWeight ? <a href={officialWeight.source} target="_blank" rel="noreferrer" title={`${officialWeight.basis}; share of the full basket`}>{formatOfficialComponentWeight(officialWeight.value)}</a> : <span title="No applicable published component weight is mapped">—</span>}</span>}
+                      <span className="flight-deck-measures" style={{ gridColumn: isPmiIndexCard ? "3 / 4" : "4 / 6" }}>
                         <span className="flight-deck-value">{leftValue}<small>{leftLabel}</small></span>
                         {rightLabel && <span className="flight-deck-value">{rightValue}<small>{rightLabel}</small></span>}
                       </span>
@@ -6333,7 +6450,7 @@ function DetailDrawer({
                     </div>;
                   })}
                 </div>
-                <p className="flight-deck-note">{isRetailWeightField ? <>UK values use ONS 2025 percentages of all retailing; Non-Food Stores sums ONS-published non-food groups, and Total ex Fuel is the complement of the published fuel share. US Census category series are sales estimates, not a fixed-weight index. Eurostat uses 2021 turnover weights; some detailed weights are confidential and public weights have not yet been mapped here. Select a value or status for its official source and definition.</> : <>Weight shows the published 2026 share of the full CPI/CPIH/HICP basket. Select a weight to view its source. — means no applicable published weight is mapped.</>}</p>
+                <p className="flight-deck-note">{isPmiIndexCard ? <>PMI values are diffusion-index points. Readings above 50 indicate expansion; readings below 50 indicate contraction. Latest and prior show consecutive monthly publications.</> : isRetailWeightField ? <>UK values use ONS 2025 percentages of all retailing; Non-Food Stores sums ONS-published non-food groups, and Total ex Fuel is the complement of the published fuel share. US Census category series are sales estimates, not a fixed-weight index. Eurostat uses 2021 turnover weights; some detailed weights are confidential and public weights have not yet been mapped here. Select a value or status for its official source and definition.</> : <>Weight shows the published 2026 share of the full CPI/CPIH/HICP basket. Select a weight to view its source. — means no applicable published weight is mapped.</>}</p>
                 {spec.id === "us-pce-card" && <p className="flight-deck-note">Headline PCE is grouped into goods and services. Core PCE excludes food and energy and remains a separate aggregate.</p>}
                   </>;
                 })()}

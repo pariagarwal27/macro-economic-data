@@ -9,6 +9,11 @@ import fetch_fred_calendar as fred
 
 
 class CalendarParserTests(unittest.TestCase):
+    def test_ism_announced_manufacturing_fallback_expires_after_publication(self):
+        fallback = pmi.ism_announced_manufacturing_fallback(date(2026, 12, 3))
+        self.assertEqual(fallback['us-ism-manufacturing-pmi']['next_release_at'], '2027-01-05T10:00:00-05:00')
+        self.assertEqual(pmi.ism_announced_manufacturing_fallback(date(2027, 1, 6)), {})
+
     def test_ism_official_fallback_keeps_exact_title_and_dst(self):
         html = '<table><tr><td>02 <a>ISM Manufacturing</a> (10:00)</td><td>04 <a>ISM Non-Manufacturing</a> (10:00)</td></tr></table>'
         with patch.object(pmi, 'fetch', return_value=html):

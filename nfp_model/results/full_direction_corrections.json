@@ -1,0 +1,5330 @@
+{
+  "version": "nfp-full-corrections-v1",
+  "analogFeatures": [
+    "consensus_vs_trend",
+    "adp_vs_consensus",
+    "ism_services_employment_latest",
+    "initial_claims_4week_change",
+    "continuing_claims_4week_change"
+  ],
+  "agreementFeatures": [
+    "current_consensus",
+    "initial_claims_4week_change",
+    "continuing_claims_4week_change",
+    "votes"
+  ],
+  "claims": {
+    "center": [
+      -4.125,
+      -21.375
+    ],
+    "scale": [
+      14.5,
+      80.0
+    ],
+    "coefficients": [
+      0.06590240717611887,
+      -0.010476606548731561
+    ],
+    "intercept": -0.02370966097589615
+  },
+  "states": [
+    {
+      "before": "2022-01-07",
+      "agreement": null
+    },
+    {
+      "before": "2022-02-04",
+      "agreement": null
+    },
+    {
+      "before": "2022-03-04",
+      "agreement": null
+    },
+    {
+      "before": "2022-04-01",
+      "agreement": null
+    },
+    {
+      "before": "2022-05-06",
+      "agreement": null
+    },
+    {
+      "before": "2022-06-03",
+      "agreement": null
+    },
+    {
+      "before": "2022-07-08",
+      "agreement": null
+    },
+    {
+      "before": "2022-08-05",
+      "agreement": null
+    },
+    {
+      "before": "2022-09-02",
+      "agreement": null
+    },
+    {
+      "before": "2022-10-07",
+      "agreement": null
+    },
+    {
+      "before": "2022-11-04",
+      "agreement": null
+    },
+    {
+      "before": "2022-12-02",
+      "agreement": null
+    },
+    {
+      "before": "2023-01-06",
+      "agreement": {
+        "center": [
+          281.5,
+          2.0,
+          -27.625,
+          5.0
+        ],
+        "scale": [
+          153.25,
+          33.875,
+          148.0625,
+          1.25
+        ],
+        "coefficients": [
+          0.6291313206909667,
+          -0.2066285780981207,
+          0.13901875281217926,
+          0.2555193249559753,
+          0.040842252682040475
+        ]
+      }
+    },
+    {
+      "before": "2023-02-03",
+      "agreement": {
+        "center": [
+          265.0,
+          -5.0,
+          13.0,
+          5.0
+        ],
+        "scale": [
+          175.0,
+          32.0,
+          138.75,
+          1.0
+        ],
+        "coefficients": [
+          0.6731403299788042,
+          -0.15032668095470897,
+          0.23260581230505817,
+          0.1764974233471506,
+          0.08191656263801392
+        ]
+      }
+    },
+    {
+      "before": "2023-03-10",
+      "agreement": {
+        "center": [
+          260.0,
+          -5.5,
+          -10.5,
+          5.0
+        ],
+        "scale": [
+          163.25,
+          35.25,
+          134.75,
+          1.0
+        ],
+        "coefficients": [
+          0.7117351865193098,
+          -0.15439756574263042,
+          0.1900653472393467,
+          0.25699280665662777,
+          0.11950964751777388
+        ]
+      }
+    },
+    {
+      "before": "2023-04-07",
+      "agreement": {
+        "center": [
+          255.0,
+          -5.0,
+          13.0,
+          5.0
+        ],
+        "scale": [
+          146.5,
+          31.75,
+          130.75,
+          1.5
+        ],
+        "coefficients": [
+          0.766817378925497,
+          -0.1881907553317637,
+          0.22071015295022903,
+          0.16852514780808348,
+          0.06266834945953344
+        ]
+      }
+    },
+    {
+      "before": "2023-05-05",
+      "agreement": {
+        "center": [
+          252.5,
+          0.25,
+          13.75,
+          5.0
+        ],
+        "scale": [
+          129.75,
+          28.25,
+          128.0625,
+          2.0
+        ],
+        "coefficients": [
+          0.8173170517361847,
+          -0.21189966543889152,
+          0.1365278154694525,
+          0.16839521672242067,
+          0.011191928565758444
+        ]
+      }
+    },
+    {
+      "before": "2023-06-02",
+      "agreement": {
+        "center": [
+          250.0,
+          5.5,
+          14.5,
+          5.0
+        ],
+        "scale": [
+          118.0,
+          32.0,
+          129.25,
+          2.0
+        ],
+        "coefficients": [
+          0.8508164302981575,
+          -0.23423919655400383,
+          0.04986685920790945,
+          0.1805238883153627,
+          0.011397415113500358
+        ]
+      }
+    },
+    {
+      "before": "2023-07-07",
+      "agreement": {
+        "center": [
+          240.0,
+          4.125,
+          13.75,
+          5.0
+        ],
+        "scale": [
+          116.75,
+          29.9375,
+          124.4375,
+          1.75
+        ],
+        "coefficients": [
+          0.8916097409591222,
+          -0.1997944070810362,
+          0.08231666807614853,
+          0.18003856124819587,
+          0.04405368166794958
+        ]
+      }
+    },
+    {
+      "before": "2023-08-04",
+      "agreement": {
+        "center": [
+          230.0,
+          5.5,
+          13.0,
+          5.0
+        ],
+        "scale": [
+          110.5,
+          29.25,
+          119.625,
+          2.0
+        ],
+        "coefficients": [
+          0.8053260028397807,
+          -0.1136105538405942,
+          0.023018095846012797,
+          0.23482641175208996,
+          0.18564096113525463
+        ]
+      }
+    },
+    {
+      "before": "2023-09-01",
+      "agreement": {
+        "center": [
+          230.0,
+          4.125,
+          -8.875,
+          5.0
+        ],
+        "scale": [
+          104.25,
+          30.3125,
+          114.8125,
+          2.25
+        ],
+        "coefficients": [
+          0.7181923593261178,
+          -0.023151596621393402,
+          0.13899818101689979,
+          0.3570633186882063,
+          0.3182975801483289
+        ]
+      }
+    },
+    {
+      "before": "2023-10-06",
+      "agreement": {
+        "center": [
+          230.0,
+          5.5,
+          -11.5,
+          5.0
+        ],
+        "scale": [
+          103.0,
+          27.5,
+          110.0,
+          2.0
+        ],
+        "coefficients": [
+          0.7718151986821219,
+          -0.051940704125721056,
+          0.12058144894819135,
+          0.36825540991110045,
+          0.3052557012605656
+        ]
+      }
+    },
+    {
+      "before": "2023-11-03",
+      "agreement": {
+        "center": [
+          227.5,
+          4.125,
+          -21.125,
+          5.0
+        ],
+        "scale": [
+          96.25,
+          30.5625,
+          101.8125,
+          2.0
+        ],
+        "coefficients": [
+          0.7873208571991086,
+          -0.055855017964690966,
+          0.10333885618048112,
+          0.4127225319614684,
+          0.3360558798615619
+        ]
+      }
+    },
+    {
+      "before": "2023-12-08",
+      "agreement": {
+        "center": [
+          225.0,
+          2.75,
+          -11.5,
+          5.0
+        ],
+        "scale": [
+          90.5,
+          28.625,
+          96.875,
+          2.0
+        ],
+        "coefficients": [
+          0.7046029770218228,
+          -0.0018420928148293815,
+          0.14599538759210837,
+          0.2722586773565568,
+          0.3841918856140325
+        ]
+      }
+    },
+    {
+      "before": "2024-01-05",
+      "agreement": {
+        "center": [
+          215.0,
+          4.125,
+          0.75,
+          5.0
+        ],
+        "scale": [
+          85.25,
+          26.6875,
+          94.125,
+          2.0
+        ],
+        "coefficients": [
+          0.7473817530433654,
+          0.028373012516958254,
+          0.14225307726948197,
+          0.2635373944612887,
+          0.3904778609177641
+        ]
+      }
+    },
+    {
+      "before": "2024-02-02",
+      "agreement": {
+        "center": [
+          205.0,
+          2.75,
+          -5.5,
+          5.0
+        ],
+        "scale": [
+          80.0,
+          24.75,
+          83.75,
+          2.0
+        ],
+        "coefficients": [
+          0.7453558958108797,
+          0.08634226542381952,
+          0.15897499438384843,
+          0.3062320430490192,
+          0.42354033107314065
+        ]
+      }
+    },
+    {
+      "before": "2024-03-08",
+      "agreement": {
+        "center": [
+          202.5,
+          1.625,
+          -8.5,
+          5.0
+        ],
+        "scale": [
+          77.5,
+          24.375,
+          81.875,
+          2.0
+        ],
+        "coefficients": [
+          0.7542282964777776,
+          0.10328392933424341,
+          0.1799464587500891,
+          0.31926233921179326,
+          0.44636173262719764
+        ]
+      }
+    },
+    {
+      "before": "2024-04-05",
+      "agreement": {
+        "center": [
+          200.0,
+          0.5,
+          -5.5,
+          5.0
+        ],
+        "scale": [
+          75.0,
+          24.0,
+          80.0,
+          2.0
+        ],
+        "coefficients": [
+          0.7711847082720196,
+          0.12348998468788604,
+          0.20478394651589837,
+          0.3252094835557862,
+          0.452211884987066
+        ]
+      }
+    },
+    {
+      "before": "2024-05-03",
+      "agreement": {
+        "center": [
+          202.5,
+          0.875,
+          -8.5,
+          5.0
+        ],
+        "scale": [
+          72.5,
+          23.625,
+          87.9375,
+          2.0
+        ],
+        "coefficients": [
+          0.7960734356183771,
+          0.10274323426413702,
+          0.19976155504288923,
+          0.31438958355851143,
+          0.4500429222330037
+        ]
+      }
+    },
+    {
+      "before": "2024-06-07",
+      "agreement": {
+        "center": [
+          205.0,
+          0.5,
+          -11.0,
+          5.0
+        ],
+        "scale": [
+          70.0,
+          23.25,
+          79.0,
+          2.0
+        ],
+        "coefficients": [
+          0.7160307789223576,
+          0.10327831071609155,
+          0.2115231591071177,
+          0.3142305920022407,
+          0.5030959914360653
+        ]
+      }
+    },
+    {
+      "before": "2024-07-05",
+      "agreement": {
+        "center": [
+          202.5,
+          0.875,
+          -8.25,
+          5.0
+        ],
+        "scale": [
+          68.75,
+          22.875,
+          77.875,
+          2.0
+        ],
+        "coefficients": [
+          0.7448717447435319,
+          0.1048956973566108,
+          0.2144802888363987,
+          0.30822170854174424,
+          0.5053402789896361
+        ]
+      }
+    },
+    {
+      "before": "2024-08-02",
+      "agreement": {
+        "center": [
+          200.0,
+          1.25,
+          -5.5,
+          5.0
+        ],
+        "scale": [
+          67.5,
+          22.75,
+          78.5,
+          2.0
+        ],
+        "coefficients": [
+          0.7666095869769929,
+          0.11568042549209596,
+          0.22516040914870508,
+          0.3126709025167531,
+          0.5222292598558416
+        ]
+      }
+    },
+    {
+      "before": "2024-09-06",
+      "agreement": {
+        "center": [
+          200.0,
+          0.875,
+          -0.375,
+          5.0
+        ],
+        "scale": [
+          66.25,
+          22.25,
+          77.375,
+          2.0
+        ],
+        "coefficients": [
+          0.6918504027852062,
+          0.15988395112564105,
+          0.24558554476804678,
+          0.274193976985885,
+          0.5753511478057026
+        ]
+      }
+    },
+    {
+      "before": "2024-10-04",
+      "agreement": {
+        "center": [
+          200.0,
+          0.5,
+          -5.5,
+          5.0
+        ],
+        "scale": [
+          65.0,
+          21.75,
+          76.25,
+          2.0
+        ],
+        "coefficients": [
+          0.5873684461871373,
+          0.22123635593554564,
+          0.3127954083671705,
+          0.3016202751268149,
+          0.5202058755408292
+        ]
+      }
+    },
+    {
+      "before": "2024-11-01",
+      "agreement": {
+        "center": [
+          200.0,
+          0.5,
+          -7.375,
+          5.0
+        ],
+        "scale": [
+          66.25,
+          21.25,
+          75.75,
+          2.0
+        ],
+        "coefficients": [
+          0.6352641924031251,
+          0.17270204811341008,
+          0.29055763293920345,
+          0.2855641534734941,
+          0.4795825435545257
+        ]
+      }
+    },
+    {
+      "before": "2024-12-06",
+      "agreement": {
+        "center": [
+          200.0,
+          0.5,
+          -5.5,
+          5.0
+        ],
+        "scale": [
+          65.0,
+          21.0,
+          75.25,
+          2.0
+        ],
+        "coefficients": [
+          0.5505075766719913,
+          0.2673980408066653,
+          0.25988373564952455,
+          0.2739044607974371,
+          0.5499047247208633
+        ]
+      }
+    },
+    {
+      "before": "2025-01-10",
+      "agreement": {
+        "center": [
+          200.0,
+          0.5,
+          -0.375,
+          5.0
+        ],
+        "scale": [
+          62.5,
+          20.375,
+          74.75,
+          2.0
+        ],
+        "coefficients": [
+          0.5920330758650806,
+          0.26576420448137705,
+          0.24319999619838173,
+          0.2668641627573833,
+          0.49469892112589475
+        ]
+      }
+    },
+    {
+      "before": "2025-02-07",
+      "agreement": {
+        "center": [
+          200.0,
+          0.5,
+          -5.5,
+          5.0
+        ],
+        "scale": [
+          60.0,
+          19.75,
+          74.25,
+          2.0
+        ],
+        "coefficients": [
+          0.6191365330581438,
+          0.24658583798382036,
+          0.21527477400331743,
+          0.2729579344442521,
+          0.5012104708130467
+        ]
+      }
+    },
+    {
+      "before": "2025-03-07",
+      "agreement": {
+        "center": [
+          197.5,
+          0.5,
+          -1.875,
+          5.0
+        ],
+        "scale": [
+          61.25,
+          19.625,
+          74.1875,
+          2.0
+        ],
+        "coefficients": [
+          0.5597777397622593,
+          0.28323946949017986,
+          0.2059253216703865,
+          0.26671463713358035,
+          0.5472379325334397
+        ]
+      }
+    },
+    {
+      "before": "2025-04-04",
+      "agreement": {
+        "center": [
+          195.0,
+          0.5,
+          -5.5,
+          5.0
+        ],
+        "scale": [
+          60.0,
+          19.5,
+          74.125,
+          2.0
+        ],
+        "coefficients": [
+          0.5041322859184442,
+          0.3279697701751249,
+          0.19107803974934828,
+          0.29213303523412515,
+          0.6185907959943227
+        ]
+      }
+    },
+    {
+      "before": "2025-05-02",
+      "agreement": {
+        "center": [
+          195.0,
+          0.5,
+          -5.5,
+          5.0
+        ],
+        "scale": [
+          60.0,
+          19.5,
+          74.125,
+          2.0
+        ],
+        "coefficients": [
+          0.5041322859184442,
+          0.3279697701751249,
+          0.19107803974934828,
+          0.29213303523412515,
+          0.6185907959943227
+        ]
+      }
+    },
+    {
+      "before": "2025-06-06",
+      "agreement": {
+        "center": [
+          194.0,
+          0.875,
+          -5.75,
+          5.0
+        ],
+        "scale": [
+          57.5,
+          19.375,
+          74.0625,
+          2.0
+        ],
+        "coefficients": [
+          0.5407145839564029,
+          0.2907384887483727,
+          0.19169076708984836,
+          0.2788237665430971,
+          0.5550910825476411
+        ]
+      }
+    },
+    {
+      "before": "2025-07-03",
+      "agreement": {
+        "center": [
+          193.0,
+          1.25,
+          -5.5,
+          5.0
+        ],
+        "scale": [
+          55.0,
+          19.25,
+          74.0,
+          2.0
+        ],
+        "coefficients": [
+          0.573268864504731,
+          0.26993307022416396,
+          0.19633981367350645,
+          0.2820923794285455,
+          0.5587562077272521
+        ]
+      }
+    },
+    {
+      "before": "2025-08-01",
+      "agreement": {
+        "center": [
+          191.5,
+          2.0,
+          -1.875,
+          5.0
+        ],
+        "scale": [
+          58.75,
+          19.25,
+          73.1875,
+          2.0
+        ],
+        "coefficients": [
+          0.6167384333390773,
+          0.2300975957114358,
+          0.20277824696393687,
+          0.2781394746114609,
+          0.5042936751763217
+        ]
+      }
+    },
+    {
+      "before": "2025-09-05",
+      "agreement": {
+        "center": [
+          190.0,
+          1.25,
+          -4.25,
+          5.0
+        ],
+        "scale": [
+          60.0,
+          19.625,
+          72.375,
+          2.0
+        ],
+        "coefficients": [
+          0.553713501380167,
+          0.30624164544079246,
+          0.28622191899461136,
+          0.3009996778334767,
+          0.5341359664935461
+        ]
+      }
+    },
+    {
+      "before": "2025-11-20",
+      "agreement": {
+        "center": [
+          190.0,
+          1.25,
+          -4.25,
+          5.0
+        ],
+        "scale": [
+          60.0,
+          19.625,
+          72.375,
+          2.0
+        ],
+        "coefficients": [
+          0.553713501380167,
+          0.30624164544079246,
+          0.28622191899461136,
+          0.3009996778334767,
+          0.5341359664935461
+        ]
+      }
+    },
+    {
+      "before": "2025-12-16",
+      "agreement": {
+        "center": [
+          190.0,
+          1.25,
+          -4.25,
+          5.0
+        ],
+        "scale": [
+          60.0,
+          19.625,
+          72.375,
+          2.0
+        ],
+        "coefficients": [
+          0.553713501380167,
+          0.30624164544079246,
+          0.28622191899461136,
+          0.3009996778334767,
+          0.5341359664935461
+        ]
+      }
+    },
+    {
+      "before": "2025-12-16",
+      "agreement": {
+        "center": [
+          190.0,
+          1.25,
+          -4.25,
+          5.0
+        ],
+        "scale": [
+          60.0,
+          19.625,
+          72.375,
+          2.0
+        ],
+        "coefficients": [
+          0.553713501380167,
+          0.30624164544079246,
+          0.28622191899461136,
+          0.3009996778334767,
+          0.5341359664935461
+        ]
+      }
+    },
+    {
+      "before": "2026-01-09",
+      "agreement": {
+        "center": [
+          189.0,
+          0.5,
+          -5.5,
+          5.0
+        ],
+        "scale": [
+          65.0,
+          20.5,
+          70.75,
+          2.0
+        ],
+        "coefficients": [
+          0.5333615803154755,
+          0.3135081922973056,
+          0.296391124982618,
+          0.2978357912290025,
+          0.461140201969316
+        ]
+      }
+    },
+    {
+      "before": "2026-02-11",
+      "agreement": {
+        "center": [
+          187.0,
+          0.5,
+          -5.75,
+          5.0
+        ],
+        "scale": [
+          63.75,
+          20.3125,
+          69.25,
+          1.75
+        ],
+        "coefficients": [
+          0.5244741470057421,
+          0.352109016074739,
+          0.2967216861905088,
+          0.317654431828681,
+          0.5140852039769063
+        ]
+      }
+    },
+    {
+      "before": "2026-03-06",
+      "agreement": {
+        "center": [
+          185.0,
+          0.5,
+          -6.0,
+          5.0
+        ],
+        "scale": [
+          65.0,
+          20.125,
+          70.875,
+          2.0
+        ],
+        "coefficients": [
+          0.5356513317924586,
+          0.29956900092931765,
+          0.29911784280692444,
+          0.2748371628750043,
+          0.46176497461250576
+        ]
+      }
+    },
+    {
+      "before": "2026-04-03",
+      "agreement": {
+        "center": [
+          185.0,
+          0.5,
+          -6.0,
+          5.0
+        ],
+        "scale": [
+          65.0,
+          20.125,
+          70.875,
+          2.0
+        ],
+        "coefficients": [
+          0.5356513317924586,
+          0.29956900092931765,
+          0.29911784280692444,
+          0.2748371628750043,
+          0.46176497461250576
+        ]
+      }
+    },
+    {
+      "before": "2026-05-08",
+      "agreement": {
+        "center": [
+          185.0,
+          0.5,
+          -6.0,
+          5.0
+        ],
+        "scale": [
+          65.0,
+          20.125,
+          70.875,
+          2.0
+        ],
+        "coefficients": [
+          0.5356513317924586,
+          0.29956900092931765,
+          0.29911784280692444,
+          0.2748371628750043,
+          0.46176497461250576
+        ]
+      }
+    },
+    {
+      "before": "2026-06-05",
+      "agreement": {
+        "center": [
+          185.0,
+          0.25,
+          -6.625,
+          5.0
+        ],
+        "scale": [
+          68.75,
+          19.9375,
+          69.3125,
+          1.5
+        ],
+        "coefficients": [
+          0.5983007763146421,
+          0.2543310903632801,
+          0.2732253783795126,
+          0.25718861317808495,
+          0.4624371182675568
+        ]
+      }
+    },
+    {
+      "before": "2026-07-02",
+      "agreement": {
+        "center": [
+          185.0,
+          0.5,
+          -7.25,
+          5.0
+        ],
+        "scale": [
+          75.0,
+          19.75,
+          67.75,
+          2.0
+        ],
+        "coefficients": [
+          0.5923252599494382,
+          0.24122761800742587,
+          0.2941260995125223,
+          0.24584948353389077,
+          0.5043521619595075
+        ]
+      }
+    },
+    {
+      "before": "2026-08-07",
+      "agreement": {
+        "center": [
+          185.0,
+          0.5,
+          -7.25,
+          5.0
+        ],
+        "scale": [
+          75.0,
+          19.75,
+          67.75,
+          2.0
+        ],
+        "coefficients": [
+          0.5923252599494382,
+          0.24122761800742587,
+          0.2941260995125223,
+          0.24584948353389077,
+          0.5043521619595075
+        ]
+      }
+    },
+    {
+      "before": "2026-09-04",
+      "agreement": {
+        "center": [
+          185.0,
+          0.25,
+          -8.25,
+          5.0
+        ],
+        "scale": [
+          82.75,
+          20.3125,
+          64.75,
+          2.5
+        ],
+        "coefficients": [
+          0.5413544877685472,
+          0.2732952479463214,
+          0.34961770872177067,
+          0.24740329237198697,
+          0.5317179614129321
+        ]
+      }
+    },
+    {
+      "before": "2026-10-02",
+      "agreement": {
+        "center": [
+          185.0,
+          0.5,
+          -9.25,
+          5.0
+        ],
+        "scale": [
+          90.5,
+          20.125,
+          61.75,
+          2.5
+        ],
+        "coefficients": [
+          0.5681856889058358,
+          0.22825321333073542,
+          0.367359334235982,
+          0.22561973648633987,
+          0.4893375185178531
+        ]
+      }
+    },
+    {
+      "before": "future",
+      "agreement": {
+        "center": [
+          182.5,
+          0.25,
+          -10.125,
+          5.0
+        ],
+        "scale": [
+          95.5,
+          19.9375,
+          59.9375,
+          2.25
+        ],
+        "coefficients": [
+          0.5474469853424019,
+          0.2652921517201227,
+          0.375715201941537,
+          0.2517318566175251,
+          0.5362106312824088
+        ]
+      }
+    }
+  ],
+  "history": [
+    {
+      "month": "2001-01",
+      "releaseDate": "2001-02-02",
+      "features": {
+        "consensus_vs_trend": null,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": true
+    },
+    {
+      "month": "2001-02",
+      "releaseDate": "2001-03-09",
+      "features": {
+        "consensus_vs_trend": null,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": true
+    },
+    {
+      "month": "2001-03",
+      "releaseDate": "2001-04-06",
+      "features": {
+        "consensus_vs_trend": null,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": false
+    },
+    {
+      "month": "2001-04",
+      "releaseDate": "2001-05-04",
+      "features": {
+        "consensus_vs_trend": -90.66666666666667,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": false
+    },
+    {
+      "month": "2001-05",
+      "releaseDate": "2001-06-01",
+      "features": {
+        "consensus_vs_trend": 8.0,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": true
+    },
+    {
+      "month": "2001-06",
+      "releaseDate": "2001-07-06",
+      "features": {
+        "consensus_vs_trend": 59.33333333333333,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": false
+    },
+    {
+      "month": "2001-07",
+      "releaseDate": "2001-08-03",
+      "features": {
+        "consensus_vs_trend": 68.66666666666667,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": true
+    },
+    {
+      "month": "2001-08",
+      "releaseDate": "2001-09-07",
+      "features": {
+        "consensus_vs_trend": 13.333333333333336,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": false
+    },
+    {
+      "month": "2001-09",
+      "releaseDate": "2001-10-05",
+      "features": {
+        "consensus_vs_trend": -10.333333333333329,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": false
+    },
+    {
+      "month": "2001-10",
+      "releaseDate": "2001-11-02",
+      "features": {
+        "consensus_vs_trend": -182.0,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": false
+    },
+    {
+      "month": "2001-11",
+      "releaseDate": "2001-12-07",
+      "features": {
+        "consensus_vs_trend": 42.33333333333334,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": false
+    },
+    {
+      "month": "2001-12",
+      "releaseDate": "2002-01-04",
+      "features": {
+        "consensus_vs_trend": 160.0,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": true
+    },
+    {
+      "month": "2002-01",
+      "releaseDate": "2002-02-01",
+      "features": {
+        "consensus_vs_trend": 240.0,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": false
+    },
+    {
+      "month": "2002-02",
+      "releaseDate": "2002-03-08",
+      "features": {
+        "consensus_vs_trend": 181.33333333333334,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": true
+    },
+    {
+      "month": "2002-03",
+      "releaseDate": "2002-04-05",
+      "features": {
+        "consensus_vs_trend": 99.0,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": true
+    },
+    {
+      "month": "2002-04",
+      "releaseDate": "2002-05-03",
+      "features": {
+        "consensus_vs_trend": 46.333333333333336,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": false
+    },
+    {
+      "month": "2002-05",
+      "releaseDate": "2002-06-07",
+      "features": {
+        "consensus_vs_trend": 12.333333333333336,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": false
+    },
+    {
+      "month": "2002-06",
+      "releaseDate": "2002-07-05",
+      "features": {
+        "consensus_vs_trend": 27.666666666666664,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": false
+    },
+    {
+      "month": "2002-07",
+      "releaseDate": "2002-08-02",
+      "features": {
+        "consensus_vs_trend": 20.0,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": false
+    },
+    {
+      "month": "2002-08",
+      "releaseDate": "2002-09-06",
+      "features": {
+        "consensus_vs_trend": 2.333333333333332,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": true
+    },
+    {
+      "month": "2002-09",
+      "releaseDate": "2002-10-04",
+      "features": {
+        "consensus_vs_trend": -21.0,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": false
+    },
+    {
+      "month": "2002-10",
+      "releaseDate": "2002-11-01",
+      "features": {
+        "consensus_vs_trend": -0.6666666666666666,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": null,
+        "continuing_claims_4week_change": null
+      },
+      "beat": false
+    },
+    {
+      "month": "2002-11",
+      "releaseDate": "2002-12-06",
+      "features": {
+        "consensus_vs_trend": 39.0,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -29.25,
+        "continuing_claims_4week_change": -42.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2002-12",
+      "releaseDate": "2003-01-10",
+      "features": {
+        "consensus_vs_trend": 49.33333333333333,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 16.75,
+        "continuing_claims_4week_change": -44.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2003-01",
+      "releaseDate": "2003-02-07",
+      "features": {
+        "consensus_vs_trend": 116.66666666666666,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -18.5,
+        "continuing_claims_4week_change": -120.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2003-02",
+      "releaseDate": "2003-03-07",
+      "features": {
+        "consensus_vs_trend": 9.333333333333334,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 24.25,
+        "continuing_claims_4week_change": 76.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2003-03",
+      "releaseDate": "2003-04-04",
+      "features": {
+        "consensus_vs_trend": 53.66666666666667,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 15.5,
+        "continuing_claims_4week_change": 131.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2003-04",
+      "releaseDate": "2003-05-02",
+      "features": {
+        "consensus_vs_trend": 31.0,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 15.5,
+        "continuing_claims_4week_change": 39.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2003-05",
+      "releaseDate": "2003-06-06",
+      "features": {
+        "consensus_vs_trend": 124.66666666666666,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -14.75,
+        "continuing_claims_4week_change": 107.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2003-06",
+      "releaseDate": "2003-07-03",
+      "features": {
+        "consensus_vs_trend": 57.666666666666664,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 0.75,
+        "continuing_claims_4week_change": 17.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2003-07",
+      "releaseDate": "2003-08-01",
+      "features": {
+        "consensus_vs_trend": 41.66666666666667,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -15.0,
+        "continuing_claims_4week_change": -72.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2003-08",
+      "releaseDate": "2003-09-05",
+      "features": {
+        "consensus_vs_trend": 50.33333333333333,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 3.75,
+        "continuing_claims_4week_change": 13.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2003-09",
+      "releaseDate": "2003-10-03",
+      "features": {
+        "consensus_vs_trend": 30.666666666666664,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 2.5,
+        "continuing_claims_4week_change": 2.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2003-10",
+      "releaseDate": "2003-11-07",
+      "features": {
+        "consensus_vs_trend": 91.66666666666667,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -14.25,
+        "continuing_claims_4week_change": -84.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2003-11",
+      "releaseDate": "2003-12-05",
+      "features": {
+        "consensus_vs_trend": 120.0,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -16.75,
+        "continuing_claims_4week_change": -129.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2003-12",
+      "releaseDate": "2004-01-09",
+      "features": {
+        "consensus_vs_trend": 70.0,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -12.75,
+        "continuing_claims_4week_change": -100.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2004-01",
+      "releaseDate": "2004-02-06",
+      "features": {
+        "consensus_vs_trend": 113.66666666666666,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -4.0,
+        "continuing_claims_4week_change": -165.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2004-02",
+      "releaseDate": "2004-03-05",
+      "features": {
+        "consensus_vs_trend": 73.33333333333334,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 5.0,
+        "continuing_claims_4week_change": -18.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2004-03",
+      "releaseDate": "2004-04-02",
+      "features": {
+        "consensus_vs_trend": 75.33333333333334,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -11.0,
+        "continuing_claims_4week_change": -75.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2004-04",
+      "releaseDate": "2004-05-07",
+      "features": {
+        "consensus_vs_trend": 23.0,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 5.25,
+        "continuing_claims_4week_change": -48.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2004-05",
+      "releaseDate": "2004-06-04",
+      "features": {
+        "consensus_vs_trend": 19.333333333333343,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -1.75,
+        "continuing_claims_4week_change": -19.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2004-06",
+      "releaseDate": "2004-07-02",
+      "features": {
+        "consensus_vs_trend": -31.333333333333314,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 7.25,
+        "continuing_claims_4week_change": -39.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2004-07",
+      "releaseDate": "2004-08-06",
+      "features": {
+        "consensus_vs_trend": 24.0,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 5.75,
+        "continuing_claims_4week_change": -15.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2004-08",
+      "releaseDate": "2004-09-03",
+      "features": {
+        "consensus_vs_trend": 19.333333333333343,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 0.0,
+        "continuing_claims_4week_change": -15.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2004-09",
+      "releaseDate": "2004-10-08",
+      "features": {
+        "consensus_vs_trend": 52.0,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 8.0,
+        "continuing_claims_4week_change": -19.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2004-10",
+      "releaseDate": "2004-11-05",
+      "features": {
+        "consensus_vs_trend": 84.33333333333333,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -6.0,
+        "continuing_claims_4week_change": -59.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2004-11",
+      "releaseDate": "2004-12-03",
+      "features": {
+        "consensus_vs_trend": 7.666666666666657,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -6.0,
+        "continuing_claims_4week_change": -45.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2004-12",
+      "releaseDate": "2005-01-07",
+      "features": {
+        "consensus_vs_trend": -6.666666666666657,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -5.75,
+        "continuing_claims_4week_change": -3.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2005-01",
+      "releaseDate": "2005-02-04",
+      "features": {
+        "consensus_vs_trend": -2.0,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -3.25,
+        "continuing_claims_4week_change": -48.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2005-02",
+      "releaseDate": "2005-03-04",
+      "features": {
+        "consensus_vs_trend": 86.66666666666666,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -25.0,
+        "continuing_claims_4week_change": -21.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2005-03",
+      "releaseDate": "2005-04-01",
+      "features": {
+        "consensus_vs_trend": 24.666666666666657,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 23.0,
+        "continuing_claims_4week_change": -36.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2005-04",
+      "releaseDate": "2005-05-06",
+      "features": {
+        "consensus_vs_trend": 1.3333333333333428,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -11.75,
+        "continuing_claims_4week_change": -42.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2005-05",
+      "releaseDate": "2005-06-03",
+      "features": {
+        "consensus_vs_trend": -40.33333333333334,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 13.75,
+        "continuing_claims_4week_change": -17.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2005-06",
+      "releaseDate": "2005-07-08",
+      "features": {
+        "consensus_vs_trend": 46.0,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -12.0,
+        "continuing_claims_4week_change": 14.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2005-07",
+      "releaseDate": "2005-08-05",
+      "features": {
+        "consensus_vs_trend": 14.0,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -3.75,
+        "continuing_claims_4week_change": -11.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2005-08",
+      "releaseDate": "2005-09-02",
+      "features": {
+        "consensus_vs_trend": 46.33333333333334,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -0.5,
+        "continuing_claims_4week_change": -6.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2005-09",
+      "releaseDate": "2005-10-07",
+      "features": {
+        "consensus_vs_trend": -324.0,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 76.5,
+        "continuing_claims_4week_change": 148.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2005-10",
+      "releaseDate": "2005-11-04",
+      "features": {
+        "consensus_vs_trend": 6.333333333333329,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -45.25,
+        "continuing_claims_4week_change": 132.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2005-11",
+      "releaseDate": "2005-12-02",
+      "features": {
+        "consensus_vs_trend": 146.66666666666666,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -27.75,
+        "continuing_claims_4week_change": -73.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2005-12",
+      "releaseDate": "2006-01-06",
+      "features": {
+        "consensus_vs_trend": 121.33333333333333,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -6.25,
+        "continuing_claims_4week_change": -77.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2006-01",
+      "releaseDate": "2006-02-03",
+      "features": {
+        "consensus_vs_trend": 123.66666666666667,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -31.0,
+        "continuing_claims_4week_change": -87.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2006-02",
+      "releaseDate": "2006-03-10",
+      "features": {
+        "consensus_vs_trend": 38.0,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 17.0,
+        "continuing_claims_4week_change": -45.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2006-03",
+      "releaseDate": "2006-04-07",
+      "features": {
+        "consensus_vs_trend": 8.666666666666657,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 10.0,
+        "continuing_claims_4week_change": -39.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2006-04",
+      "releaseDate": "2006-05-05",
+      "features": {
+        "consensus_vs_trend": -15.666666666666657,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 10.25,
+        "continuing_claims_4week_change": -16.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2006-05",
+      "releaseDate": "2006-06-02",
+      "features": {
+        "consensus_vs_trend": -27.333333333333343,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 25.75,
+        "continuing_claims_4week_change": -35.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2006-06",
+      "releaseDate": "2006-07-07",
+      "features": {
+        "consensus_vs_trend": 33.66666666666666,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -26.25,
+        "continuing_claims_4week_change": 17.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2006-07",
+      "releaseDate": "2006-08-04",
+      "features": {
+        "consensus_vs_trend": 29.66666666666667,
+        "adp_vs_consensus": -42.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 5.0,
+        "continuing_claims_4week_change": 40.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2006-08",
+      "releaseDate": "2006-09-01",
+      "features": {
+        "consensus_vs_trend": 22.0,
+        "adp_vs_consensus": -18.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 2.75,
+        "continuing_claims_4week_change": 19.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2006-09",
+      "releaseDate": "2006-10-06",
+      "features": {
+        "consensus_vs_trend": -0.6666666666666714,
+        "adp_vs_consensus": -42.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -1.75,
+        "continuing_claims_4week_change": -31.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2006-10",
+      "releaseDate": "2006-11-03",
+      "features": {
+        "consensus_vs_trend": 25.66666666666667,
+        "adp_vs_consensus": 5.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -0.5,
+        "continuing_claims_4week_change": -22.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2006-11",
+      "releaseDate": "2006-12-08",
+      "features": {
+        "consensus_vs_trend": 9.666666666666671,
+        "adp_vs_consensus": 58.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 17.0,
+        "continuing_claims_4week_change": 34.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2006-12",
+      "releaseDate": "2007-01-05",
+      "features": {
+        "consensus_vs_trend": 8.333333333333329,
+        "adp_vs_consensus": -140.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -11.25,
+        "continuing_claims_4week_change": 18.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2007-01",
+      "releaseDate": "2007-02-02",
+      "features": {
+        "consensus_vs_trend": 19.666666666666657,
+        "adp_vs_consensus": 2.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -11.0,
+        "continuing_claims_4week_change": 5.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2007-02",
+      "releaseDate": "2007-03-09",
+      "features": {
+        "consensus_vs_trend": -41.66666666666666,
+        "adp_vs_consensus": -38.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 30.5,
+        "continuing_claims_4week_change": 44.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2007-03",
+      "releaseDate": "2007-04-06",
+      "features": {
+        "consensus_vs_trend": 5.0,
+        "adp_vs_consensus": -24.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -23.0,
+        "continuing_claims_4week_change": -34.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2007-04",
+      "releaseDate": "2007-05-04",
+      "features": {
+        "consensus_vs_trend": -29.333333333333343,
+        "adp_vs_consensus": -36.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 11.0,
+        "continuing_claims_4week_change": 12.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2007-05",
+      "releaseDate": "2007-06-01",
+      "features": {
+        "consensus_vs_trend": 10.333333333333329,
+        "adp_vs_consensus": -35.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -24.0,
+        "continuing_claims_4week_change": -29.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2007-06",
+      "releaseDate": "2007-07-06",
+      "features": {
+        "consensus_vs_trend": -16.666666666666657,
+        "adp_vs_consensus": 25.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 10.75,
+        "continuing_claims_4week_change": 15.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2007-07",
+      "releaseDate": "2007-08-03",
+      "features": {
+        "consensus_vs_trend": 1.3333333333333286,
+        "adp_vs_consensus": -79.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -12.25,
+        "continuing_claims_4week_change": 31.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2007-08",
+      "releaseDate": "2007-09-07",
+      "features": {
+        "consensus_vs_trend": -27.0,
+        "adp_vs_consensus": -62.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 17.75,
+        "continuing_claims_4week_change": 29.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2007-09",
+      "releaseDate": "2007-10-05",
+      "features": {
+        "consensus_vs_trend": 26.66666666666667,
+        "adp_vs_consensus": -42.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -12.75,
+        "continuing_claims_4week_change": -23.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2007-10",
+      "releaseDate": "2007-11-02",
+      "features": {
+        "consensus_vs_trend": 19.0,
+        "adp_vs_consensus": 21.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 14.5,
+        "continuing_claims_4week_change": -12.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2007-11",
+      "releaseDate": "2007-12-07",
+      "features": {
+        "consensus_vs_trend": -10.666666666666671,
+        "adp_vs_consensus": 109.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 11.75,
+        "continuing_claims_4week_change": 41.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2007-12",
+      "releaseDate": "2008-01-04",
+      "features": {
+        "consensus_vs_trend": -53.33333333333333,
+        "adp_vs_consensus": -30.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 1.25,
+        "continuing_claims_4week_change": 90.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2008-01",
+      "releaseDate": "2008-02-01",
+      "features": {
+        "consensus_vs_trend": -22.66666666666667,
+        "adp_vs_consensus": 60.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -16.25,
+        "continuing_claims_4week_change": 20.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2008-02",
+      "releaseDate": "2008-03-07",
+      "features": {
+        "consensus_vs_trend": -11.666666666666668,
+        "adp_vs_consensus": -43.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 22.0,
+        "continuing_claims_4week_change": 64.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2008-03",
+      "releaseDate": "2008-04-04",
+      "features": {
+        "consensus_vs_trend": -29.333333333333332,
+        "adp_vs_consensus": 58.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 20.75,
+        "continuing_claims_4week_change": 74.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2008-04",
+      "releaseDate": "2008-05-02",
+      "features": {
+        "consensus_vs_trend": -21.666666666666664,
+        "adp_vs_consensus": 85.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -13.25,
+        "continuing_claims_4week_change": 98.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2008-05",
+      "releaseDate": "2008-06-06",
+      "features": {
+        "consensus_vs_trend": -5.666666666666664,
+        "adp_vs_consensus": 100.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 1.5,
+        "continuing_claims_4week_change": 93.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2008-06",
+      "releaseDate": "2008-07-03",
+      "features": {
+        "consensus_vs_trend": -10.333333333333336,
+        "adp_vs_consensus": -19.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 8.25,
+        "continuing_claims_4week_change": 43.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2008-07",
+      "releaseDate": "2008-08-01",
+      "features": {
+        "consensus_vs_trend": -31.333333333333336,
+        "adp_vs_consensus": 84.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 3.25,
+        "continuing_claims_4week_change": 64.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2008-08",
+      "releaseDate": "2008-09-05",
+      "features": {
+        "consensus_vs_trend": -21.0,
+        "adp_vs_consensus": 42.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 19.0,
+        "continuing_claims_4week_change": 203.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2008-09",
+      "releaseDate": "2008-10-03",
+      "features": {
+        "consensus_vs_trend": -39.33333333333333,
+        "adp_vs_consensus": 97.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 34.75,
+        "continuing_claims_4week_change": 124.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2008-10",
+      "releaseDate": "2008-11-07",
+      "features": {
+        "consensus_vs_trend": -102.0,
+        "adp_vs_consensus": 43.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -6.0,
+        "continuing_claims_4week_change": 179.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2008-11",
+      "releaseDate": "2008-12-05",
+      "features": {
+        "consensus_vs_trend": -174.0,
+        "adp_vs_consensus": 85.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 49.25,
+        "continuing_claims_4week_change": 242.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2008-12",
+      "releaseDate": "2009-01-09",
+      "features": {
+        "consensus_vs_trend": -214.33333333333331,
+        "adp_vs_consensus": -168.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -13.5,
+        "continuing_claims_4week_change": 345.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2009-01",
+      "releaseDate": "2009-02-06",
+      "features": {
+        "consensus_vs_trend": -107.66666666666669,
+        "adp_vs_consensus": 18.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 57.0,
+        "continuing_claims_4week_change": 199.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2009-02",
+      "releaseDate": "2009-03-06",
+      "features": {
+        "consensus_vs_trend": -98.33333333333337,
+        "adp_vs_consensus": -47.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 57.25,
+        "continuing_claims_4week_change": 336.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2009-03",
+      "releaseDate": "2009-04-03",
+      "features": {
+        "consensus_vs_trend": -69.0,
+        "adp_vs_consensus": -82.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 16.25,
+        "continuing_claims_4week_change": 515.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2009-04",
+      "releaseDate": "2009-05-08",
+      "features": {
+        "consensus_vs_trend": 37.33333333333337,
+        "adp_vs_consensus": 109.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -34.75,
+        "continuing_claims_4week_change": 545.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2009-05",
+      "releaseDate": "2009-06-05",
+      "features": {
+        "consensus_vs_trend": 97.66666666666663,
+        "adp_vs_consensus": -12.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 7.5,
+        "continuing_claims_4week_change": 491.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2009-06",
+      "releaseDate": "2009-07-02",
+      "features": {
+        "consensus_vs_trend": 150.66666666666663,
+        "adp_vs_consensus": -108.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -8.75,
+        "continuing_claims_4week_change": 153.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2009-07",
+      "releaseDate": "2009-08-07",
+      "features": {
+        "consensus_vs_trend": 125.33333333333331,
+        "adp_vs_consensus": -46.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -51.0,
+        "continuing_claims_4week_change": -501.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2009-08",
+      "releaseDate": "2009-09-04",
+      "features": {
+        "consensus_vs_trend": 123.0,
+        "adp_vs_consensus": -68.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 16.0,
+        "continuing_claims_4week_change": -48.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2009-09",
+      "releaseDate": "2009-10-02",
+      "features": {
+        "consensus_vs_trend": 135.0,
+        "adp_vs_consensus": -79.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -24.5,
+        "continuing_claims_4week_change": -66.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2009-10",
+      "releaseDate": "2009-11-06",
+      "features": {
+        "consensus_vs_trend": 67.0,
+        "adp_vs_consensus": -28.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -15.0,
+        "continuing_claims_4week_change": -259.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2009-11",
+      "releaseDate": "2009-12-04",
+      "features": {
+        "consensus_vs_trend": 98.0,
+        "adp_vs_consensus": -44.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -39.25,
+        "continuing_claims_4week_change": -332.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2009-12",
+      "releaseDate": "2010-01-08",
+      "features": {
+        "consensus_vs_trend": 154.66666666666666,
+        "adp_vs_consensus": -84.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -26.0,
+        "continuing_claims_4week_change": -402.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2010-01",
+      "releaseDate": "2010-02-05",
+      "features": {
+        "consensus_vs_trend": 110.33333333333333,
+        "adp_vs_consensus": -37.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 19.5,
+        "continuing_claims_4week_change": -411.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2010-02",
+      "releaseDate": "2010-03-05",
+      "features": {
+        "consensus_vs_trend": -29.333333333333336,
+        "adp_vs_consensus": 48.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 0.5,
+        "continuing_claims_4week_change": -45.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2010-03",
+      "releaseDate": "2010-04-02",
+      "features": {
+        "consensus_vs_trend": 231.0,
+        "adp_vs_consensus": -207.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -19.5,
+        "continuing_claims_4week_change": 57.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2010-04",
+      "releaseDate": "2010-05-07",
+      "features": {
+        "consensus_vs_trend": 154.66666666666666,
+        "adp_vs_consensus": -158.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 8.5,
+        "continuing_claims_4week_change": 21.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2010-05",
+      "releaseDate": "2010-06-04",
+      "features": {
+        "consensus_vs_trend": 397.33333333333337,
+        "adp_vs_consensus": -481.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -1.0,
+        "continuing_claims_4week_change": 0.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2010-06",
+      "releaseDate": "2010-07-02",
+      "features": {
+        "consensus_vs_trend": -424.3333333333333,
+        "adp_vs_consensus": 143.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 7.25,
+        "continuing_claims_4week_change": -82.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2010-07",
+      "releaseDate": "2010-08-06",
+      "features": {
+        "consensus_vs_trend": -263.66666666666663,
+        "adp_vs_consensus": 107.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -6.5,
+        "continuing_claims_4week_change": 30.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2010-08",
+      "releaseDate": "2010-09-03",
+      "features": {
+        "consensus_vs_trend": -163.33333333333334,
+        "adp_vs_consensus": 95.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 25.0,
+        "continuing_claims_4week_change": -107.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2010-09",
+      "releaseDate": "2010-10-08",
+      "features": {
+        "consensus_vs_trend": 98.33333333333333,
+        "adp_vs_consensus": -34.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -20.75,
+        "continuing_claims_4week_change": 6.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2010-10",
+      "releaseDate": "2010-11-05",
+      "features": {
+        "consensus_vs_trend": 153.33333333333331,
+        "adp_vs_consensus": -17.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -2.0,
+        "continuing_claims_4week_change": -89.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2010-11",
+      "releaseDate": "2010-12-03",
+      "features": {
+        "consensus_vs_trend": 149.33333333333334,
+        "adp_vs_consensus": -57.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -22.0,
+        "continuing_claims_4week_change": -122.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2010-12",
+      "releaseDate": "2011-01-07",
+      "features": {
+        "consensus_vs_trend": 118.33333333333333,
+        "adp_vs_consensus": 147.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -16.5,
+        "continuing_claims_4week_change": -100.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2011-01",
+      "releaseDate": "2011-02-04",
+      "features": {
+        "consensus_vs_trend": 48.33333333333333,
+        "adp_vs_consensus": 41.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 20.25,
+        "continuing_claims_4week_change": -193.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2011-02",
+      "releaseDate": "2011-03-04",
+      "features": {
+        "consensus_vs_trend": 136.66666666666666,
+        "adp_vs_consensus": 21.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -41.5,
+        "continuing_claims_4week_change": -73.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2011-03",
+      "releaseDate": "2011-04-01",
+      "features": {
+        "consensus_vs_trend": 79.66666666666667,
+        "adp_vs_consensus": 11.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 0.0,
+        "continuing_claims_4week_change": -112.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2011-04",
+      "releaseDate": "2011-05-06",
+      "features": {
+        "consensus_vs_trend": 37.0,
+        "adp_vs_consensus": -6.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 45.25,
+        "continuing_claims_4week_change": -28.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2011-05",
+      "releaseDate": "2011-06-03",
+      "features": {
+        "consensus_vs_trend": -52.33333333333334,
+        "adp_vs_consensus": -127.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -7.25,
+        "continuing_claims_4week_change": 29.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2011-06",
+      "releaseDate": "2011-07-08",
+      "features": {
+        "consensus_vs_trend": -66.33333333333334,
+        "adp_vs_consensus": 52.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 1.75,
+        "continuing_claims_4week_change": -8.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2011-07",
+      "releaseDate": "2011-08-05",
+      "features": {
+        "consensus_vs_trend": -20.33333333333333,
+        "adp_vs_consensus": 29.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -17.0,
+        "continuing_claims_4week_change": 25.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2011-08",
+      "releaseDate": "2011-09-02",
+      "features": {
+        "consensus_vs_trend": 5.0,
+        "adp_vs_consensus": 23.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 2.0,
+        "continuing_claims_4week_change": -23.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2011-09",
+      "releaseDate": "2011-10-07",
+      "features": {
+        "consensus_vs_trend": 15.0,
+        "adp_vs_consensus": 31.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -1.25,
+        "continuing_claims_4week_change": 21.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2011-10",
+      "releaseDate": "2011-11-04",
+      "features": {
+        "consensus_vs_trend": 21.66666666666667,
+        "adp_vs_consensus": 15.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -9.25,
+        "continuing_claims_4week_change": -41.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2011-11",
+      "releaseDate": "2011-12-02",
+      "features": {
+        "consensus_vs_trend": 64.0,
+        "adp_vs_consensus": 81.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -8.25,
+        "continuing_claims_4week_change": -15.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2011-12",
+      "releaseDate": "2012-01-06",
+      "features": {
+        "consensus_vs_trend": 54.0,
+        "adp_vs_consensus": 170.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -20.25,
+        "continuing_claims_4week_change": -69.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2012-01",
+      "releaseDate": "2012-02-03",
+      "features": {
+        "consensus_vs_trend": 6.666666666666657,
+        "adp_vs_consensus": 30.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 3.0,
+        "continuing_claims_4week_change": -73.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2012-02",
+      "releaseDate": "2012-03-09",
+      "features": {
+        "consensus_vs_trend": 22.333333333333343,
+        "adp_vs_consensus": 6.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -10.5,
+        "continuing_claims_4week_change": -75.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2012-03",
+      "releaseDate": "2012-04-06",
+      "features": {
+        "consensus_vs_trend": -18.333333333333343,
+        "adp_vs_consensus": 4.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 0.75,
+        "continuing_claims_4week_change": -65.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2012-04",
+      "releaseDate": "2012-05-04",
+      "features": {
+        "consensus_vs_trend": -36.66666666666666,
+        "adp_vs_consensus": -41.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 26.0,
+        "continuing_claims_4week_change": -58.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2012-05",
+      "releaseDate": "2012-06-01",
+      "features": {
+        "consensus_vs_trend": -4.0,
+        "adp_vs_consensus": -17.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -7.25,
+        "continuing_claims_4week_change": -35.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2012-06",
+      "releaseDate": "2012-07-06",
+      "features": {
+        "consensus_vs_trend": -1.3333333333333286,
+        "adp_vs_consensus": 76.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 8.25,
+        "continuing_claims_4week_change": 29.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2012-07",
+      "releaseDate": "2012-08-03",
+      "features": {
+        "consensus_vs_trend": 12.0,
+        "adp_vs_consensus": 63.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -19.75,
+        "continuing_claims_4week_change": -0.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2012-08",
+      "releaseDate": "2012-09-07",
+      "features": {
+        "consensus_vs_trend": 26.0,
+        "adp_vs_consensus": 71.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 3.0,
+        "continuing_claims_4week_change": 13.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2012-09",
+      "releaseDate": "2012-10-05",
+      "features": {
+        "consensus_vs_trend": 2.0,
+        "adp_vs_consensus": 47.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 3.25,
+        "continuing_claims_4week_change": -38.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2012-10",
+      "releaseDate": "2012-11-02",
+      "features": {
+        "consensus_vs_trend": 0.6666666666666714,
+        "adp_vs_consensus": 33.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -7.75,
+        "continuing_claims_4week_change": -16.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2012-11",
+      "releaseDate": "2012-12-07",
+      "features": {
+        "consensus_vs_trend": -42.0,
+        "adp_vs_consensus": 33.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 34.25,
+        "continuing_claims_4week_change": 66.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2012-12",
+      "releaseDate": "2013-01-04",
+      "features": {
+        "consensus_vs_trend": 8.333333333333343,
+        "adp_vs_consensus": 63.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -46.5,
+        "continuing_claims_4week_change": -72.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2013-01",
+      "releaseDate": "2013-02-01",
+      "features": {
+        "consensus_vs_trend": 7.666666666666657,
+        "adp_vs_consensus": 27.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -5.5,
+        "continuing_claims_4week_change": -49.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2013-02",
+      "releaseDate": "2013-03-08",
+      "features": {
+        "consensus_vs_trend": 12.333333333333343,
+        "adp_vs_consensus": 33.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -3.0,
+        "continuing_claims_4week_change": -90.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2013-03",
+      "releaseDate": "2013-04-05",
+      "features": {
+        "consensus_vs_trend": 7.333333333333343,
+        "adp_vs_consensus": -32.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 5.75,
+        "continuing_claims_4week_change": -60.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2013-04",
+      "releaseDate": "2013-05-03",
+      "features": {
+        "consensus_vs_trend": -20.333333333333343,
+        "adp_vs_consensus": -21.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -12.25,
+        "continuing_claims_4week_change": -6.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2013-05",
+      "releaseDate": "2013-06-07",
+      "features": {
+        "consensus_vs_trend": 0.0,
+        "adp_vs_consensus": -28.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 15.5,
+        "continuing_claims_4week_change": -58.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2013-06",
+      "releaseDate": "2013-07-05",
+      "features": {
+        "consensus_vs_trend": 23.333333333333343,
+        "adp_vs_consensus": 22.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -5.75,
+        "continuing_claims_4week_change": -9.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2013-07",
+      "releaseDate": "2013-08-02",
+      "features": {
+        "consensus_vs_trend": 6.666666666666657,
+        "adp_vs_consensus": 15.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -3.5,
+        "continuing_claims_4week_change": 54.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2013-08",
+      "releaseDate": "2013-09-06",
+      "features": {
+        "consensus_vs_trend": 2.666666666666657,
+        "adp_vs_consensus": -4.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -6.5,
+        "continuing_claims_4week_change": -43.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2013-09",
+      "releaseDate": "2013-10-22",
+      "features": {
+        "consensus_vs_trend": 4.666666666666657,
+        "adp_vs_consensus": -14.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 22.5,
+        "continuing_claims_4week_change": -21.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2013-10",
+      "releaseDate": "2013-11-08",
+      "features": {
+        "consensus_vs_trend": -39.66666666666666,
+        "adp_vs_consensus": 10.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 22.0,
+        "continuing_claims_4week_change": 10.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2013-11",
+      "releaseDate": "2013-12-06",
+      "features": {
+        "consensus_vs_trend": 11.333333333333343,
+        "adp_vs_consensus": 30.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -27.0,
+        "continuing_claims_4week_change": -53.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2013-12",
+      "releaseDate": "2014-01-10",
+      "features": {
+        "consensus_vs_trend": 12.0,
+        "adp_vs_consensus": 41.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 20.25,
+        "continuing_claims_4week_change": 79.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2014-01",
+      "releaseDate": "2014-02-07",
+      "features": {
+        "consensus_vs_trend": 19.666666666666657,
+        "adp_vs_consensus": -5.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -13.75,
+        "continuing_claims_4week_change": 134.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2014-02",
+      "releaseDate": "2014-03-07",
+      "features": {
+        "consensus_vs_trend": 19.0,
+        "adp_vs_consensus": -10.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 3.75,
+        "continuing_claims_4week_change": -59.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2014-03",
+      "releaseDate": "2014-04-04",
+      "features": {
+        "consensus_vs_trend": 79.33333333333333,
+        "adp_vs_consensus": -9.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -18.5,
+        "continuing_claims_4week_change": -100.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2014-04",
+      "releaseDate": "2014-05-02",
+      "features": {
+        "consensus_vs_trend": 58.0,
+        "adp_vs_consensus": 2.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 1.25,
+        "continuing_claims_4week_change": -109.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2014-05",
+      "releaseDate": "2014-06-06",
+      "features": {
+        "consensus_vs_trend": -3.333333333333343,
+        "adp_vs_consensus": -36.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -15.25,
+        "continuing_claims_4week_change": -80.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2014-06",
+      "releaseDate": "2014-07-03",
+      "features": {
+        "consensus_vs_trend": -17.333333333333343,
+        "adp_vs_consensus": 66.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 2.75,
+        "continuing_claims_4week_change": -71.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2014-07",
+      "releaseDate": "2014-08-01",
+      "features": {
+        "consensus_vs_trend": -34.333333333333314,
+        "adp_vs_consensus": -12.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -16.0,
+        "continuing_claims_4week_change": -48.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2014-08",
+      "releaseDate": "2014-09-05",
+      "features": {
+        "consensus_vs_trend": -8.0,
+        "adp_vs_consensus": -26.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 8.0,
+        "continuing_claims_4week_change": -7.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2014-09",
+      "releaseDate": "2014-10-03",
+      "features": {
+        "consensus_vs_trend": 2.0,
+        "adp_vs_consensus": -2.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -8.5,
+        "continuing_claims_4week_change": -70.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2014-10",
+      "releaseDate": "2014-11-07",
+      "features": {
+        "consensus_vs_trend": 35.33333333333334,
+        "adp_vs_consensus": -5.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -8.75,
+        "continuing_claims_4week_change": -43.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2014-11",
+      "releaseDate": "2014-12-05",
+      "features": {
+        "consensus_vs_trend": 28.666666666666657,
+        "adp_vs_consensus": -22.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 19.75,
+        "continuing_claims_4week_change": -18.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2014-12",
+      "releaseDate": "2015-01-09",
+      "features": {
+        "consensus_vs_trend": -21.0,
+        "adp_vs_consensus": 1.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -8.5,
+        "continuing_claims_4week_change": 14.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2015-01",
+      "releaseDate": "2015-02-06",
+      "features": {
+        "consensus_vs_trend": -34.333333333333314,
+        "adp_vs_consensus": -15.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 1.25,
+        "continuing_claims_4week_change": 17.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2015-02",
+      "releaseDate": "2015-03-06",
+      "features": {
+        "consensus_vs_trend": -41.666666666666686,
+        "adp_vs_consensus": -23.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 13.5,
+        "continuing_claims_4week_change": -12.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2015-03",
+      "releaseDate": "2015-04-03",
+      "features": {
+        "consensus_vs_trend": -23.0,
+        "adp_vs_consensus": -56.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -22.5,
+        "continuing_claims_4week_change": -6.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2015-04",
+      "releaseDate": "2015-05-08",
+      "features": {
+        "consensus_vs_trend": 2.0,
+        "adp_vs_consensus": -59.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -1.5,
+        "continuing_claims_4week_change": -97.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2015-05",
+      "releaseDate": "2015-06-05",
+      "features": {
+        "consensus_vs_trend": 11.333333333333343,
+        "adp_vs_consensus": -25.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -5.0,
+        "continuing_claims_4week_change": -54.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2015-06",
+      "releaseDate": "2015-07-02",
+      "features": {
+        "consensus_vs_trend": 23.333333333333343,
+        "adp_vs_consensus": 4.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 2.0,
+        "continuing_claims_4week_change": 10.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2015-07",
+      "releaseDate": "2015-08-07",
+      "features": {
+        "consensus_vs_trend": -17.0,
+        "adp_vs_consensus": -40.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -10.75,
+        "continuing_claims_4week_change": -32.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2015-08",
+      "releaseDate": "2015-09-04",
+      "features": {
+        "consensus_vs_trend": -22.333333333333343,
+        "adp_vs_consensus": -27.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 7.75,
+        "continuing_claims_4week_change": 28.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2015-09",
+      "releaseDate": "2015-10-02",
+      "features": {
+        "consensus_vs_trend": -3.666666666666657,
+        "adp_vs_consensus": 0.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -5.25,
+        "continuing_claims_4week_change": -30.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2015-10",
+      "releaseDate": "2015-11-06",
+      "features": {
+        "consensus_vs_trend": 8.333333333333343,
+        "adp_vs_consensus": -3.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -5.25,
+        "continuing_claims_4week_change": -59.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2015-11",
+      "releaseDate": "2015-12-04",
+      "features": {
+        "consensus_vs_trend": 4.666666666666657,
+        "adp_vs_consensus": 17.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 6.5,
+        "continuing_claims_4week_change": 20.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2015-12",
+      "releaseDate": "2016-01-08",
+      "features": {
+        "consensus_vs_trend": -8.0,
+        "adp_vs_consensus": 57.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 5.0,
+        "continuing_claims_4week_change": 18.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2016-01",
+      "releaseDate": "2016-02-05",
+      "features": {
+        "consensus_vs_trend": -68.0,
+        "adp_vs_consensus": 15.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 9.5,
+        "continuing_claims_4week_change": 33.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2016-02",
+      "releaseDate": "2016-03-04",
+      "features": {
+        "consensus_vs_trend": -23.0,
+        "adp_vs_consensus": 19.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -14.75,
+        "continuing_claims_4week_change": 7.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2016-03",
+      "releaseDate": "2016-04-01",
+      "features": {
+        "consensus_vs_trend": -23.333333333333343,
+        "adp_vs_consensus": -5.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -4.0,
+        "continuing_claims_4week_change": -52.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2016-04",
+      "releaseDate": "2016-05-06",
+      "features": {
+        "consensus_vs_trend": -2.666666666666657,
+        "adp_vs_consensus": -44.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -10.5,
+        "continuing_claims_4week_change": -54.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2016-05",
+      "releaseDate": "2016-06-03",
+      "features": {
+        "consensus_vs_trend": -45.66666666666666,
+        "adp_vs_consensus": 13.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 19.0,
+        "continuing_claims_4week_change": 22.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2016-06",
+      "releaseDate": "2016-07-08",
+      "features": {
+        "consensus_vs_trend": 42.33333333333334,
+        "adp_vs_consensus": -8.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -4.75,
+        "continuing_claims_4week_change": -9.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2016-07",
+      "releaseDate": "2016-08-05",
+      "features": {
+        "consensus_vs_trend": 18.333333333333343,
+        "adp_vs_consensus": -1.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -4.0,
+        "continuing_claims_4week_change": 2.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2016-08",
+      "releaseDate": "2016-09-02",
+      "features": {
+        "consensus_vs_trend": -13.333333333333343,
+        "adp_vs_consensus": -3.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 2.5,
+        "continuing_claims_4week_change": 20.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2016-09",
+      "releaseDate": "2016-10-07",
+      "features": {
+        "consensus_vs_trend": -59.0,
+        "adp_vs_consensus": -18.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -7.5,
+        "continuing_claims_4week_change": -61.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2016-10",
+      "releaseDate": "2016-11-04",
+      "features": {
+        "consensus_vs_trend": -14.333333333333343,
+        "adp_vs_consensus": -26.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 3.5,
+        "continuing_claims_4week_change": -52.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2016-11",
+      "releaseDate": "2016-12-02",
+      "features": {
+        "consensus_vs_trend": 24.0,
+        "adp_vs_consensus": 36.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -5.25,
+        "continuing_claims_4week_change": -6.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2016-12",
+      "releaseDate": "2017-01-06",
+      "features": {
+        "consensus_vs_trend": 10.0,
+        "adp_vs_consensus": -22.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 4.25,
+        "continuing_claims_4week_change": 40.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2017-01",
+      "releaseDate": "2017-02-03",
+      "features": {
+        "consensus_vs_trend": 15.0,
+        "adp_vs_consensus": 66.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -10.75,
+        "continuing_claims_4week_change": 7.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2017-02",
+      "releaseDate": "2017-03-10",
+      "features": {
+        "consensus_vs_trend": 13.0,
+        "adp_vs_consensus": 98.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -6.0,
+        "continuing_claims_4week_change": -7.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2017-03",
+      "releaseDate": "2017-04-07",
+      "features": {
+        "consensus_vs_trend": -26.0,
+        "adp_vs_consensus": 83.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 11.25,
+        "continuing_claims_4week_change": -40.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2017-04",
+      "releaseDate": "2017-05-05",
+      "features": {
+        "consensus_vs_trend": 3.333333333333343,
+        "adp_vs_consensus": -13.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -5.25,
+        "continuing_claims_4week_change": -35.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2017-05",
+      "releaseDate": "2017-06-02",
+      "features": {
+        "consensus_vs_trend": 0.6666666666666572,
+        "adp_vs_consensus": 71.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -5.75,
+        "continuing_claims_4week_change": -76.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2017-06",
+      "releaseDate": "2017-07-07",
+      "features": {
+        "consensus_vs_trend": 29.0,
+        "adp_vs_consensus": -20.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 2.75,
+        "continuing_claims_4week_change": 32.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2017-07",
+      "releaseDate": "2017-08-04",
+      "features": {
+        "consensus_vs_trend": -10.333333333333343,
+        "adp_vs_consensus": -2.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -1.5,
+        "continuing_claims_4week_change": 17.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2017-08",
+      "releaseDate": "2017-09-01",
+      "features": {
+        "consensus_vs_trend": -9.666666666666657,
+        "adp_vs_consensus": 57.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -4.5,
+        "continuing_claims_4week_change": -13.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2017-09",
+      "releaseDate": "2017-10-06",
+      "features": {
+        "consensus_vs_trend": -115.66666666666666,
+        "adp_vs_consensus": 55.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 18.75,
+        "continuing_claims_4week_change": 1.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2017-10",
+      "releaseDate": "2017-11-03",
+      "features": {
+        "consensus_vs_trend": 202.33333333333331,
+        "adp_vs_consensus": -78.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -37.0,
+        "continuing_claims_4week_change": -60.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2017-11",
+      "releaseDate": "2017-12-08",
+      "features": {
+        "consensus_vs_trend": 67.0,
+        "adp_vs_consensus": -5.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 9.75,
+        "continuing_claims_4week_change": 15.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2017-12",
+      "releaseDate": "2018-01-05",
+      "features": {
+        "consensus_vs_trend": 38.0,
+        "adp_vs_consensus": 60.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 0.75,
+        "continuing_claims_4week_change": 11.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2018-01",
+      "releaseDate": "2018-02-02",
+      "features": {
+        "consensus_vs_trend": -32.33333333333334,
+        "adp_vs_consensus": 54.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -5.25,
+        "continuing_claims_4week_change": 8.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2018-02",
+      "releaseDate": "2018-03-09",
+      "features": {
+        "consensus_vs_trend": 13.0,
+        "adp_vs_consensus": 30.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -2.75,
+        "continuing_claims_4week_change": -36.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2018-03",
+      "releaseDate": "2018-04-06",
+      "features": {
+        "consensus_vs_trend": -35.33333333333334,
+        "adp_vs_consensus": 56.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 4.75,
+        "continuing_claims_4week_change": -58.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2018-04",
+      "releaseDate": "2018-05-04",
+      "features": {
+        "consensus_vs_trend": -12.333333333333343,
+        "adp_vs_consensus": 11.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -6.75,
+        "continuing_claims_4week_change": -14.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2018-05",
+      "releaseDate": "2018-06-01",
+      "features": {
+        "consensus_vs_trend": -3.333333333333343,
+        "adp_vs_consensus": -12.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 0.75,
+        "continuing_claims_4week_change": -90.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2018-06",
+      "releaseDate": "2018-07-06",
+      "features": {
+        "consensus_vs_trend": 31.666666666666657,
+        "adp_vs_consensus": -18.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -1.25,
+        "continuing_claims_4week_change": -12.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2018-07",
+      "releaseDate": "2018-08-03",
+      "features": {
+        "consensus_vs_trend": -7.0,
+        "adp_vs_consensus": 26.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -9.5,
+        "continuing_claims_4week_change": 23.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2018-08",
+      "releaseDate": "2018-09-07",
+      "features": {
+        "consensus_vs_trend": -7.666666666666657,
+        "adp_vs_consensus": -27.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -4.25,
+        "continuing_claims_4week_change": -28.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2018-09",
+      "releaseDate": "2018-10-05",
+      "features": {
+        "consensus_vs_trend": -5.333333333333343,
+        "adp_vs_consensus": 45.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -3.0,
+        "continuing_claims_4week_change": -52.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2018-10",
+      "releaseDate": "2018-11-02",
+      "features": {
+        "consensus_vs_trend": 36.0,
+        "adp_vs_consensus": 27.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 6.75,
+        "continuing_claims_4week_change": -21.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2018-11",
+      "releaseDate": "2018-12-07",
+      "features": {
+        "consensus_vs_trend": 3.0,
+        "adp_vs_consensus": -19.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 13.0,
+        "continuing_claims_4week_change": 38.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2018-12",
+      "releaseDate": "2019-01-04",
+      "features": {
+        "consensus_vs_trend": 4.333333333333343,
+        "adp_vs_consensus": 87.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -9.5,
+        "continuing_claims_4week_change": 26.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2019-01",
+      "releaseDate": "2019-02-01",
+      "features": {
+        "consensus_vs_trend": -74.0,
+        "adp_vs_consensus": 48.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 3.5,
+        "continuing_claims_4week_change": 41.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2019-02",
+      "releaseDate": "2019-03-08",
+      "features": {
+        "consensus_vs_trend": -77.0,
+        "adp_vs_consensus": 3.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 1.0,
+        "continuing_claims_4week_change": 22.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2019-03",
+      "releaseDate": "2019-04-05",
+      "features": {
+        "consensus_vs_trend": -35.0,
+        "adp_vs_consensus": -48.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -10.0,
+        "continuing_claims_4week_change": -14.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2019-04",
+      "releaseDate": "2019-05-03",
+      "features": {
+        "consensus_vs_trend": 16.666666666666657,
+        "adp_vs_consensus": 85.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -3.75,
+        "continuing_claims_4week_change": -76.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2019-05",
+      "releaseDate": "2019-06-07",
+      "features": {
+        "consensus_vs_trend": 15.333333333333343,
+        "adp_vs_consensus": -148.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -6.0,
+        "continuing_claims_4week_change": 3.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2019-06",
+      "releaseDate": "2019-07-05",
+      "features": {
+        "consensus_vs_trend": -18.0,
+        "adp_vs_consensus": -58.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 7.5,
+        "continuing_claims_4week_change": 14.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2019-07",
+      "releaseDate": "2019-08-02",
+      "features": {
+        "consensus_vs_trend": -22.333333333333343,
+        "adp_vs_consensus": -9.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -10.0,
+        "continuing_claims_4week_change": 13.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2019-08",
+      "releaseDate": "2019-09-06",
+      "features": {
+        "consensus_vs_trend": 5.666666666666657,
+        "adp_vs_consensus": 35.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 3.75,
+        "continuing_claims_4week_change": 3.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2019-09",
+      "releaseDate": "2019-10-04",
+      "features": {
+        "consensus_vs_trend": -27.666666666666657,
+        "adp_vs_consensus": -10.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -4.25,
+        "continuing_claims_4week_change": -32.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2019-10",
+      "releaseDate": "2019-11-01",
+      "features": {
+        "consensus_vs_trend": -58.33333333333334,
+        "adp_vs_consensus": 40.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 2.5,
+        "continuing_claims_4week_change": 25.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2019-11",
+      "releaseDate": "2019-12-06",
+      "features": {
+        "consensus_vs_trend": 48.66666666666666,
+        "adp_vs_consensus": -113.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 3.25,
+        "continuing_claims_4week_change": -7.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2019-12",
+      "releaseDate": "2020-01-10",
+      "features": {
+        "consensus_vs_trend": -16.666666666666657,
+        "adp_vs_consensus": 42.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -0.75,
+        "continuing_claims_4week_change": 69.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2020-01",
+      "releaseDate": "2020-02-07",
+      "features": {
+        "consensus_vs_trend": -14.666666666666657,
+        "adp_vs_consensus": 126.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -14.75,
+        "continuing_claims_4week_change": -5.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2020-02",
+      "releaseDate": "2020-03-06",
+      "features": {
+        "consensus_vs_trend": -37.0,
+        "adp_vs_consensus": 8.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 4.25,
+        "continuing_claims_4week_change": -18.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2020-03",
+      "releaseDate": "2020-04-03",
+      "features": {
+        "consensus_vs_trend": -314.33333333333337,
+        "adp_vs_consensus": 73.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 2393.25,
+        "continuing_claims_4week_change": 344.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2020-04",
+      "releaseDate": "2020-05-08",
+      "features": {
+        "consensus_vs_trend": -21932.333333333332,
+        "adp_vs_consensus": 1764.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -34.5,
+        "continuing_claims_4week_change": 13650.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2020-05",
+      "releaseDate": "2020-06-05",
+      "features": {
+        "consensus_vs_trend": -511.66666666666697,
+        "adp_vs_consensus": 4740.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -1815.25,
+        "continuing_claims_4week_change": 5463.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2020-06",
+      "releaseDate": "2020-07-02",
+      "features": {
+        "consensus_vs_trend": 9473.0,
+        "adp_vs_consensus": -861.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -1076.0,
+        "continuing_claims_4week_change": -2280.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2020-07",
+      "releaseDate": "2020-08-07",
+      "features": {
+        "consensus_vs_trend": 5889.333333333333,
+        "adp_vs_consensus": -1313.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -98.25,
+        "continuing_claims_4week_change": -2689.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2020-08",
+      "releaseDate": "2020-09-04",
+      "features": {
+        "consensus_vs_trend": -1674.0,
+        "adp_vs_consensus": -922.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -345.0,
+        "continuing_claims_4week_change": -2135.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2020-09",
+      "releaseDate": "2020-10-02",
+      "features": {
+        "consensus_vs_trend": -1785.6666666666665,
+        "adp_vs_consensus": -110.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -126.25,
+        "continuing_claims_4week_change": -1939.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2020-10",
+      "releaseDate": "2020-11-06",
+      "features": {
+        "consensus_vs_trend": -685.0,
+        "adp_vs_consensus": -215.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -55.0,
+        "continuing_claims_4week_change": -3629.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2020-11",
+      "releaseDate": "2020-12-04",
+      "features": {
+        "consensus_vs_trend": -430.0,
+        "adp_vs_consensus": -153.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -61.5,
+        "continuing_claims_4week_change": -2170.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2020-12",
+      "releaseDate": "2021-01-08",
+      "features": {
+        "consensus_vs_trend": -464.66666666666663,
+        "adp_vs_consensus": -173.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 44.25,
+        "continuing_claims_4week_change": -646.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2021-01",
+      "releaseDate": "2021-02-05",
+      "features": {
+        "consensus_vs_trend": -142.66666666666666,
+        "adp_vs_consensus": 69.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 57.25,
+        "continuing_claims_4week_change": -362.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2021-02",
+      "releaseDate": "2021-03-05",
+      "features": {
+        "consensus_vs_trend": 148.66666666666666,
+        "adp_vs_consensus": -83.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -90.5,
+        "continuing_claims_4week_change": -483.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2021-03",
+      "releaseDate": "2021-04-02",
+      "features": {
+        "consensus_vs_trend": 564.0,
+        "adp_vs_consensus": -143.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -61.0,
+        "continuing_claims_4week_change": -455.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2021-04",
+      "releaseDate": "2021-05-07",
+      "features": {
+        "consensus_vs_trend": 552.0,
+        "adp_vs_consensus": -258.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -185.75,
+        "continuing_claims_4week_change": -191.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2021-05",
+      "releaseDate": "2021-06-04",
+      "features": {
+        "consensus_vs_trend": 154.66666666666663,
+        "adp_vs_consensus": 303.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -116.5,
+        "continuing_claims_4week_change": 16.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2021-06",
+      "releaseDate": "2021-07-02",
+      "features": {
+        "consensus_vs_trend": 139.66666666666663,
+        "adp_vs_consensus": -28.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -36.25,
+        "continuing_claims_4week_change": -235.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2021-07",
+      "releaseDate": "2021-08-06",
+      "features": {
+        "consensus_vs_trend": 311.66666666666663,
+        "adp_vs_consensus": -540.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 1.0,
+        "continuing_claims_4week_change": -260.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2021-08",
+      "releaseDate": "2021-09-03",
+      "features": {
+        "consensus_vs_trend": -51.0,
+        "adp_vs_consensus": -359.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -37.0,
+        "continuing_claims_4week_change": -345.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2021-09",
+      "releaseDate": "2021-10-08",
+      "features": {
+        "consensus_vs_trend": -176.0,
+        "adp_vs_consensus": 68.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 5.0,
+        "continuing_claims_4week_change": -46.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2021-10",
+      "releaseDate": "2021-11-05",
+      "features": {
+        "consensus_vs_trend": -7.333333333333314,
+        "adp_vs_consensus": 121.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -59.5,
+        "continuing_claims_4week_change": -401.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2021-11",
+      "releaseDate": "2021-12-03",
+      "features": {
+        "consensus_vs_trend": 230.0,
+        "adp_vs_consensus": -16.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -44.25,
+        "continuing_claims_4week_change": -294.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2021-12",
+      "releaseDate": "2022-01-07",
+      "features": {
+        "consensus_vs_trend": 138.33333333333331,
+        "adp_vs_consensus": 357.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -14.25,
+        "continuing_claims_4week_change": -225.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2022-01",
+      "releaseDate": "2022-02-04",
+      "features": {
+        "consensus_vs_trend": -188.33333333333331,
+        "adp_vs_consensus": -426.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 49.5,
+        "continuing_claims_4week_change": -169.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2022-02",
+      "releaseDate": "2022-03-04",
+      "features": {
+        "consensus_vs_trend": 131.0,
+        "adp_vs_consensus": 52.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -24.0,
+        "continuing_claims_4week_change": -82.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2022-03",
+      "releaseDate": "2022-04-01",
+      "features": {
+        "consensus_vs_trend": 42.0,
+        "adp_vs_consensus": -35.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -22.0,
+        "continuing_claims_4week_change": -149.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2022-04",
+      "releaseDate": "2022-05-06",
+      "features": {
+        "consensus_vs_trend": -145.33333333333337,
+        "adp_vs_consensus": -133.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -5.0,
+        "continuing_claims_4week_change": 21.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2022-05",
+      "releaseDate": "2022-06-03",
+      "features": {
+        "consensus_vs_trend": -194.33333333333337,
+        "adp_vs_consensus": -190.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 20.5,
+        "continuing_claims_4week_change": -92.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2022-06",
+      "releaseDate": "2022-07-08",
+      "features": {
+        "consensus_vs_trend": -151.33333333333331,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 16.75,
+        "continuing_claims_4week_change": 13.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2022-07",
+      "releaseDate": "2022-08-05",
+      "features": {
+        "consensus_vs_trend": -146.66666666666669,
+        "adp_vs_consensus": null,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 21.75,
+        "continuing_claims_4week_change": 40.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2022-08",
+      "releaseDate": "2022-09-02",
+      "features": {
+        "consensus_vs_trend": -132.0,
+        "adp_vs_consensus": -166.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -6.0,
+        "continuing_claims_4week_change": 57.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2022-09",
+      "releaseDate": "2022-10-07",
+      "features": {
+        "consensus_vs_trend": -150.0,
+        "adp_vs_consensus": -47.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -27.25,
+        "continuing_claims_4week_change": -68.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2022-10",
+      "releaseDate": "2022-11-04",
+      "features": {
+        "consensus_vs_trend": -175.66666666666669,
+        "adp_vs_consensus": 46.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 9.5,
+        "continuing_claims_4week_change": 46.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2022-11",
+      "releaseDate": "2022-12-02",
+      "features": {
+        "consensus_vs_trend": -79.66666666666669,
+        "adp_vs_consensus": -73.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 9.0,
+        "continuing_claims_4week_change": 120.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2022-12",
+      "releaseDate": "2023-01-06",
+      "features": {
+        "consensus_vs_trend": -57.333333333333314,
+        "adp_vs_consensus": 30.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -15.25,
+        "continuing_claims_4week_change": 102.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2023-01",
+      "releaseDate": "2023-02-03",
+      "features": {
+        "consensus_vs_trend": -60.0,
+        "adp_vs_consensus": -83.0,
+        "ism_services_employment_latest": 49.8,
+        "initial_claims_4week_change": -23.0,
+        "continuing_claims_4week_change": -34.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2023-02",
+      "releaseDate": "2023-03-10",
+      "features": {
+        "consensus_vs_trend": -109.33333333333331,
+        "adp_vs_consensus": 17.0,
+        "ism_services_employment_latest": 54.0,
+        "initial_claims_4week_change": 8.0,
+        "continuing_claims_4week_change": 14.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2023-03",
+      "releaseDate": "2023-04-07",
+      "features": {
+        "consensus_vs_trend": -120.33333333333331,
+        "adp_vs_consensus": -85.0,
+        "ism_services_employment_latest": 51.3,
+        "initial_claims_4week_change": 5.5,
+        "continuing_claims_4week_change": 41.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2023-04",
+      "releaseDate": "2023-05-05",
+      "features": {
+        "consensus_vs_trend": -169.66666666666669,
+        "adp_vs_consensus": 111.0,
+        "ism_services_employment_latest": 50.8,
+        "initial_claims_4week_change": 36.75,
+        "continuing_claims_4week_change": 112.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2023-05",
+      "releaseDate": "2023-06-02",
+      "features": {
+        "consensus_vs_trend": -71.66666666666669,
+        "adp_vs_consensus": 83.0,
+        "ism_services_employment_latest": 50.8,
+        "initial_claims_4week_change": 2.75,
+        "continuing_claims_4week_change": -34.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2023-06",
+      "releaseDate": "2023-07-07",
+      "features": {
+        "consensus_vs_trend": -46.0,
+        "adp_vs_consensus": 267.0,
+        "ism_services_employment_latest": 53.1,
+        "initial_claims_4week_change": 12.25,
+        "continuing_claims_4week_change": -37.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2023-07",
+      "releaseDate": "2023-08-04",
+      "features": {
+        "consensus_vs_trend": -67.0,
+        "adp_vs_consensus": 124.0,
+        "ism_services_employment_latest": 50.7,
+        "initial_claims_4week_change": -25.0,
+        "continuing_claims_4week_change": -30.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2023-08",
+      "releaseDate": "2023-09-01",
+      "features": {
+        "consensus_vs_trend": -75.0,
+        "adp_vs_consensus": 7.0,
+        "ism_services_employment_latest": 50.7,
+        "initial_claims_4week_change": 8.0,
+        "continuing_claims_4week_change": -11.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2023-09",
+      "releaseDate": "2023-10-06",
+      "features": {
+        "consensus_vs_trend": -24.333333333333343,
+        "adp_vs_consensus": -81.0,
+        "ism_services_employment_latest": 53.4,
+        "initial_claims_4week_change": -20.25,
+        "continuing_claims_4week_change": -34.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2023-10",
+      "releaseDate": "2023-11-03",
+      "features": {
+        "consensus_vs_trend": -56.66666666666666,
+        "adp_vs_consensus": -67.0,
+        "ism_services_employment_latest": 53.4,
+        "initial_claims_4week_change": 0.5,
+        "continuing_claims_4week_change": 90.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2023-11",
+      "releaseDate": "2023-12-08",
+      "features": {
+        "consensus_vs_trend": -39.33333333333334,
+        "adp_vs_consensus": -82.0,
+        "ism_services_employment_latest": 50.7,
+        "initial_claims_4week_change": 9.0,
+        "continuing_claims_4week_change": 79.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2023-12",
+      "releaseDate": "2024-01-05",
+      "features": {
+        "consensus_vs_trend": -53.33333333333334,
+        "adp_vs_consensus": -11.0,
+        "ism_services_employment_latest": 50.7,
+        "initial_claims_4week_change": -12.75,
+        "continuing_claims_4week_change": -5.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2024-01",
+      "releaseDate": "2024-02-02",
+      "features": {
+        "consensus_vs_trend": -3.333333333333343,
+        "adp_vs_consensus": -78.0,
+        "ism_services_employment_latest": 43.3,
+        "initial_claims_4week_change": 0.0,
+        "continuing_claims_4week_change": -25.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2024-02",
+      "releaseDate": "2024-03-08",
+      "features": {
+        "consensus_vs_trend": -56.0,
+        "adp_vs_consensus": -60.0,
+        "ism_services_employment_latest": 48.0,
+        "initial_claims_4week_change": 0.5,
+        "continuing_claims_4week_change": 40.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2024-03",
+      "releaseDate": "2024-04-05",
+      "features": {
+        "consensus_vs_trend": -67.33333333333331,
+        "adp_vs_consensus": -30.0,
+        "ism_services_employment_latest": 48.5,
+        "initial_claims_4week_change": 1.25,
+        "continuing_claims_4week_change": -85.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2024-04",
+      "releaseDate": "2024-05-03",
+      "features": {
+        "consensus_vs_trend": -70.33333333333331,
+        "adp_vs_consensus": -48.0,
+        "ism_services_employment_latest": 48.5,
+        "initial_claims_4week_change": -3.0,
+        "continuing_claims_4week_change": -11.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2024-05",
+      "releaseDate": "2024-06-07",
+      "features": {
+        "consensus_vs_trend": -71.0,
+        "adp_vs_consensus": -28.0,
+        "ism_services_employment_latest": 47.1,
+        "initial_claims_4week_change": 6.75,
+        "continuing_claims_4week_change": 4.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2024-06",
+      "releaseDate": "2024-07-05",
+      "features": {
+        "consensus_vs_trend": -60.0,
+        "adp_vs_consensus": -40.0,
+        "ism_services_employment_latest": 46.1,
+        "initial_claims_4week_change": 16.5,
+        "continuing_claims_4week_change": 43.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2024-07",
+      "releaseDate": "2024-08-02",
+      "features": {
+        "consensus_vs_trend": -42.66666666666666,
+        "adp_vs_consensus": -53.0,
+        "ism_services_employment_latest": 46.1,
+        "initial_claims_4week_change": -0.5,
+        "continuing_claims_4week_change": 25.5
+      },
+      "beat": false
+    },
+    {
+      "month": "2024-08",
+      "releaseDate": "2024-09-06",
+      "features": {
+        "consensus_vs_trend": -32.33333333333334,
+        "adp_vs_consensus": -66.0,
+        "ism_services_employment_latest": 50.2,
+        "initial_claims_4week_change": -10.75,
+        "continuing_claims_4week_change": -9.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2024-09",
+      "releaseDate": "2024-10-04",
+      "features": {
+        "consensus_vs_trend": -4.0,
+        "adp_vs_consensus": -7.0,
+        "ism_services_employment_latest": 48.1,
+        "initial_claims_4week_change": -6.25,
+        "continuing_claims_4week_change": -23.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2024-10",
+      "releaseDate": "2024-11-01",
+      "features": {
+        "consensus_vs_trend": -70.0,
+        "adp_vs_consensus": 133.0,
+        "ism_services_employment_latest": 48.1,
+        "initial_claims_4week_change": 12.5,
+        "continuing_claims_4week_change": 37.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2024-11",
+      "releaseDate": "2024-12-06",
+      "features": {
+        "consensus_vs_trend": 84.0,
+        "adp_vs_consensus": -74.0,
+        "ism_services_employment_latest": 51.5,
+        "initial_claims_4week_change": -9.5,
+        "continuing_claims_4week_change": 10.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2024-12",
+      "releaseDate": "2025-01-10",
+      "features": {
+        "consensus_vs_trend": 0.6666666666666572,
+        "adp_vs_consensus": -43.0,
+        "ism_services_employment_latest": 51.4,
+        "initial_claims_4week_change": -10.25,
+        "continuing_claims_4week_change": -19.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2025-01",
+      "releaseDate": "2025-02-07",
+      "features": {
+        "consensus_vs_trend": 10.0,
+        "adp_vs_consensus": 8.0,
+        "ism_services_employment_latest": 52.3,
+        "initial_claims_4week_change": 3.75,
+        "continuing_claims_4week_change": 1.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2025-02",
+      "releaseDate": "2025-03-07",
+      "features": {
+        "consensus_vs_trend": -48.66666666666666,
+        "adp_vs_consensus": -83.0,
+        "ism_services_employment_latest": 53.9,
+        "initial_claims_4week_change": 7.25,
+        "continuing_claims_4week_change": -6.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2025-03",
+      "releaseDate": "2025-04-04",
+      "features": {
+        "consensus_vs_trend": -43.33333333333334,
+        "adp_vs_consensus": 15.0,
+        "ism_services_employment_latest": 46.2,
+        "initial_claims_4week_change": -2.25,
+        "continuing_claims_4week_change": 10.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2025-04",
+      "releaseDate": "2025-05-02",
+      "features": {
+        "consensus_vs_trend": -36.0,
+        "adp_vs_consensus": -76.0,
+        "ism_services_employment_latest": 46.2,
+        "initial_claims_4week_change": 3.75,
+        "continuing_claims_4week_change": -7.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2025-05",
+      "releaseDate": "2025-06-06",
+      "features": {
+        "consensus_vs_trend": -59.33333333333334,
+        "adp_vs_consensus": -89.0,
+        "ism_services_employment_latest": 50.7,
+        "initial_claims_4week_change": 9.25,
+        "continuing_claims_4week_change": 21.5
+      },
+      "beat": true
+    },
+    {
+      "month": "2025-06",
+      "releaseDate": "2025-07-03",
+      "features": {
+        "consensus_vs_trend": -75.33333333333334,
+        "adp_vs_consensus": -139.0,
+        "ism_services_employment_latest": 50.7,
+        "initial_claims_4week_change": 13.0,
+        "continuing_claims_4week_change": 49.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2025-07",
+      "releaseDate": "2025-08-01",
+      "features": {
+        "consensus_vs_trend": -49.33333333333334,
+        "adp_vs_consensus": -1.0,
+        "ism_services_employment_latest": 47.2,
+        "initial_claims_4week_change": -19.75,
+        "continuing_claims_4week_change": -4.25
+      },
+      "beat": false
+    },
+    {
+      "month": "2025-08",
+      "releaseDate": "2025-09-05",
+      "features": {
+        "consensus_vs_trend": -44.66666666666667,
+        "adp_vs_consensus": -21.0,
+        "ism_services_employment_latest": 46.5,
+        "initial_claims_4week_change": 10.75,
+        "continuing_claims_4week_change": -3.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2025-09",
+      "releaseDate": "2025-11-20",
+      "features": {
+        "consensus_vs_trend": -28.66666666666667,
+        "adp_vs_consensus": -84.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": 8.75,
+        "continuing_claims_4week_change": -32.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2025-10",
+      "releaseDate": "2025-12-16",
+      "features": {
+        "consensus_vs_trend": -96.33333333333333,
+        "adp_vs_consensus": 67.0,
+        "ism_services_employment_latest": null,
+        "initial_claims_4week_change": -11.5,
+        "continuing_claims_4week_change": -25.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2025-11",
+      "releaseDate": "2025-12-16",
+      "features": {
+        "consensus_vs_trend": -21.33333333333333,
+        "adp_vs_consensus": -82.0,
+        "ism_services_employment_latest": 48.9,
+        "initial_claims_4week_change": -11.5,
+        "continuing_claims_4week_change": -25.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2025-12",
+      "releaseDate": "2026-01-09",
+      "features": {
+        "consensus_vs_trend": 44.0,
+        "adp_vs_consensus": -29.0,
+        "ism_services_employment_latest": 52.0,
+        "initial_claims_4week_change": -4.5,
+        "continuing_claims_4week_change": -27.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2026-01",
+      "releaseDate": "2026-02-11",
+      "features": {
+        "consensus_vs_trend": 62.0,
+        "adp_vs_consensus": -43.0,
+        "ism_services_employment_latest": 50.3,
+        "initial_claims_4week_change": -1.75,
+        "continuing_claims_4week_change": -49.0
+      },
+      "beat": true
+    },
+    {
+      "month": "2026-02",
+      "releaseDate": "2026-03-06",
+      "features": {
+        "consensus_vs_trend": -26.33333333333333,
+        "adp_vs_consensus": 8.0,
+        "ism_services_employment_latest": 51.8,
+        "initial_claims_4week_change": 5.0,
+        "continuing_claims_4week_change": 7.0
+      },
+      "beat": false
+    },
+    {
+      "month": "2026-03",
+      "releaseDate": "2026-04-03",
+      "features": {
+        "consensus_vs_trend": 35.66666666666667,
+        "adp_vs_consensus": -3.0,
+        "ism_services_employment_latest": 51.8,
+        "initial_claims_4week_change": -7.0,
+        "continuing_claims_4week_change": -16.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2026-04",
+      "releaseDate": "2026-05-08",
+      "features": {
+        "consensus_vs_trend": -7.0,
+        "adp_vs_consensus": 44.0,
+        "ism_services_employment_latest": 48.0,
+        "initial_claims_4week_change": -6.5,
+        "continuing_claims_4week_change": -30.25
+      },
+      "beat": true
+    },
+    {
+      "month": "2026-05",
+      "releaseDate": "2026-06-05",
+      "features": {
+        "consensus_vs_trend": 21.0,
+        "adp_vs_consensus": 34.0,
+        "ism_services_employment_latest": 47.9,
+        "initial_claims_4week_change": 12.5,
+        "continuing_claims_4week_change": -15.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2026-06",
+      "releaseDate": "2026-07-02",
+      "features": {
+        "consensus_vs_trend": -42.0,
+        "adp_vs_consensus": -15.0,
+        "ism_services_employment_latest": 47.9,
+        "initial_claims_4week_change": 15.0,
+        "continuing_claims_4week_change": 21.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2026-07",
+      "releaseDate": "2026-08-07",
+      "features": {
+        "consensus_vs_trend": -34.66666666666667,
+        "adp_vs_consensus": -36.0,
+        "ism_services_employment_latest": 47.4,
+        "initial_claims_4week_change": -20.0,
+        "continuing_claims_4week_change": -18.75
+      },
+      "beat": false
+    },
+    {
+      "month": "2026-08",
+      "releaseDate": "2026-09-04",
+      "features": {
+        "consensus_vs_trend": -13.666666666666671,
+        "adp_vs_consensus": -17.0,
+        "ism_services_employment_latest": 47.8,
+        "initial_claims_4week_change": 8.25,
+        "continuing_claims_4week_change": -12.75
+      },
+      "beat": true
+    },
+    {
+      "month": "2026-09",
+      "releaseDate": "2026-10-02",
+      "features": {
+        "consensus_vs_trend": 24.66666666666667,
+        "adp_vs_consensus": 0.0,
+        "ism_services_employment_latest": 47.8,
+        "initial_claims_4week_change": -7.0,
+        "continuing_claims_4week_change": -52.25
+      },
+      "beat": false
+    }
+  ],
+  "pairedHistory": [
+    {
+      "month": "2021-12",
+      "releaseDate": "2022-01-07",
+      "votes": 5,
+      "baseBeat": false,
+      "beat": false
+    },
+    {
+      "month": "2022-01",
+      "releaseDate": "2022-02-04",
+      "votes": 7,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2022-02",
+      "releaseDate": "2022-03-04",
+      "votes": 3,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2022-03",
+      "releaseDate": "2022-04-01",
+      "votes": 4,
+      "baseBeat": false,
+      "beat": false
+    },
+    {
+      "month": "2022-04",
+      "releaseDate": "2022-05-06",
+      "votes": 5,
+      "baseBeat": false,
+      "beat": true
+    },
+    {
+      "month": "2022-05",
+      "releaseDate": "2022-06-03",
+      "votes": 5,
+      "baseBeat": false,
+      "beat": true
+    },
+    {
+      "month": "2022-06",
+      "releaseDate": "2022-07-08",
+      "votes": 5,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2022-07",
+      "releaseDate": "2022-08-05",
+      "votes": 5,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2022-08",
+      "releaseDate": "2022-09-02",
+      "votes": 3,
+      "baseBeat": false,
+      "beat": true
+    },
+    {
+      "month": "2022-09",
+      "releaseDate": "2022-10-07",
+      "votes": 6,
+      "baseBeat": false,
+      "beat": true
+    },
+    {
+      "month": "2022-10",
+      "releaseDate": "2022-11-04",
+      "votes": 6,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2022-11",
+      "releaseDate": "2022-12-02",
+      "votes": 6,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2022-12",
+      "releaseDate": "2023-01-06",
+      "votes": 6,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2023-01",
+      "releaseDate": "2023-02-03",
+      "votes": 6,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2023-02",
+      "releaseDate": "2023-03-10",
+      "votes": 4,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2023-03",
+      "releaseDate": "2023-04-07",
+      "votes": 3,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2023-04",
+      "releaseDate": "2023-05-05",
+      "votes": 5,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2023-05",
+      "releaseDate": "2023-06-02",
+      "votes": 6,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2023-06",
+      "releaseDate": "2023-07-07",
+      "votes": 3,
+      "baseBeat": true,
+      "beat": false
+    },
+    {
+      "month": "2023-07",
+      "releaseDate": "2023-08-04",
+      "votes": 2,
+      "baseBeat": false,
+      "beat": false
+    },
+    {
+      "month": "2023-08",
+      "releaseDate": "2023-09-01",
+      "votes": 4,
+      "baseBeat": false,
+      "beat": true
+    },
+    {
+      "month": "2023-09",
+      "releaseDate": "2023-10-06",
+      "votes": 6,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2023-10",
+      "releaseDate": "2023-11-03",
+      "votes": 4,
+      "baseBeat": true,
+      "beat": false
+    },
+    {
+      "month": "2023-11",
+      "releaseDate": "2023-12-08",
+      "votes": 5,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2023-12",
+      "releaseDate": "2024-01-05",
+      "votes": 6,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2024-01",
+      "releaseDate": "2024-02-02",
+      "votes": 6,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2024-02",
+      "releaseDate": "2024-03-08",
+      "votes": 5,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2024-03",
+      "releaseDate": "2024-04-05",
+      "votes": 5,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2024-04",
+      "releaseDate": "2024-05-03",
+      "votes": 4,
+      "baseBeat": true,
+      "beat": false
+    },
+    {
+      "month": "2024-05",
+      "releaseDate": "2024-06-07",
+      "votes": 5,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2024-06",
+      "releaseDate": "2024-07-05",
+      "votes": 6,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2024-07",
+      "releaseDate": "2024-08-02",
+      "votes": 4,
+      "baseBeat": true,
+      "beat": false
+    },
+    {
+      "month": "2024-08",
+      "releaseDate": "2024-09-06",
+      "votes": 6,
+      "baseBeat": true,
+      "beat": false
+    },
+    {
+      "month": "2024-09",
+      "releaseDate": "2024-10-04",
+      "votes": 4,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2024-10",
+      "releaseDate": "2024-11-01",
+      "votes": 4,
+      "baseBeat": true,
+      "beat": false
+    },
+    {
+      "month": "2024-11",
+      "releaseDate": "2024-12-06",
+      "votes": 3,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2024-12",
+      "releaseDate": "2025-01-10",
+      "votes": 5,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2025-01",
+      "releaseDate": "2025-02-07",
+      "votes": 4,
+      "baseBeat": true,
+      "beat": false
+    },
+    {
+      "month": "2025-02",
+      "releaseDate": "2025-03-07",
+      "votes": 3,
+      "baseBeat": false,
+      "beat": false
+    },
+    {
+      "month": "2025-03",
+      "releaseDate": "2025-04-04",
+      "votes": 4,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2025-04",
+      "releaseDate": "2025-05-02",
+      "votes": 3,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2025-05",
+      "releaseDate": "2025-06-06",
+      "votes": 5,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2025-06",
+      "releaseDate": "2025-07-03",
+      "votes": 3,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2025-07",
+      "releaseDate": "2025-08-01",
+      "votes": 4,
+      "baseBeat": true,
+      "beat": false
+    },
+    {
+      "month": "2025-08",
+      "releaseDate": "2025-09-05",
+      "votes": 4,
+      "baseBeat": true,
+      "beat": false
+    },
+    {
+      "month": "2025-09",
+      "releaseDate": "2025-11-20",
+      "votes": 4,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2025-10",
+      "releaseDate": "2025-12-16",
+      "votes": 5,
+      "baseBeat": true,
+      "beat": false
+    },
+    {
+      "month": "2025-11",
+      "releaseDate": "2025-12-16",
+      "votes": 3,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2025-12",
+      "releaseDate": "2026-01-09",
+      "votes": 2,
+      "baseBeat": true,
+      "beat": false
+    },
+    {
+      "month": "2026-01",
+      "releaseDate": "2026-02-11",
+      "votes": 3,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2026-02",
+      "releaseDate": "2026-03-06",
+      "votes": 4,
+      "baseBeat": true,
+      "beat": false
+    },
+    {
+      "month": "2026-03",
+      "releaseDate": "2026-04-03",
+      "votes": 4,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2026-04",
+      "releaseDate": "2026-05-08",
+      "votes": 5,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2026-05",
+      "releaseDate": "2026-06-05",
+      "votes": 6,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2026-06",
+      "releaseDate": "2026-07-02",
+      "votes": 4,
+      "baseBeat": true,
+      "beat": false
+    },
+    {
+      "month": "2026-07",
+      "releaseDate": "2026-08-07",
+      "votes": 3,
+      "baseBeat": true,
+      "beat": false
+    },
+    {
+      "month": "2026-08",
+      "releaseDate": "2026-09-04",
+      "votes": 3,
+      "baseBeat": true,
+      "beat": true
+    },
+    {
+      "month": "2026-09",
+      "releaseDate": "2026-10-02",
+      "votes": 3,
+      "baseBeat": true,
+      "beat": false
+    }
+  ],
+  "adpStartMonth": "2024-01",
+  "trainingEnd": "2026-10-02",
+  "note": "Conditional historical vintages; replay uses original chronological LightGBM scores. Frozen final agreement parameters are used after trainingEnd."
+}

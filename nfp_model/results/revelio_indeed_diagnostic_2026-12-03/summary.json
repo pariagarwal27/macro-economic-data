@@ -1,0 +1,135 @@
+{
+  "method": "Exploratory prior-only offset-logistic correction of archived final hybrid calls; this does not retrain the 56-input LightGBM. Base-call offset +/- log(3), no intercept; robust scaling and clipping fitted on prior complete rows, L2 penalty 10, threshold .5, minimum 12 earlier complete rows and both classes. Settings fixed before scoring.",
+  "source_database_sha256": "cd76d599e52bec7b3ff645bb26687c1ea0602b4506d0499c11e2bc1f9300030c",
+  "features": {
+    "baseline": [],
+    "plus_indeed": [
+      "indeed_latest_28d_change_revised",
+      "indeed_reference_week_change_revised"
+    ],
+    "plus_revelio": [
+      "rpls_vs_consensus",
+      "rpls_change_from_previous"
+    ],
+    "plus_both": [
+      "indeed_latest_28d_change_revised",
+      "indeed_reference_week_change_revised",
+      "rpls_vs_consensus",
+      "rpls_change_from_previous"
+    ]
+  },
+  "results": {
+    "baseline": {
+      "all58": {
+        "n": 58,
+        "correct": 43,
+        "accuracy_pct": 74.13793103448276,
+        "balanced_accuracy_pct": 69.97300944669365,
+        "applied": 0,
+        "changed_calls": 0
+      },
+      "later33": {
+        "n": 33,
+        "correct": 24,
+        "accuracy_pct": 72.72727272727273,
+        "balanced_accuracy_pct": 71.61654135338347,
+        "applied": 0,
+        "changed_calls": 0
+      },
+      "rpls13": {
+        "n": 13,
+        "correct": 9,
+        "accuracy_pct": 69.23076923076923,
+        "balanced_accuracy_pct": 71.42857142857143,
+        "applied": 0,
+        "changed_calls": 0
+      }
+    },
+    "plus_indeed": {
+      "all58": {
+        "n": 58,
+        "correct": 43,
+        "accuracy_pct": 74.13793103448276,
+        "balanced_accuracy_pct": 69.97300944669365,
+        "applied": 46,
+        "changed_calls": 0
+      },
+      "later33": {
+        "n": 33,
+        "correct": 24,
+        "accuracy_pct": 72.72727272727273,
+        "balanced_accuracy_pct": 71.61654135338347,
+        "applied": 33,
+        "changed_calls": 0
+      },
+      "rpls13": {
+        "n": 13,
+        "correct": 9,
+        "accuracy_pct": 69.23076923076923,
+        "balanced_accuracy_pct": 71.42857142857143,
+        "applied": 13,
+        "changed_calls": 0
+      }
+    },
+    "plus_revelio": {
+      "all58": {
+        "n": 58,
+        "correct": 43,
+        "accuracy_pct": 74.13793103448276,
+        "balanced_accuracy_pct": 69.97300944669365,
+        "applied": 1,
+        "changed_calls": 0
+      },
+      "later33": {
+        "n": 33,
+        "correct": 24,
+        "accuracy_pct": 72.72727272727273,
+        "balanced_accuracy_pct": 71.61654135338347,
+        "applied": 1,
+        "changed_calls": 0
+      },
+      "rpls13": {
+        "n": 13,
+        "correct": 9,
+        "accuracy_pct": 69.23076923076923,
+        "balanced_accuracy_pct": 71.42857142857143,
+        "applied": 1,
+        "changed_calls": 0
+      }
+    },
+    "plus_both": {
+      "all58": {
+        "n": 58,
+        "correct": 43,
+        "accuracy_pct": 74.13793103448276,
+        "balanced_accuracy_pct": 69.97300944669365,
+        "applied": 1,
+        "changed_calls": 0
+      },
+      "later33": {
+        "n": 33,
+        "correct": 24,
+        "accuracy_pct": 72.72727272727273,
+        "balanced_accuracy_pct": 71.61654135338347,
+        "applied": 1,
+        "changed_calls": 0
+      },
+      "rpls13": {
+        "n": 13,
+        "correct": 9,
+        "accuracy_pct": 69.23076923076923,
+        "balanced_accuracy_pct": 71.42857142857143,
+        "applied": 1,
+        "changed_calls": 0
+      }
+    }
+  },
+  "limitations": [
+    "Repeatedly inspected historical evaluation; not prospective accuracy.",
+    "Indeed fields are revised retrospective history; original publication/capture vintages are unverified.",
+    "RPLS has only 13 observations; minimum 12 earlier rows permits at most one scored correction. No adequate RPLS sample for a reliable conclusion.",
+    "Baseline calls accepted from archived chronological hybrid replay; no independent recertification of all historical baseline inputs.",
+    "RPLS date-only releases before NFP are accepted conditionally; precise pre-cutoff publication clocks are unverified.",
+    "Live model and registry are unchanged."
+  ]
+}

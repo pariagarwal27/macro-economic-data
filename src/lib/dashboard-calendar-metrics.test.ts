@@ -2,6 +2,29 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { getDashboardCalendarMetrics } from "./dashboard-calendar-metrics";
 
+test('release diary includes NFP and euro area headline retail readings', () => {
+  const ids = new Set(getDashboardCalendarMetrics().map(metric => metric.id));
+  for (const id of ['us-nfp', 'ea-retail-sales', 'ea-retail-sales-mom', 'us-umich-sentiment']) {
+    assert.equal(ids.has(id), true, id);
+  }
+});
+
+test("release diary names every US, UK, and Euro Area PMI component", () => {
+  const byId = new Map(getDashboardCalendarMetrics().map(metric => [metric.id, metric.name]));
+  for (const [id, name] of [
+    ["us-ism-manufacturing-pmi", "US ISM Manufacturing PMI"],
+    ["us-ism-services-pmi", "US ISM Services PMI"],
+    ["us-sp-global-manufacturing-pmi", "US S&P Global Manufacturing PMI"],
+    ["us-sp-global-services-pmi", "US S&P Global Services PMI"],
+    ["uk-sp-global-manufacturing-pmi", "UK S&P Global Manufacturing PMI"],
+    ["uk-sp-global-services-pmi", "UK S&P Global Services PMI"],
+    ["uk-sp-global-composite-pmi", "UK S&P Global Composite PMI"],
+    ["ea-sp-global-manufacturing-pmi", "Euro Area S&P Global Manufacturing PMI"],
+    ["ea-sp-global-services-pmi", "Euro Area S&P Global Services PMI"],
+    ["ea-sp-global-composite-pmi", "Euro Area S&P Global Composite PMI"],
+  ]) assert.equal(byId.get(id), name, id);
+});
+
 test("US PPI release diary labels distinguish monthly and yearly rates", () => {
   const byId = new Map(getDashboardCalendarMetrics().map(metric => [metric.id, metric.name]));
   assert.equal(byId.get("us-ppi-final-demand"), "Headline PPI YoY");
