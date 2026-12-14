@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "test": "node scripts/test.mjs",
     "nfp:worker": "tsx scripts/nfp-live-worker.ts",
     "check:nfp-full-model": "node scripts/check-nfp-full-model.cjs",
     "dev": "tsx scripts/dev-all.ts",
@@ -13,6 +14,7 @@
     "ingest": "tsx scripts/ingest.ts",
     "backfill": "tsx scripts/ingest.ts backfill",
     "backfill:pce-card": "tsx scripts/backfill-pce-card.ts",
+    "backfill:pce-ppi": "tsx scripts/backfill-pce-ppi.ts",
     "backfill:pmi": "tsx scripts/backfill-pmi.ts",
     "backfill:ea-pmi": "py scripts/fetch-ea-sp-pmi-history.py && tsx scripts/import-ea-sp-pmi-history.ts",
     "refresh": "tsx scripts/ingest.ts refresh",

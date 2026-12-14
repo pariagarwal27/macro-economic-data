@@ -1,8 +1,9 @@
+import { releaseHttp as fetch } from "./release-http";
 import * as XLSX from "xlsx";
 import type { RawPoint } from "./transforms";
 import { isFreshReleaseFetch } from "./release-fetch-context.js";
 
-const WORKBOOK_URL = "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/datafiles/chcs/wage-growth-tracker/wage-growth-data.xlsx";
+const WORKBOOK_URL = "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/data/wage-growth-tracker/wage-growth-data.xlsx";
 const SHEET = "data_overall";
 const HEADER_ROW = 1;
 const DATE_COLUMN = 0;
@@ -42,6 +43,7 @@ export async function fetchAtlantaWageTracker(): Promise<RawPoint[]> {
   if (request) return request;
   request = (async () => {
     const response = await fetch(WORKBOOK_URL, {
+      signal: AbortSignal.timeout(30_000),
       cache: "no-store",
       headers: {
         Accept: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,*/*",

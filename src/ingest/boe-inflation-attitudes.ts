@@ -1,4 +1,6 @@
+import { releaseHttp as fetch } from "./release-http";
 import type { RawPoint } from "./transforms";
+import { getReleaseFetchContext } from './release-fetch-context.js';
 
 const SITEMAP =
   "https://www.bankofengland.co.uk/sitemap/inflation-attitudes-survey";
@@ -18,6 +20,27 @@ export async function fetchBoeInflationExpectations1y(): Promise<RawPoint[]> {
 export async function fetchBoeInflationExpectations(
   question: BoeIasQuestion
 ): Promise<RawPoint[]> {
+  const context = getReleaseFetchContext();
+  if (context?.scheduledAt) {
+    // IAS is published in March/June/September/December for the survey
+    // conducted in the preceding month. A release check needs this vintage,
+    // not a sequential crawl of sixty historical pages through the sitemap.
+    const release = new Date(context.scheduledAt);
+    if (Number.isFinite(release.getTime())) {
+      const survey = new Date(Date.UTC(release.getUTCFullYear(), release.getUTCMonth() - 1, 1));
+      const month = survey.toLocaleString('en-GB', { month: 'long', timeZone: 'UTC' }).toLowerCase();
+      const year = survey.getUTCFullYear();
+      const url = `https://www.bankofengland.co.uk/inflation-attitudes-survey/${year}/${month}-${year}`;
+      const response = await fetch(url, { headers: { 'User-Agent': 'macro-economy-tracker/1.0', Accept: 'text/html' } });
+      if (!response.ok) throw new Error(`BoE IAS release ${response.status}`);
+      const page = await response.text();
+      const date = parseSurveyDate(page, url);
+      const text = page.replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ')
+        .replace(/<[^>]+>/g, ' ').replace(/&nbsp;/gi, ' ').replace(/\s+/g, ' ');
+      const value = QUESTION_PATTERNS[question].map(pattern => text.match(pattern)).find(Boolean)?.[1];
+      return date && value !== undefined && Number.isFinite(Number(value)) ? [{ date, value: Number(value) }] : [];
+    }
+  }
   const res = await fetch(SITEMAP, {
     headers: {
       "User-Agent": "macro-economy-tracker/1.0",

@@ -1,0 +1,5 @@
+model,correct,n,exact_accuracy_pct
+component_selected,40,92,43.47826086956522
+current_model,37,92,40.21739130434783
+previous_global_iw,34,92,36.95652173913043
+source_cleanup_only,37,92,40.21739130434783

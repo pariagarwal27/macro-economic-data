@@ -1,13 +1,16 @@
+import { releaseHttp as fetch } from "./release-http";
 import type { RawPoint } from "./transforms";
 import { METRICS } from "@/catalog/metrics";
 import { LIVE_MAP } from "@/catalog/live-map";
 import { isUsCpiLsegOnlyMetric } from "./source-registry";
 import { isFreshReleaseFetch } from "./release-fetch-context.js";
-import { US_PPI_SERIES } from '../catalog/us-ppi.mjs';
+import { US_PPI_SERIES, US_PCE_PPI_SERIES } from '../catalog/us-ppi.mjs';
+import { capturePceBlsPoints } from './pce-input-capture';
 
 const BLS_URL = "https://api.bls.gov/publicAPI/v2/timeseries/data/";
 const PPI_SERIES_IDS = [...new Set(US_PPI_SERIES.flatMap(series => [series.seriesId, series.saSeriesId]))];
 const PPI_SERIES_SET = new Set(PPI_SERIES_IDS);
+const PCE_PPI_IDS = US_PCE_PPI_SERIES.map(series => series.seriesId);
 const ppiBatches = new Map<string, { expiresAt: number; promise: Promise<Map<string, RawPoint[]>> }>();
 const ppiHistories = new Map<string, Promise<Map<string, RawPoint[]>>>();
 
@@ -98,6 +101,7 @@ async function fetchBlsSeriesUncached(
       if (res.ok) break;
 
       lastErr = `BLS API HTTP ${res.status}`;
+      if (isFreshReleaseFetch() && res.status !== 429) break;
 
       await new Promise((resolve) =>
         setTimeout(resolve, 800 * (attempt + 1))
@@ -132,7 +136,9 @@ async function fetchBlsSeriesUncached(
     }
 
     for (const series of json.Results?.series ?? []) {
-      out.set(series.seriesID, parseBlsSeries(series));
+      const points = parseBlsSeries(series);
+      await capturePceBlsPoints(series.seriesID, points);
+      out.set(series.seriesID, points);
     }
   }
 
@@ -145,6 +151,7 @@ export async function fetchBlsSeriesFullHistory(
     startYear?: number;
     endYear?: number;
     windowYears?: number;
+    isolated?: boolean;
   } = {}
 ): Promise<Map<string, RawPoint[]>> {
   const startYear = opts.startYear ?? 1947;
@@ -153,7 +160,7 @@ export async function fetchBlsSeriesFullHistory(
   const merged = new Map<string, RawPoint[]>();
 
   for (let y = startYear; y <= endYear; y += windowYears) {
-    const chunk = await fetchBlsSeries(seriesIds, {
+    const chunk = await (opts.isolated ? fetchBlsSeriesUncached : fetchBlsSeries)(seriesIds, {
       startYear: y,
       endYear: Math.min(y + windowYears - 1, endYear),
     });
@@ -188,10 +195,12 @@ export async function fetchBlsOne(
 /** Full available official BLS history for PPI series. */
 export async function fetchUsPpiHistory(seriesId: string): Promise<RawPoint[]> {
   const endYear = new Date().getFullYear();
-  const key = String(endYear);
+  const detailed = PCE_PPI_IDS.includes(seriesId);
+  const key = `${endYear}:${detailed ? 'pce-inputs' : 'all'}`;
   let promise = ppiHistories.get(key);
   if (!promise) {
-    promise = fetchBlsSeriesFullHistory(PPI_SERIES_IDS, { startYear: 1947, endYear, windowYears: 10 });
+    promise = fetchBlsSeriesFullHistory(detailed ? PCE_PPI_IDS : PPI_SERIES_IDS,
+      { startYear: 1947, endYear, windowYears: process.env.BLS_API_KEY ? 20 : 10, isolated: true });
     ppiHistories.set(key, promise);
     promise.catch(() => ppiHistories.delete(key));
   }

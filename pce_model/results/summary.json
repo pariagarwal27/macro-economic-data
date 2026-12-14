@@ -1,0 +1,23 @@
+{
+  "start": "2019-01-01",
+  "end": "2026-10-01",
+  "groups": 39,
+  "test_start": "2019-01-01",
+  "window": 120,
+  "alpha": 1.0,
+  "skipped_months": [
+    "2025-10-01",
+    "2025-11-01"
+  ],
+  "expenditure_partition_max_gap_millions": 6.0,
+  "core_partition_max_gap_millions": 5.0,
+  "evaluation": "Pseudo-real-time, latest revised data; post-CPI/PPI availability assumed",
+  "settings": "Chosen before scoring; no test-period hyperparameter selection",
+  "limitations": [
+    "39-category adaptation, not exact Flash PCE replication",
+    "Regression bridges approximate detailed mappings and BEA seasonal adjustment",
+    "Some broad CPI proxies use the local revised database",
+    "Historical release vintages and exact release timestamps not reconstructed",
+    "Portfolio-management source methodology changed in September 2026"
+  ]
+}

@@ -1,3 +1,4 @@
+import { releaseHttp as fetch } from "./release-http";
 import { fetchFredSeries } from "./fred";
 import type { RawPoint } from "./transforms";
 import { isFreshReleaseFetch } from "./release-fetch-context.js";

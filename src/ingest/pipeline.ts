@@ -1,5 +1,12 @@
+import { releaseHttp as fetch } from "./release-http";
 
 import { METRICS, X_HANDLES, type MetricDef } from "@/catalog/metrics";
+import { fetchOecdSeries } from './oecd';
+import { fetchTreasuryBreakeven } from './treasury-breakeven';
+import { fetchEcbCesInflationUncertainty } from './ecb-ces';
+import { persistRelease } from "./db-writer";
+import { releaseValueForStorage } from './release-value';
+import { pickDisplayRelease } from "@/lib/display-release";
 import { VINTAGE_TRACKED_METRICS } from "./release-stages";
 import { isFreshReleaseFetch } from "./release-fetch-context.js";
 import {
@@ -80,8 +87,10 @@ import {
   fetchEcbSafeWageExpectations,
   fetchEcbSafeSellingPriceExpectations,
   fetchEcbSafeInputCostExpectations,
+  fetchEcbSafeInflationExpectations,
 } from "./ecb-safe";
 import { fetchBoeInflationExpectations } from "./boe-inflation-attitudes";
+import { fetchCitiYouGovLatest } from "./citi-yougov";
 import {
   fetchBoeDmpWages,
   fetchBoeDmpSeries,
@@ -436,121 +445,46 @@ function preparePoints(
   return unique;
 }
 
-async function writeReleaseRow(
+export async function writeReleaseRow(
   metric: MetricDef,
   unique: Array<{ date: string; value: number; rawValue: number }>,
   sourceNote: string,
   docsUrl?: string | null
 ) {
-  // For these Eurostat series, release-dispatcher is the authoritative vintage
-  // recorder. A routine history refresh must not rewrite a flash/final/revised
-  // row with today's timestamp or erase its stage marker.
-  if (VINTAGE_TRACKED_METRICS.has(metric.id)) return;
-
+  // Historical imports are observations, not evidence of a publication today.
+  // Staged publications are owned by the scheduled dispatcher.
+  if (VINTAGE_TRACKED_METRICS.has(metric.id) || /historical backfill/i.test(sourceNote)) return;
+  const latest = unique.at(-1);
+  if (!latest) return;
   const client = getClient();
-  const now = new Date().toISOString();
-  const latest = unique[unique.length - 1];
-  const prior = unique.length > 1 ? unique[unique.length - 2] : null;
-
-  let priorValue = prior?.value ?? null;
-  let priorDate = prior?.date ?? null;
-  if (!prior) {
-    const prev = await client.execute({
-      sql: `SELECT date, value FROM observations
-            WHERE metric_id = ? AND date < ?
-            ORDER BY date DESC LIMIT 1`,
-      args: [metric.id, latest.date],
-    });
-    if (prev.rows[0]) {
-      priorDate = String(prev.rows[0].date);
-      priorValue = Number(prev.rows[0].value);
-    }
-  }
-  if (!priorValue) {
-    const prevRel = await client.execute({
-      sql: `SELECT period_date, value FROM releases
-            WHERE metric_id = ? AND period_date < ?
-            ORDER BY period_date DESC, released_at DESC LIMIT 1`,
-      args: [metric.id, latest.date],
-    });
-    if (prevRel.rows[0]) {
-      priorDate = String(prevRel.rows[0].period_date);
-      priorValue = Number(prevRel.rows[0].value);
-    }
-  }
-
-  const existing = await client.execute({
-    sql: `SELECT released_at, value, expected_value, prior_period_value, prior_period_date
-          FROM releases
-          WHERE metric_id = ? AND period_date = ?
-          ORDER BY CASE WHEN notes LIKE 'investing calendar:%' THEN 0 ELSE 1 END,
-                   released_at ASC
-          LIMIT 1`,
+  const stored = await client.execute({
+    sql: "SELECT date,value FROM observations WHERE metric_id=? AND is_latest=1 ORDER BY date DESC LIMIT 1",
+    args: [metric.id],
+  });
+  if (stored.rows[0] && String(stored.rows[0].date) > latest.date) return;
+  const publication = await client.execute({
+    sql: "SELECT id FROM releases WHERE metric_id=? AND period_date=? LIMIT 1",
     args: [metric.id, latest.date],
   });
-
-  const releasedAt = existing.rows[0] ? String(existing.rows[0].released_at) : now;
-  const expectedValue =
-    existing.rows[0]?.expected_value != null ? Number(existing.rows[0].expected_value) : null;
-  let priorReleaseValue: number | null = null;
-  let changeVsPriorRelease: number | null = null;
-
-  if (existing.rows[0]) {
-    const oldVal = Number(existing.rows[0].value);
-    if (Number.isFinite(oldVal) && Math.abs(oldVal - latest.value) > 0.001) {
-      priorReleaseValue = oldVal;
-      changeVsPriorRelease = round(latest.value - oldVal);
-    }
-    if (priorValue == null && existing.rows[0].prior_period_value != null) {
-      priorValue = Number(existing.rows[0].prior_period_value);
-      priorDate = String(existing.rows[0].prior_period_date);
-    }
-  }
-
-  await client.execute({
-    sql: `INSERT INTO releases (
-            metric_id, period_date, released_at, value, expected_value,
-            prior_period_value, prior_period_date,
-            prior_release_value, change_vs_prior_release,
-            change_vs_prior_period, supporting_doc_url, notes
-          ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-          ON CONFLICT(metric_id, period_date, released_at) DO UPDATE SET
-            value=excluded.value,
-            expected_value=COALESCE(excluded.expected_value, releases.expected_value),
-            prior_period_value=COALESCE(excluded.prior_period_value, releases.prior_period_value),
-            prior_period_date=COALESCE(excluded.prior_period_date, releases.prior_period_date),
-            prior_release_value=COALESCE(excluded.prior_release_value, releases.prior_release_value),
-            change_vs_prior_release=COALESCE(excluded.change_vs_prior_release, releases.change_vs_prior_release),
-            change_vs_prior_period=COALESCE(excluded.change_vs_prior_period, releases.change_vs_prior_period),
-            supporting_doc_url=excluded.supporting_doc_url,
-            notes=CASE
-              WHEN releases.notes LIKE 'investing calendar:%' THEN releases.notes
-              ELSE excluded.notes
-            END`,
-    args: [
-      metric.id,
-      latest.date,
-      releasedAt,
-      latest.value,
-      expectedValue,
-      priorValue,
-      priorDate,
-      priorReleaseValue,
-      changeVsPriorRelease,
-      priorValue !== null ? round(latest.value - priorValue) : null,
-      docsUrl || metric.docsUrl,
-      sourceNote,
-    ],
+  // A first download (or an already stored baseline with no publication record)
+  // cannot establish when that historical observation was originally published.
+  if (!publication.rows.length && !stored.rows[0]) return;
+  const baselineRevision = !publication.rows.length && String(stored.rows[0]?.date) === latest.date;
+  if (baselineRevision && Number(stored.rows[0].value) === await releaseValueForStorage(latest.value)) return;
+  const previous = await client.execute({
+    sql: "SELECT date,value FROM observations WHERE metric_id=? AND date<? AND is_latest=1 ORDER BY date DESC LIMIT 1",
+    args: [metric.id, latest.date],
   });
-
-  // Preserve estimate/final/revision rows for metrics that expose release vintages.
-  if (!VINTAGE_TRACKED_METRICS.has(metric.id)) {
-    await client.execute({
-      sql: `DELETE FROM releases
-            WHERE metric_id = ? AND period_date = ? AND released_at != ?`,
-      args: [metric.id, latest.date, releasedAt],
-    });
-  }
+  const prior = unique.length > 1 ? unique[unique.length - 2] : previous.rows[0];
+  await persistRelease({
+    metricId: metric.id, periodDate: latest.date, value: latest.value, rawValue: latest.rawValue,
+    releasedAt: new Date().toISOString(),
+    priorPeriodValue: prior ? Number(prior.value) : null,
+    priorPeriodDate: prior ? String(prior.date) : null,
+    releaseStage: baselineRevision ? 'revised' : undefined,
+    priorReleaseValue: baselineRevision ? Number(stored.rows[0].value) : undefined,
+    supportingDocUrl: docsUrl || metric.docsUrl, notes: sourceNote,
+  });
 }
 
 /** Full replace — used for historical backfill. */
@@ -608,37 +542,11 @@ async function persistMetricMerge(
   const unique = preparePoints(metric, raw, opts);
   const client = getClient();
   const now = new Date().toISOString();
-  const vintage = `live-${now.slice(0, 10)}`;
 
-  // Bulk delete + insert for speed
-  const dates = unique.map((p) => p.date);
-  if (dates.length === 1) {
-    await client.execute({
-      sql: `DELETE FROM observations WHERE metric_id = ? AND date = ?`,
-      args: [metric.id, dates[0]],
-    });
-  } else if (dates.length > 1) {
-    const placeholders = dates.map(() => "?").join(",");
-    await client.execute({
-      sql: `DELETE FROM observations WHERE metric_id = ? AND date IN (${placeholders})`,
-      args: [metric.id, ...dates],
-    });
-  }
-
-  const chunkSize = 200;
-  for (let i = 0; i < unique.length; i += chunkSize) {
-    const chunk = unique.slice(i, i + chunkSize);
-    const ph = chunk.map(() => "(?, ?, ?, ?, ?, ?, 1)").join(",");
-    const args: (string | number | null)[] = [];
-    for (const p of chunk) {
-      args.push(metric.id, p.date, p.value, p.rawValue, now, vintage);
-    }
-    await client.execute({
-      sql: `INSERT INTO observations (metric_id, date, value, raw_value, released_at, vintage_date, is_latest)
-            VALUES ${ph}`,
-      args,
-    });
-  }
+  // Record the latest publication before merging observations, so its previous
+  // period and revision metadata are read from the preceding snapshot.
+  await writeReleaseRow(metric, unique, sourceNote, opts?.docsUrl);
+  await persistPublishedRevisions(metric.id, unique, now);
 
   const countRes = await client.execute({
     sql: `SELECT COUNT(*) AS c, MIN(date) AS mn FROM observations WHERE metric_id = ?`,
@@ -656,7 +564,6 @@ async function persistMetricMerge(
     })
     .where(eq(metrics.id, metric.id));
 
-  await writeReleaseRow(metric, unique, sourceNote, opts?.docsUrl);
   return unique.length;
 }
 
@@ -929,7 +836,9 @@ function eurostatJsonStatToPoints(data: EurostatJsonStat): RawPoint[] {
     if (value == null) continue;
 
     points.push({
-      date: timeCodes[t],
+      date: /^\d{4}-Q[1-4]$/.test(timeCodes[t])
+        ? `${timeCodes[t].slice(0, 4)}-${String((Number(timeCodes[t].at(-1)) - 1) * 3 + 1).padStart(2, '0')}-01`
+        : /^\d{4}-\d{2}$/.test(timeCodes[t]) ? `${timeCodes[t]}-01` : timeCodes[t],
       value,
     });
   }
@@ -974,28 +883,7 @@ async function fetchEurostatJsonStat(
 }
 
 async function fetchEurostatEaInactivityRate(): Promise<RawPoint[]> {
-  // SA is preferred. If the current table has no SA aggregate for a period,
-  // fall back to the published NSA series rather than returning a blank card.
-  const common = {
-    geo: "EA21",
-    freq: "Q",
-    indic_em: "INAC",
-    sex: "T",
-    age: "Y15-74",
-    unit: "PC_POP",
-  };
-
-  try {
-    return await fetchEurostatJsonStat("lfsi_act_q", {
-      ...common,
-      s_adj: "SA",
-    });
-  } catch {
-    return fetchEurostatJsonStat("lfsi_act_q", {
-      ...common,
-      s_adj: "NSA",
-    });
-  }
+  return fetchEurostatPreset("ea_inactivity_rate");
 }
 
 async function fetchEurostatEaJobVacancyRate(): Promise<RawPoint[]> {
@@ -1006,7 +894,7 @@ async function fetchEurostatEaJobVacancyRate(): Promise<RawPoint[]> {
     freq: "Q",
     indic_em: "JVR",
     sizeclas: "TOTAL",
-    nace_r21: "B-T",
+    nace_r2_1: "B-T",
   };
 
   try {
@@ -1044,6 +932,12 @@ async function loadLiveRaw(
   }
   const ref = getActiveLiveMapping(metric.id);
   if (!ref) {
+    if (metric.source === 'treasury') {
+      return { points: await fetchTreasuryBreakeven(metric.id === 'us-breakeven-1y' ? 1 : 2), note: 'Live U.S. Treasury monthly average spot breakeven curve' };
+    }
+    if (metric.source === 'oecd') {
+      return { points: await fetchOecdSeries(metric.seriesId), note: `Live OECD official SDMX ${metric.seriesId}` };
+    }
     if (isUsCpiLsegOnlyMetric(metric.id)) return null;
     // Catalog-native BLS series that do not need a special release parser.
     if (metric.source === "bls") {
@@ -1324,6 +1218,8 @@ export async function fetchOfficialLatestFromPipeline(metricId: string) {
   const metric = METRICS.find((m) => m.id === metricId);
   if (!metric) throw new Error(`Unknown metric ${metricId}`);
 
+  if (metric.source === 'citi_yougov') return fetchCitiYouGovLatest(metricId);
+
   if (metricId === 'us-umich-sentiment') {
     const latest = (await fetchUmichSentimentRelease()).at(-1);
     return latest ? { periodDate: latest.date, value: latest.value,
@@ -1398,6 +1294,8 @@ async function loadFredRaw(
 
 
 async function loadOfficialHistory(metric: MetricDef): Promise<RawPoint[]> {
+  if (metric.source === 'treasury') return fetchTreasuryBreakeven(metric.id === 'us-breakeven-1y' ? 1 : 2);
+  if (metric.source === 'oecd') return fetchOecdSeries(metric.seriesId);
   const endYear = new Date().getFullYear();
   if (metric.source === "adp") {
     const report = await fetchAdpNational();
@@ -1501,6 +1399,9 @@ async function loadPrimaryOrFallback(
 }
 
 async function fetchEcbBySeriesId(seriesId: string): Promise<RawPoint[]> {
+  if (seriesId === 'CES_HICP_UNCERTAINTY') return fetchEcbCesInflationUncertainty();
+  const safeInflation = seriesId.match(/^SAFE_INFL_EXP_(1|3|5)Y$/);
+  if (safeInflation) return fetchEcbSafeInflationExpectations(Number(safeInflation[1]) as 1 | 3 | 5);
   if (seriesId.startsWith("INW.")) {
     return fetchEcbSdmxSeries("INW", seriesId);
   }
@@ -1668,8 +1569,14 @@ async function fetchEcbSdmxSeries(
 
   for (const line of lines.slice(1)) {
     const cols = parseCsvLine(line);
-    const date = cols[timeIndex]?.trim();
-    const raw = Number(cols[valueIndex]);
+    const period = cols[timeIndex]?.trim();
+    const quarter = period?.match(/^(\d{4})-Q([1-4])$/);
+    const date = quarter ? `${quarter[1]}-${String((Number(quarter[2]) - 1) * 3 + 1).padStart(2, '0')}-01`
+      : /^\d{4}-\d{2}$/.test(period ?? '') ? `${period}-01`
+      : /^\d{4}$/.test(period ?? '') ? `${period}-01-01` : period;
+    const cell = cols[valueIndex]?.trim();
+    if (!cell) continue;
+    const raw = Number(cell);
 
     if (!date || !Number.isFinite(raw)) continue;
 
@@ -1854,6 +1761,14 @@ export async function runIngest(
 
   const results = await mapPool(targets, mode === "refresh" ? 2 : 1, async (metric) => {
     try {
+      if (metric.source === 'citi_yougov') {
+        // This source owns publication metadata. Generic merge/backfill stamps
+        // fetch time and must not overwrite either survey period or release time.
+        const result = await fetchCitiYouGovLatest(metric.id);
+        const { processFetchedRelease } = await import('./release-processor');
+        const saved = await processFetchedRelease({ metricId: metric.id, result });
+        return { ok: true as const, metricId: metric.id, count: saved.updated ? 1 : 0, via: 'live' as const };
+      }
       if (mode === "refresh") {
         try {
           const live = await loadLiveRaw(metric, liveCaches);
@@ -1958,37 +1873,6 @@ export async function runIngest(
     fredFallbacks,
     failures,
   };
-}
-
-/** Prefer release row for the latest observation period; ignore other periods' calendar dates. */
-function pickDisplayRelease(
-  rows: Array<{
-    periodDate: string;
-    releasedAt: string;
-    notes: string | null;
-    expectedValue?: number | null;
-    priorPeriodValue?: number | null;
-    priorPeriodDate?: string | null;
-    value?: number;
-  }>,
-  latestPeriod: string | null
-) {
-  const isInvesting = (r: (typeof rows)[number]) =>
-    (r.notes ?? "").includes("investing calendar:");
-  const score = (r: (typeof rows)[number]) =>
-    (r.expectedValue != null ? 4 : 0) +
-    (isInvesting(r) ? 2 : 0) +
-    (r.priorPeriodValue != null ? 1 : 0);
-
-  if (latestPeriod) {
-    const pool = rows.filter((r) => r.periodDate === latestPeriod);
-    if (pool.length) {
-      return [...pool].sort((a, b) => Date.parse(b.releasedAt) - Date.parse(a.releasedAt) || score(b) - score(a))[0];
-    }
-  }
-  const investing = rows.find(isInvesting);
-  if (investing) return investing;
-  return rows[0] ?? null;
 }
 
 export async function getReleaseTape(opts?: {

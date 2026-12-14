@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { COUNTRY_META } from "@/catalog/hierarchy";
@@ -31,10 +31,16 @@ export function HomeDashboard() {
   const [loading, setLoading] = useState(() => getClientJsonCache<OverviewPayload>("overview", false) == null);
   const [error, setError] = useState("");
   const [now, setNow] = useState(() => new Date());
-  const load = useCallback(async (isActive: () => boolean = () => true) => {
+  const releaseVersion = useRef(0);
+  const load = useCallback(async (isActive: () => boolean = () => true): Promise<void> => {
+    const startedVersion = releaseVersion.current;
     try {
       const data = await refreshClientJson<OverviewPayload>("overview", "/api/overview", "Unable to load the overview. Please try again.");
       if (!isActive()) return;
+      if (startedVersion !== releaseVersion.current) {
+        void load(isActive);
+        return;
+      }
       setPayload(data);
       setNow(new Date());
       setError("");
@@ -50,8 +56,14 @@ export function HomeDashboard() {
     const saved = getClientJsonCache<OverviewPayload>("overview");
     if (saved) { setPayload(saved); setLoading(false); }
     void load(() => active);
+    const onRelease = () => { releaseVersion.current++; void load(() => active); };
+    window.addEventListener("macrohub:release-updates", onRelease);
     const timer = window.setInterval(() => void load(() => active), 30_000);
-    return () => { active = false; window.clearInterval(timer); };
+    return () => {
+      active = false;
+      window.clearInterval(timer);
+      window.removeEventListener("macrohub:release-updates", onRelease);
+    };
   }, [load]);
   const charts = useMemo(() => ({ gdp: buildOverviewSeries(payload, "gdp", now), unemployment: buildOverviewSeries(payload, "unemployment", now), wage: buildOverviewSeries(payload, "wage", now), retail: buildOverviewSeries(payload, "retail", now) }), [payload, now]);
 

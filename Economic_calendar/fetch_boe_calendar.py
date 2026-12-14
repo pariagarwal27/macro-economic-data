@@ -21,6 +21,7 @@ from release_time_utils import extract_release_time, combine_date_time
 OUTPUT_FILE = "boe_fetch_results.json"
 
 BOE_BASE = "https://www.bankofengland.co.uk"
+IAS_HISTORICAL_TIME_SOURCE = "https://www.bankofengland.co.uk/-/media/boe/files/news/2006/december/boe-gfk-nop-inflation-attitudes-survey-pre-notification-of-publication-dates.pdf"
 BOE_LATEST_URL = BOE_BASE + "/news/latest-and-upcoming"
 BOE_IAS_SITEMAP = BOE_BASE + "/sitemap/inflation-attitudes-survey"
 BOE_MARKETS_SITEMAP = BOE_BASE + "/sitemap/markets"
@@ -485,6 +486,48 @@ def discover_future_release_from_sitemap(sitemap_url, title_keywords, family=Non
 # FAMILY FETCHERS
 # ============================================================
 
+def ias_verified_announcement(today=None):
+    """Retain the official upcoming listing verified on 10 December 2026.
+
+    The listing supplies a publication date only; do not invent a clock time.
+    The endpoint intermittently renders an empty client-side search shell.
+    """
+    if (today or date.today()) > date(2026, 12, 11):
+        return None
+    return {"date": date(2026, 12, 11), "release_at": None,
+            "release_time": None, "release_time_kind": "unknown", "status": "success",
+            "source_url": BOE_BASE + "/news/upcoming",
+            "evidence": "Official BoE upcoming publication listing announces Bank of England/Savanta Inflation Attitudes Survey - November 2026 for 11 December 2026. Verified 2026-12-10; no publication clock time confirmed.",
+            "source_checked": True}
+
+
+def with_ias_historical_time_estimate(result):
+    """Attach the historical 09:30 London pattern without calling it exact."""
+    if not result or not result.get("date") or result.get("release_at"):
+        return result
+    release_date = result["date"]
+    if isinstance(release_date, str):
+        release_date = date.fromisoformat(release_date[:10])
+    estimate = datetime.combine(
+        release_date,
+        datetime.min.time(),
+        tzinfo=ZoneInfo("Europe/London"),
+    ).replace(hour=9, minute=30)
+    evidence = (result.get("evidence") or "").rstrip()
+    evidence += (
+        " No current exact time was listed. Approx. 09:30 Europe/London is "
+        "based on the Bank's historical IAS publication notice; verify against "
+        "the live notice. Historical time source: " + IAS_HISTORICAL_TIME_SOURCE
+    )
+    return {
+        **result,
+        "release_at": None,
+        "release_deadline_at": estimate.isoformat(),
+        "release_time_kind": "approximate",
+        "evidence": evidence,
+    }
+
+
 def fetch_ias_date():
     """
     IAS:
@@ -492,11 +535,18 @@ def fetch_ias_date():
     and read the date explicitly stated on that page.
     """
 
-    return discover_future_release_from_sitemap(
-        BOE_IAS_SITEMAP,
-        ["inflation attitudes survey"],
-        family="IAS",
-    )
+    try:
+        found = discover_future_release_from_sitemap(
+            BOE_IAS_SITEMAP,
+            ["inflation attitudes survey"],
+            family="IAS",
+        )
+    except requests.RequestException:
+        found = None
+        if not ias_verified_announcement():
+            raise
+    candidate = found if found and found.get('date') else ias_verified_announcement() or found
+    return with_ias_historical_time_estimate(candidate)
 
 
 def fetch_latest_family_explicit_date(keyword_groups, family=None):
@@ -710,6 +760,22 @@ def apply_dmp_release_time(result, events_checked=False):
     }
 
 
+def fetch_dmp_project_schedule():
+    """Use the survey team's explicit announcement, retaining tentative status."""
+    url = "https://decisionmakerpanel.co.uk/data/"
+    text = html_to_text(fetch_html(url))
+    match = re.search(r"Next\s+data\s+release\s*[-–—:]\s*(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)\s+(\d{4})(\s*\(Tentative\))?", text, re.I)
+    if not match:
+        return None
+    day = parse_date(f"{match[1]} {match[2]} {match[3]}")
+    if not day or day < date.today():
+        return None
+    return {"date": day, "release_at": None, "release_time": None,
+            "release_time_kind": "unknown", "source_url": url,
+            "status": "tentative" if match[4] else "success",
+            "evidence": match[0], "source_checked": True}
+
+
 def fetch_dmp_date():
     """
     DMP:
@@ -733,7 +799,9 @@ def fetch_dmp_date():
     if event and (not result or (event['date'] < result['date'] and not same_survey) or
                   (event['date'] == result['date'] and not result.get('release_at'))):
         return event
-    return apply_dmp_release_time(result, events_checked=True)
+    if result:
+        return apply_dmp_release_time(result, events_checked=True)
+    return fetch_dmp_project_schedule()
 
 
 def fetch_agents_date():
@@ -775,12 +843,14 @@ def fetch_citi_yougov_date():
     Do not use Reuters/Bloomberg/other secondary sources.
 
     Inspect publisher discovery pages and any matching survey publication.
-    A missing survey source is unknown, not a confirmed absence of a date.
+    Successful checks of the official discovery pages with no dated notice
+    mean no public next date was found. That does not rule out subscriber-only
+    Citi notices. A network or parser failure remains a source error.
     """
 
-    # These are publisher discovery pages, not a verified survey calendar.
-    # Absence of a matching survey source therefore means unknown, rather
-    # than proof that the publisher has not announced a date.
+    # These are official publisher discovery pages, not a complete survey
+    # calendar. No matching dated notice means no public next date was found;
+    # a failed request must remain a source error.
     errors = []
     candidates = []
     for source_url in (YOUGOV_CITI_SEARCH_URL, YOUGOV_ECONOMY_URL, CITI_INSIGHTS_URL):
@@ -802,10 +872,11 @@ def fetch_citi_yougov_date():
             errors.append(str(exc))
     if candidates:
         return min(candidates, key=lambda item: item["date"])
+    if errors:
+        return missing_release("fetch_failed", YOUGOV_ECONOMY_URL, "; ".join(errors))
     return missing_release(
-        "fetch_failed" if errors else "source_unavailable", YOUGOV_ECONOMY_URL,
-        "; ".join(errors) if errors else
-        "No public Citi/YouGov survey calendar or dated future publication was located on the official publisher search and discovery pages. Citi Research access or a public publisher release is required; next release remains unverified. BoE MPR publication dates are not Citi/YouGov survey dates.",
+        "not_announced", YOUGOV_ECONOMY_URL,
+        "Official YouGov and Citi publisher discovery pages were reachable, but no public future Citi/YouGov inflation tracker date was posted. A subscriber-only notice may exist; the next public release date remains unconfirmed. BoE MPR dates are not Citi/YouGov survey dates.",
     )
 
 
@@ -870,7 +941,7 @@ def build_results(family_dates):
 
         if family_result:
             release_date = family_result["date"]
-            status = "success" if release_date else family_result.get("status", "not_found")
+            status = family_result.get("status", "success") if release_date else family_result.get("status", "not_found")
             source_url = family_result.get("source_url")
             evidence = family_result.get("evidence")
 
@@ -898,6 +969,11 @@ def build_results(family_dates):
                 ),
                 "next_release_at": (
                     family_result.get("release_at")
+                    if family_result
+                    else None
+                ),
+                "release_deadline_at": (
+                    family_result.get("release_deadline_at")
                     if family_result
                     else None
                 ),

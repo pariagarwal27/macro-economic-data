@@ -1,3 +1,4 @@
+import { releaseHttp as fetch } from "./release-http";
 import { load } from "cheerio";
 
 const REPORT_URLS = {

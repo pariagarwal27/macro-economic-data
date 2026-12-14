@@ -1,0 +1,10 @@
+{
+  "series_title": "College tuition and fees in U.S. city average, all urban consumers, not seasonally adjusted",
+  "series_id": "CUUR0000SEEB01",
+  "seasonality": "Not Seasonally Adjusted",
+  "survey_name": "Consumer Price Index for All Urban Consumers (CPI-U)",
+  "survey_abbreviation": "CU",
+  "measure_data_type": "College tuition and fees",
+  "area": "U.S. city average",
+  "item": "College tuition and fees"
+}

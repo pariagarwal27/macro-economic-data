@@ -1,6 +1,7 @@
 import { validateReferencePeriod } from "./reference-period";
 import { getClient } from "@/db";
 import type { TransformedPoint } from "./transforms";
+import { databaseRoundsObservationValues } from './release-value';
 
 /** Mirror a provider's historical snapshot without generating first releases. */
 export async function persistPublishedRevisions(
@@ -17,6 +18,8 @@ export async function persistPublishedRevisions(
     }
   }
   const client = getClient();
+  const rounded = await databaseRoundsObservationValues();
+  const stored = (column: string) => rounded ? `round(${column},1)` : column;
   if (existingOnly) {
     const existing = await client.execute({
       sql: "SELECT date FROM observations WHERE metric_id=? AND is_latest=1",
@@ -35,8 +38,8 @@ export async function persistPublishedRevisions(
         ON CONFLICT(metric_id,date) WHERE is_latest = 1 DO UPDATE SET
           value=excluded.value,raw_value=COALESCE(excluded.raw_value, observations.raw_value),
           released_at=excluded.released_at,vintage_date=excluded.vintage_date
-        WHERE (observations.value IS NOT excluded.value
-               OR (excluded.raw_value IS NOT NULL AND observations.raw_value IS NOT excluded.raw_value))
+        WHERE (observations.value IS NOT ${stored('excluded.value')}
+               OR (excluded.raw_value IS NOT NULL AND observations.raw_value IS NOT ${stored('excluded.raw_value')}))
           AND (observations.released_at IS NULL OR julianday(observations.released_at) <= julianday(excluded.released_at))`,
       args: chunk.flatMap(point => [metricId, point.date, point.value, point.rawValue ?? null, fetchedAt, vintage]),
     });

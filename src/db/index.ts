@@ -51,3 +51,14 @@ export async function executeSql(query: string | { sql: string; args?: (string |
 export function getDb(): AppDb {
   return drizzleLibsql(getClient(), { schema });
 }
+
+/** Discard a poisoned local connection after the failed batch rolled back. */
+export function recoverReleaseConnection(error: unknown): boolean {
+  if (!String(error).includes("SQLITE_BUSY") ||
+      !String(error).includes("SQL statements in progress") ||
+      (configuredUrl != null && !configuredUrl.startsWith("file:"))) return false;
+  const stale = client;
+  client = null;
+  try { stale?.close(); } catch { /* Discard the unusable connection regardless. */ }
+  return true;
+}

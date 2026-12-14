@@ -4,9 +4,13 @@ export const US_PPI_SERIES = manifest.series.map(series => ({
   ...series,
   id: series.key === 'headline' ? 'us-ppi-final-demand' : series.key === 'core' ? 'us-ppi-core' : `us-ppi-${series.key}-yoy`,
   momId: series.key === 'headline' ? 'us-ppi-final-demand-mom' : series.key === 'core' ? 'us-ppi-core-mom' : `us-ppi-${series.key}-mom`,
-  saSeriesId: series.seriesId.replace(/^WPU/, 'WPS'),
+  saSeriesId: series.saSeriesId ?? series.seriesId.replace(/^WPU/, 'WPS'),
+  ...(series.pceInput ? { indexId: `us-ppi-${series.key}-index` } : {}),
 }));
-export const US_PPI_METRIC_IDS = US_PPI_SERIES.flatMap(series => [series.id, series.momId]);
+export const US_PCE_PPI_SERIES = US_PPI_SERIES.filter(series => series.pceInput)
+  .map(series => ({ ...series, indexId: series.indexId ?? `us-ppi-${series.key}-index` }));
+export const US_PCE_PPI_METRIC_IDS = US_PCE_PPI_SERIES.flatMap(series => [series.id, series.momId, series.indexId]);
+export const US_PPI_METRIC_IDS = US_PPI_SERIES.flatMap(series => [series.id, series.momId, ...(series.indexId ? [series.indexId] : [])]);
 export const US_PPI_RELEASE_PAIRS = Object.fromEntries(US_PPI_SERIES.map(series => [series.id, series.momId]));
 
 /** @typedef {{ id: string, label: string, metricId: string, momMetricId: string, children?: PpiNode[] }} PpiNode */
@@ -28,5 +32,12 @@ export const US_PPI_COMPONENTS = [
     groupOnly: true,
     chartMetricIds: ['us-ppi-intermediate-processed-goods-yoy', 'us-ppi-intermediate-unprocessed-goods-yoy', 'us-ppi-intermediate-services-yoy', 'us-ppi-intermediate-construction-yoy'],
     children: manifest.main.filter(key => key.startsWith('intermediate-')).map(node),
+  },
+  {
+    id: 'us-ppi-pce-inputs', label: 'PCE forecasting inputs (NSA)',
+    metricId: 'us-ppi-pce-hospitals-yoy', momMetricId: 'us-ppi-pce-hospitals-mom',
+    groupOnly: true,
+    chartMetricIds: US_PCE_PPI_SERIES.map(series => series.id),
+    children: manifest.pceInputs.map(node),
   },
 ];

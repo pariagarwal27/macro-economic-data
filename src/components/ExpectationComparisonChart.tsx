@@ -43,7 +43,7 @@ type Props = {
   forecastTargetOffset?: number | "long-term";
 };
 
-const SERIES_COLORS = ["#176b56", "#3e78a8", "#b75d3d", "#8065a8", "#b1832d", "#3d8790", "#b45472"];
+const SERIES_COLORS = ["#17624f", "#b77935", "#b77935", "#8170a7", "#8c9060", "#567c6c", "#9a5669"];
 
 /**
  * Convert any observation date into a calendar-month key.

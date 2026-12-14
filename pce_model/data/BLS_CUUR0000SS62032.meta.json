@@ -1,0 +1,10 @@
+{
+  "series_title": "Admission to sporting events in U.S. city average, all urban consumers, not seasonally adjusted",
+  "series_id": "CUUR0000SS62032",
+  "seasonality": "Not Seasonally Adjusted",
+  "survey_name": "Consumer Price Index for All Urban Consumers (CPI-U)",
+  "survey_abbreviation": "CU",
+  "measure_data_type": "Admission to sporting events",
+  "area": "U.S. city average",
+  "item": "Admission to sporting events"
+}

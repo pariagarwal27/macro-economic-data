@@ -1,0 +1,10 @@
+{
+  "series_title": "Car and truck rental in U.S. city average, all urban consumers, seasonally adjusted",
+  "series_id": "CUSR0000SETA04",
+  "seasonality": "Seasonally Adjusted",
+  "survey_name": "Consumer Price Index for All Urban Consumers (CPI-U)",
+  "survey_abbreviation": "CU",
+  "measure_data_type": "Car and truck rental",
+  "area": "U.S. city average",
+  "item": "Car and truck rental"
+}

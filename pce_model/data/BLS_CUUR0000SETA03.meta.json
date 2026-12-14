@@ -1,0 +1,10 @@
+{
+  "series_title": "Leased cars and trucks in U.S. city average, all urban consumers, not seasonally adjusted",
+  "series_id": "CUUR0000SETA03",
+  "seasonality": "Not Seasonally Adjusted",
+  "survey_name": "Consumer Price Index for All Urban Consumers (CPI-U)",
+  "survey_abbreviation": "CU",
+  "measure_data_type": "Leased cars and trucks",
+  "area": "U.S. city average",
+  "item": "Leased cars and trucks"
+}

@@ -1,6 +1,8 @@
+import { releaseHttp as fetch } from "./release-http";
 import * as XLSX from "xlsx";
 import * as cheerio from "cheerio";
 import type { RawPoint } from "./transforms";
+import { isFreshReleaseFetch } from "./release-fetch-context.js";
 
 const DATASET_PAGE = "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/realtimeinformationstatisticsreferencetableseasonallyadjusted/current";
 let cachedXlsx: { url:string; buf:Buffer; at:number } | null = null;
@@ -63,7 +65,7 @@ export function payeMonthlyChanges(points: RawPoint[]): RawPoint[] {
   return sorted.slice(1).map((point, i) => ({ date: point.date, value: Number((point.value - sorted[i].value).toFixed(3)) }));
 }
 export async function fetchOnsPayeEmploymentLevel(): Promise<RawPoint[]> {
-  if (employmentCache && Date.now() - employmentCache.at < CACHE_MS) return employmentCache.request;
+  if (!isFreshReleaseFetch() && employmentCache && Date.now() - employmentCache.at < CACHE_MS) return employmentCache.request;
   const request = (async () => {
     const page = await fetch(BULLETIN, { cache: "no-store", signal: AbortSignal.timeout(30000) });
     if (!page.ok) throw new Error(`ONS PAYE bulletin ${page.status}`);
@@ -83,7 +85,7 @@ export async function fetchOnsPayeMedianPayLevel(): Promise<RawPoint[]> {
 
 async function loadPayeXlsx(): Promise<Buffer> {
   const now=Date.now();
-  if(cachedXlsx && now-cachedXlsx.at<CACHE_MS) return cachedXlsx.buf;
+  if(!isFreshReleaseFetch() && cachedXlsx && now-cachedXlsx.at<CACHE_MS) return cachedXlsx.buf;
   const url=await resolveLatestPayeXlsxUrl();
   const res=await fetch(url,{headers:{Accept:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet","User-Agent":"macro-economy-tracker/1.0"},cache:"no-store"});
   if(!res.ok) throw new Error(`ONS PAYE xlsx ${res.status}`);

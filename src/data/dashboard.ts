@@ -59,40 +59,7 @@ import { forecastForNfpReleaseDate, selectUpcomingNfpForecast } from "@/lib/nfp-
 import { getEconomicCalendarRows } from "@/lib/economic-calendar-db";
 import { getDashboardCalendarMetrics } from "@/lib/dashboard-calendar-metrics";
 import { calendarDisplayValue } from "@/lib/calendar-display-value";
-
-/** Prefer release row for the latest observation period; ignore other periods' calendar dates. */
-function pickDisplayRelease(
-  rows: Array<{
-    periodDate: string;
-    releasedAt: string;
-    notes: string | null;
-    expectedValue?: number | null;
-    priorPeriodValue?: number | null;
-    priorPeriodDate?: string | null;
-    value?: number;
-  }>,
-  latestPeriod: string | null
-) {
-  const isInvesting = (r: (typeof rows)[number]) =>
-    (r.notes ?? "").includes("investing calendar:");
-
-  const score = (r: (typeof rows)[number]) =>
-    (r.expectedValue != null ? 4 : 0) +
-    (isInvesting(r) ? 2 : 0) +
-    (r.priorPeriodValue != null ? 1 : 0);
-
-  if (latestPeriod) {
-    const pool = rows.filter((r) => r.periodDate === latestPeriod);
-    if (pool.length) {
-      return [...pool].sort((a, b) => Date.parse(b.releasedAt) - Date.parse(a.releasedAt) || score(b) - score(a))[0];
-    }
-  }
-
-  const investing = rows.find(isInvesting);
-  if (investing) return investing;
-
-  return rows[0] ?? null;
-}
+import { pickDisplayRelease } from '@/lib/display-release';
 
 async function getNfpCalendarForecastCandidates(db = getDb()) {
   return db

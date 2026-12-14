@@ -22,9 +22,9 @@ export function driverMonth(period: string, short = false) {
   return new Intl.DateTimeFormat("en", { month: short ? "short" : "long", ...(short ? {} : { year: "numeric" }), timeZone: "UTC" }).format(new Date(`${period}-01T00:00:00Z`));
 }
 
-function ComponentMomentum({ rows, period, mode, rateLabel, classified, classificationBasis, kind, effectTotalLabel, onOpen, highlighted, onHighlight }: { rows: ReleaseDriverRow[]; period: string; mode: "mom" | "yoy"; rateLabel: string; classified: boolean; classificationBasis?: "pce-proxy"; kind: "rate" | "effect"; effectTotalLabel?: string; onOpen?: (row: ReleaseDriverRow) => void; highlighted: string | null; onHighlight: (id: string | null) => void }) {
+function ComponentMomentum({ rateOnly = false, rows, period, mode, rateLabel, classified, classificationBasis, kind, effectTotalLabel, onOpen, highlighted, onHighlight }: { rateOnly?: boolean; rows: ReleaseDriverRow[]; period: string; mode: "mom" | "yoy"; rateLabel: string; classified: boolean; classificationBasis?: "pce-proxy"; kind: "rate" | "effect"; effectTotalLabel?: string; onOpen?: (row: ReleaseDriverRow) => void; highlighted: string | null; onHighlight: (id: string | null) => void }) {
   const isEffect = kind === "effect";
-  const showWeight = !isEffect && rateLabel !== "Sales change";
+  const showWeight = !rateOnly && !isEffect && rateLabel !== "Sales change";
   const displayedRows = isEffect ? rows : rows.filter(row => !row.effectOnly);
   const { months, rows: components } = componentMomentumRows(displayedRows.map(row => ({ ...row, rateHistory: isEffect ? row.effectHistory : row.rateHistory })), period);
   const values = components.flatMap(row => row.values.filter((value): value is number => value != null));
@@ -32,7 +32,7 @@ function ComponentMomentum({ rows, period, mode, rateLabel, classified, classifi
   const measure = `${mode === "mom" ? "MoM" : "YoY"} ${rateLabel === "Sales change" ? "sales change" : "inflation rate"}`;
   const groups = (["sticky", "flexible", "mixed", "unclassified"] as const).filter(group => components.some(row => row.classification === group));
   const suffix = isEffect ? " pp" : "%";
-  const showThreeMonth = classified || classificationBasis === "pce-proxy";
+  const showThreeMonth = rateOnly || classified || classificationBasis === "pce-proxy";
   const threeMonthValue = (row: ReleaseDriverRow) => (isEffect ? row.threeMonthEffect : row.threeMonthSaar) ?? null;
   const threeMonthTitle = isEffect
     ? `Estimated annualized contribution: three-month component inflation × ${classificationBasis === "pce-proxy" ? "average expenditure share at the start and end of the three-month window" : "basket share at the start of the three-month window"}`
@@ -60,8 +60,8 @@ function ComponentMomentum({ rows, period, mode, rateLabel, classified, classifi
   </section>;
 }
 
-export function ReleaseDriverReport({ title, displayTitle, onDisplayTitleChange, period, mode, rows, effects, controls, kpis, note, noteSource, onOpen, highlighted = null, onHighlight = () => {}, rateLabel = "Inflation", classified = false, classificationBasis, headlineHistory = [], chartRateTraces = false, effectTotalLabel }: {
-  title: string; period: string; mode: "mom" | "yoy"; rows: ReleaseDriverRow[]; effects: boolean;
+export function ReleaseDriverReport({ title, displayTitle, onDisplayTitleChange, period, mode, rows, effects, controls, kpis, note, noteSource, onOpen, highlighted = null, onHighlight = () => {}, rateLabel = "Inflation", classified = false, classificationBasis, headlineHistory = [], chartRateTraces = false, effectTotalLabel, rateOnly = false, chartRows }: {
+  rateOnly?: boolean; chartRows?: ReleaseDriverRow[]; title: string; period: string; mode: "mom" | "yoy"; rows: ReleaseDriverRow[]; effects: boolean;
   controls?: ReactNode; kpis?: Array<{ label: string; value: number | null }>;
   note: string; noteSource?: { label: string; url: string }; published?: number | null; onOpen?: (row: ReleaseDriverRow) => void;
   displayTitle?: string; onDisplayTitleChange?: (title: string) => void;
@@ -96,9 +96,9 @@ export function ReleaseDriverReport({ title, displayTitle, onDisplayTitleChange,
   return <section className="release-report" aria-label={`${title} release breakdown`}>
     {summaryTarget ? createPortal(summary, summaryTarget) : <div className="release-report-heading">{summary}</div>}
     {leader && <div className="release-takeaway"><b>{effects ? "Largest driver" : "Largest component rate"}: {leader.label} <span className={`release-driver-classification release-driver-classification--${leader.classification}`} style={{ "--release-driver-color": GROUPS[leader.classification].color } as CSSProperties}>{leaderCategory}{leaderPersistence ? ` (${leaderPersistence})` : ""}</span> {driverNumber(effects ? leader.current : leader.rate, effects ? " pp" : "%")}</b><span>{leaderContext} {!effects && "Component rates are not weighted contributions and cannot be summed."}</span></div>}
-    <ReleaseHistoryChart title={title} period={period} mode={mode} rows={rows} headlineHistory={headlineHistory} rateLabel={rateLabel} classified={classified} classificationBasis={classificationBasis} chartRateTraces={chartRateTraces} />
-    <ComponentMomentum rows={sorted} period={period} mode={mode} rateLabel={rateLabel} classified={classified} classificationBasis={classificationBasis} kind="rate" effectTotalLabel={effectTotalLabel} onOpen={onOpen} highlighted={highlighted} onHighlight={onHighlight} />
-    <ComponentMomentum rows={rows} period={period} mode={mode} rateLabel={rateLabel} classified={classified} classificationBasis={classificationBasis} kind="effect" effectTotalLabel={effectTotalLabel} onOpen={onOpen} highlighted={highlighted} onHighlight={onHighlight} />
+    <ReleaseHistoryChart title={title} period={period} mode={mode} rows={chartRows ?? rows} headlineHistory={headlineHistory} rateLabel={rateLabel} classified={classified} classificationBasis={classificationBasis} chartRateTraces={chartRateTraces} />
+    <ComponentMomentum rateOnly={rateOnly} rows={sorted} period={period} mode={mode} rateLabel={rateLabel} classified={classified} classificationBasis={classificationBasis} kind="rate" effectTotalLabel={effectTotalLabel} onOpen={onOpen} highlighted={highlighted} onHighlight={onHighlight} />
+    {!rateOnly && <ComponentMomentum rows={rows} period={period} mode={mode} rateLabel={rateLabel} classified={classified} classificationBasis={classificationBasis} kind="effect" effectTotalLabel={effectTotalLabel} onOpen={onOpen} highlighted={highlighted} onHighlight={onHighlight} />}
     <footer className="release-method"><p>{note}{noteSource && <> <a href={noteSource.url} target="_blank" rel="noreferrer">{noteSource.label}</a>.</>}</p>{classified && <p>Classification: <a href={CLASSIFICATION_SOURCE} target="_blank" rel="noreferrer">Atlanta Fed methodology</a> · <a href={CLASSIFICATION_TABLE} target="_blank" rel="noreferrer">component reference</a>. Sticky / flexible describes price-adjustment frequency, not permanent / temporary inflation.</p>}</footer>
   </section>;
 }

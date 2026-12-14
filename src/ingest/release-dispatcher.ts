@@ -1,5 +1,5 @@
 import { PMI_METRIC_IDS, expectedPmiPeriod } from "./pmi-official";
-import { executeSql } from "@/db";
+import { executeSql, recoverReleaseConnection } from "@/db";
 import {
   getEconomicCalendarRows,
   type ScheduledCalendarRow,
@@ -29,7 +29,7 @@ import {
   CPI_CALENDAR_DEPENDENT_METRIC_IDS,
   cpiReleaseCandidates,
 } from "./cpi-release-schedule";
-import { isOnScheduledReleaseDay, isRecoverableFedMetric, isRecoverableUsEmploymentMetric, recoveryDaysForMetric, retryableHistoricalSchedules } from "./release-schedule-retries";
+import { inheritUsPpiReleaseSchedules, isOnScheduledReleaseDay, isRecoverableFedMetric, isRecoverableUsEmploymentMetric, recoveryDaysForMetric, retryableHistoricalSchedules } from "./release-schedule-retries";
 import { createReleaseAttemptRunner } from "./release-attempt-runner";
 import { retailReleaseCandidates, UK_RETAIL_RELEASE_IDS, expectedUkRetailReleasePeriod } from "@/lib/uk-retail";
 import { persistUkRetailHistory } from "./uk-retail-history";
@@ -43,6 +43,9 @@ import { persistPceHistoryRevisions, type PceHistoryPoint } from "./pce-history"
 import { exactReleaseTimestamp, isWithinReleaseFetchWindow, RELEASE_PREPARE_LEAD_MS, releaseRetryDelayMs, waitForReleaseInstant } from "./release-clock";
 import { prepareDolClaimsParser } from "./dol-claims";
 import { persistPublishedRevisions } from "./published-revisions";
+import { expectedPublicationPeriod } from '@/lib/release-publication';
+import { raceFreshRelease } from './release-source-race';
+import { withFreshReleaseFetch } from './release-fetch-context.js';
 
 function withinCandidateFetchWindow(metricId: string, scheduledAt: string, now = Date.now(), lead = 0, timeZone = "UTC") {
   return isWithinReleaseFetchWindow(
@@ -57,6 +60,7 @@ const attemptRunner = createReleaseAttemptRunner();
 const dashboardReleaseMetrics = METRICS.filter(metric => dashboardReleaseTarget(metric.id));
 
 function withDashboardReleaseSchedules(rows: ScheduledCalendarRow[]) {
+  rows = [...rows, ...inheritUsPpiReleaseSchedules(rows)];
   const inherited = inheritSharedReleaseSchedules(rows, dashboardReleaseMetrics);
   const dashboardIds = new Set(inherited.map(row => row.metricId));
   return [...rows.filter(row => !dashboardIds.has(row.metricId)), ...inherited];
@@ -92,8 +96,13 @@ function localDate(date: Date, timeZone: string) {
   }).format(date);
 }
 
-function isDue(row: ScheduledCalendarRow, now: Date) {
+export function isDue(row: ScheduledCalendarRow, now: Date) {
   if (!row.metricId || !row.nextReleaseDate) return false;
+
+  // Citi/YouGov must have a publisher-confirmed instant. A date-only notice
+  // is not enough to start requests throughout the day.
+  if (row.metricId.startsWith("uk-citi-yougov-") &&
+      (!row.nextReleaseAt || exactReleaseTimestamp(row.nextReleaseAt) == null)) return false;
 
   const config = sourceConfig(row.metricId);
   if (!config) return false;
@@ -237,7 +246,7 @@ async function buildCandidates(now: Date, prepareAheadMs = 0): Promise<Candidate
       releaseStage: PMI_METRIC_IDS.includes(row.metricId as typeof PMI_METRIC_IDS[number])
         ? (/flash/i.test(row.officialEvidence ?? "") ? "flash" : "final")
         : eurostatScheduledReleaseStage(row.metricId, row.officialEvidence),
-      expectedPeriodDate: dmpSurveyPeriod(row) ?? missedUsReleasePeriod(row) ?? eurostatExpectedPublicationPeriod(row.metricId, row.nextReleaseAt ?? row.nextReleaseDate!.slice(0, 10)),
+      expectedPeriodDate: dmpSurveyPeriod(row) ?? expectedPublicationPeriod(row.metricId, row.nextReleaseDate!) ?? missedUsReleasePeriod(row) ?? eurostatExpectedPublicationPeriod(row.metricId, row.nextReleaseAt ?? row.nextReleaseDate!.slice(0, 10)),
     });
   }
 
@@ -343,13 +352,18 @@ async function processCandidate(candidate: Candidate) {
     const fetchStartedMs = Date.now();
     const request = candidate.releaseStage === "flash" && candidate.expectedPeriodDate &&
       (candidate.metricId === "ea-gdp-qoq" || candidate.metricId === "ea-gdp-yoy")
-      ? fetchEurostatGdpFlashRelease(candidate.metricId, candidate.expectedPeriodDate, candidate.scheduledAt)
-          .then(result => result ?? fetchMetricFromOfficialSource(candidate.metricId))
+      ? raceFreshRelease<NonNullable<Awaited<ReturnType<typeof fetchMetricFromOfficialSource>>>>([
+          signal => withFreshReleaseFetch(
+            () => fetchEurostatGdpFlashRelease(candidate.metricId, candidate.expectedPeriodDate, candidate.scheduledAt),
+            { scheduledAt: candidate.scheduledAt, expectedPeriodDate: candidate.expectedPeriodDate, signal }),
+          signal => fetchMetricFromOfficialSource(candidate.metricId, signal,
+            { expectedPeriod: candidate.expectedPeriodDate, flash: true, scheduledAt: candidate.scheduledAt }),
+        ], result => result.periodDate >= candidate.expectedPeriodDate!)
       : fetchMetricFromOfficialSource(candidate.metricId, undefined,
           PMI_METRIC_IDS.includes(candidate.metricId as typeof PMI_METRIC_IDS[number])
             ? { expectedPeriod: expectedPmiPeriod(candidate.scheduledAt, candidate.releaseStage === "flash"),
                 flash: candidate.releaseStage === "flash", scheduledAt: candidate.scheduledAt }
-            : undefined);
+            : { expectedPeriod: candidate.expectedPeriodDate, flash: false, scheduledAt: candidate.scheduledAt });
     logReleaseEvent({ event: "attempt_started", ...context, at: new Date(fetchStartedMs).toISOString(), action: "fetch_official_source",
       schedulingDelayMs: exactReleaseTimestamp(candidate.scheduledAt) == null ? null : Math.max(0, fetchStartedMs - exactReleaseTimestamp(candidate.scheduledAt)!),
     });
@@ -524,6 +538,10 @@ async function processCandidate(candidate: Candidate) {
   } catch (error) {
     const message =
       error instanceof Error ? error.message : String(error);
+
+    if (recoverReleaseConnection(error)) {
+      logReleaseEvent({ event: "release_database_reconnected", ...context, error: message });
+    }
 
     await markReleaseRetry(
       candidate.metricId,

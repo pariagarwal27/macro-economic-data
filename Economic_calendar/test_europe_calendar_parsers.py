@@ -85,6 +85,19 @@ class EuropeCalendarTests(unittest.TestCase):
     def test_lfs_date_only_is_not_euroindicator_news_time(self):
         self.assertIsNone(eurostat.resolve_release_at({'release_date': '2099-10-30'}, 'LFS_MAIN_INDICATORS'))
 
+    def test_lfs_approximation_uses_luxembourg_refresh_time_and_dst(self):
+        self.assertEqual(eurostat.approximate_lfs_release_at(date(2026, 12, 11)), '2026-12-11T11:00:00+01:00')
+        self.assertEqual(eurostat.approximate_lfs_release_at(date(2027, 7, 9)), '2027-07-09T11:00:00+02:00')
+
+    def test_ias_date_only_uses_historical_time_as_approximation(self):
+        result = {'date': date(2099, 1, 8), 'release_at': None, 'evidence': 'Date published.'}
+        with patch.object(boe, 'discover_future_release_from_sitemap', return_value=result):
+            scheduled = boe.fetch_ias_date()
+        self.assertIsNone(scheduled['release_at'])
+        self.assertEqual(scheduled['release_deadline_at'], '2099-01-08T09:30:00+00:00')
+        self.assertEqual(scheduled['release_time_kind'], 'approximate')
+        self.assertIn('historical IAS publication notice', scheduled['evidence'])
+
     def test_hicp_full_release_does_not_match_flash_estimate(self):
         regex = eurostat.RELEASE_FAMILIES['HICP']['event_regex']
         self.assertIsNone(regex.search('Inflation (HICP) - flash estimate'))

@@ -1,0 +1,24 @@
+{
+  "categories": 214,
+  "cpi_categories": 165,
+  "ppi_categories": 20,
+  "unique_cpi_sources": 128,
+  "unique_ppi_sources": 16,
+  "test_months": 92,
+  "start": "2019-01-01",
+  "end": "2026-10-01",
+  "training_window_months": 120,
+  "seasonal_prior_observations": 3.0,
+  "average_net_source_coverage": {
+    "core": 85.27198553072007,
+    "headline": 85.34958797789213
+  },
+  "limitations": [
+    "Latest revised inputs, not first-release vintages",
+    "Current source map with limited historical overrides; not a full historical map reconstruction",
+    "Past-only residual correction approximates BEA seasonal adjustment; no X-13 replication",
+    "Some PPI matches remain proxies, recorded in the mapping",
+    "Repeated historical benchmark, not a new untouched holdout"
+  ],
+  "source_audit": "Original dental category used hospital CPI SEMD; detailed mapping uses dental SEMC02. Original nursing PPI covered Medicare/Medicaid only; detailed mapping uses total nursing-care PPI. Original scores preserved."
+}

@@ -1,0 +1,1050 @@
+{
+  "checkedAt": "2026-12-11T11:48:25.851Z",
+  "results": [
+    {
+      "id": "us-cpi-yoy",
+      "source": "bls",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 3.677,
+      "elapsedMs": 533
+    },
+    {
+      "id": "us-core-cpi-mom",
+      "source": "bls",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 0.2448,
+      "elapsedMs": 543
+    },
+    {
+      "id": "us-core-cpi-yoy",
+      "source": "bls",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 2.8881,
+      "elapsedMs": 564
+    },
+    {
+      "id": "us-cpi-mom",
+      "source": "bls",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": -0.1,
+      "elapsedMs": 772
+    },
+    {
+      "id": "us-pce-mom",
+      "source": "bea",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0.3175,
+      "elapsedMs": 1982
+    },
+    {
+      "id": "us-pce-yoy",
+      "source": "bea",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 3.8446,
+      "elapsedMs": 1972
+    },
+    {
+      "id": "us-core-pce-yoy",
+      "source": "bea",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 3.2611,
+      "elapsedMs": 1947
+    },
+    {
+      "id": "us-cleveland-median-pce",
+      "source": "cleveland",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 2.8132,
+      "elapsedMs": 178
+    },
+    {
+      "id": "us-ppi-final-demand",
+      "source": "bls",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 6.5203,
+      "elapsedMs": 2500
+    },
+    {
+      "id": "us-ppi-core",
+      "source": "bls",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 4.8643,
+      "elapsedMs": 744
+    },
+    {
+      "id": "us-cleveland-median-pce-mom",
+      "source": "cleveland",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0.3047,
+      "elapsedMs": 70
+    },
+    {
+      "id": "us-dallas-trimmed-mean-pce",
+      "source": "dallas",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 2.37,
+      "elapsedMs": 1148
+    },
+    {
+      "id": "us-core-pce-mom",
+      "source": "bea",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0.154,
+      "elapsedMs": 1613
+    },
+    {
+      "id": "us-cleveland-median-cpi",
+      "source": "cleveland",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 2.9737,
+      "elapsedMs": 1243
+    },
+    {
+      "id": "us-cleveland-trimmed-cpi",
+      "source": "cleveland",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 2.9934,
+      "elapsedMs": 1186
+    },
+    {
+      "id": "us-umich-inflation-exp-1y",
+      "source": "umich",
+      "status": "ok",
+      "period": "2026-12-01",
+      "value": 3.5,
+      "elapsedMs": 1200
+    },
+    {
+      "id": "us-sticky-cpi",
+      "source": "atlanta",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 3.2404,
+      "elapsedMs": 2462
+    },
+    {
+      "id": "us-core-sticky-cpi",
+      "source": "atlanta",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 3.2154,
+      "elapsedMs": 2175
+    },
+    {
+      "id": "us-cleveland-exp-inf-1y",
+      "source": "cleveland",
+      "status": "ok",
+      "period": "2026-12-01",
+      "value": 3.3146,
+      "elapsedMs": 1997
+    },
+    {
+      "id": "us-cleveland-exp-inf-5y",
+      "source": "cleveland",
+      "status": "ok",
+      "period": "2026-12-01",
+      "value": 2.7883,
+      "elapsedMs": 810
+    },
+    {
+      "id": "ea-safe-selling-price-exp-1y",
+      "source": "ecb",
+      "status": "ok",
+      "period": "2026-09-01",
+      "value": 7.07,
+      "elapsedMs": 1029
+    },
+    {
+      "id": "ea-safe-input-cost-exp-1y",
+      "source": "ecb",
+      "status": "ok",
+      "period": "2026-09-01",
+      "value": 9.282,
+      "elapsedMs": 1079
+    },
+    {
+      "id": "ea-wage-tracker-ex-oneoff",
+      "status": "error",
+      "error": "Error: Transform produced no points",
+      "elapsedMs": 5329,
+      "recheck": {
+        "id": "ea-wage-tracker-ex-oneoff",
+        "period": "2027-09-01",
+        "value": 2.3274,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "ea-wage-tracker",
+      "status": "error",
+      "error": "TimeoutError: The operation was aborted due to timeout",
+      "elapsedMs": 8010,
+      "recheck": {
+        "id": "ea-wage-tracker",
+        "period": "2027-09-01",
+        "value": 2.1788,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "ea-spf-hicp-target-2026",
+      "status": "error",
+      "error": "AbortError: This operation was aborted",
+      "elapsedMs": 25011,
+      "recheck": {
+        "id": "ea-spf-hicp-target-2026",
+        "period": "2026-10-01",
+        "value": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "ea-spf-gdp-target-2026",
+      "status": "error",
+      "error": "AbortError: This operation was aborted",
+      "elapsedMs": 24961,
+      "recheck": {
+        "id": "ea-spf-gdp-target-2026",
+        "period": "2026-10-01",
+        "value": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "ea-spf-unemployment-target-2026",
+      "status": "error",
+      "error": "AbortError: This operation was aborted",
+      "elapsedMs": 20923,
+      "recheck": {
+        "id": "ea-spf-unemployment-target-2026",
+        "period": "2026-10-01",
+        "value": 6.4,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "ea-spf-wage-target-2026",
+      "status": "error",
+      "error": "AbortError: This operation was aborted",
+      "elapsedMs": 18247,
+      "recheck": {
+        "id": "ea-spf-wage-target-2026",
+        "period": "2026-10-01",
+        "value": 3.3,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "us-ahe-mom",
+      "source": "bls",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 0.2104,
+      "elapsedMs": 488
+    },
+    {
+      "id": "us-ahe",
+      "source": "bls",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 2.973,
+      "elapsedMs": 524
+    },
+    {
+      "id": "us-umich-sentiment",
+      "source": "umich",
+      "status": "ok",
+      "period": "2026-12-01",
+      "value": 55.7,
+      "elapsedMs": 687
+    },
+    {
+      "id": "us-atlanta-wage",
+      "source": "atlanta",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 3.9,
+      "elapsedMs": 1318
+    },
+    {
+      "id": "us-payrolls-level",
+      "source": "bls",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 159209,
+      "elapsedMs": 337
+    },
+    {
+      "id": "us-nfp",
+      "source": "bls",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": -6,
+      "elapsedMs": 1224
+    },
+    {
+      "id": "us-gdp-real",
+      "source": "bea",
+      "status": "ok",
+      "period": "2026-07-01",
+      "value": 4.3,
+      "elapsedMs": 1300
+    },
+    {
+      "id": "us-unemployment",
+      "source": "bls",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 4,
+      "elapsedMs": 412
+    },
+    {
+      "id": "us-jolts-openings",
+      "source": "bls",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 7739,
+      "elapsedMs": 1399
+    },
+    {
+      "id": "us-participation",
+      "source": "bls",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 61.8,
+      "elapsedMs": 1444
+    },
+    {
+      "id": "uk-cpi-yoy",
+      "source": "ons",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 3.6,
+      "elapsedMs": 477
+    },
+    {
+      "id": "us-initial-claims",
+      "source": "fred",
+      "status": "ok",
+      "period": "2026-12-05",
+      "value": 193000,
+      "elapsedMs": 1995
+    },
+    {
+      "id": "us-continuing-claims",
+      "source": "fred",
+      "status": "ok",
+      "period": "2026-11-28",
+      "value": 1661000,
+      "elapsedMs": 880
+    },
+    {
+      "id": "uk-cpih-yoy",
+      "source": "ons",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 3.7,
+      "elapsedMs": 407
+    },
+    {
+      "id": "us-adp-change",
+      "source": "adp",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 76,
+      "elapsedMs": 3541
+    },
+    {
+      "id": "uk-core-cpi-mom",
+      "source": "ons",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0.3,
+      "elapsedMs": 312
+    },
+    {
+      "id": "uk-core-cpi-yoy",
+      "source": "ons",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 2.8,
+      "elapsedMs": 474
+    },
+    {
+      "id": "uk-cpi-mom",
+      "source": "ons",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0.5,
+      "elapsedMs": 478
+    },
+    {
+      "id": "uk-services-cpi-yoy",
+      "source": "ons",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 3.7,
+      "elapsedMs": 384
+    },
+    {
+      "id": "uk-services-cpi-mom",
+      "source": "ons",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0.2,
+      "elapsedMs": 325
+    },
+    {
+      "id": "uk-gdp-qoq",
+      "source": "ons",
+      "status": "ok",
+      "period": "2026-04-01",
+      "value": 0.5,
+      "elapsedMs": 15786
+    },
+    {
+      "id": "uk-ppi-output-yoy",
+      "source": "ons",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 5.1211,
+      "elapsedMs": 16065
+    },
+    {
+      "id": "uk-awe-regular-mom",
+      "source": "ons",
+      "status": "ok",
+      "period": "2026-09-01",
+      "value": 0.1414,
+      "elapsedMs": 16099
+    },
+    {
+      "id": "uk-gdp-mom",
+      "source": "ons",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0,
+      "elapsedMs": 336
+    },
+    {
+      "id": "uk-unemployment",
+      "source": "ons",
+      "status": "ok",
+      "period": "2026-09-01",
+      "value": 4.6,
+      "elapsedMs": 314
+    },
+    {
+      "id": "uk-employment-level",
+      "source": "ons",
+      "status": "ok",
+      "period": "2026-08-01",
+      "value": 34625,
+      "elapsedMs": 343
+    },
+    {
+      "id": "uk-awe-regular-yoy",
+      "source": "ons",
+      "status": "ok",
+      "period": "2026-09-01",
+      "value": 3.5,
+      "elapsedMs": 16625
+    },
+    {
+      "id": "uk-vacancies",
+      "source": "ons",
+      "status": "ok",
+      "period": "2026-09-01",
+      "value": 690,
+      "elapsedMs": 428
+    },
+    {
+      "id": "ea-hicp-yoy",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 3.7,
+      "elapsedMs": 826
+    },
+    {
+      "id": "ea-hicp-mom",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": -0.6,
+      "elapsedMs": 815
+    },
+    {
+      "id": "ea-core-hicp-yoy",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 2.4,
+      "elapsedMs": 1026
+    },
+    {
+      "id": "ea-core-hicp-mom",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": -0.7,
+      "elapsedMs": 833
+    },
+    {
+      "id": "ea-services-hicp-mom",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": -1,
+      "elapsedMs": 433
+    },
+    {
+      "id": "ea-services-hicp-yoy",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 3.1,
+      "elapsedMs": 906
+    },
+    {
+      "id": "ea-gdp-yoy",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-07-01",
+      "value": 1.2861,
+      "elapsedMs": 621
+    },
+    {
+      "id": "ea-gdp-qoq",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-07-01",
+      "value": 0.3914,
+      "elapsedMs": 412
+    },
+    {
+      "id": "ea-retail-sales-yoy",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0.0951,
+      "elapsedMs": 586
+    },
+    {
+      "id": "ea-retail-sales",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0.1,
+      "elapsedMs": 735
+    },
+    {
+      "id": "ea-unemployment",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 6.6,
+      "elapsedMs": 272
+    },
+    {
+      "id": "ea-employment-yoy",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-07-01",
+      "value": 0.4243,
+      "elapsedMs": 224
+    },
+    {
+      "id": "uk-payrolled-employees-level",
+      "status": "error",
+      "error": "Error: ONS PAYE bulletin 429",
+      "elapsedMs": 38,
+      "recheck": {
+        "id": "uk-payrolled-employees-level",
+        "period": "2026-10-01",
+        "value": 30247.443,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "ea-retail-sales-ex-fuel-yoy",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0.7626,
+      "elapsedMs": 920
+    },
+    {
+      "id": "ea-ppi-yoy",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 13.1,
+      "elapsedMs": 1779
+    },
+    {
+      "id": "ea-wage-growth",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-07-01",
+      "value": 3.6,
+      "elapsedMs": 261
+    },
+    {
+      "id": "ea-labour-cost-total-yoy",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-07-01",
+      "value": 3.5,
+      "elapsedMs": 256
+    },
+    {
+      "id": "ea-youth-unemployment",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 15.7,
+      "elapsedMs": 584
+    },
+    {
+      "id": "uk-dmp-wage-exp-1y",
+      "source": "boe",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 3.426,
+      "elapsedMs": 1217
+    },
+    {
+      "id": "ea-safe-wage-exp-1y",
+      "source": "ecb",
+      "status": "ok",
+      "period": "2026-09-01",
+      "value": 4.743,
+      "elapsedMs": 1128
+    },
+    {
+      "id": "ea-retail-sales-mom",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0.4,
+      "elapsedMs": 409
+    },
+    {
+      "id": "us-umich-inflation-exp-5y",
+      "source": "umich",
+      "status": "ok",
+      "period": "2026-12-01",
+      "value": 3.2,
+      "elapsedMs": 711
+    },
+    {
+      "id": "ea-ces-inflation-exp-1y",
+      "source": "ecb",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 3.5,
+      "elapsedMs": 1768
+    },
+    {
+      "id": "us-nyfed-sce-1y",
+      "source": "nyfed",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 3.5,
+      "elapsedMs": 2231
+    },
+    {
+      "id": "us-nyfed-sce-3y",
+      "source": "nyfed",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 3.2,
+      "elapsedMs": 2705
+    },
+    {
+      "id": "us-nyfed-sce-5y",
+      "source": "nyfed",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 3,
+      "elapsedMs": 1266
+    },
+    {
+      "id": "us-cleveland-sofie-1y",
+      "source": "cleveland_sofie",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 3.5,
+      "elapsedMs": 961
+    },
+    {
+      "id": "us-cleveland-sofie-5y",
+      "source": "cleveland_sofie",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 4.1,
+      "elapsedMs": 79
+    },
+    {
+      "id": "us-cleveland-exp-inf-3y",
+      "source": "cleveland",
+      "status": "ok",
+      "period": "2026-12-01",
+      "value": 2.8975,
+      "elapsedMs": 1370
+    },
+    {
+      "id": "us-cleveland-exp-inf-10y",
+      "source": "cleveland",
+      "status": "ok",
+      "period": "2026-12-01",
+      "value": 2.7044,
+      "elapsedMs": 398
+    },
+    {
+      "id": "uk-inflation-exp-5y",
+      "source": "boe",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 3.3,
+      "elapsedMs": 12128
+    },
+    {
+      "id": "uk-inflation-exp-1y",
+      "source": "boe",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 3.5,
+      "elapsedMs": 12186
+    },
+    {
+      "id": "uk-citi-yougov-inflation-exp-1y",
+      "source": "boe",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 4.173,
+      "elapsedMs": 2118
+    },
+    {
+      "id": "uk-citi-yougov-inflation-exp-5-10y",
+      "source": "boe",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 4.028,
+      "elapsedMs": 3307
+    },
+    {
+      "id": "uk-dmp-inflation-exp-1y",
+      "source": "boe",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 3.713,
+      "elapsedMs": 1820
+    },
+    {
+      "id": "uk-dmp-inflation-exp-3y",
+      "source": "boe",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 2.975,
+      "elapsedMs": 629
+    },
+    {
+      "id": "uk-dmp-own-price-exp-1y",
+      "source": "boe",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 3.758,
+      "elapsedMs": 713
+    },
+    {
+      "id": "ea-ces-inflation-exp-3y",
+      "source": "ecb",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 3,
+      "elapsedMs": 2454
+    },
+    {
+      "id": "uk-inflation-comp-1y",
+      "source": "boe",
+      "status": "ok",
+      "period": "2026-07-31",
+      "value": 3.358,
+      "elapsedMs": 3841
+    },
+    {
+      "id": "uk-cpih-mom",
+      "source": "ons",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0.5,
+      "elapsedMs": 460
+    },
+    {
+      "id": "uk-inflation-exp-2y",
+      "source": "boe",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 3,
+      "elapsedMs": 11719
+    },
+    {
+      "id": "us-nyfed-sce-labor-earnings-1y",
+      "source": "nyfed",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 2.5375,
+      "elapsedMs": 881
+    },
+    {
+      "id": "us-nyfed-sce-labor-job-separation-1y",
+      "source": "nyfed",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 15.4195,
+      "elapsedMs": 1245
+    },
+    {
+      "id": "ea-ces-inflation-exp-5y",
+      "source": "ecb",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 2.5,
+      "elapsedMs": 2486
+    },
+    {
+      "id": "us-nyfed-sce-finance-income-1y",
+      "source": "nyfed",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 3.0252,
+      "elapsedMs": 619
+    },
+    {
+      "id": "us-nyfed-sce-labor-unemployment-1y",
+      "source": "nyfed",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 41.843,
+      "elapsedMs": 1126
+    },
+    {
+      "id": "us-nyfed-sce-labor-job-finding-1y",
+      "source": "nyfed",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 46.5544,
+      "elapsedMs": 2235
+    },
+    {
+      "id": "us-nyfed-sce-finance-spending-1y",
+      "source": "nyfed",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 5.3619,
+      "elapsedMs": 1769
+    },
+    {
+      "id": "ea-inactivity",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-07-01",
+      "value": 33.5,
+      "elapsedMs": 1280
+    },
+    {
+      "id": "ea-job-vacancies",
+      "status": "error",
+      "error": "Error: Eurostat jvs_q_r21 request failed (400)",
+      "elapsedMs": 1470,
+      "recheck": {
+        "id": "ea-job-vacancies",
+        "period": "2026-07-01",
+        "value": 2.1,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "us-ism-manufacturing-pmi",
+      "source": "ism",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 55.4,
+      "elapsedMs": 1830
+    },
+    {
+      "id": "us-retail-sales-control-group",
+      "source": "census",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0.5849,
+      "elapsedMs": 3842
+    },
+    {
+      "id": "us-ism-services-pmi",
+      "source": "ism",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 55.8,
+      "elapsedMs": 1217
+    },
+    {
+      "id": "us-retail-sales-total",
+      "source": "census",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0.212,
+      "elapsedMs": 3901
+    },
+    {
+      "id": "uk-retail-sales-total-ex-fuel",
+      "source": "ons",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0.7,
+      "elapsedMs": 538
+    },
+    {
+      "id": "us-sp-global-manufacturing-pmi",
+      "source": "spglobal",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 53.8,
+      "elapsedMs": 1078
+    },
+    {
+      "id": "uk-retail-sales-ex-fuel",
+      "source": "ons",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0.9,
+      "elapsedMs": 485
+    },
+    {
+      "id": "us-sp-global-services-pmi",
+      "source": "spglobal",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 53.8,
+      "elapsedMs": 1245
+    },
+    {
+      "id": "uk-sp-global-composite-pmi",
+      "source": "spglobal",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 53.4,
+      "elapsedMs": 292
+    },
+    {
+      "id": "uk-sp-global-manufacturing-pmi",
+      "source": "spglobal",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 53,
+      "elapsedMs": 585
+    },
+    {
+      "id": "ea-sp-global-manufacturing-pmi",
+      "source": "spglobal",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 53,
+      "elapsedMs": 311
+    },
+    {
+      "id": "uk-sp-global-services-pmi",
+      "source": "spglobal",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 53.3,
+      "elapsedMs": 1144
+    },
+    {
+      "id": "ea-sp-global-services-pmi",
+      "source": "spglobal",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 51.4,
+      "elapsedMs": 312
+    },
+    {
+      "id": "ea-sp-global-composite-pmi",
+      "source": "spglobal",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 51.9,
+      "elapsedMs": 308
+    },
+    {
+      "id": "us-atlanta-bie-1y",
+      "source": "atlanta",
+      "status": "ok",
+      "period": "2026-11-01",
+      "value": 2.5,
+      "elapsedMs": 25004
+    },
+    {
+      "id": "uk-ppi-output-mom",
+      "source": "ons",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0.463,
+      "elapsedMs": 33
+    },
+    {
+      "id": "ea-retail-sales-total-ex-motor-vehicles",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0.385,
+      "elapsedMs": 1470
+    },
+    {
+      "id": "us-ppi-final-demand-mom",
+      "source": "bls",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0.3475,
+      "elapsedMs": 2651
+    },
+    {
+      "id": "us-ppi-core-mom",
+      "source": "bls",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 0.4861,
+      "elapsedMs": 2404
+    },
+    {
+      "id": "ea-ppi-mom",
+      "source": "eurostat",
+      "status": "ok",
+      "period": "2026-10-01",
+      "value": 1.7,
+      "elapsedMs": 2256
+    }
+  ],
+  "summary": {
+    "total": 126,
+    "firstPassOk": 118,
+    "passedAfterRecheck": 126
+  }
+}

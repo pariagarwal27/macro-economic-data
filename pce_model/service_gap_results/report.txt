@@ -1,0 +1,28 @@
+Service gap backtest
+
+  target              model  correct  n  exact_accuracy_pct   mae_pp
+    core component_selected       57 92           61.956522 0.042677
+    core   rolling_all_gaps       53 92           57.608696 0.042696
+    core   rolling_services       55 92           59.782609 0.043155
+    core     rolling_travel       55 92           59.782609 0.042203
+headline component_selected       53 92           57.608696 0.040199
+headline   rolling_all_gaps       47 92           51.086957 0.040503
+headline   rolling_services       51 92           55.434783 0.040569
+headline     rolling_travel       48 92           52.173913 0.040219
+
+Both correct
+             model  correct  n  exact_accuracy_pct
+component_selected       40 92           43.478261
+  rolling_all_gaps       32 92           34.782609
+  rolling_services       37 92           40.217391
+    rolling_travel       34 92           36.956522
+
+Fixed past60-month component MSE selection; fit120 months; all same92 scored months. Original baseline independently replayed. Concurrent Census X13 build61, fixed airline model, is a research specification; unpublished BEA seasonal settings are not reproduced exactly. Medical donors climb only to the nearest informative healthcare ancestor; source NSA rates used as published. Donor grouping beyond immediate parent is an explicit adaptation. Tax trend slope bounded0..1; seasonal/source wedge uses only prior residuals. Airfare blend weights fitted from past outcomes, not official BEA weights. Travel335/336/337 forecast separately, combined with lagged spending. FX is lagged one month. No target-month PCE or spending is read by any forecast. Latest revised inputs, assumed CPI/PPI/import availability, reused test benchmark; not a release-vintage backtest. No automatic winner deployment.
+
+X13 origin status counts
+source            status
+CUUR0000SEMC04    ok        154
+CUUR0000SS62055   ok        165
+CUUR0000SS68023   ok        155
+EIUIV142          ok        166
+PCU4811114811112  ok        166

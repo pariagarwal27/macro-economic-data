@@ -1,0 +1,71 @@
+line,name,method,selected,mse_pp2,mae_pp
+50,Computer software and accessories,incumbent,True,3.788480984768798,1.4449537199687426
+50,Computer software and accessories,individual_ar12,False,3.6022542176554073,1.383782634370077
+50,Computer software and accessories,individual_mean12,False,3.4918083278392404,1.3765512866850476
+50,Computer software and accessories,iw_ar12,False,3.343804221364175,1.3143781463275253
+50,Computer software and accessories,iw_mean12,False,3.3602036074193204,1.3621404908450052
+50,Computer software and accessories,pooled_ar12,False,3.378397921617553,1.3841646135845156
+50,Computer software and accessories,pooled_mean12,False,3.3959139850907496,1.3875719958643866
+207,Air transportation,incumbent,True,2.7901959962746252,1.3785093612135761
+207,Air transportation,individual_ar12,False,23.050888828475717,2.979822706946902
+207,Air transportation,individual_mean12,False,18.484494653216704,2.8348187765266335
+207,Air transportation,iw_ar12,False,18.670405077910928,2.7488778856813485
+207,Air transportation,iw_mean12,False,17.405218433663432,2.734027500066929
+207,Air transportation,pooled_ar12,False,16.599841653132128,2.70751211578451
+207,Air transportation,pooled_mean12,False,16.789348182119728,2.7080749839819473
+255,Commercial banks,incumbent,False,0.8020773635623459,0.6592264881709107
+255,Commercial banks,individual_ar12,True,1.2460210455546321,0.6932254554703797
+255,Commercial banks,individual_mean12,False,1.216517732183805,0.79742655028736
+255,Commercial banks,iw_ar12,False,0.964849340744964,0.6798384738498013
+255,Commercial banks,iw_mean12,False,1.1507245787948208,0.7886541952923397
+255,Commercial banks,pooled_ar12,False,1.4048928313008568,0.8879512349468013
+255,Commercial banks,pooled_mean12,False,1.5271062830868853,0.9253748155787574
+256,Other depository institutions and regulated investment companies,incumbent,False,0.23554625293701192,0.3942119201700584
+256,Other depository institutions and regulated investment companies,individual_ar12,False,0.23284171400002474,0.3753248921748284
+256,Other depository institutions and regulated investment companies,individual_mean12,False,0.2099112236402987,0.3627432440344358
+256,Other depository institutions and regulated investment companies,iw_ar12,False,0.19170340900223987,0.3402575907658694
+256,Other depository institutions and regulated investment companies,iw_mean12,True,0.18710446103277129,0.3380293431952972
+256,Other depository institutions and regulated investment companies,pooled_ar12,False,0.17847739298520654,0.3295515521140559
+256,Other depository institutions and regulated investment companies,pooled_mean12,False,0.18097284059259958,0.33073503362568785
+268,Portfolio management and investment advice services,incumbent,True,0.7462851143631888,0.6142792594955274
+268,Portfolio management and investment advice services,individual_ar12,False,4.6753153531094735,1.0118984732967378
+268,Portfolio management and investment advice services,individual_mean12,False,3.106240497826936,1.0886808248544193
+268,Portfolio management and investment advice services,iw_ar12,False,3.242305897813182,0.9390681807414262
+268,Portfolio management and investment advice services,iw_mean12,False,2.9660376182109456,1.0624866619063709
+268,Portfolio management and investment advice services,pooled_ar12,False,2.9968437616902452,1.1274366058636744
+268,Portfolio management and investment advice services,pooled_mean12,False,3.087663544591089,1.1541728622956835
+299,Legal services,incumbent,False,0.7604165415403898,0.5277710428293302
+299,Legal services,individual_ar12,False,0.9132955913441624,0.6021746435082332
+299,Legal services,individual_mean12,False,0.7330584670942445,0.5380399310475894
+299,Legal services,iw_ar12,False,0.7405429811729509,0.519993247798433
+299,Legal services,iw_mean12,True,0.6864478338058498,0.4951923993728814
+299,Legal services,pooled_ar12,False,0.665857876012045,0.5033707367764314
+299,Legal services,pooled_mean12,False,0.681057710783353,0.5086476645131829
+305,Professional association dues,incumbent,False,0.761103288675489,0.5281550071199304
+305,Professional association dues,individual_ar12,False,0.9140597164032706,0.603056717043025
+305,Professional association dues,individual_mean12,False,0.7334497773316775,0.539091414938413
+305,Professional association dues,iw_ar12,False,0.7408466032785589,0.5203291353679651
+305,Professional association dues,iw_mean12,True,0.6865148804626743,0.49602307772614473
+305,Professional association dues,pooled_ar12,False,0.6651501555282128,0.5025318856882831
+305,Professional association dues,pooled_mean12,False,0.6802606102880528,0.5076200553570047
+334,Foreign travel by U.S. residents,incumbent,False,2.6094336450497164,1.1673894176865196
+334,Foreign travel by U.S. residents,individual_ar12,False,2.790134099696767,1.132359649188458
+334,Foreign travel by U.S. residents,individual_mean12,False,2.440773638711882,1.105885852247393
+334,Foreign travel by U.S. residents,iw_ar12,False,2.3780729381436667,1.1079113751221832
+334,Foreign travel by U.S. residents,iw_mean12,False,2.3315327257362886,1.0907305808536945
+334,Foreign travel by U.S. residents,pooled_ar12,True,2.2445815715519504,1.0782437965406417
+334,Foreign travel by U.S. residents,pooled_mean12,False,2.2721697247174375,1.0839509856382576
+338,Less: Expenditures in the United States by nonresidents,incumbent,False,0.7324498839355359,0.6279269891373123
+338,Less: Expenditures in the United States by nonresidents,individual_ar12,False,0.860519864380562,0.6120255553558174
+338,Less: Expenditures in the United States by nonresidents,individual_mean12,False,0.6596242819507891,0.5874396007489735
+338,Less: Expenditures in the United States by nonresidents,iw_ar12,False,0.693965201024295,0.5828890972277696
+338,Less: Expenditures in the United States by nonresidents,iw_mean12,False,0.6264083388933873,0.5715761002086096
+338,Less: Expenditures in the United States by nonresidents,pooled_ar12,True,0.5996911846855685,0.570333139744276
+338,Less: Expenditures in the United States by nonresidents,pooled_mean12,False,0.6089344278847695,0.5741230336797072
+342,Final consumption expenditures of nonprofit institutions serving households (NPISH),incumbent,False,0.5399318104232698,0.5866716274149494
+342,Final consumption expenditures of nonprofit institutions serving households (NPISH),individual_ar12,False,0.5365246913509132,0.6047795292177874
+342,Final consumption expenditures of nonprofit institutions serving households (NPISH),individual_mean12,False,0.5013461197356734,0.5806389482397281
+342,Final consumption expenditures of nonprofit institutions serving households (NPISH),iw_ar12,True,0.4790076215999005,0.5593075673237439
+342,Final consumption expenditures of nonprofit institutions serving households (NPISH),iw_mean12,False,0.4813904869129582,0.5547668378757873
+342,Final consumption expenditures of nonprofit institutions serving households (NPISH),pooled_ar12,False,0.49993538303589125,0.5563800044443816
+342,Final consumption expenditures of nonprofit institutions serving households (NPISH),pooled_mean12,False,0.49540487063146643,0.5542641222630106

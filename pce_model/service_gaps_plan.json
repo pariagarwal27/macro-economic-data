@@ -1,0 +1,17 @@
+{
+  "scope": "Medical outages lines180/181, tax301, video224, concurrent seasonal candidates and disaggregated foreign travel334",
+  "fixed_rules": {
+    "rolling_validation_months": 60,
+    "fit_months": 120,
+    "minimum_training_rows": 48,
+    "selection": "component MSE; incumbent-first ties; identical prior calendar months",
+    "x13": "Census 1.1 build61 ASCII; build62 crashed on probe; fixed log airline ARIMA(0,1,1)(0,1,1), X11; input truncated at each forecast origin; generic research settings, not recovered BEA specifications",
+    "medical_donors": "Observed direct sources only; nearest informative ancestor restricted to health care172; weighted by prior spending; no recursive imputed donors",
+    "tax": "bounded source bridge slope0..1 and past seasonal/source wedge candidates",
+    "video": "direct and past seasonal/source wedge candidates",
+    "travel": "forecast children335/336/337 separately and aggregate with prior spending; past-only fitted two-source airfare blend; FX predictor is lagged",
+    "variants": ["rolling_services", "rolling_travel", "rolling_all_gaps"],
+    "report_all_variants": true
+  },
+  "limits": ["latest revised histories, not release vintages", "unpublished BEA settings and composite weights remain unavailable", "benchmark reused", "no pandemic month exclusion or output calibration"]
+}

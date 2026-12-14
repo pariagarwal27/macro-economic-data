@@ -806,6 +806,7 @@ export const LIVE_MAP: Record<string, LiveSeriesRef> = {
 Object.assign(LIVE_MAP, ...US_PPI_SERIES.flatMap(series => [
   { [series.id]: { provider: 'bls', seriesId: series.seriesId } },
   { [series.momId]: { provider: 'bls', seriesId: series.saSeriesId } },
+  ...(series.indexId ? [{ [series.indexId]: { provider: 'bls', seriesId: series.seriesId } }] : []),
 ]));
 
 export function liveSeriesIdsForProvider(

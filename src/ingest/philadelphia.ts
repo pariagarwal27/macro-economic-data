@@ -1,3 +1,4 @@
+import { releaseHttp as fetch } from "./release-http";
 import * as XLSX from "xlsx";
 import type { RawPoint } from "./transforms";
 

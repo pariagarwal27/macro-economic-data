@@ -11,6 +11,7 @@ type OfficialReleaseResult = {
   value: number;
   rawValue?: string | number | null;
   releasedAt?: string;
+  supportingDocUrl?: string;
   releaseStage?: string;
   note?: string | null;
   history?: Array<{ date: string; value: number }>;
@@ -21,7 +22,9 @@ export async function fetchMetricFromOfficialSource(
   signal?: AbortSignal,
   pmiRelease?: { expectedPeriod?: string; flash: boolean; scheduledAt?: string },
 ): Promise<OfficialReleaseResult | null> {
-  return withFreshReleaseFetch(() => fetchMetricFromOfficialSourceUncached(metricId, signal, pmiRelease));
+  return withFreshReleaseFetch(() => fetchMetricFromOfficialSourceUncached(metricId, signal, pmiRelease), {
+    scheduledAt: pmiRelease?.scheduledAt, expectedPeriodDate: pmiRelease?.expectedPeriod, signal,
+  });
 }
 
 async function fetchMetricFromOfficialSourceUncached(

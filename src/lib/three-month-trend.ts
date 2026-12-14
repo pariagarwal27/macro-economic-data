@@ -56,7 +56,7 @@ function annualizedThreeMonthRates(points: TrendPoint[]): TrendPoint[] {
 
 /** Remove recurring calendar-month effects estimated from the preceding five years.
  * Operate in log changes so the seasonal factors compound consistently. */
-function estimatedSeasonalAnnualizedRates(points: TrendPoint[]): TrendPoint[] {
+export function estimatedSeasonalAnnualizedRates(points: TrendPoint[]): TrendPoint[] {
   const values = monthlyMap(points);
   return points.flatMap(point => {
     const training = contiguousMonthlyWindow(values, monthOffset(point.date, -3), 60);
@@ -115,6 +115,7 @@ function monthlyAverage(points: TrendPoint[], periods = 3): TrendPoint[] {
 
 function isSeasonallyAdjusted(metric: MetricDef): boolean {
   const id = metric.seriesId.toUpperCase();
+  if (/not seasonally adjusted|\bunadjusted\b|\bNSA\b/i.test(metric.description)) return false;
   // BEA's PCE price index table (including the catalog's PCE subindexes)
   // publishes monthly index numbers seasonally adjusted. The catalog's series
   // ids (T20804:*) and descriptions do not carry a generic SA suffix, so mark

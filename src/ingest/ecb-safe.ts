@@ -1,3 +1,4 @@
+import { releaseHttp as fetch } from "./release-http";
 import AdmZip from "adm-zip";
 import * as XLSX from "xlsx";
 
@@ -140,3 +141,46 @@ export const fetchEcbSafeInputCostExpectations = () => fetchSafeSeries("inputCos
 
 /** Backwards-compatible alias used by older callers. */
 export const fetchEcbSafeWageExpectationsLegacy = fetchEcbSafeWageExpectations;
+
+/** SAFE euro-area inflation expectations, distinct from firms' own prices. */
+export async function fetchEcbSafeInflationExpectations(horizon: 1 | 3 | 5): Promise<RawPoint[]> {
+  const response = await fetch(SAFE_ZIP, { cache: "no-store" });
+  if (!response.ok) throw new Error(`ECB SAFE zip ${response.status}`);
+  const archive = new AdmZip(Buffer.from(await response.arrayBuffer()));
+  for (const entry of archive.getEntries().filter(entry => /\.xlsx$/i.test(entry.entryName))) {
+    const workbook = XLSX.read(entry.getData(), { type: "buffer", cellDates: true });
+    const points = parseSafeInflationWorkbook(workbook, horizon);
+    if (points.length) return points;
+  }
+  throw new Error(`ECB SAFE inflation ${horizon}Y median table has no published observations`);
+}
+
+export function parseSafeInflationWorkbook(workbook: XLSX.WorkBook, horizon: 1 | 3 | 5, now = new Date()): RawPoint[] {
+  const horizonWord = { 1: "one", 3: "three", 5: "five" }[horizon];
+  const label = new RegExp(`^Inflation expectations \\(${horizonWord} years? ahead\\)$`, "i");
+  const points = new Map<string, RawPoint>();
+  for (const name of workbook.SheetNames) {
+    const sheet = workbook.Sheets[name];
+    const rows = XLSX.utils.sheet_to_json<unknown[]>(sheet, { header: 1, defval: null, raw: true });
+    for (let rowIndex = 1; rowIndex < rows.length; rowIndex++) {
+      const column = rows[rowIndex].findIndex((cell, index) => typeof cell === "string" && label.test(cell.trim()) && rows[rowIndex - 1]?.[index] === "Median");
+      if (column < 0) continue;
+      for (let index = rowIndex + 1; index < rows.length; index++) {
+        const row = rows[index];
+        const cell = sheet[XLSX.utils.encode_cell({ r: index, c: 1 })];
+        // The official workbook displays survey periods as YY-Mon (24-Sep,
+        // 24-Dec, 25-Mar...). Some vintages have inconsistent underlying Excel
+        // dates; the published period label is authoritative for these tables.
+        const displayed = typeof cell?.w === "string" ? cell.w.match(/^(\d{2})-([A-Za-z]{3})$/) : null;
+        const months = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+        const month = displayed ? months.indexOf(displayed[2].toLowerCase()) : -1;
+        const date = displayed && month >= 0 ? new Date(Date.UTC(2000 + Number(displayed[1]), month, 1)) : parseSafeDate(row[1]);
+        const value = row[column];
+        if (!date || date > now || typeof value !== "number" || !Number.isFinite(value)) continue;
+        const period = `${date.getUTCFullYear()}-${String(date.getUTCMonth() + 1).padStart(2, "0")}-01`;
+        points.set(period, { date: period, value: Math.round(value * 1000) / 1000 });
+      }
+    }
+  }
+  return [...points.values()].sort((a, b) => a.date.localeCompare(b.date));
+}

@@ -1,4 +1,9 @@
 import { loadEnvConfig } from "@next/env";
+import path from "node:path";
+import { acquireReleaseWorkerLease } from "../src/ingest/release-worker-lease";
+import { createUnscheduledReleaseRefresh } from "../src/ingest/unscheduled-release-refresh";
+import { CITI_YOUGOV_IDS } from "../src/ingest/citi-yougov";
+import type { ReleaseStage } from "../src/ingest/release-stages";
 import { logReleaseEvent } from "../src/ingest/release-logging";
 import { METRICS } from "../src/catalog/metrics";
 import { UK_RETAIL_RELEASE_IDS } from "../src/lib/uk-retail";
@@ -8,13 +13,21 @@ import { createUkLabourRefresh, UK_LABOUR_COMPONENT_IDS } from "../src/ingest/uk
 loadEnvConfig(process.cwd());
 
 async function main() {
+  const databaseKey = process.env.DATABASE_URL ?? path.resolve(process.cwd(), "data/macro-with-release-history.db");
+  let lease = await acquireReleaseWorkerLease(databaseKey);
+  if (!lease) logReleaseEvent({ event: "worker_standby", reason: "Another local worker owns this database" });
+  while (!lease) {
+    await new Promise(resolve => setTimeout(resolve, 1000));
+    lease = await acquireReleaseWorkerLease(databaseKey);
+  }
+  logReleaseEvent({ event: "worker_ownership_acquired", pid: process.pid, lockPort: lease.port });
   const { ensureSchema, seedCatalog, runIngest } = await import("../src/ingest/pipeline");
   const { executeRead } = await import("../src/db");
   const underlyingIds = METRICS
     .filter(metric => metric.id === "us-sticky-cpi" || metric.id === "us-core-sticky-cpi" || metric.id === "us-flexible-cpi" || metric.id === "us-cleveland-median-pce" || metric.id === "us-cleveland-median-pce-mom" || metric.id === "us-dallas-trimmed-mean-pce" || metric.id === "us-dallas-trimmed-mean-pce-mom" || metric.id === "us-cleveland-median-cpi" || metric.id === "us-cleveland-trimmed-cpi" || metric.id.endsWith("-sticky-cpi-mom") || metric.id.endsWith("-flexible-cpi-mom") || metric.id.endsWith("-cleveland-median-cpi-mom") || metric.id.endsWith("-cleveland-trimmed-cpi-mom"))
     .map(metric => metric.id);
   await ensureSchema();
-  await seedCatalog({ metricIds: [...underlyingIds, ...UK_RETAIL_RELEASE_IDS, ...UK_LABOUR_COMPONENT_IDS] });
+  await seedCatalog({ metricIds: [...underlyingIds, ...UK_RETAIL_RELEASE_IDS, ...UK_LABOUR_COMPONENT_IDS, ...CITI_YOUGOV_IDS] });
   const refreshUkLabour = createUkLabourRefresh({ ingest: runIngest });
   const pollUkLabour = async () => {
     try { await refreshUkLabour(); }
@@ -49,7 +62,39 @@ async function main() {
   const { dispatchDueReleases } = await import("../src/ingest/release-dispatcher");
   const { refreshNfpDirection,refreshNfpUpdatedForecast } = await import("../src/ingest/nfp-direction");
   const {refreshNfpOutcomeEvaluations}=await import('../src/ingest/nfp-outcome-evaluation');
+  const { refreshPceForecast } = await import('../src/ingest/pce-forecast');
   const { refreshPublishedDolClaims } = await import("../src/ingest/dol-claims-catchup");
+  const { getEconomicCalendarRows } = await import("../src/lib/economic-calendar-db");
+  const { getSourceConfig, isExcludedFromDashboardReleasePolling } = await import("../src/ingest/source-registry");
+  const { fetchMetricFromOfficialSource } = await import("../src/ingest/source-adapter");
+  const { processFetchedRelease } = await import("../src/ingest/release-processor");
+
+  const refreshUnscheduled = createUnscheduledReleaseRefresh({
+    metricIds: async () => {
+      const rows = await getEconomicCalendarRows({ includeUnscheduled: true });
+      const dated = new Set(rows.filter(row => row.nextReleaseDate).map(row => row.metricId));
+      return METRICS.filter(metric => {
+        // Citi/YouGov is release-calendar driven. Do not discover it on the
+        // unscheduled minute-poll path, even while no future date is posted.
+        if (metric.source === 'citi_yougov') return false;
+        if (dated.has(metric.id) || isExcludedFromDashboardReleasePolling(metric.id)) return false;
+        const config = getSourceConfig(metric.id);
+        // Licensed live quotes have their own session-aware refresh path.
+        return config && config.adapter !== "lseg" && config.source.toLowerCase() !== "lseg";
+      }).map(metric => metric.id);
+    },
+    fetchLatest: fetchMetricFromOfficialSource,
+    persist: (metricId, result) => processFetchedRelease({ metricId,
+      result: { ...result, releaseStage: result.releaseStage as ReleaseStage | undefined } }),
+  });
+  const pollUnscheduled = async () => {
+    try {
+      const result = await refreshUnscheduled();
+      if (result) logReleaseEvent({ event: "unscheduled_publication_check", ...result });
+    } catch (error) {
+      logReleaseEvent({ event: "unscheduled_publication_check_failed", error: String(error) });
+    }
+  };
 
   let nextClaimsCheck = 0;
   let claimsRunning = false;
@@ -135,7 +180,9 @@ async function main() {
           attempted: result.attempted,
         });
       }
-    }).catch(error => {
+    }).catch(async error => {
+      const { recoverReleaseConnection } = await import("../src/db");
+      recoverReleaseConnection(error);
       logReleaseEvent({
         event: "worker_cycle_failed",
         error: error instanceof Error ? error.message : String(error),
@@ -144,8 +191,9 @@ async function main() {
     });
 
   if (runOnce) {
-    await Promise.all([dispatch(), pollEaMarket(), pollUkLabour(), pollClaims()]);
+    await Promise.all([dispatch(), pollEaMarket(), pollUkLabour(), pollClaims(), pollUnscheduled()]);
     await pollNfpForecast();
+    await refreshPceForecast();
     return;
   }
 
@@ -156,7 +204,9 @@ async function main() {
     void pollEaMarket();
     void pollUkLabour();
     void pollClaims();
+    void pollUnscheduled();
     void pollNfpForecast();
+    void refreshPceForecast();
     void pollRevisions();
     await new Promise((resolve) => setTimeout(resolve, interval));
   } while (true);

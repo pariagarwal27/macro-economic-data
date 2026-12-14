@@ -1,0 +1,7 @@
+date,line,donors,rule
+2025-10-01,16,"[14, 15]",weighted_observed_same_parent
+2025-11-01,16,"[14, 15]",weighted_observed_same_parent
+2025-10-01,288,[287],weighted_observed_same_parent
+2025-11-01,288,[287],weighted_observed_same_parent
+2026-01-01,288,[287],weighted_observed_same_parent
+2026-02-01,288,[287],weighted_observed_same_parent

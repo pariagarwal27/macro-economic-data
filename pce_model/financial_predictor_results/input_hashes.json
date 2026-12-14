@@ -1,0 +1,13 @@
+{
+  "data\\WPU402.csv": "f6f23cafdea9d8f70ce02274a2b7ed4ffbf0c4219428affbd88c5bff91ef86c9",
+  "data\\PCU523940523940.csv": "7e01a4209c65e812b2b53114374e9f218975cfa0b3a8f8cc960fe2399937de9c",
+  "data\\SP500.csv": "e598d9b11b8e99c945843c05ca37bdb2cffa66a1f0943981b32f2c5e625ff03d",
+  "data\\SAVNRNJ.csv": "2200808dbf56e08576126a87572dd39541f224a72b3c8126bb0853f46c58d80e",
+  "data\\SNDR.csv": "70636f85f8bbb1a8008251ceb9b1e20bc8195f4d9b60befffe0bd2bf34897635",
+  "data\\FEDFUNDS.csv": "7e5e2231b51b81124cf04ec3b8bb9c0fa789fa61a18d0de72560683ab8c02849",
+  "data\\GS2.csv": "c95d89ea73d4d5f145cf8736f2366b112f31f1eae4e2340922fbfd5a08428a0e",
+  "data\\CES6500000003.csv": "34964351070927f9bd3f3ba48806a195831b01d91d29565409f7665452027bf2",
+  "data\\AHETPI.csv": "8ffc6a0cc84002de48d8479e3c12995b0237a320fac0f82533b88d91a55131c4",
+  "financial_predictors.py": "8e2fadf8be0c0ab2d09a2a91ce13e9b11b6c923900e18137f84ffc6da9b6c547",
+  "rolling_architecture_results\\candidate_forecasts.csv": "fc624e27ddafa7418f07ca2f7d52bb2499a916476ed248db0232616d25d415c0"
+}

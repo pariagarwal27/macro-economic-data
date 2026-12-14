@@ -1,0 +1,27 @@
+Reading record: Chicago Fed Letter 529, nine-page publication and two-page appendix.
+Read December 10, 2026. Page numbers below are printed PDF page numbers.
+
+Pages 1-2: motivation, coverage differences, direct BLS sources and historical PCE forecasts.
+Page 3: source grouping, expenditure shares and Fisher aggregation. Sources reflect August 2026.
+Page 4: direct source prices, seasonal adjustment, univariate forecasts and weighted sibling imputation.
+Page 5: benchmark figure and price-versus-weight forecast errors.
+Pages 6-7: error decomposition by price source and concentration in unavailable categories.
+Page 8: top-error categories and upcoming source revisions.
+Page 9: conclusion and all eleven notes. Note 6 confirms grouped series; no complete concordance supplied.
+Appendix page 1: equations 1-3 implemented using decimal price changes and lagged shares.
+Appendix page 2: additive diagnostic decomposition; not a forecasting estimator.
+
+Implementation plan and execution record:
+1. Read publication and appendix: completed.
+2. Preserve existing hybrid benchmark and separate the documented architecture: completed.
+3. Export all workbook rows plus the selected partition and parent hierarchy: completed.
+4. Correct known sources and expose unpublished settings: completed as mapping candidates.
+5. Implement direct-price, supplied-univariate, nonrecursive sibling and Fisher interfaces: completed.
+6. Verify partition accounting and focused behavioral tests: completed; see status.json.
+7. Complete author replication: pending author estimators, seasonal specifications, historical concordance and composite details.
+
+The mapping is a reviewed project registry, not a verified author concordance.
+The existing fitted bridge must not be relabeled as Flash PCE author replication.
+No source outage may be confused with an unresolved source specification.
+Current revised sources must not be used as the historical pre-update source map without evidence.
+No new full-model accuracy is reported while required specifications remain unresolved.

@@ -1,6 +1,20 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
+test("US three-month inflation remains available when its prior-year index is missing", async () => {
+  const { buildOverviewInflationSeries } = await import("./overview-data");
+  for (const key of ["usHeadline", "usCore"]) {
+    const history = [332.8, 334.1, 336.3, 337.5].map((value, index) => ({ date: `2026-${String(index + 7).padStart(2, "0")}-01`, value }));
+    const chart = buildOverviewInflationSeries({ [key === "usHeadline" ? "us-cpi" : "us-cpi-core"]: { history, meta: { unit: "index" } } }, "yoy", new Date("2026-12-10T12:00:00Z"));
+    const october = chart.find(point => point.period === "2026-10");
+    assert.ok(october, "trend-only months are retained");
+    assert.equal(october[key], null, "missing annual base remains a gap");
+    assert.ok(Math.abs(Number(october[`${key}3m3m`]) - (Math.pow(337.5 / 332.8, 4) - 1) * 100) < 1e-10);
+    const missingBase = buildOverviewInflationSeries({ "us-cpi": { history: history.slice(1), meta: { unit: "index" } } }, "yoy", new Date("2026-12-10T12:00:00Z"));
+    assert.equal(missingBase.find(point => point.period === "2026-10")?.usHeadline3m3m ?? null, null);
+  }
+});
+
 test("overview monthly chart follows the latest available observation back twelve months", async () => {
   const { buildOverviewSeries } = await import("./overview-data");
   const history = [
@@ -17,19 +31,25 @@ test("overview monthly chart follows the latest available observation back twelv
   assert.equal(chart.find(point => point.period === "2025-07")?.US, undefined);
 });
 
-test("Euro Area headline and core HICP show their three-month average YoY values", async () => {
+test("UK and Euro Area headline/core SAAR matches the country-tab estimator", async () => {
   const { buildOverviewInflationSeries } = await import("./overview-data");
-  const dates = ["2026-03-01", "2026-04-01", "2026-05-01"];
-  const payload = {
-    "ea-hicp-yoy": { history: dates.map((date, index) => ({ date, value: [2.6, 3.0, 3.2][index]! })) },
-    "ea-core-hicp-yoy": { history: dates.map((date, index) => ({ date, value: [2.3, 2.2, 2.6][index]! })) },
-  };
-
-  const chart = buildOverviewInflationSeries(payload, "yoy", new Date("2026-10-22T12:00:00Z"));
-  const may = chart.find(point => point.period === "2026-05");
-
-  assert.equal(may?.eaHeadline3m3m, (2.6 + 3.0 + 3.2) / 3);
-  assert.equal(may?.eaCore3m3m, (2.3 + 2.2 + 2.6) / 3);
+  const { buildThreeMonthMethodMap, buildThreeMonthTrend } = await import("./three-month-trend");
+  const { METRICS } = await import("../catalog/metrics");
+  const methods = buildThreeMonthMethodMap(METRICS);
+  for (const [id, key] of [["uk-cpi-yoy", "ukHeadline"], ["uk-core-cpi-yoy", "ukCore"], ["ea-hicp-yoy", "eaHeadline"], ["ea-core-hicp-yoy", "eaCore"]]) {
+    const mom = Array.from({ length: 70 }, (_, i) => ({ date: new Date(Date.UTC(2021, i, 1)).toISOString().slice(0, 10), value: 0.15 + (i % 12) * 0.03 + (i > 65 ? 0.2 : 0) }));
+    const history = mom.map(point => ({ ...point, value: 3 }));
+    const metric = METRICS.find(item => item.id === id)!;
+    const expected = buildThreeMonthTrend(metric, history, methods.get(id)!, mom)!;
+    const payload = { [id]: { history }, [id.replace(/-yoy$/, "-mom")]: { history: mom } };
+    const chart = buildOverviewInflationSeries(payload, "yoy", new Date("2026-12-10T12:00:00Z"));
+    assert.ok(expected.history.length > 0);
+    for (const point of expected.history) {
+      assert.equal(chart.find(item => item.period === point.date.slice(0, 7))?.[`${key}3m3m`], point.value);
+    }
+    const short = buildOverviewInflationSeries({ [id]: { history: history.slice(-3) }, [id.replace(/-yoy$/, "-mom")]: { history: mom.slice(-3) } }, "yoy", new Date("2026-12-10T12:00:00Z"));
+    assert.equal(short.at(-1)?.[`${key}3m3m`], null, "insufficient seasonal history stays missing, never replaced by an average");
+  }
 });
 
 test("non-inflation overview series retain older observations for the year-range picker", async () => {

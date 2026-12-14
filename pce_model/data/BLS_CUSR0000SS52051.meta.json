@@ -1,0 +1,10 @@
+{
+  "series_title": "Parking fees and tolls in U.S. city average, all urban consumers, seasonally adjusted",
+  "series_id": "CUSR0000SS52051",
+  "seasonality": "Seasonally Adjusted",
+  "survey_name": "Consumer Price Index for All Urban Consumers (CPI-U)",
+  "survey_abbreviation": "CU",
+  "measure_data_type": "Parking fees and tolls",
+  "area": "U.S. city average",
+  "item": "Parking fees and tolls"
+}

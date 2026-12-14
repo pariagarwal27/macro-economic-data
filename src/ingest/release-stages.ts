@@ -21,7 +21,7 @@ export function eurostatExpectedPublicationPeriod(metricId: string, scheduledAt:
   if (!scheduleDate) return undefined;
   const [year, month] = scheduleDate.split("-").map(Number);
   if (!year || !month) return undefined;
-  if (metricId === "ea-gdp-yoy" || metricId === "ea-gdp-qoq") {
+  if (["ea-gdp-yoy", "ea-gdp-qoq", "ea-employment-yoy", "ea-employment-qoq", "ea-employment-rate", "ea-employment-change", "ea-inactive-population", "ea-inactivity", "ea-inactivity-change"].includes(metricId)) {
     const currentQuarter = Math.floor((month - 1) / 3);
     const previousQuarter = currentQuarter === 0 ? 3 : currentQuarter - 1;
     const expectedYear = currentQuarter === 0 ? year - 1 : year;

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T09:34:32.542225+00:00",
+  "generated_at_utc": "2026-12-14T06:58:08.437549+00:00",
   "metrics": [
     {
       "metric_id": "us-ism-manufacturing-pmi",
@@ -15,11 +15,11 @@
       "metric_id": "us-ism-services-pmi",
       "metric": "ISM Services PMI",
       "source": "ISM",
-      "next_release": null,
-      "next_release_at": null,
-      "status": "fetch_failed",
-      "official_source": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
-      "official_evidence": "HTTP Error 404: Not Found"
+      "next_release": "2027-01-07",
+      "next_release_at": "2027-01-07T10:00:00-05:00",
+      "status": "official_date",
+      "official_source": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/",
+      "official_evidence": "ISM November 2026 Services PMI report explicitly announces the December-data report for January 7, 2027 at 10:00 a.m. ET. Verified 2026-12-10."
     },
     {
       "metric_id": "us-sp-global-manufacturing-pmi",

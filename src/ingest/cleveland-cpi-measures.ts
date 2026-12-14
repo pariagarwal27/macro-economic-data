@@ -1,3 +1,4 @@
+import { releaseHttp as fetch } from "./release-http";
 import * as cheerio from "cheerio";
 import type { RawPoint } from "./transforms";
 import { isFreshReleaseFetch } from "./release-fetch-context.js";

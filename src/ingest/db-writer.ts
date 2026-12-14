@@ -1,8 +1,9 @@
 import { validateReferencePeriod } from "./reference-period";
 import { and, desc, eq } from "drizzle-orm";
-import { getDb } from "@/db";
+import { getDb, recoverReleaseConnection } from "@/db";
 import { metrics, observations, releases } from "@/db/schema";
 import { releaseStageFromNote, withReleaseStageNote, type ReleaseStage } from "./release-stages";
+import { releaseValueForStorage } from './release-value';
 
 export type PersistReleaseInput = {
   metricId: string;
@@ -25,11 +26,23 @@ export type PersistReleaseInput = {
 };
 
 export async function persistRelease(input: PersistReleaseInput) {
+  for (let attempt = 0; ; attempt++) {
+    try { return await persistReleaseOnce(input); }
+    catch (error) {
+      if (attempt >= 2 || !String(error).includes("SQLITE_BUSY")) throw error;
+      recoverReleaseConnection(error);
+      await new Promise(resolve => setTimeout(resolve, attempt === 0 ? 25 : 100));
+    }
+  }
+}
+
+async function persistReleaseOnce(input: PersistReleaseInput) {
   validateReferencePeriod(input.metricId, input.periodDate);
   if (!Number.isFinite(input.value) || !Number.isFinite(Date.parse(input.releasedAt))) {
     throw new Error(`Invalid release value or release date for ${input.metricId}`);
   }
   const db = getDb();
+  const storedValue = await releaseValueForStorage(input.value);
 
   /*
    * 1. Make sure the metric exists.
@@ -97,7 +110,7 @@ export async function persistRelease(input: PersistReleaseInput) {
   if (
     !input.forceNewRelease &&
     existingRelease &&
-    Number(existingRelease.value) === Number(input.value)
+    Number(existingRelease.value) === storedValue
   ) {
     return {
       updated: false,
@@ -209,7 +222,7 @@ export async function persistRelease(input: PersistReleaseInput) {
       const duplicate = await db.select({ id: releases.id, value: releases.value }).from(releases)
         .where(and(eq(releases.metricId, input.metricId), eq(releases.periodDate, input.periodDate),
           eq(releases.releasedAt, input.releasedAt))).limit(1);
-      if (!duplicate[0] || Number(duplicate[0].value) !== Math.round(input.value * 10) / 10) throw error;
+      if (!duplicate[0] || Number(duplicate[0].value) !== storedValue) throw error;
       return null;
     }
   })();

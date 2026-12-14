@@ -1,0 +1,9 @@
+{
+  "objective": "Add all audited PCE PPI sources plus portfolio predictors to the dashboard",
+  "series": 30,
+  "measures": ["NSA index level", "NSA MoM", "NSA YoY"],
+  "design": "Extend the existing shared PPI manifest, BLS fetch family, metric catalog and headline-inherited release schedules; add a separate non-aggregate PCE input group",
+  "history": "Fetch all available official BLS history; retain genuine shorter histories and gaps; no synthesized observations",
+  "verification": ["catalog and schedule contract", "batched release fetch", "historical data coverage", "raw index and exact-period rate checks", "running API visibility"],
+  "data_safety": "Back up local database before ingestion; restrict writes to new metrics; preserve existing observations and release vintages"
+}

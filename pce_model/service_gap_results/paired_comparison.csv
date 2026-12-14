@@ -1,0 +1,7 @@
+target,model,rescued,spoiled
+core,rolling_all_gaps,2,6
+core,rolling_services,0,2
+core,rolling_travel,4,6
+headline,rolling_all_gaps,1,7
+headline,rolling_services,0,2
+headline,rolling_travel,1,6

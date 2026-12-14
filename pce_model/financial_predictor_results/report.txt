@@ -1,0 +1,17 @@
+Targeted financial-predictor backtest
+
+  target                        model  correct  n  exact_accuracy_pct   mae_pp
+    core           component_selected       57 92           61.956522 0.042677
+    core         portfolio_ppi_always       53 92           57.608696 0.047541
+    core rolling_financial_predictors       53 92           57.608696 0.043187
+headline           component_selected       53 92           57.608696 0.040199
+headline         portfolio_ppi_always       50 92           54.347826 0.045032
+headline rolling_financial_predictors       54 92           58.695652 0.040584
+
+Both correct
+                       model  correct  n  exact_accuracy_pct
+          component_selected       40 92           43.478261
+        portfolio_ppi_always       35 92           38.043478
+rolling_financial_predictors       38 92           41.304348
+
+Only lines255,256,257,268,342 change; original benchmark is independently replayed for all92 months. Portfolio PPI is a research predictor, not the current BEA price source. Stock returns are not measured AUM. Current PPI and one/two month lags are modeled alongside month controls. All non-PPI macro inputs lag at least one month. Choices use preceding60 calendar months, fixed120-month fits; incomplete candidates excluded; all variants reported. Macro forecasting and rolling selection exclude target-month PCE. Revised vintages and reused benchmark limit inference.

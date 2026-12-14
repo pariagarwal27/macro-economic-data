@@ -1,13 +1,15 @@
+import { releaseHttp as fetch } from "./release-http";
 import * as XLSX from "xlsx";
 import * as cheerio from "cheerio";
 import type { RawPoint } from "./transforms";
+import { isFreshReleaseFetch } from "./release-fetch-context.js";
 
 const DATASET_PAGE = "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/datasets/vacanciesbyindustryvacs02";
 let cached: { points: RawPoint[]; at: number } | null = null;
 const CACHE_MS = 15 * 60 * 1000;
 
 export async function fetchOnsJobOpeningsRate(): Promise<RawPoint[]> {
-  if (cached && Date.now() - cached.at < CACHE_MS) return cached.points;
+  if (!isFreshReleaseFetch() && cached && Date.now() - cached.at < CACHE_MS) return cached.points;
 
   const page = await fetch(DATASET_PAGE, {
     headers: { Accept: "text/html", "User-Agent": "macro-economy-tracker/1.0" },

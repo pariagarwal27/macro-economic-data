@@ -574,6 +574,33 @@ def parse_bls_ical(text):
     return dates
 
 
+def parse_bls_annual_schedule(html, source_url, now=None):
+    """Read the annual Date / Time / Release table, including next-year rows."""
+    now = now or datetime.now(timezone.utc)
+    dates = {}
+    for row in BeautifulSoup(html, "html.parser").find_all("tr"):
+        cells = [cell.get_text(" ", strip=True) for cell in row.find_all(["th", "td"])]
+        if len(cells) != 3:
+            continue
+        try:
+            day = datetime.strptime(cells[0], "%A, %B %d, %Y").date()
+        except ValueError:
+            continue
+        clock = extract_release_time(cells[1])
+        stamp = combine_date_time(day, clock, BLS_RELEASE_TIMEZONE)
+        if not stamp or datetime.fromisoformat(stamp) <= now:
+            continue
+        for family, name in RELEASE_NAME_MAP.items():
+            if cells[2].casefold() != name.casefold() and not cells[2].casefold().startswith(name.casefold() + " for "):
+                continue
+            item = {"next_release": day.isoformat(), "next_release_at": stamp,
+                    "release_name": name, "official_source": source_url,
+                    "official_evidence": " | ".join(cells)}
+            if family not in dates or stamp < dates[family]["next_release_at"]:
+                dates[family] = item
+    return dates
+
+
 def fetch_official_family_dates():
     dates = {}
     for family, url in BLS_SCHEDULE_URLS.items():
@@ -606,6 +633,17 @@ def fetch_official_family_dates():
         dates.update(parse_bls_ical(fetch_official_text("https://www.bls.gov/schedule/news_release/bls.ics")))
     except Exception as error:
         print(f"[BLS] Official iCalendar unavailable: {type(error).__name__}")
+    # The ICS feed may end at December even after BLS publishes next year's
+    # annual schedule. Read both years and choose the earliest verified row.
+    for year in (date.today().year, date.today().year + 1):
+        url = f"https://www.bls.gov/schedule/{year}/home.htm"
+        try:
+            for family, item in parse_bls_annual_schedule(fetch_official_text(url), url).items():
+                existing = dates.get(family, {})
+                if not existing.get("next_release_at") or item["next_release_at"] < existing["next_release_at"]:
+                    dates[family] = item
+        except Exception as error:
+            print(f"[BLS] Annual {year} schedule unavailable: {type(error).__name__}")
     return dates
 
 # ============================================================

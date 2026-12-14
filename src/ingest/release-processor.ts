@@ -7,6 +7,8 @@ import { releaseStageFromNote, VINTAGE_TRACKED_METRICS, type ReleaseStage } from
 import { METRICS } from "@/catalog/metrics";
 import { expectedPcePeriod, isPceMonthlySeries } from "@/lib/pce-release";
 import { investingForecastToMetricValue } from "./investing-calendar";
+import { releaseValueForStorage } from './release-value';
+import { expectedPublicationPeriod } from '@/lib/release-publication';
 
 export async function processFetchedRelease(input: {
   metricId: string;
@@ -18,6 +20,7 @@ export async function processFetchedRelease(input: {
     value: number;
     rawValue?: string | number | null;
     releasedAt?: string;
+    supportingDocUrl?: string;
     releaseStage?: ReleaseStage;
     note?: string | null;
   };
@@ -30,7 +33,9 @@ export async function processFetchedRelease(input: {
     throw new Error(`Invalid release value for ${input.metricId}`);
   }
 
-  if (input.expectedPeriodDate && input.result.periodDate !== input.expectedPeriodDate) {
+  const requiredPeriod = input.expectedPeriodDate ?? (input.scheduledAt
+    ? expectedPublicationPeriod(input.metricId, input.scheduledAt) : undefined);
+  if (requiredPeriod && input.result.periodDate !== requiredPeriod) {
     return { updated: false, reason: "unexpected-release-period", sourcePeriod: input.result.periodDate };
   }
   const confirmsScheduledPeriod = Boolean(
@@ -46,6 +51,7 @@ export async function processFetchedRelease(input: {
   }
 
   const db = getDb();
+  const storedValue = await releaseValueForStorage(input.result.value);
   const scheduledAt = input.scheduledAt;
   const forecast = scheduledAt ? await executeRead({
     sql: `SELECT forecast FROM calendar_events
@@ -125,7 +131,7 @@ export async function processFetchedRelease(input: {
     .limit(8);
   const priorTaggedVintage = priorVintageRows.find(row => releaseStageFromNote(row.notes));
   const previousStage = releaseStageFromNote(priorTaggedVintage?.notes);
-  const valueChanged = priorTaggedVintage != null && Number(priorTaggedVintage.value) !== Number(input.result.value);
+  const valueChanged = priorTaggedVintage != null && Number(priorTaggedVintage.value) !== storedValue;
   const inferredStage: ReleaseStage | undefined = input.result.releaseStage ?? (
     previousStage === "flash" || previousStage === "estimate"
       ? "final"
@@ -185,7 +191,7 @@ export async function processFetchedRelease(input: {
   if (
     latest[0] &&
     input.result.periodDate === latest[0].date &&
-    Number(input.result.value) === Number(latest[0].value)
+    storedValue === Number(latest[0].value)
   ) {
     if (input.scheduledAt && Number.isFinite(Date.parse(input.scheduledAt))) {
       const committed = await db
@@ -194,7 +200,7 @@ export async function processFetchedRelease(input: {
         .where(and(
           eq(releases.metricId, input.metricId),
           eq(releases.periodDate, input.result.periodDate),
-          eq(releases.value, input.result.value),
+          eq(releases.value, storedValue),
         ))
         .orderBy(desc(releases.releasedAt))
         .limit(8);
@@ -309,7 +315,7 @@ export async function processFetchedRelease(input: {
       input.result.releasedAt ?? new Date().toISOString(),
     priorPeriodValue: releasePriorPeriod?.value ?? null,
     priorPeriodDate: releasePriorPeriod?.date ?? null,
-    supportingDocUrl: metric[0].docsUrl,
+    supportingDocUrl: input.result.supportingDocUrl ?? metric[0].docsUrl,
     releaseStage,
     expectedValue: calendarConsensus,
     notes:

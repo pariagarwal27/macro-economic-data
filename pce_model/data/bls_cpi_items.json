@@ -1,0 +1,2802 @@
+[
+  {
+    "item_code": "SA0",
+    "item_name": "All items",
+    "display_level": 0,
+    "sort_sequence": 1,
+    "Nobs": 34620
+  },
+  {
+    "item_code": "AA0",
+    "item_name": "All items - old base",
+    "display_level": 0,
+    "sort_sequence": 2,
+    "Nobs": 29506
+  },
+  {
+    "item_code": "SAF",
+    "item_name": "Food and beverages",
+    "display_level": 0,
+    "sort_sequence": 3,
+    "Nobs": 24648
+  },
+  {
+    "item_code": "SAF1",
+    "item_name": "Food",
+    "display_level": 1,
+    "sort_sequence": 4,
+    "Nobs": 36726
+  },
+  {
+    "item_code": "SAF11",
+    "item_name": "Food at home",
+    "display_level": 2,
+    "sort_sequence": 5,
+    "Nobs": 36188
+  },
+  {
+    "item_code": "SAF111",
+    "item_name": "Cereals and bakery products",
+    "display_level": 3,
+    "sort_sequence": 6,
+    "Nobs": 7702
+  },
+  {
+    "item_code": "SEFA",
+    "item_name": "Cereals and cereal products",
+    "display_level": 4,
+    "sort_sequence": 7,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SEFA01",
+    "item_name": "Flour and prepared flour mixes",
+    "display_level": 5,
+    "sort_sequence": 8,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SEFA02",
+    "item_name": "Breakfast cereal",
+    "display_level": 5,
+    "sort_sequence": 9,
+    "Nobs": 1078
+  },
+  {
+    "item_code": "SEFA03",
+    "item_name": "Rice, pasta, cornmeal",
+    "display_level": 5,
+    "sort_sequence": 10,
+    "Nobs": 1102
+  },
+  {
+    "item_code": "SS01031",
+    "item_name": "Rice",
+    "display_level": 6,
+    "sort_sequence": 11,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SEFB",
+    "item_name": "Bakery products",
+    "display_level": 4,
+    "sort_sequence": 12,
+    "Nobs": 1078
+  },
+  {
+    "item_code": "SEFB01",
+    "item_name": "Bread",
+    "display_level": 5,
+    "sort_sequence": 13,
+    "Nobs": 662
+  },
+  {
+    "item_code": "SS02011",
+    "item_name": "White bread",
+    "display_level": 6,
+    "sort_sequence": 14,
+    "Nobs": 1166
+  },
+  {
+    "item_code": "SS02021",
+    "item_name": "Bread other than white",
+    "display_level": 6,
+    "sort_sequence": 15,
+    "Nobs": 660
+  },
+  {
+    "item_code": "SEFB02",
+    "item_name": "Fresh biscuits, rolls, muffins",
+    "display_level": 5,
+    "sort_sequence": 16,
+    "Nobs": 638
+  },
+  {
+    "item_code": "SEFB03",
+    "item_name": "Cakes, cupcakes, and cookies",
+    "display_level": 5,
+    "sort_sequence": 17,
+    "Nobs": 1029
+  },
+  {
+    "item_code": "SS02041",
+    "item_name": "Fresh cakes and cupcakes",
+    "display_level": 6,
+    "sort_sequence": 18,
+    "Nobs": 660
+  },
+  {
+    "item_code": "SS02042",
+    "item_name": "Cookies",
+    "display_level": 6,
+    "sort_sequence": 19,
+    "Nobs": 1150
+  },
+  {
+    "item_code": "SEFB04",
+    "item_name": "Other bakery products",
+    "display_level": 5,
+    "sort_sequence": 20,
+    "Nobs": 1173
+  },
+  {
+    "item_code": "SS02063",
+    "item_name": "Fresh sweetrolls, coffeecakes, doughnuts",
+    "display_level": 6,
+    "sort_sequence": 21,
+    "Nobs": 660
+  },
+  {
+    "item_code": "SS0206A",
+    "item_name": "Crackers, bread, and cracker products",
+    "display_level": 6,
+    "sort_sequence": 22,
+    "Nobs": 1066
+  },
+  {
+    "item_code": "SS0206B",
+    "item_name": "Frozen and refrigerated bakery products, pies, tarts, turnovers",
+    "display_level": 6,
+    "sort_sequence": 23,
+    "Nobs": 1042
+  },
+  {
+    "item_code": "SAF112",
+    "item_name": "Meats, poultry, fish, and eggs",
+    "display_level": 3,
+    "sort_sequence": 24,
+    "Nobs": 7546
+  },
+  {
+    "item_code": "SAF1121",
+    "item_name": "Meats, poultry, and fish",
+    "display_level": 4,
+    "sort_sequence": 25,
+    "Nobs": 2176
+  },
+  {
+    "item_code": "SAF11211",
+    "item_name": "Meats",
+    "display_level": 5,
+    "sort_sequence": 26,
+    "Nobs": 2176
+  },
+  {
+    "item_code": "SEFC",
+    "item_name": "Beef and veal",
+    "display_level": 6,
+    "sort_sequence": 27,
+    "Nobs": 2176
+  },
+  {
+    "item_code": "SEFC01",
+    "item_name": "Uncooked ground beef",
+    "display_level": 7,
+    "sort_sequence": 28,
+    "Nobs": 2071
+  },
+  {
+    "item_code": "SEFC02",
+    "item_name": "Uncooked beef roasts",
+    "display_level": 7,
+    "sort_sequence": 29,
+    "Nobs": 590
+  },
+  {
+    "item_code": "SEFC03",
+    "item_name": "Uncooked beef steaks",
+    "display_level": 7,
+    "sort_sequence": 30,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SEFC04",
+    "item_name": "Uncooked other beef and veal",
+    "display_level": 7,
+    "sort_sequence": 31,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SEFD",
+    "item_name": "Pork",
+    "display_level": 6,
+    "sort_sequence": 32,
+    "Nobs": 2176
+  },
+  {
+    "item_code": "SEFD01",
+    "item_name": "Bacon, breakfast sausage, and related products",
+    "display_level": 7,
+    "sort_sequence": 33,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SS04011",
+    "item_name": "Bacon and related products",
+    "display_level": 8,
+    "sort_sequence": 34,
+    "Nobs": 2124
+  },
+  {
+    "item_code": "SS04012",
+    "item_name": "Breakfast sausage and related products",
+    "display_level": 8,
+    "sort_sequence": 35,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SEFD02",
+    "item_name": "Ham",
+    "display_level": 7,
+    "sort_sequence": 36,
+    "Nobs": 1245
+  },
+  {
+    "item_code": "SS04031",
+    "item_name": "Ham, excluding canned",
+    "display_level": 8,
+    "sort_sequence": 37,
+    "Nobs": 1174
+  },
+  {
+    "item_code": "SEFD03",
+    "item_name": "Pork chops",
+    "display_level": 7,
+    "sort_sequence": 38,
+    "Nobs": 2124
+  },
+  {
+    "item_code": "SEFD04",
+    "item_name": "Other pork including roasts, steaks, and ribs",
+    "display_level": 7,
+    "sort_sequence": 39,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SEFE",
+    "item_name": "Other meats",
+    "display_level": 6,
+    "sort_sequence": 40,
+    "Nobs": 1342
+  },
+  {
+    "item_code": "SS05011",
+    "item_name": "Frankfurters",
+    "display_level": 7,
+    "sort_sequence": 41,
+    "Nobs": 1308
+  },
+  {
+    "item_code": "SS0501A",
+    "item_name": "Lunchmeats",
+    "display_level": 7,
+    "sort_sequence": 42,
+    "Nobs": 602
+  },
+  {
+    "item_code": "SS05014",
+    "item_name": "Lamb and organ meats",
+    "display_level": 7,
+    "sort_sequence": 43,
+    "Nobs": 506
+  },
+  {
+    "item_code": "SS05015",
+    "item_name": "Lamb and mutton",
+    "display_level": 7,
+    "sort_sequence": 44,
+    "Nobs": 183
+  },
+  {
+    "item_code": "SEFF",
+    "item_name": "Poultry",
+    "display_level": 6,
+    "sort_sequence": 45,
+    "Nobs": 1564
+  },
+  {
+    "item_code": "SEFF01",
+    "item_name": "Chicken",
+    "display_level": 7,
+    "sort_sequence": 46,
+    "Nobs": 674
+  },
+  {
+    "item_code": "SS06011",
+    "item_name": "Fresh whole chicken",
+    "display_level": 7,
+    "sort_sequence": 47,
+    "Nobs": 1612
+  },
+  {
+    "item_code": "SS06021",
+    "item_name": "Fresh and frozen chicken parts",
+    "display_level": 7,
+    "sort_sequence": 48,
+    "Nobs": 848
+  },
+  {
+    "item_code": "SEFF02",
+    "item_name": "Other uncooked poultry including turkey",
+    "display_level": 6,
+    "sort_sequence": 49,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SEFG",
+    "item_name": "Fish and seafood",
+    "display_level": 5,
+    "sort_sequence": 50,
+    "Nobs": 2176
+  },
+  {
+    "item_code": "SEFG01",
+    "item_name": "Fresh fish and seafood",
+    "display_level": 6,
+    "sort_sequence": 51,
+    "Nobs": 602
+  },
+  {
+    "item_code": "SEFG02",
+    "item_name": "Processed fish and seafood",
+    "display_level": 6,
+    "sort_sequence": 52,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SS07011",
+    "item_name": "Shelf stable fish and seafood",
+    "display_level": 7,
+    "sort_sequence": 53,
+    "Nobs": 1054
+  },
+  {
+    "item_code": "SS07021",
+    "item_name": "Frozen fish and seafood",
+    "display_level": 7,
+    "sort_sequence": 54,
+    "Nobs": 1214
+  },
+  {
+    "item_code": "SEFH",
+    "item_name": "Eggs",
+    "display_level": 4,
+    "sort_sequence": 55,
+    "Nobs": 2176
+  },
+  {
+    "item_code": "SEFJ",
+    "item_name": "Dairy and related products",
+    "display_level": 3,
+    "sort_sequence": 56,
+    "Nobs": 7727
+  },
+  {
+    "item_code": "SEFJ01",
+    "item_name": "Milk",
+    "display_level": 4,
+    "sort_sequence": 57,
+    "Nobs": 734
+  },
+  {
+    "item_code": "SS09011",
+    "item_name": "Fresh whole milk",
+    "display_level": 5,
+    "sort_sequence": 58,
+    "Nobs": 2124
+  },
+  {
+    "item_code": "SS09021",
+    "item_name": "Fresh milk other than whole",
+    "display_level": 5,
+    "sort_sequence": 59,
+    "Nobs": 590
+  },
+  {
+    "item_code": "SEFJ02",
+    "item_name": "Cheese and related products",
+    "display_level": 4,
+    "sort_sequence": 60,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SEFJ03",
+    "item_name": "Ice cream and related products",
+    "display_level": 4,
+    "sort_sequence": 61,
+    "Nobs": 1102
+  },
+  {
+    "item_code": "SEFJ04",
+    "item_name": "Other dairy and related products",
+    "display_level": 4,
+    "sort_sequence": 62,
+    "Nobs": 686
+  },
+  {
+    "item_code": "SAF113",
+    "item_name": "Fruits and vegetables",
+    "display_level": 3,
+    "sort_sequence": 63,
+    "Nobs": 8214
+  },
+  {
+    "item_code": "SAF1131",
+    "item_name": "Fresh fruits and vegetables",
+    "display_level": 4,
+    "sort_sequence": 64,
+    "Nobs": 2176
+  },
+  {
+    "item_code": "SEFK",
+    "item_name": "Fresh fruits",
+    "display_level": 5,
+    "sort_sequence": 65,
+    "Nobs": 2020
+  },
+  {
+    "item_code": "SEFK01",
+    "item_name": "Apples",
+    "display_level": 6,
+    "sort_sequence": 66,
+    "Nobs": 2120
+  },
+  {
+    "item_code": "SEFK02",
+    "item_name": "Bananas",
+    "display_level": 6,
+    "sort_sequence": 67,
+    "Nobs": 2124
+  },
+  {
+    "item_code": "SEFK03",
+    "item_name": "Citrus fruits",
+    "display_level": 6,
+    "sort_sequence": 68,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SS11031",
+    "item_name": "Oranges, including tangerines",
+    "display_level": 7,
+    "sort_sequence": 69,
+    "Nobs": 2124
+  },
+  {
+    "item_code": "SEFK04",
+    "item_name": "Other fresh fruits",
+    "display_level": 6,
+    "sort_sequence": 70,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SEFL",
+    "item_name": "Fresh vegetables",
+    "display_level": 5,
+    "sort_sequence": 71,
+    "Nobs": 2020
+  },
+  {
+    "item_code": "SEFL01",
+    "item_name": "Potatoes",
+    "display_level": 6,
+    "sort_sequence": 72,
+    "Nobs": 2124
+  },
+  {
+    "item_code": "SEFL02",
+    "item_name": "Lettuce",
+    "display_level": 6,
+    "sort_sequence": 73,
+    "Nobs": 1416
+  },
+  {
+    "item_code": "SEFL03",
+    "item_name": "Tomatoes",
+    "display_level": 6,
+    "sort_sequence": 74,
+    "Nobs": 1870
+  },
+  {
+    "item_code": "SEFL04",
+    "item_name": "Other fresh vegetables",
+    "display_level": 6,
+    "sort_sequence": 75,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SEFM",
+    "item_name": "Processed fruits and vegetables",
+    "display_level": 4,
+    "sort_sequence": 76,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SEFM01",
+    "item_name": "Canned fruits and vegetables",
+    "display_level": 5,
+    "sort_sequence": 77,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SS13031",
+    "item_name": "Canned fruits",
+    "display_level": 6,
+    "sort_sequence": 78,
+    "Nobs": 686
+  },
+  {
+    "item_code": "SS14021",
+    "item_name": "Canned vegetables",
+    "display_level": 6,
+    "sort_sequence": 79,
+    "Nobs": 734
+  },
+  {
+    "item_code": "SEFM02",
+    "item_name": "Frozen fruits and vegetables",
+    "display_level": 5,
+    "sort_sequence": 80,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SS14011",
+    "item_name": "Frozen vegetables",
+    "display_level": 6,
+    "sort_sequence": 81,
+    "Nobs": 1090
+  },
+  {
+    "item_code": "SEFM03",
+    "item_name": "Other processed fruits and vegetables including dried",
+    "display_level": 5,
+    "sort_sequence": 82,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SS14022",
+    "item_name": "Dried beans, peas, and lentils",
+    "display_level": 6,
+    "sort_sequence": 83,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SAF114",
+    "item_name": "Nonalcoholic beverages and beverage materials",
+    "display_level": 3,
+    "sort_sequence": 84,
+    "Nobs": 8079
+  },
+  {
+    "item_code": "SEFN",
+    "item_name": "Juices and nonalcoholic drinks",
+    "display_level": 4,
+    "sort_sequence": 85,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SEFN01",
+    "item_name": "Carbonated drinks",
+    "display_level": 5,
+    "sort_sequence": 86,
+    "Nobs": 1245
+  },
+  {
+    "item_code": "SEFN02",
+    "item_name": "Frozen noncarbonated juices and drinks",
+    "display_level": 5,
+    "sort_sequence": 87,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SEFN03",
+    "item_name": "Nonfrozen noncarbonated juices and drinks",
+    "display_level": 5,
+    "sort_sequence": 88,
+    "Nobs": 602
+  },
+  {
+    "item_code": "SEFP",
+    "item_name": "Beverage materials including coffee and tea",
+    "display_level": 4,
+    "sort_sequence": 89,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SEFP01",
+    "item_name": "Coffee",
+    "display_level": 5,
+    "sort_sequence": 90,
+    "Nobs": 1088
+  },
+  {
+    "item_code": "SS17031",
+    "item_name": "Roasted coffee",
+    "display_level": 6,
+    "sort_sequence": 91,
+    "Nobs": 1451
+  },
+  {
+    "item_code": "SS17032",
+    "item_name": "Instant coffee",
+    "display_level": 6,
+    "sort_sequence": 92,
+    "Nobs": 861
+  },
+  {
+    "item_code": "SEFP02",
+    "item_name": "Other beverage materials including tea",
+    "display_level": 5,
+    "sort_sequence": 93,
+    "Nobs": 686
+  },
+  {
+    "item_code": "SAF115",
+    "item_name": "Other food at home",
+    "display_level": 3,
+    "sort_sequence": 94,
+    "Nobs": 7569
+  },
+  {
+    "item_code": "SEFR",
+    "item_name": "Sugar and sweets",
+    "display_level": 4,
+    "sort_sequence": 95,
+    "Nobs": 1714
+  },
+  {
+    "item_code": "SEFR01",
+    "item_name": "Sugar and sugar substitutes",
+    "display_level": 5,
+    "sort_sequence": 96,
+    "Nobs": 1114
+  },
+  {
+    "item_code": "SEFR02",
+    "item_name": "Candy and chewing gum",
+    "display_level": 5,
+    "sort_sequence": 97,
+    "Nobs": 590
+  },
+  {
+    "item_code": "SEFR03",
+    "item_name": "Other sweets",
+    "display_level": 5,
+    "sort_sequence": 98,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SEFS",
+    "item_name": "Fats and oils",
+    "display_level": 4,
+    "sort_sequence": 99,
+    "Nobs": 1298
+  },
+  {
+    "item_code": "SEFS01",
+    "item_name": "Butter and margarine",
+    "display_level": 5,
+    "sort_sequence": 100,
+    "Nobs": 698
+  },
+  {
+    "item_code": "SS10011",
+    "item_name": "Butter",
+    "display_level": 6,
+    "sort_sequence": 101,
+    "Nobs": 1980
+  },
+  {
+    "item_code": "SS16011",
+    "item_name": "Margarine",
+    "display_level": 6,
+    "sort_sequence": 102,
+    "Nobs": 1560
+  },
+  {
+    "item_code": "SEFS02",
+    "item_name": "Salad dressing",
+    "display_level": 5,
+    "sort_sequence": 103,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SEFS03",
+    "item_name": "Other fats and oils including peanut butter",
+    "display_level": 5,
+    "sort_sequence": 104,
+    "Nobs": 686
+  },
+  {
+    "item_code": "SS16014",
+    "item_name": "Peanut butter",
+    "display_level": 6,
+    "sort_sequence": 105,
+    "Nobs": 393
+  },
+  {
+    "item_code": "SEFT",
+    "item_name": "Other foods",
+    "display_level": 4,
+    "sort_sequence": 106,
+    "Nobs": 1434
+  },
+  {
+    "item_code": "SEFT01",
+    "item_name": "Soups",
+    "display_level": 5,
+    "sort_sequence": 107,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SEFT02",
+    "item_name": "Frozen and freeze dried prepared foods",
+    "display_level": 5,
+    "sort_sequence": 108,
+    "Nobs": 982
+  },
+  {
+    "item_code": "SEFT03",
+    "item_name": "Snacks",
+    "display_level": 5,
+    "sort_sequence": 109,
+    "Nobs": 1162
+  },
+  {
+    "item_code": "SEFT04",
+    "item_name": "Spices, seasonings, condiments, sauces",
+    "display_level": 5,
+    "sort_sequence": 110,
+    "Nobs": 1245
+  },
+  {
+    "item_code": "SS18041",
+    "item_name": "Salt and other seasonings and spices",
+    "display_level": 6,
+    "sort_sequence": 111,
+    "Nobs": 650
+  },
+  {
+    "item_code": "SS18042",
+    "item_name": "Olives, pickles, relishes",
+    "display_level": 6,
+    "sort_sequence": 112,
+    "Nobs": 575
+  },
+  {
+    "item_code": "SS18043",
+    "item_name": "Sauces and gravies",
+    "display_level": 6,
+    "sort_sequence": 113,
+    "Nobs": 650
+  },
+  {
+    "item_code": "SS1804B",
+    "item_name": "Other condiments",
+    "display_level": 6,
+    "sort_sequence": 114,
+    "Nobs": 1164
+  },
+  {
+    "item_code": "SEFT05",
+    "item_name": "Baby food and formula",
+    "display_level": 5,
+    "sort_sequence": 115,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SEFT06",
+    "item_name": "Other miscellaneous foods",
+    "display_level": 5,
+    "sort_sequence": 116,
+    "Nobs": 590
+  },
+  {
+    "item_code": "SS18064",
+    "item_name": "Prepared salads",
+    "display_level": 6,
+    "sort_sequence": 117,
+    "Nobs": 460
+  },
+  {
+    "item_code": "SEFV",
+    "item_name": "Food away from home",
+    "display_level": 2,
+    "sort_sequence": 118,
+    "Nobs": 30599
+  },
+  {
+    "item_code": "SEFV01",
+    "item_name": "Full service meals and snacks",
+    "display_level": 3,
+    "sort_sequence": 119,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SEFV02",
+    "item_name": "Limited service meals and snacks",
+    "display_level": 3,
+    "sort_sequence": 120,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SEFV03",
+    "item_name": "Food at employee sites and schools",
+    "display_level": 3,
+    "sort_sequence": 121,
+    "Nobs": 744
+  },
+  {
+    "item_code": "SSFV031A",
+    "item_name": "Food at elementary and secondary schools",
+    "display_level": 3,
+    "sort_sequence": 122,
+    "Nobs": 458
+  },
+  {
+    "item_code": "SEFV04",
+    "item_name": "Food from vending machines and mobile vendors",
+    "display_level": 3,
+    "sort_sequence": 123,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SEFV05",
+    "item_name": "Other food away from home",
+    "display_level": 3,
+    "sort_sequence": 124,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SAF116",
+    "item_name": "Alcoholic beverages",
+    "display_level": 2,
+    "sort_sequence": 125,
+    "Nobs": 24651
+  },
+  {
+    "item_code": "SEFW",
+    "item_name": "Alcoholic beverages at home",
+    "display_level": 3,
+    "sort_sequence": 126,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SEFW01",
+    "item_name": "Beer, ale, and other malt beverages at home",
+    "display_level": 4,
+    "sort_sequence": 127,
+    "Nobs": 1547
+  },
+  {
+    "item_code": "SEFW02",
+    "item_name": "Distilled spirits at home",
+    "display_level": 4,
+    "sort_sequence": 128,
+    "Nobs": 1077
+  },
+  {
+    "item_code": "SS20021",
+    "item_name": "Whiskey at home",
+    "display_level": 5,
+    "sort_sequence": 129,
+    "Nobs": 1245
+  },
+  {
+    "item_code": "SS20022",
+    "item_name": "Distilled spirits, excluding whiskey, at home",
+    "display_level": 5,
+    "sort_sequence": 130,
+    "Nobs": 994
+  },
+  {
+    "item_code": "SEFW03",
+    "item_name": "Wine at home",
+    "display_level": 4,
+    "sort_sequence": 131,
+    "Nobs": 1240
+  },
+  {
+    "item_code": "SEFX",
+    "item_name": "Alcoholic beverages away from home",
+    "display_level": 3,
+    "sort_sequence": 132,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SS20051",
+    "item_name": "Beer, ale, and other malt beverages away from home",
+    "display_level": 4,
+    "sort_sequence": 133,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SS20052",
+    "item_name": "Wine away from home",
+    "display_level": 4,
+    "sort_sequence": 134,
+    "Nobs": 397
+  },
+  {
+    "item_code": "SS20053",
+    "item_name": "Distilled spirits away from home",
+    "display_level": 4,
+    "sort_sequence": 135,
+    "Nobs": 742
+  },
+  {
+    "item_code": "SAH",
+    "item_name": "Housing",
+    "display_level": 0,
+    "sort_sequence": 136,
+    "Nobs": 24650
+  },
+  {
+    "item_code": "SAH1",
+    "item_name": "Shelter",
+    "display_level": 1,
+    "sort_sequence": 137,
+    "Nobs": 31023
+  },
+  {
+    "item_code": "SEHA",
+    "item_name": "Rent of primary residence",
+    "display_level": 2,
+    "sort_sequence": 138,
+    "Nobs": 33780
+  },
+  {
+    "item_code": "SEHB",
+    "item_name": "Lodging away from home",
+    "display_level": 2,
+    "sort_sequence": 139,
+    "Nobs": 747
+  },
+  {
+    "item_code": "SEHB01",
+    "item_name": "Lodging while at school",
+    "display_level": 3,
+    "sort_sequence": 140,
+    "Nobs": 1109
+  },
+  {
+    "item_code": "SEHB02",
+    "item_name": "Other lodging away from home including hotels and motels",
+    "display_level": 3,
+    "sort_sequence": 141,
+    "Nobs": 1520
+  },
+  {
+    "item_code": "SEHC",
+    "item_name": "Owners' equivalent rent of residences",
+    "display_level": 2,
+    "sort_sequence": 142,
+    "Nobs": 25629
+  },
+  {
+    "item_code": "SEHC01",
+    "item_name": "Owners' equivalent rent of primary residence",
+    "display_level": 3,
+    "sort_sequence": 143,
+    "Nobs": 25629
+  },
+  {
+    "item_code": "SEHD",
+    "item_name": "Tenants' and household insurance",
+    "display_level": 2,
+    "sort_sequence": 144,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SAH2",
+    "item_name": "Fuels and utilities",
+    "display_level": 1,
+    "sort_sequence": 145,
+    "Nobs": 29786
+  },
+  {
+    "item_code": "SAH21",
+    "item_name": "Household energy",
+    "display_level": 2,
+    "sort_sequence": 146,
+    "Nobs": 28554
+  },
+  {
+    "item_code": "SEHE",
+    "item_name": "Fuel oil and other fuels",
+    "display_level": 3,
+    "sort_sequence": 147,
+    "Nobs": 2170
+  },
+  {
+    "item_code": "SEHE01",
+    "item_name": "Fuel oil",
+    "display_level": 4,
+    "sort_sequence": 148,
+    "Nobs": 2076
+  },
+  {
+    "item_code": "SEHE02",
+    "item_name": "Propane, kerosene, and firewood",
+    "display_level": 4,
+    "sort_sequence": 149,
+    "Nobs": 970
+  },
+  {
+    "item_code": "SEHF",
+    "item_name": "Energy services",
+    "display_level": 3,
+    "sort_sequence": 150,
+    "Nobs": 38354
+  },
+  {
+    "item_code": "SEHF01",
+    "item_name": "Electricity",
+    "display_level": 4,
+    "sort_sequence": 151,
+    "Nobs": 30277
+  },
+  {
+    "item_code": "SEHF02",
+    "item_name": "Utility (piped) gas service",
+    "display_level": 4,
+    "sort_sequence": 152,
+    "Nobs": 30018
+  },
+  {
+    "item_code": "SEHG",
+    "item_name": "Water and sewer and trash collection services",
+    "display_level": 2,
+    "sort_sequence": 153,
+    "Nobs": 747
+  },
+  {
+    "item_code": "SEHG01",
+    "item_name": "Water and sewerage maintenance",
+    "display_level": 3,
+    "sort_sequence": 154,
+    "Nobs": 1310
+  },
+  {
+    "item_code": "SEHG02",
+    "item_name": "Garbage and trash collection",
+    "display_level": 3,
+    "sort_sequence": 155,
+    "Nobs": 1096
+  },
+  {
+    "item_code": "SAH3",
+    "item_name": "Household furnishings and operations",
+    "display_level": 1,
+    "sort_sequence": 156,
+    "Nobs": 24625
+  },
+  {
+    "item_code": "SEHH",
+    "item_name": "Window and floor coverings and other linens",
+    "display_level": 2,
+    "sort_sequence": 157,
+    "Nobs": 734
+  },
+  {
+    "item_code": "SEHH01",
+    "item_name": "Floor coverings",
+    "display_level": 3,
+    "sort_sequence": 158,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SEHH02",
+    "item_name": "Window coverings",
+    "display_level": 3,
+    "sort_sequence": 159,
+    "Nobs": 686
+  },
+  {
+    "item_code": "SEHH03",
+    "item_name": "Other linens",
+    "display_level": 3,
+    "sort_sequence": 160,
+    "Nobs": 590
+  },
+  {
+    "item_code": "SEHJ",
+    "item_name": "Furniture and bedding",
+    "display_level": 2,
+    "sort_sequence": 161,
+    "Nobs": 1588
+  },
+  {
+    "item_code": "SEHJ01",
+    "item_name": "Bedroom furniture",
+    "display_level": 3,
+    "sort_sequence": 162,
+    "Nobs": 660
+  },
+  {
+    "item_code": "SEHJ02",
+    "item_name": "Living room, kitchen, and dining room furniture",
+    "display_level": 3,
+    "sort_sequence": 163,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SEHJ03",
+    "item_name": "Other furniture",
+    "display_level": 3,
+    "sort_sequence": 164,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SSHJ031",
+    "item_name": "Infants' furniture",
+    "display_level": 3,
+    "sort_sequence": 165,
+    "Nobs": 80
+  },
+  {
+    "item_code": "SEHK",
+    "item_name": "Appliances",
+    "display_level": 2,
+    "sort_sequence": 166,
+    "Nobs": 734
+  },
+  {
+    "item_code": "SEHK01",
+    "item_name": "Major appliances",
+    "display_level": 3,
+    "sort_sequence": 167,
+    "Nobs": 650
+  },
+  {
+    "item_code": "SS30021",
+    "item_name": "Laundry equipment",
+    "display_level": 4,
+    "sort_sequence": 168,
+    "Nobs": 910
+  },
+  {
+    "item_code": "SEHK02",
+    "item_name": "Other appliances",
+    "display_level": 3,
+    "sort_sequence": 169,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SEHL",
+    "item_name": "Other household equipment and furnishings",
+    "display_level": 2,
+    "sort_sequence": 170,
+    "Nobs": 734
+  },
+  {
+    "item_code": "SEHL01",
+    "item_name": "Clocks, lamps, and decorator items",
+    "display_level": 3,
+    "sort_sequence": 171,
+    "Nobs": 660
+  },
+  {
+    "item_code": "SEHL02",
+    "item_name": "Indoor plants and flowers",
+    "display_level": 3,
+    "sort_sequence": 172,
+    "Nobs": 889
+  },
+  {
+    "item_code": "SEHL03",
+    "item_name": "Dishes and flatware",
+    "display_level": 3,
+    "sort_sequence": 173,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SEHL04",
+    "item_name": "Nonelectric cookware and tableware",
+    "display_level": 3,
+    "sort_sequence": 174,
+    "Nobs": 686
+  },
+  {
+    "item_code": "SEHM",
+    "item_name": "Tools, hardware, outdoor equipment and supplies",
+    "display_level": 2,
+    "sort_sequence": 175,
+    "Nobs": 698
+  },
+  {
+    "item_code": "SEHM01",
+    "item_name": "Tools, hardware and supplies",
+    "display_level": 3,
+    "sort_sequence": 176,
+    "Nobs": 590
+  },
+  {
+    "item_code": "SEHM02",
+    "item_name": "Outdoor equipment and supplies",
+    "display_level": 3,
+    "sort_sequence": 177,
+    "Nobs": 722
+  },
+  {
+    "item_code": "SEHN",
+    "item_name": "Housekeeping supplies",
+    "display_level": 2,
+    "sort_sequence": 178,
+    "Nobs": 1562
+  },
+  {
+    "item_code": "SEHN01",
+    "item_name": "Household cleaning products",
+    "display_level": 3,
+    "sort_sequence": 179,
+    "Nobs": 602
+  },
+  {
+    "item_code": "SEHN02",
+    "item_name": "Household paper products",
+    "display_level": 3,
+    "sort_sequence": 180,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SEHN03",
+    "item_name": "Miscellaneous household products",
+    "display_level": 3,
+    "sort_sequence": 181,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SEHP",
+    "item_name": "Household operations",
+    "display_level": 2,
+    "sort_sequence": 182,
+    "Nobs": 351
+  },
+  {
+    "item_code": "SEHP01",
+    "item_name": "Domestic services",
+    "display_level": 3,
+    "sort_sequence": 183,
+    "Nobs": 354
+  },
+  {
+    "item_code": "SEHP02",
+    "item_name": "Gardening and lawncare services",
+    "display_level": 3,
+    "sort_sequence": 184,
+    "Nobs": 311
+  },
+  {
+    "item_code": "SEHP03",
+    "item_name": "Moving, storage, freight expense",
+    "display_level": 3,
+    "sort_sequence": 185,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SEHP04",
+    "item_name": "Repair of household items",
+    "display_level": 3,
+    "sort_sequence": 186,
+    "Nobs": 315
+  },
+  {
+    "item_code": "SAA",
+    "item_name": "Apparel",
+    "display_level": 0,
+    "sort_sequence": 187,
+    "Nobs": 29218
+  },
+  {
+    "item_code": "SAA1",
+    "item_name": "Men's and boys' apparel",
+    "display_level": 1,
+    "sort_sequence": 188,
+    "Nobs": 2074
+  },
+  {
+    "item_code": "SEAA",
+    "item_name": "Men's apparel",
+    "display_level": 2,
+    "sort_sequence": 189,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SEAA01",
+    "item_name": "Men's suits, sport coats, and outerwear",
+    "display_level": 3,
+    "sort_sequence": 190,
+    "Nobs": 1245
+  },
+  {
+    "item_code": "SEAA02",
+    "item_name": "Men's underwear, nightwear, swimwear and accessories",
+    "display_level": 3,
+    "sort_sequence": 191,
+    "Nobs": 1174
+  },
+  {
+    "item_code": "SEAA03",
+    "item_name": "Men's shirts and sweaters",
+    "display_level": 3,
+    "sort_sequence": 192,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SEAA04",
+    "item_name": "Men's pants and shorts",
+    "display_level": 3,
+    "sort_sequence": 193,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SEAB",
+    "item_name": "Boys' apparel",
+    "display_level": 2,
+    "sort_sequence": 194,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SAA2",
+    "item_name": "Women's and girls' apparel",
+    "display_level": 1,
+    "sort_sequence": 195,
+    "Nobs": 2074
+  },
+  {
+    "item_code": "SEAC",
+    "item_name": "Women's apparel",
+    "display_level": 2,
+    "sort_sequence": 196,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SEAC01",
+    "item_name": "Women's outerwear",
+    "display_level": 3,
+    "sort_sequence": 197,
+    "Nobs": 1426
+  },
+  {
+    "item_code": "SEAC02",
+    "item_name": "Women's dresses",
+    "display_level": 3,
+    "sort_sequence": 198,
+    "Nobs": 1685
+  },
+  {
+    "item_code": "SEAC03",
+    "item_name": "Women's suits and separates",
+    "display_level": 3,
+    "sort_sequence": 199,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SEAC04",
+    "item_name": "Women's underwear, nightwear, swimwear and accessories",
+    "display_level": 3,
+    "sort_sequence": 200,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SEAD",
+    "item_name": "Girls' apparel",
+    "display_level": 2,
+    "sort_sequence": 201,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SEAE",
+    "item_name": "Footwear",
+    "display_level": 1,
+    "sort_sequence": 202,
+    "Nobs": 2074
+  },
+  {
+    "item_code": "SEAE01",
+    "item_name": "Men's footwear",
+    "display_level": 2,
+    "sort_sequence": 203,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SEAE02",
+    "item_name": "Boys' and girls' footwear",
+    "display_level": 2,
+    "sort_sequence": 204,
+    "Nobs": 1114
+  },
+  {
+    "item_code": "SEAE03",
+    "item_name": "Women's footwear",
+    "display_level": 2,
+    "sort_sequence": 205,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SEAF",
+    "item_name": "Infants' and toddlers' apparel",
+    "display_level": 1,
+    "sort_sequence": 206,
+    "Nobs": 1393
+  },
+  {
+    "item_code": "SEAG",
+    "item_name": "Jewelry and watches",
+    "display_level": 1,
+    "sort_sequence": 207,
+    "Nobs": 973
+  },
+  {
+    "item_code": "SEAG01",
+    "item_name": "Watches",
+    "display_level": 2,
+    "sort_sequence": 208,
+    "Nobs": 949
+  },
+  {
+    "item_code": "SEAG02",
+    "item_name": "Jewelry",
+    "display_level": 2,
+    "sort_sequence": 209,
+    "Nobs": 973
+  },
+  {
+    "item_code": "SAT",
+    "item_name": "Transportation",
+    "display_level": 0,
+    "sort_sequence": 210,
+    "Nobs": 30011
+  },
+  {
+    "item_code": "SAT1",
+    "item_name": "Private transportation",
+    "display_level": 1,
+    "sort_sequence": 211,
+    "Nobs": 29781
+  },
+  {
+    "item_code": "SETA",
+    "item_name": "New and used motor vehicles",
+    "display_level": 2,
+    "sort_sequence": 212,
+    "Nobs": 8577
+  },
+  {
+    "item_code": "SETA01",
+    "item_name": "New vehicles",
+    "display_level": 3,
+    "sort_sequence": 213,
+    "Nobs": 11036
+  },
+  {
+    "item_code": "SS4501A",
+    "item_name": "New cars and trucks",
+    "display_level": 4,
+    "sort_sequence": 214,
+    "Nobs": 3328
+  },
+  {
+    "item_code": "SS45011",
+    "item_name": "New cars",
+    "display_level": 4,
+    "sort_sequence": 215,
+    "Nobs": 6495
+  },
+  {
+    "item_code": "SS45021",
+    "item_name": "New trucks",
+    "display_level": 4,
+    "sort_sequence": 216,
+    "Nobs": 1096
+  },
+  {
+    "item_code": "SS45031",
+    "item_name": "New motorcycles",
+    "display_level": 4,
+    "sort_sequence": 217,
+    "Nobs": 300
+  },
+  {
+    "item_code": "SETA02",
+    "item_name": "Used cars and trucks",
+    "display_level": 3,
+    "sort_sequence": 218,
+    "Nobs": 11363
+  },
+  {
+    "item_code": "SETA03",
+    "item_name": "Leased cars and trucks",
+    "display_level": 3,
+    "sort_sequence": 219,
+    "Nobs": 557
+  },
+  {
+    "item_code": "SETA04",
+    "item_name": "Car and truck rental",
+    "display_level": 3,
+    "sort_sequence": 220,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SETB",
+    "item_name": "Motor fuel",
+    "display_level": 2,
+    "sort_sequence": 221,
+    "Nobs": 29307
+  },
+  {
+    "item_code": "SETB01",
+    "item_name": "Gasoline (all types)",
+    "display_level": 3,
+    "sort_sequence": 222,
+    "Nobs": 29307
+  },
+  {
+    "item_code": "SS47014",
+    "item_name": "Gasoline, unleaded regular",
+    "display_level": 4,
+    "sort_sequence": 223,
+    "Nobs": 29882
+  },
+  {
+    "item_code": "SS47015",
+    "item_name": "Gasoline, unleaded midgrade",
+    "display_level": 4,
+    "sort_sequence": 224,
+    "Nobs": 20784
+  },
+  {
+    "item_code": "SS47016",
+    "item_name": "Gasoline, unleaded premium",
+    "display_level": 4,
+    "sort_sequence": 225,
+    "Nobs": 27432
+  },
+  {
+    "item_code": "SETB02",
+    "item_name": "Other motor fuels",
+    "display_level": 3,
+    "sort_sequence": 226,
+    "Nobs": 650
+  },
+  {
+    "item_code": "SETC",
+    "item_name": "Motor vehicle parts and equipment",
+    "display_level": 2,
+    "sort_sequence": 227,
+    "Nobs": 1090
+  },
+  {
+    "item_code": "SETC01",
+    "item_name": "Tires",
+    "display_level": 3,
+    "sort_sequence": 228,
+    "Nobs": 1308
+  },
+  {
+    "item_code": "SETC02",
+    "item_name": "Vehicle accessories other than tires",
+    "display_level": 3,
+    "sort_sequence": 229,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SS48021",
+    "item_name": "Vehicle parts and equipment other than tires",
+    "display_level": 4,
+    "sort_sequence": 230,
+    "Nobs": 660
+  },
+  {
+    "item_code": "SS47021",
+    "item_name": "Motor oil, coolant, and fluids",
+    "display_level": 4,
+    "sort_sequence": 231,
+    "Nobs": 659
+  },
+  {
+    "item_code": "SETD",
+    "item_name": "Motor vehicle maintenance and repair",
+    "display_level": 2,
+    "sort_sequence": 232,
+    "Nobs": 1671
+  },
+  {
+    "item_code": "SETD01",
+    "item_name": "Motor vehicle body work",
+    "display_level": 3,
+    "sort_sequence": 233,
+    "Nobs": 644
+  },
+  {
+    "item_code": "SETD02",
+    "item_name": "Motor vehicle maintenance and servicing",
+    "display_level": 3,
+    "sort_sequence": 234,
+    "Nobs": 660
+  },
+  {
+    "item_code": "SETD03",
+    "item_name": "Motor vehicle repair",
+    "display_level": 3,
+    "sort_sequence": 235,
+    "Nobs": 722
+  },
+  {
+    "item_code": "SETE",
+    "item_name": "Motor vehicle insurance",
+    "display_level": 2,
+    "sort_sequence": 236,
+    "Nobs": 3923
+  },
+  {
+    "item_code": "SETF",
+    "item_name": "Motor vehicle fees",
+    "display_level": 2,
+    "sort_sequence": 237,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SETF01",
+    "item_name": "State motor vehicle registration and license fees",
+    "display_level": 3,
+    "sort_sequence": 238,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SETF03",
+    "item_name": "Parking and other fees",
+    "display_level": 3,
+    "sort_sequence": 239,
+    "Nobs": 614
+  },
+  {
+    "item_code": "SS52051",
+    "item_name": "Parking fees and tolls",
+    "display_level": 4,
+    "sort_sequence": 240,
+    "Nobs": 590
+  },
+  {
+    "item_code": "SS62011",
+    "item_name": "Automobile service clubs",
+    "display_level": 4,
+    "sort_sequence": 241,
+    "Nobs": 566
+  },
+  {
+    "item_code": "SETG",
+    "item_name": "Public transportation",
+    "display_level": 1,
+    "sort_sequence": 242,
+    "Nobs": 1618
+  },
+  {
+    "item_code": "SETG01",
+    "item_name": "Airline fares",
+    "display_level": 2,
+    "sort_sequence": 243,
+    "Nobs": 1252
+  },
+  {
+    "item_code": "SETG02",
+    "item_name": "Other intercity transportation",
+    "display_level": 2,
+    "sort_sequence": 244,
+    "Nobs": 1113
+  },
+  {
+    "item_code": "SS53021",
+    "item_name": "Intercity bus fare",
+    "display_level": 3,
+    "sort_sequence": 245,
+    "Nobs": 118
+  },
+  {
+    "item_code": "SS53022",
+    "item_name": "Intercity train fare",
+    "display_level": 3,
+    "sort_sequence": 246,
+    "Nobs": 251
+  },
+  {
+    "item_code": "SS53023",
+    "item_name": "Ship fare",
+    "display_level": 3,
+    "sort_sequence": 247,
+    "Nobs": 698
+  },
+  {
+    "item_code": "SETG03",
+    "item_name": "Intracity transportation",
+    "display_level": 2,
+    "sort_sequence": 248,
+    "Nobs": 659
+  },
+  {
+    "item_code": "SS53031",
+    "item_name": "Intracity mass transit",
+    "display_level": 3,
+    "sort_sequence": 249,
+    "Nobs": 238
+  },
+  {
+    "item_code": "SAM",
+    "item_name": "Medical care",
+    "display_level": 0,
+    "sort_sequence": 250,
+    "Nobs": 29542
+  },
+  {
+    "item_code": "SAM1",
+    "item_name": "Medical care commodities",
+    "display_level": 1,
+    "sort_sequence": 251,
+    "Nobs": 6229
+  },
+  {
+    "item_code": "SEMF",
+    "item_name": "Medicinal drugs",
+    "display_level": 2,
+    "sort_sequence": 252,
+    "Nobs": 434
+  },
+  {
+    "item_code": "SEMF01",
+    "item_name": "Prescription drugs",
+    "display_level": 3,
+    "sort_sequence": 253,
+    "Nobs": 1590
+  },
+  {
+    "item_code": "SEMF02",
+    "item_name": "Nonprescription drugs",
+    "display_level": 3,
+    "sort_sequence": 254,
+    "Nobs": 434
+  },
+  {
+    "item_code": "SEMG",
+    "item_name": "Medical equipment and supplies",
+    "display_level": 2,
+    "sort_sequence": 255,
+    "Nobs": 244
+  },
+  {
+    "item_code": "SAM2",
+    "item_name": "Medical care services",
+    "display_level": 1,
+    "sort_sequence": 256,
+    "Nobs": 6499
+  },
+  {
+    "item_code": "SEMC",
+    "item_name": "Professional services",
+    "display_level": 2,
+    "sort_sequence": 257,
+    "Nobs": 5963
+  },
+  {
+    "item_code": "SEMC01",
+    "item_name": "Physicians' services",
+    "display_level": 3,
+    "sort_sequence": 258,
+    "Nobs": 1458
+  },
+  {
+    "item_code": "SEMC02",
+    "item_name": "Dental services",
+    "display_level": 3,
+    "sort_sequence": 259,
+    "Nobs": 1278
+  },
+  {
+    "item_code": "SEMC03",
+    "item_name": "Eyeglasses and eye care",
+    "display_level": 3,
+    "sort_sequence": 260,
+    "Nobs": 889
+  },
+  {
+    "item_code": "SEMC04",
+    "item_name": "Services by other medical professionals",
+    "display_level": 3,
+    "sort_sequence": 261,
+    "Nobs": 971
+  },
+  {
+    "item_code": "SEMD",
+    "item_name": "Hospital and related services",
+    "display_level": 2,
+    "sort_sequence": 262,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SEMD01",
+    "item_name": "Hospital services",
+    "display_level": 3,
+    "sort_sequence": 263,
+    "Nobs": 767
+  },
+  {
+    "item_code": "SS5702",
+    "item_name": "Inpatient hospital services",
+    "display_level": 4,
+    "sort_sequence": 264,
+    "Nobs": 741
+  },
+  {
+    "item_code": "SS5703",
+    "item_name": "Outpatient hospital services",
+    "display_level": 4,
+    "sort_sequence": 265,
+    "Nobs": 1017
+  },
+  {
+    "item_code": "SEMD02",
+    "item_name": "Nursing homes and adult day services",
+    "display_level": 3,
+    "sort_sequence": 266,
+    "Nobs": 771
+  },
+  {
+    "item_code": "SEMD03",
+    "item_name": "Home health care",
+    "display_level": 3,
+    "sort_sequence": 267,
+    "Nobs": 293
+  },
+  {
+    "item_code": "SEME",
+    "item_name": "Health insurance",
+    "display_level": 2,
+    "sort_sequence": 268,
+    "Nobs": 296
+  },
+  {
+    "item_code": "SAR",
+    "item_name": "Recreation",
+    "display_level": 0,
+    "sort_sequence": 269,
+    "Nobs": 16288
+  },
+  {
+    "item_code": "SERA",
+    "item_name": "Video and audio",
+    "display_level": 1,
+    "sort_sequence": 270,
+    "Nobs": 873
+  },
+  {
+    "item_code": "SERA01",
+    "item_name": "Televisions",
+    "display_level": 2,
+    "sort_sequence": 271,
+    "Nobs": 1249
+  },
+  {
+    "item_code": "SERA02",
+    "item_name": "Cable, satellite, and live streaming television service",
+    "display_level": 2,
+    "sort_sequence": 272,
+    "Nobs": 1000
+  },
+  {
+    "item_code": "SERA03",
+    "item_name": "Other video equipment",
+    "display_level": 2,
+    "sort_sequence": 273,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SERA04",
+    "item_name": "Purchase, subscription, and rental of video",
+    "display_level": 2,
+    "sort_sequence": 274,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SS31022",
+    "item_name": "Video discs and other media",
+    "display_level": 3,
+    "sort_sequence": 275,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SS62055",
+    "item_name": "Subscription and rental of video and video games",
+    "display_level": 3,
+    "sort_sequence": 276,
+    "Nobs": 800
+  },
+  {
+    "item_code": "SERA05",
+    "item_name": "Audio equipment",
+    "display_level": 2,
+    "sort_sequence": 277,
+    "Nobs": 874
+  },
+  {
+    "item_code": "SERA06",
+    "item_name": "Recorded music and music subscriptions",
+    "display_level": 2,
+    "sort_sequence": 278,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SERB",
+    "item_name": "Pets, pet products and services",
+    "display_level": 1,
+    "sort_sequence": 279,
+    "Nobs": 734
+  },
+  {
+    "item_code": "SERB01",
+    "item_name": "Pets and pet products",
+    "display_level": 2,
+    "sort_sequence": 280,
+    "Nobs": 970
+  },
+  {
+    "item_code": "SS61031",
+    "item_name": "Pet food and treats",
+    "display_level": 3,
+    "sort_sequence": 281,
+    "Nobs": 1396
+  },
+  {
+    "item_code": "SS61032",
+    "item_name": "Purchase of pets, pet supplies, accessories",
+    "display_level": 3,
+    "sort_sequence": 282,
+    "Nobs": 1396
+  },
+  {
+    "item_code": "SERB02",
+    "item_name": "Pet services including veterinary",
+    "display_level": 2,
+    "sort_sequence": 283,
+    "Nobs": 734
+  },
+  {
+    "item_code": "SS62053",
+    "item_name": "Pet services",
+    "display_level": 3,
+    "sort_sequence": 284,
+    "Nobs": 1488
+  },
+  {
+    "item_code": "SS62054",
+    "item_name": "Veterinarian services",
+    "display_level": 3,
+    "sort_sequence": 285,
+    "Nobs": 1444
+  },
+  {
+    "item_code": "SERC",
+    "item_name": "Sporting goods",
+    "display_level": 1,
+    "sort_sequence": 286,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SERC01",
+    "item_name": "Sports vehicles including bicycles",
+    "display_level": 2,
+    "sort_sequence": 287,
+    "Nobs": 1017
+  },
+  {
+    "item_code": "SERC02",
+    "item_name": "Sports equipment",
+    "display_level": 2,
+    "sort_sequence": 288,
+    "Nobs": 885
+  },
+  {
+    "item_code": "SERD",
+    "item_name": "Photography",
+    "display_level": 1,
+    "sort_sequence": 289,
+    "Nobs": 662
+  },
+  {
+    "item_code": "SERD01",
+    "item_name": "Photographic equipment and supplies",
+    "display_level": 2,
+    "sort_sequence": 290,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SS61021",
+    "item_name": "Film and photographic supplies",
+    "display_level": 3,
+    "sort_sequence": 291,
+    "Nobs": 458
+  },
+  {
+    "item_code": "SS61023",
+    "item_name": "Photographic equipment",
+    "display_level": 3,
+    "sort_sequence": 292,
+    "Nobs": 1348
+  },
+  {
+    "item_code": "SERD02",
+    "item_name": "Photographers and photo processing",
+    "display_level": 2,
+    "sort_sequence": 293,
+    "Nobs": 396
+  },
+  {
+    "item_code": "SS62051",
+    "item_name": "Photographer fees",
+    "display_level": 3,
+    "sort_sequence": 294,
+    "Nobs": 556
+  },
+  {
+    "item_code": "SS62052",
+    "item_name": "Photo Processing",
+    "display_level": 3,
+    "sort_sequence": 295,
+    "Nobs": 614
+  },
+  {
+    "item_code": "SERE",
+    "item_name": "Other recreational goods",
+    "display_level": 1,
+    "sort_sequence": 296,
+    "Nobs": 747
+  },
+  {
+    "item_code": "SERE01",
+    "item_name": "Toys",
+    "display_level": 2,
+    "sort_sequence": 297,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SS61011",
+    "item_name": "Toys, games, hobbies and playground equipment",
+    "display_level": 3,
+    "sort_sequence": 298,
+    "Nobs": 1252
+  },
+  {
+    "item_code": "SS31023",
+    "item_name": "Video game hardware, software and accessories",
+    "display_level": 3,
+    "sort_sequence": 299,
+    "Nobs": 2
+  },
+  {
+    "item_code": "SERE02",
+    "item_name": "Sewing machines, fabric and supplies",
+    "display_level": 2,
+    "sort_sequence": 300,
+    "Nobs": 686
+  },
+  {
+    "item_code": "SERE03",
+    "item_name": "Music instruments and accessories",
+    "display_level": 2,
+    "sort_sequence": 301,
+    "Nobs": 674
+  },
+  {
+    "item_code": "SERF",
+    "item_name": "Other recreation services",
+    "display_level": 1,
+    "sort_sequence": 302,
+    "Nobs": 747
+  },
+  {
+    "item_code": "SERF01",
+    "item_name": "Club membership for shopping clubs, fraternal, or other organizations, or participant sports fees",
+    "display_level": 2,
+    "sort_sequence": 303,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SERF02",
+    "item_name": "Admissions",
+    "display_level": 2,
+    "sort_sequence": 304,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SS62031",
+    "item_name": "Admission to movies, theaters, and concerts",
+    "display_level": 3,
+    "sort_sequence": 305,
+    "Nobs": 1468
+  },
+  {
+    "item_code": "SS62032",
+    "item_name": "Admission to sporting events",
+    "display_level": 3,
+    "sort_sequence": 306,
+    "Nobs": 1434
+  },
+  {
+    "item_code": "SERF03",
+    "item_name": "Fees for lessons or instructions",
+    "display_level": 2,
+    "sort_sequence": 307,
+    "Nobs": 993
+  },
+  {
+    "item_code": "SERG",
+    "item_name": "Recreational reading materials",
+    "display_level": 1,
+    "sort_sequence": 308,
+    "Nobs": 1114
+  },
+  {
+    "item_code": "SERG01",
+    "item_name": "Newspapers and magazines",
+    "display_level": 2,
+    "sort_sequence": 309,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SERG02",
+    "item_name": "Recreational books",
+    "display_level": 2,
+    "sort_sequence": 310,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SAE",
+    "item_name": "Education and communication",
+    "display_level": 0,
+    "sort_sequence": 311,
+    "Nobs": 16278
+  },
+  {
+    "item_code": "SAE1",
+    "item_name": "Education",
+    "display_level": 1,
+    "sort_sequence": 312,
+    "Nobs": 885
+  },
+  {
+    "item_code": "SEEA",
+    "item_name": "Educational books and supplies",
+    "display_level": 2,
+    "sort_sequence": 313,
+    "Nobs": 1506
+  },
+  {
+    "item_code": "SSEA011",
+    "item_name": "College textbooks",
+    "display_level": 3,
+    "sort_sequence": 314,
+    "Nobs": 348
+  },
+  {
+    "item_code": "SEEB",
+    "item_name": "Tuition, other school fees, and childcare",
+    "display_level": 2,
+    "sort_sequence": 315,
+    "Nobs": 6570
+  },
+  {
+    "item_code": "SEEB01",
+    "item_name": "College tuition and fees",
+    "display_level": 3,
+    "sort_sequence": 316,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SEEB02",
+    "item_name": "Elementary and high school tuition and fees",
+    "display_level": 3,
+    "sort_sequence": 317,
+    "Nobs": 1246
+  },
+  {
+    "item_code": "SEEB03",
+    "item_name": "Day care and preschool",
+    "display_level": 3,
+    "sort_sequence": 318,
+    "Nobs": 921
+  },
+  {
+    "item_code": "SEEB04",
+    "item_name": "Technical and vocational school tuition and fixed fees",
+    "display_level": 3,
+    "sort_sequence": 319,
+    "Nobs": 734
+  },
+  {
+    "item_code": "SAE2",
+    "item_name": "Communication",
+    "display_level": 1,
+    "sort_sequence": 320,
+    "Nobs": 825
+  },
+  {
+    "item_code": "SEEC",
+    "item_name": "Postage and delivery services",
+    "display_level": 2,
+    "sort_sequence": 321,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SEEC01",
+    "item_name": "Postage",
+    "display_level": 3,
+    "sort_sequence": 322,
+    "Nobs": 1132
+  },
+  {
+    "item_code": "SEEC02",
+    "item_name": "Delivery services",
+    "display_level": 3,
+    "sort_sequence": 323,
+    "Nobs": 744
+  },
+  {
+    "item_code": "SAE21",
+    "item_name": "Information and information processing",
+    "display_level": 2,
+    "sort_sequence": 324,
+    "Nobs": 729
+  },
+  {
+    "item_code": "SEED",
+    "item_name": "Telephone services",
+    "display_level": 3,
+    "sort_sequence": 325,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SEED03",
+    "item_name": "Wireless telephone services",
+    "display_level": 4,
+    "sort_sequence": 326,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SEED04",
+    "item_name": "Residential telephone services",
+    "display_level": 4,
+    "sort_sequence": 327,
+    "Nobs": 244
+  },
+  {
+    "item_code": "SS27051",
+    "item_name": "Land-line interstate toll calls",
+    "display_level": 5,
+    "sort_sequence": 328,
+    "Nobs": 417
+  },
+  {
+    "item_code": "SS27061",
+    "item_name": "Land-line intrastate toll calls",
+    "display_level": 5,
+    "sort_sequence": 329,
+    "Nobs": 417
+  },
+  {
+    "item_code": "SEEE",
+    "item_name": "Information technology, hardware and services",
+    "display_level": 2,
+    "sort_sequence": 330,
+    "Nobs": 767
+  },
+  {
+    "item_code": "SEEE01",
+    "item_name": "Computers, peripherals, and smart home assistants",
+    "display_level": 3,
+    "sort_sequence": 331,
+    "Nobs": 662
+  },
+  {
+    "item_code": "SEEE02",
+    "item_name": "Computer software and accessories",
+    "display_level": 3,
+    "sort_sequence": 332,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SEEE03",
+    "item_name": "Internet services and electronic information providers",
+    "display_level": 3,
+    "sort_sequence": 333,
+    "Nobs": 602
+  },
+  {
+    "item_code": "SEEE04",
+    "item_name": "Telephone hardware, calculators, and other consumer information items",
+    "display_level": 3,
+    "sort_sequence": 334,
+    "Nobs": 590
+  },
+  {
+    "item_code": "SSEE041",
+    "item_name": "Smartphones",
+    "display_level": 4,
+    "sort_sequence": 335,
+    "Nobs": 107
+  },
+  {
+    "item_code": "SAG",
+    "item_name": "Other goods and services",
+    "display_level": 0,
+    "sort_sequence": 336,
+    "Nobs": 24612
+  },
+  {
+    "item_code": "SEGA",
+    "item_name": "Tobacco and smoking products",
+    "display_level": 1,
+    "sort_sequence": 337,
+    "Nobs": 1445
+  },
+  {
+    "item_code": "SEGA01",
+    "item_name": "Cigarettes",
+    "display_level": 2,
+    "sort_sequence": 338,
+    "Nobs": 602
+  },
+  {
+    "item_code": "SEGA02",
+    "item_name": "Tobacco products other than cigarettes",
+    "display_level": 2,
+    "sort_sequence": 339,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SAG1",
+    "item_name": "Personal care",
+    "display_level": 1,
+    "sort_sequence": 340,
+    "Nobs": 1450
+  },
+  {
+    "item_code": "SEGB",
+    "item_name": "Personal care products",
+    "display_level": 2,
+    "sort_sequence": 341,
+    "Nobs": 1099
+  },
+  {
+    "item_code": "SEGB01",
+    "item_name": "Hair, dental, shaving, and miscellaneous personal care products",
+    "display_level": 3,
+    "sort_sequence": 342,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SEGB02",
+    "item_name": "Cosmetics, perfume, bath, nail preparations and implements",
+    "display_level": 3,
+    "sort_sequence": 343,
+    "Nobs": 660
+  },
+  {
+    "item_code": "SEGC",
+    "item_name": "Personal care services",
+    "display_level": 2,
+    "sort_sequence": 344,
+    "Nobs": 869
+  },
+  {
+    "item_code": "SEGC01",
+    "item_name": "Haircuts and other personal care services",
+    "display_level": 3,
+    "sort_sequence": 345,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SEGD",
+    "item_name": "Miscellaneous personal services",
+    "display_level": 2,
+    "sort_sequence": 346,
+    "Nobs": 1102
+  },
+  {
+    "item_code": "SEGD01",
+    "item_name": "Legal services",
+    "display_level": 3,
+    "sort_sequence": 347,
+    "Nobs": 766
+  },
+  {
+    "item_code": "SEGD02",
+    "item_name": "Funeral expenses",
+    "display_level": 3,
+    "sort_sequence": 348,
+    "Nobs": 1009
+  },
+  {
+    "item_code": "SEGD03",
+    "item_name": "Laundry and dry cleaning services",
+    "display_level": 3,
+    "sort_sequence": 349,
+    "Nobs": 674
+  },
+  {
+    "item_code": "SEGD04",
+    "item_name": "Apparel services other than laundry and dry cleaning",
+    "display_level": 3,
+    "sort_sequence": 350,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SEGD05",
+    "item_name": "Financial services",
+    "display_level": 3,
+    "sort_sequence": 351,
+    "Nobs": 877
+  },
+  {
+    "item_code": "SS68021",
+    "item_name": "Checking account and other bank services",
+    "display_level": 4,
+    "sort_sequence": 352,
+    "Nobs": 400
+  },
+  {
+    "item_code": "SS68023",
+    "item_name": "Tax return preparation and other accounting fees",
+    "display_level": 4,
+    "sort_sequence": 353,
+    "Nobs": 726
+  },
+  {
+    "item_code": "SEGE",
+    "item_name": "Miscellaneous personal goods",
+    "display_level": 2,
+    "sort_sequence": 354,
+    "Nobs": 746
+  },
+  {
+    "item_code": "SS33032",
+    "item_name": "Stationery, stationery supplies, gift wrap",
+    "display_level": 3,
+    "sort_sequence": 355,
+    "Nobs": 1066
+  },
+  {
+    "item_code": "SSGE013",
+    "item_name": "Infants' equipment",
+    "display_level": 3,
+    "sort_sequence": 356,
+    "Nobs": 184
+  },
+  {
+    "item_code": "SA0L5",
+    "item_name": "All items less medical care",
+    "display_level": 1,
+    "sort_sequence": 357,
+    "Nobs": 26752
+  },
+  {
+    "item_code": "SA0LE",
+    "item_name": "All items less energy",
+    "display_level": 1,
+    "sort_sequence": 358,
+    "Nobs": 24909
+  },
+  {
+    "item_code": "SA0L1",
+    "item_name": "All items less food",
+    "display_level": 1,
+    "sort_sequence": 359,
+    "Nobs": 6729
+  },
+  {
+    "item_code": "SA0L1E",
+    "item_name": "All items less food and energy",
+    "display_level": 1,
+    "sort_sequence": 360,
+    "Nobs": 23844
+  },
+  {
+    "item_code": "SA0L2",
+    "item_name": "All items less shelter",
+    "display_level": 1,
+    "sort_sequence": 361,
+    "Nobs": 25620
+  },
+  {
+    "item_code": "SA0L12",
+    "item_name": "All items less food and shelter",
+    "display_level": 1,
+    "sort_sequence": 362,
+    "Nobs": 1520
+  },
+  {
+    "item_code": "SA0L12E",
+    "item_name": "All items less food, shelter, and energy",
+    "display_level": 1,
+    "sort_sequence": 363,
+    "Nobs": 1520
+  },
+  {
+    "item_code": "SA0L12E4",
+    "item_name": "All items less food, shelter, energy, and used cars and trucks",
+    "display_level": 1,
+    "sort_sequence": 364,
+    "Nobs": 1520
+  },
+  {
+    "item_code": "SA311",
+    "item_name": "Apparel less footwear",
+    "display_level": 1,
+    "sort_sequence": 365,
+    "Nobs": 2020
+  },
+  {
+    "item_code": "SAC",
+    "item_name": "Commodities",
+    "display_level": 1,
+    "sort_sequence": 366,
+    "Nobs": 26868
+  },
+  {
+    "item_code": "SACL1",
+    "item_name": "Commodities less food",
+    "display_level": 1,
+    "sort_sequence": 367,
+    "Nobs": 26868
+  },
+  {
+    "item_code": "SACL11",
+    "item_name": "Commodities less food and beverages",
+    "display_level": 1,
+    "sort_sequence": 368,
+    "Nobs": 25025
+  },
+  {
+    "item_code": "SACL1E",
+    "item_name": "Commodities less food and energy commodities",
+    "display_level": 1,
+    "sort_sequence": 369,
+    "Nobs": 6369
+  },
+  {
+    "item_code": "SACL1E4",
+    "item_name": "Commodities less food, energy, and used cars and trucks",
+    "display_level": 1,
+    "sort_sequence": 370,
+    "Nobs": 1520
+  },
+  {
+    "item_code": "SAN1D",
+    "item_name": "Domestically produced farm food",
+    "display_level": 1,
+    "sort_sequence": 371,
+    "Nobs": 1301
+  },
+  {
+    "item_code": "SAD",
+    "item_name": "Durables",
+    "display_level": 1,
+    "sort_sequence": 372,
+    "Nobs": 26856
+  },
+  {
+    "item_code": "SAEC",
+    "item_name": "Education and communication commodities",
+    "display_level": 1,
+    "sort_sequence": 373,
+    "Nobs": 9830
+  },
+  {
+    "item_code": "SAES",
+    "item_name": "Education and communication services",
+    "display_level": 1,
+    "sort_sequence": 374,
+    "Nobs": 9826
+  },
+  {
+    "item_code": "SA0E",
+    "item_name": "Energy",
+    "display_level": 1,
+    "sort_sequence": 375,
+    "Nobs": 29915
+  },
+  {
+    "item_code": "SACE",
+    "item_name": "Energy commodities",
+    "display_level": 1,
+    "sort_sequence": 376,
+    "Nobs": 6635
+  },
+  {
+    "item_code": "SAH31",
+    "item_name": "Household furnishings and supplies",
+    "display_level": 1,
+    "sort_sequence": 377,
+    "Nobs": 9845
+  },
+  {
+    "item_code": "SEEEC",
+    "item_name": "Information technology commodities",
+    "display_level": 1,
+    "sort_sequence": 378,
+    "Nobs": 446
+  },
+  {
+    "item_code": "SAN",
+    "item_name": "Nondurables",
+    "display_level": 1,
+    "sort_sequence": 379,
+    "Nobs": 26870
+  },
+  {
+    "item_code": "SANL1",
+    "item_name": "Nondurables less food",
+    "display_level": 1,
+    "sort_sequence": 380,
+    "Nobs": 26476
+  },
+  {
+    "item_code": "SANL13",
+    "item_name": "Nondurables less food and apparel",
+    "display_level": 1,
+    "sort_sequence": 381,
+    "Nobs": 6079
+  },
+  {
+    "item_code": "SANL11",
+    "item_name": "Nondurables less food and beverages",
+    "display_level": 1,
+    "sort_sequence": 382,
+    "Nobs": 24761
+  },
+  {
+    "item_code": "SANL113",
+    "item_name": "Nondurables less food, beverages, and apparel",
+    "display_level": 1,
+    "sort_sequence": 383,
+    "Nobs": 5831
+  },
+  {
+    "item_code": "SAGC",
+    "item_name": "Other goods",
+    "display_level": 1,
+    "sort_sequence": 384,
+    "Nobs": 9831
+  },
+  {
+    "item_code": "SAGS",
+    "item_name": "Other personal services",
+    "display_level": 1,
+    "sort_sequence": 385,
+    "Nobs": 9407
+  },
+  {
+    "item_code": "SAS367",
+    "item_name": "Other services",
+    "display_level": 1,
+    "sort_sequence": 386,
+    "Nobs": 6119
+  },
+  {
+    "item_code": "SARC",
+    "item_name": "Recreation commodities",
+    "display_level": 1,
+    "sort_sequence": 387,
+    "Nobs": 2207
+  },
+  {
+    "item_code": "SARS",
+    "item_name": "Recreation services",
+    "display_level": 1,
+    "sort_sequence": 388,
+    "Nobs": 2207
+  },
+  {
+    "item_code": "SAS2RS",
+    "item_name": "Rent of shelter",
+    "display_level": 1,
+    "sort_sequence": 389,
+    "Nobs": 5461
+  },
+  {
+    "item_code": "SAS",
+    "item_name": "Services",
+    "display_level": 1,
+    "sort_sequence": 390,
+    "Nobs": 26872
+  },
+  {
+    "item_code": "SASLE",
+    "item_name": "Services less energy services",
+    "display_level": 1,
+    "sort_sequence": 391,
+    "Nobs": 6249
+  },
+  {
+    "item_code": "SASL5",
+    "item_name": "Services less medical care services",
+    "display_level": 1,
+    "sort_sequence": 392,
+    "Nobs": 26329
+  },
+  {
+    "item_code": "SASL2RS",
+    "item_name": "Services less rent of shelter",
+    "display_level": 1,
+    "sort_sequence": 393,
+    "Nobs": 22752
+  },
+  {
+    "item_code": "SATCLTB",
+    "item_name": "Transportation commodities less motor fuel",
+    "display_level": 1,
+    "sort_sequence": 394,
+    "Nobs": 9771
+  },
+  {
+    "item_code": "SAS4",
+    "item_name": "Transportation services",
+    "display_level": 1,
+    "sort_sequence": 395,
+    "Nobs": 6496
+  },
+  {
+    "item_code": "SAS24",
+    "item_name": "Utilities and public transportation",
+    "display_level": 1,
+    "sort_sequence": 396,
+    "Nobs": 1770
+  },
+  {
+    "item_code": "SERAC",
+    "item_name": "Video and audio products",
+    "display_level": 1,
+    "sort_sequence": 397,
+    "Nobs": 446
+  },
+  {
+    "item_code": "SERAS",
+    "item_name": "Video and audio services",
+    "display_level": 1,
+    "sort_sequence": 398,
+    "Nobs": 446
+  },
+  {
+    "item_code": "SA0R",
+    "item_name": "Purchasing power of the consumer dollar",
+    "display_level": 0,
+    "sort_sequence": 399,
+    "Nobs": 1479
+  },
+  {
+    "item_code": "AA0R",
+    "item_name": "Purchasing power of the consumer dollar - old base",
+    "display_level": 0,
+    "sort_sequence": 400,
+    "Nobs": 1479
+  }
+]

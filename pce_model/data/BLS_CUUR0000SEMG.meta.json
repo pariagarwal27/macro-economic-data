@@ -1,0 +1,10 @@
+{
+  "series_title": "Medical equipment and supplies in U.S. city average, all urban consumers, not seasonally adjusted",
+  "series_id": "CUUR0000SEMG",
+  "seasonality": "Not Seasonally Adjusted",
+  "survey_name": "Consumer Price Index for All Urban Consumers (CPI-U)",
+  "survey_abbreviation": "CU",
+  "measure_data_type": "Medical equipment and supplies",
+  "area": "U.S. city average",
+  "item": "Medical equipment and supplies"
+}

@@ -18,6 +18,7 @@ import { stableDetailNodes } from "@/lib/detail-drawer-nodes";
 import { retailPublishedPoints } from "@/lib/uk-retail";
 import { UkRetailPublishedReadings } from './UkRetailPublishedReadings';
 import { priceStudioSpecs, ppiComparisonSpecs, inflationPlotSpecs } from './inflation-view-specs';
+import { PceForecastRow } from './PceForecastRow';
 import { CalendarDays, ChevronDown, ChevronRight, X } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -42,6 +43,7 @@ import { mergeClaimsChartData } from "@/lib/claims-chart";
 import { selectComponentMiniSeries } from "@/lib/component-mini-series";
 import { ExpectationComparisonChart } from "@/components/ExpectationComparisonChart";
 import { InflationReleaseCard as InflationContributions } from "@/components/InflationReleaseCard";
+import { PpiReleaseCard } from "@/components/PpiReleaseCard";
 import { PpiDrivers } from "@/components/PpiDrivers";
 import { PceReleaseCard as PceDrivers } from "@/components/PceReleaseCard";
 import { RetailReleaseCard as RetailDrivers } from "@/components/RetailReleaseCard";
@@ -304,7 +306,7 @@ function ThreeMonthHistoryChart({ metric, comparisonMetric, yoyMetric, compariso
   const comparisonLabel = comparisonMetric?.meta.id === "us-retail-sales-control-group" ? "Retail Sales Control Group" : ["ea-retail-sales-ex-fuel", "uk-retail-sales-ex-fuel"].includes(comparisonMetric?.meta.id ?? "") ? "Retail Sales ex Fuel" : comparisonMetric?.meta.shortName || comparisonMetric?.meta.name || "Comparison";
   const trendLabel = metric.threeMonth?.label ?? "3-month average";
   const frequency = metric.threeMonth?.frequency ?? metric.meta.frequency;
-  const legend = [{ label: `${primaryLabel} · YoY`, color: "var(--country-series)", dotted: false }, { label: `${primaryLabel} · ${trendLabel}`, color: "var(--country-series)", dotted: true }, ...(comparisonMetric ? [{ label: `${comparisonLabel} · YoY`, color: "#126b55", dotted: false }, { label: `${comparisonLabel} · ${trendLabel}`, color: "#126b55", dotted: true }] : [])];
+  const legend = [{ label: `${primaryLabel} · YoY`, color: "var(--country-series)", dotted: false }, { label: `${primaryLabel} · ${trendLabel}`, color: "var(--country-series)", dotted: true }, ...(comparisonMetric ? [{ label: `${comparisonLabel} · YoY`, color: "#b77935", dotted: false }, { label: `${comparisonLabel} · ${trendLabel}`, color: "#b77935", dotted: true }] : [])];
   return <div style={{ width: "100%", minHeight: 0, display: "grid", gridTemplateRows: "auto minmax(0, 1fr)" }}>
     <div aria-label="Chart series" style={{ display: "flex", justifyContent: "flex-end", flexWrap: "wrap", gap: "6px 16px", color: "var(--muted)", fontSize: 11, padding: "2px 4px 6px" }}>{legend.map(item => <span key={item.label} style={{ display: "inline-flex", alignItems: "center", gap: 6 }}><i aria-hidden="true" style={{ display: "inline-block", width: 18, borderTop: `2px ${item.dotted ? "dotted" : "solid"} ${item.color}` }} />{item.label}</span>)}</div>
     <HistoryChartViewport dates={data.map(point => point.date)} frequency={frequency} height={height - 28} label={`${primaryLabel} YoY and ${trendLabel}`}>
@@ -326,12 +328,12 @@ function ThreeMonthHistoryChart({ metric, comparisonMetric, yoyMetric, compariso
             if (!point) return null;
             return <RetailSalesTooltip date={formatChartDate(String(label), frequency, true)} formatValue={formatValue}
               columns={[{ key: "yoy", label: "YoY" }, { key: "trend", label: trendLabel }]}
-              readings={[{ name: primaryLabel, color: "var(--country-series)", yoy: point.primaryYoy, trend: point.primaryTrend }, ...(comparisonMetric ? [{ name: comparisonLabel, color: "#126b55", yoy: point.comparisonYoy, trend: point.comparisonTrend }] : [])]} />;
+              readings={[{ name: primaryLabel, color: "var(--country-series)", yoy: point.primaryYoy, trend: point.primaryTrend }, ...(comparisonMetric ? [{ name: comparisonLabel, color: "#b77935", yoy: point.comparisonYoy, trend: point.comparisonTrend }] : [])]} />;
           }} />
           <Line yAxisId="main" dataKey="primaryYoy" name={`${primaryLabel} · YoY`} type="monotone" stroke="var(--country-series)" strokeWidth={2.5} dot={{ r: 3, fill: "var(--country-series)", strokeWidth: 0 }} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />
           <Line yAxisId={separateTrendAxis ? "trend" : "main"} dataKey="primaryTrend" name={`${primaryLabel} · ${trendLabel}`} type="monotone" stroke="var(--country-series)" strokeWidth={2.5} strokeDasharray="2 5" dot={false} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />
-          {comparisonMetric && <Line yAxisId="main" dataKey="comparisonYoy" name={`${comparisonLabel} · YoY`} type="monotone" stroke="#126b55" strokeWidth={2.5} dot={{ r: 3, fill: "#126b55", strokeWidth: 0 }} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />}
-          {comparisonMetric && <Line yAxisId={separateTrendAxis ? "trend" : "main"} dataKey="comparisonTrend" name={`${comparisonLabel} · ${trendLabel}`} type="monotone" stroke="#126b55" strokeWidth={2.5} strokeDasharray="2 5" dot={false} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />}
+          {comparisonMetric && <Line yAxisId="main" dataKey="comparisonYoy" name={`${comparisonLabel} · YoY`} type="monotone" stroke="#b77935" strokeWidth={2.5} dot={{ r: 3, fill: "#b77935", strokeWidth: 0 }} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />}
+          {comparisonMetric && <Line yAxisId={separateTrendAxis ? "trend" : "main"} dataKey="comparisonTrend" name={`${comparisonLabel} · ${trendLabel}`} type="monotone" stroke="#b77935" strokeWidth={2.5} strokeDasharray="2 5" dot={false} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />}
         </LineChart></ResponsiveContainer>;
       }}
     </HistoryChartViewport>
@@ -357,7 +359,7 @@ function UkWageComparisonChart({ allMetrics, height }: { allMetrics: Record<stri
   const min = values.length ? Math.min(...values) : 0;
   const max = values.length ? Math.max(...values) : 1;
   return <section aria-label="UK Regular Pay and Total Pay comparison" style={{ height, minHeight: 280, minWidth: 0, display: "grid", gridTemplateRows: "auto minmax(0, 1fr) auto", border: "1px solid var(--line)", borderRadius: 10, padding: 10, background: "var(--panel)" }}>
-    <header style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 8, flexWrap: "wrap", paddingBottom: 4 }}><strong>Regular Pay and Total Pay · YoY</strong><div style={{ display: "flex", gap: 18, flexWrap: "wrap", color: "var(--muted)", fontSize: 12 }}><span><i style={{ display: "inline-block", width: 9, height: 9, borderRadius: "50%", background: "var(--country-series)", marginRight: 6 }} />AWE Regular Pay Growth</span><span><i style={{ display: "inline-block", width: 9, height: 9, borderRadius: "50%", background: "#a55c3e", marginRight: 6 }} />AWE Total Pay Growth</span></div></header>
+    <header style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 8, flexWrap: "wrap", paddingBottom: 4 }}><strong>Regular Pay and Total Pay · YoY</strong><div style={{ display: "flex", gap: 18, flexWrap: "wrap", color: "var(--muted)", fontSize: 12 }}><span><i style={{ display: "inline-block", width: 9, height: 9, borderRadius: "50%", background: "var(--country-series)", marginRight: 6 }} />AWE Regular Pay Growth</span><span><i style={{ display: "inline-block", width: 9, height: 9, borderRadius: "50%", background: "#b77935", marginRight: 6 }} />AWE Total Pay Growth</span></div></header>
     {!data.length ? <div className="spark-chart-empty">No published AWE history available</div> : <HistoryChartViewport dates={data.map(point => point.date)} frequency="monthly" height={height - 52} label="UK regular pay and total pay history">{(plotWidth, fromYear, toYear, isDefaultWindow) => {
       const ranged = isDefaultWindow ? filterHistoryToTrailing12Months(data) : filterHistoryByYearRange(data, fromYear, toYear);
       const visible = chartDataForRange(ranged, fromYear, toYear, false);
@@ -371,7 +373,7 @@ function UkWageComparisonChart({ allMetrics, height }: { allMetrics: Record<stri
         <YAxis allowDataOverflow width={52} ticks={axisTicks} domain={[axisMin, axisMax]} tickFormatter={value => `${Number(value).toFixed(digits)}%`} tick={{ fill: "var(--muted)", fontSize: 10 }} axisLine={false} tickLine={false} />
         <Tooltip cursor={{ stroke: "var(--line-strong)", strokeDasharray: "3 3" }} labelFormatter={value => aweWindowLabel(String(value))} formatter={(value, name) => [value == null ? "—" : `${Number(value) > 0 ? "+" : ""}${Number(value).toFixed(digits)}%`, name]} contentStyle={{ borderRadius: 8, border: "1px solid var(--line)", background: "var(--panel)", fontSize: 12 }} />
         <Line dataKey="regular" name="AWE Regular Pay Growth" type="monotone" stroke="var(--country-series)" strokeWidth={2.6} dot={{ r: 3, fill: "var(--country-series)", strokeWidth: 0 }} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />
-        <Line dataKey="total" name="AWE Total Pay Growth" type="monotone" stroke="#a55c3e" strokeWidth={2.6} dot={{ r: 3, fill: "#a55c3e", strokeWidth: 0 }} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />
+        <Line dataKey="total" name="AWE Total Pay Growth" type="monotone" stroke="#b77935" strokeWidth={2.6} dot={{ r: 3, fill: "#b77935", strokeWidth: 0 }} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />
       </LineChart></ResponsiveContainer>;
     }}</HistoryChartViewport>}
     <span style={{ color: "var(--muted)", fontSize: 11, paddingTop: 4 }}>ONS-published annual growth in the three-month average: regular pay excludes bonuses; total pay includes bonuses.</span>
@@ -998,7 +1000,7 @@ function EuroAreaWageChart({ wages, total, height }: { wages: DetailPayload; tot
     <Tooltip labelFormatter={value => formatChartDate(String(value), "quarterly", true)} formatter={(value, name) => [value == null ? "—" : `${Number(value).toFixed(digits)}%`, name === "wages" ? "Wages & salaries · YoY" : "Total hourly labour costs · YoY"]} />
     <Legend formatter={value => value === "wages" ? "Wages & salaries · YoY" : "Total hourly labour costs · YoY"} />
     <Line dataKey="wages" name="wages" type="monotone" stroke="var(--country-series)" strokeWidth={2.6} dot={{ r: 3, fill: "var(--country-series)" }} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />
-    <Line dataKey="total" name="total" type="monotone" stroke="#c66b3d" strokeWidth={2.6} dot={{ r: 3, fill: "#c66b3d" }} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />
+    <Line dataKey="total" name="total" type="monotone" stroke="#b77935" strokeWidth={2.6} dot={{ r: 3, fill: "#b77935" }} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />
   </LineChart></ResponsiveContainer>;
     }}
   </HistoryChartViewport>;
@@ -1141,7 +1143,7 @@ function RateChartContent({
     : spec;
   const useBarChart = !isRetailTraceMetric(root?.meta.id ?? spec.metricId) && (chartType === "bar" || ACTIVITY_BAR_SPEC_IDS.has(spec.id)) && !(root?.threeMonth?.history?.length && ["US", "UK", "EA"].includes(root?.meta.region ?? "") && !isQuarterlyGdpMetric(root?.meta.id));
   if (spec.groupOnly) return <div style={{ display: 'grid', gap: 20 }}>
-    <p style={{ margin: 0, color: 'var(--muted)' }}>BLS publishes separate intermediate-demand indexes. Each official component is shown below with its own YoY and MoM history.</p>
+    <p style={{ margin: 0, color: 'var(--muted)' }}>These are separate published indexes, not an aggregate. Each component has its own YoY and MoM history; PCE forecasting inputs are not seasonally adjusted (NSA).</p>
     {inflationPlotSpecs([spec]).map(part => <article key={part.id}>
       <h4>{part.title}</h4>
       <RateChart spec={part} root={allMetrics[part.metricId]} allMetrics={allMetrics} height={270} />
@@ -1838,10 +1840,10 @@ function RateChartContent({
           />
           {trendTicks.length > 0 && <YAxis yAxisId="trend" orientation="right" allowDataOverflow tickLine={false} axisLine={false} width={68} ticks={trendTicks} domain={getNiceTickDomain(trendTicks)} interval={0} tick={{ fill: "var(--muted)", fontSize: 10 }} tickFormatter={value => `${Number(value).toFixed(Math.max(1, getTickPrecision(trendTicks)))}%`} />}
           <Tooltip cursor={{ stroke: "var(--line-strong)", strokeWidth: 1, strokeDasharray: "4 3" }} labelFormatter={(value) => `Date: ${formatTooltipDate(String(value))}`} formatter={(value, name) => [formatValue(Number(value)), String(name ?? label).replace(/\s*·\s*\d{4}$/, "")]} content={pairedTrendHistory.length && series === "yoy" ? ({ active, label: tooltipDate, payload }) => { if (!active || !payload?.length) return null; const published = payload.find(entry => String(entry.dataKey) === "yoy")?.value; const trend = payload.find(entry => String(entry.dataKey) === "trend")?.value; return <div className="inflation-paired-tooltip"><strong className="inflation-paired-tooltip-period">Date: {formatTooltipDate(String(tooltipDate))}</strong><div className="inflation-paired-tooltip-head"><span>Series</span><span>Published</span><span>{root?.threeMonth?.label ?? "3-month average"}</span></div><div className="inflation-paired-tooltip-row"><span><i style={{ background: "var(--country-series)" }} />{root?.meta.shortName ?? root?.meta.name ?? displayMetricTitle(spec, root)}</span><b>{published == null ? "—" : formatValue(Number(published))}</b><b>{trend == null ? "—" : formatValue(Number(trend))}</b></div></div>} : undefined} />
-            <Bar dataKey={series} name={comparisonMetric && isRetailSalesMetric ? "Headline Retail Sales" : label} fill={comparisonMetric && isRetailSalesMetric ? "#478ab5" : series === "yoy" ? stroke : "var(--country-series-secondary, #478ab5)"} maxBarSize={comparisonMetric && isRetailSalesMetric ? 24 : 34} radius={[3, 3, 0, 0]} isAnimationActive={false}>
+            <Bar dataKey={series} name={comparisonMetric && isRetailSalesMetric ? "Headline Retail Sales" : label} fill={comparisonMetric && isRetailSalesMetric ? "#17624f" : series === "yoy" ? stroke : "var(--country-series-secondary, #b77935)"} maxBarSize={comparisonMetric && isRetailSalesMetric ? 24 : 34} radius={[3, 3, 0, 0]} isAnimationActive={false}>
             <LabelList dataKey={series} position="top" formatter={(value) => value == null ? "" : formatValue(Number(value)).replace(/^\+/, "")} style={{ fill: "var(--ink)", fontSize: 8 }} />
           </Bar>
-          {comparisonMetric && isRetailSalesMetric && <Bar dataKey={series === "yoy" ? "comparisonYoy" : "comparisonMom"} name={retailComparisonLabel} fill="#17634e" maxBarSize={24} radius={[3, 3, 0, 0]} isAnimationActive={false}><LabelList dataKey={series === "yoy" ? "comparisonYoy" : "comparisonMom"} position="top" formatter={(value) => value == null ? "" : formatValue(Number(value)).replace(/^\+/, "")} style={{ fill: "var(--ink)", fontSize: 8 }} /></Bar>}
+          {comparisonMetric && isRetailSalesMetric && <Bar dataKey={series === "yoy" ? "comparisonYoy" : "comparisonMom"} name={retailComparisonLabel} fill="#b77935" maxBarSize={24} radius={[3, 3, 0, 0]} isAnimationActive={false}><LabelList dataKey={series === "yoy" ? "comparisonYoy" : "comparisonMom"} position="top" formatter={(value) => value == null ? "" : formatValue(Number(value)).replace(/^\+/, "")} style={{ fill: "var(--ink)", fontSize: 8 }} /></Bar>}
         </BarChart> : <LineChart
           data={yearData}
           margin={{ top: series === "yoy" && pairedTrendHistory.length ? 28 : 4, right: 12, left: 4, bottom: 20 }}
@@ -1856,13 +1858,13 @@ function RateChartContent({
             if (!point) return null;
             return <RetailSalesTooltip date={formatTooltipDate(String(tooltipDate))} formatValue={formatValue}
               columns={[{ key: series, label: series === "mom" ? "MoM" : "YoY" }]}
-              readings={[{ name: "Headline Retail Sales", color: stroke, [series]: point[series] }, ...(comparisonMetric ? [{ name: retailComparisonLabel, color: "#17634e", [series]: point[series === "yoy" ? "comparisonYoy" : "comparisonMom"] }] : [])]} />;
+              readings={[{ name: "Headline Retail Sales", color: stroke, [series]: point[series] }, ...(comparisonMetric ? [{ name: retailComparisonLabel, color: "#b77935", [series]: point[series === "yoy" ? "comparisonYoy" : "comparisonMom"] }] : [])]} />;
           } : undefined} />
           {!isRetailSalesMetric && series === "yoy" && pairedTrendHistory.length > 0 && <Legend verticalAlign="top" align="left" height={22} iconType="line" wrapperStyle={{ fontSize: 10, color: "var(--muted)" }} />}
           <Area yAxisId="main" type="monotone" dataKey={series} baseValue={yearTicks[0] ?? "dataMin"} stroke="none" fill={stroke} fillOpacity={0.18} connectNulls={false} isAnimationActive={false} tooltipType="none" />
           <Line yAxisId="main" type="monotone" dataKey={series} name={label} stroke={stroke} strokeWidth={2.5} dot={animateTrace ? (point) => { const index = Number(point.index ?? 0); const delay = index * 1500 / Math.max(1, yearData.length - 1); const latest = index === yearData.length - 1; return <g key={`trace-${series}-${index}`}><circle cx={point.cx} cy={point.cy} r={latest ? 3.5 : 2.5} fill={stroke} opacity={latest ? 1 : 0}><animate attributeName="opacity" values={latest ? "0;1" : "0;1;0"} keyTimes={latest ? "0;1" : "0;0.25;1"} dur="220ms" begin={`${delay}ms`} fill="freeze" /></circle>{latest && <circle cx={point.cx} cy={point.cy} r="10" fill={stroke} opacity="0.18" />}</g>; } : { r: 3, fill: stroke, strokeWidth: 0 }} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={animateTrace} animationDuration={1500} animationEasing="ease-in-out" />
           {series === "yoy" && pairedTrendHistory.length > 0 && <Line yAxisId={trendAxisId} type="monotone" dataKey="trend" name={root?.threeMonth?.label ?? "3-month average"} stroke={stroke} strokeWidth={2.5} strokeDasharray="2 5" dot={false} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />}
-          {comparisonMetric && isRetailSalesMetric && <Line yAxisId="main" type="monotone" dataKey={series === "yoy" ? "comparisonYoy" : "comparisonMom"} name={retailComparisonLabel} stroke="#17634e" strokeWidth={2.5} dot={{ r: 3, fill: "#17634e", strokeWidth: 0 }} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />}
+          {comparisonMetric && isRetailSalesMetric && <Line yAxisId="main" type="monotone" dataKey={series === "yoy" ? "comparisonYoy" : "comparisonMom"} name={retailComparisonLabel} stroke="#b77935" strokeWidth={2.5} dot={{ r: 3, fill: "#b77935", strokeWidth: 0 }} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />}
         </LineChart>}
       </ResponsiveContainer>; }}
       </HistoryChartViewport>
@@ -1875,7 +1877,7 @@ function RateChartContent({
     {isRetailSalesMetric && <div role="group" aria-label="Retail sales chart measure" style={{ display: "flex", justifyContent: "flex-end", gap: 4 }}>
       {([...(["US", "UK", "EA"].includes(root?.meta.region ?? "") && root?.threeMonth?.history?.length ? ["paired" as const] : ["yoy" as const]), "mom"] as const).map((measure) => <button key={measure} type="button" aria-pressed={retailMeasure === measure} onClick={() => setRetailMeasure(measure)} style={{ border: "1px solid var(--line)", borderRadius: 6, padding: "5px 12px", background: retailMeasure === measure ? "var(--country-series)" : "var(--panel)", color: retailMeasure === measure ? "white" : "var(--text)", cursor: "pointer", fontSize: 12, fontWeight: 600 }}>{measure === "paired" ? "YoY + " + retailThreeMonthLabel : measure === "mom" ? "MoM" : "YoY"}</button>)}
     </div>}
-      {comparisonMetric && isRetailSalesMetric && <div aria-label="Retail sales chart legend" style={{ display: "flex", justifyContent: "flex-end", flexWrap: "wrap", gap: "6px 18px", color: "var(--text)", fontSize: 12 }}><span><i style={{ display: "inline-block", width: 18, borderTop: "2px solid var(--country-series)", marginRight: 7 }} />Headline Retail Sales · {retailMeasure === "mom" ? "MoM" : "YoY"}</span><span><i style={{ display: "inline-block", width: 18, borderTop: "2px solid #17634e", marginRight: 7 }} />{retailComparisonLabel} · {retailMeasure === "mom" ? "MoM" : "YoY"}</span></div>}
+      {comparisonMetric && isRetailSalesMetric && <div aria-label="Retail sales chart legend" style={{ display: "flex", justifyContent: "flex-end", flexWrap: "wrap", gap: "6px 18px", color: "var(--text)", fontSize: 12 }}><span><i style={{ display: "inline-block", width: 18, borderTop: "2px solid var(--country-series)", marginRight: 7 }} />Headline Retail Sales · {retailMeasure === "mom" ? "MoM" : "YoY"}</span><span><i style={{ display: "inline-block", width: 18, borderTop: "2px solid #b77935", marginRight: 7 }} />{retailComparisonLabel} · {retailMeasure === "mom" ? "MoM" : "YoY"}</span></div>}
     <div style={{
       width: "100%",
       height: "auto",
@@ -4419,7 +4421,7 @@ function InflationComparisonStudio({ region, specs, metrics, highlightedMetricId
     setChartRange(current => retainHistoryRangeIdentity(current, range));
     setIsDefaultChartRange(current => current === isDefault ? current : isDefault);
   }, []);
-  const colors = ["#17634e", "#426d95", "#a65c3c", "#8170a7", "#b27a38", "#567c6c", "#9a5669"];
+  const colors = ["#17624f", "#b77935", "#476f9d", "#8170a7", "#8c9060", "#567c6c", "#9a5669"];
   const ppiCard = specs.find(spec => spec.id.endsWith("-ppi-card"));
   const ppiSpecs = ppiComparisonSpecs(ppiCard);
   const displaySpecs = view === "ppi" ? ppiSpecs : specs.filter(spec => !spec.id.endsWith("-ppi-card"));
@@ -4529,7 +4531,7 @@ function InflationComparisonStudio({ region, specs, metrics, highlightedMetricId
       </section>
       <section className="inflation-reading-panel" aria-label="Latest inflation readings table">
         <div className="inflation-reading-heading"><h3>{view === "ppi" ? "Latest producer price readings" : "Latest inflation readings"}</h3><span>Published release date and observation period are shown separately.</span></div>
-        <div className="inflation-reading-wrap" role="region" aria-label="Latest inflation readings" tabIndex={0}><table className={clsx("inflation-reading-table", (region === "US" || region === "UK") && "has-three-rates")}><thead><tr><th>Indicator</th>{(region === "US" || region === "UK") ? <><th>YoY</th><th>MoM</th><th>{region === "US" ? "3m/3m SAAR" : "3m/3m SAAR (estimated)"}</th></> : <><th>{measure === "paired" ? "YoY" : measure === "3m3m" ? "3m/3m SAAR" : measure}</th>{measure !== "3m3m" && <th>{measure === "paired" ? "3m/3m SAAR (estimated)" : measure === "YoY" ? "MoM" : "YoY"}</th>}</>}<th>Release date</th><th>Period</th><th>Source</th><th aria-label="Details" /></tr></thead><tbody>{displaySpecs.map((spec, index) => { const reading = readingFor(spec); const active = selectedIds.includes(spec.id); const secondValue = reading.otherReading; const showThreeRates = region === "US" || region === "UK"; return <tr key={spec.id} className={clsx(active && "selected-reading", highlightedMetricId && specContainsMetric(spec, highlightedMetricId) && "is-release-highlighted")} style={{ "--series-color": colors[index % colors.length] } as React.CSSProperties}><th scope="row"><i />{displayMetricTitle(spec, metrics[spec.metricId])}</th>{showThreeRates ? <><td>{spec.groupOnly ? "By component" : reading.fmtRate(reading.yoyReading)}</td><td>{spec.groupOnly ? "By component" : reading.fmtRate(reading.momReading)}</td><td>{spec.groupOnly ? "By component" : reading.fmtRate(reading.threeMonthReading)}</td></> : <><td>{spec.groupOnly ? "By component" : reading.fmtRate(reading.selectedReading)}</td>{measure !== "3m3m" && <td>{spec.groupOnly ? "By component" : reading.hasSecond ? reading.fmtRate(secondValue) : "—"}</td>}</>}<td>{reading.releaseDate}{measure !== "paired" && reading.hasSecond && reading.secondReleaseDate !== reading.releaseDate ? <small className="reading-meta">{measure === "YoY" ? "MoM" : "YoY"}: {reading.secondReleaseDate}</small> : null}</td><td>{reading.latestPeriod ? formatObsDate(reading.latestPeriod) : "—"}</td><td>{reading.source}{reading.hasSecond && reading.secondSource !== reading.source ? <small className="reading-meta">{measure === "paired" ? (region === "US" ? "3m/3m SAAR" : "3m/3m SAAR (estimated)") : measure === "YoY" ? "MoM" : "YoY"}: {reading.secondSource}</small> : null}</td><td><button type="button" aria-label={`View ${displayMetricTitle(spec, metrics[spec.metricId])} details`} onClick={() => onOpen(spec)}><ChevronRight size={15} /></button></td></tr>; })}</tbody></table></div>
+        <div className="inflation-reading-wrap" role="region" aria-label="Latest inflation readings" tabIndex={0}><table className={clsx("inflation-reading-table", (region === "US" || region === "UK") && "has-three-rates")}><thead><tr><th>Indicator</th>{(region === "US" || region === "UK") ? <><th>YoY</th><th>MoM</th><th>{region === "US" ? "3m/3m SAAR" : "3m/3m SAAR (estimated)"}</th></> : <><th>{measure === "paired" ? "YoY" : measure === "3m3m" ? "3m/3m SAAR" : measure}</th>{measure !== "3m3m" && <th>{measure === "paired" ? "3m/3m SAAR (estimated)" : measure === "YoY" ? "MoM" : "YoY"}</th>}</>}<th>Release date</th><th>Period</th><th>Source</th><th aria-label="Details" /></tr></thead><tbody>{displaySpecs.map((spec, index) => { const reading = readingFor(spec); const active = selectedIds.includes(spec.id); const secondValue = reading.otherReading; const showThreeRates = region === "US" || region === "UK"; return <tr key={spec.id} className={clsx(active && "selected-reading", highlightedMetricId && specContainsMetric(spec, highlightedMetricId) && "is-release-highlighted")} style={{ "--series-color": colors[index % colors.length] } as React.CSSProperties}><th scope="row"><i />{displayMetricTitle(spec, metrics[spec.metricId])}</th>{showThreeRates ? <><td>{spec.groupOnly ? "By component" : reading.fmtRate(reading.yoyReading)}</td><td>{spec.groupOnly ? "By component" : reading.fmtRate(reading.momReading)}</td><td>{spec.groupOnly ? "By component" : reading.fmtRate(reading.threeMonthReading)}</td></> : <><td>{spec.groupOnly ? "By component" : reading.fmtRate(reading.selectedReading)}</td>{measure !== "3m3m" && <td>{spec.groupOnly ? "By component" : reading.hasSecond ? reading.fmtRate(secondValue) : "—"}</td>}</>}<td>{reading.releaseDate}{measure !== "paired" && reading.hasSecond && reading.secondReleaseDate !== reading.releaseDate ? <small className="reading-meta">{measure === "YoY" ? "MoM" : "YoY"}: {reading.secondReleaseDate}</small> : null}</td><td>{reading.latestPeriod ? formatObsDate(reading.latestPeriod) : "—"}</td><td>{reading.source}{reading.hasSecond && reading.secondSource !== reading.source ? <small className="reading-meta">{measure === "paired" ? (region === "US" ? "3m/3m SAAR" : "3m/3m SAAR (estimated)") : measure === "YoY" ? "MoM" : "YoY"}: {reading.secondSource}</small> : null}</td><td><button type="button" aria-label={`View ${displayMetricTitle(spec, metrics[spec.metricId])} details`} onClick={() => onOpen(spec)}><ChevronRight size={15} /></button></td></tr>; })}</tbody></table></div>{region === "US" && view === "comparison" && <PceForecastRow />}
       </section>
     </div>
   </div></div>;
@@ -4565,7 +4567,7 @@ function UnderlyingInflationMeasures({ metrics, onOpen }: { metrics: Record<stri
       const trendHistory = measure === "paired" ? normalizeHistory(payload?.threeMonth?.history ?? []) : [];
       const history = normalizeHistory(selectedPayload?.history ?? []);
       const latest = history.at(-1);
-      const color = ["#17634e", "#426d95", "#a65c3c", "#8170a7", "#b27a38"][index];
+      const color = ["#17624f", "#b77935", "#476f9d", "#8170a7", "#8c9060"][index];
       const spec: IndicatorSpec = { id: item.id, metricId: item.id, title: item.title, yoyMetricId: item.id, momMetricId: `${item.id}-mom` };
       return <article className="underlying-inflation-card" key={item.id}>
         <header><div><h3>{item.title}</h3><span>{item.source} · monthly · {measure === "paired" ? "YoY and 3-month trend" : measure === "YoY" ? "12-month change" : item.source === "Atlanta Fed" ? "1-month change · annualized source converted" : "1-month change"}</span></div><b>{latest ? `${latest.value > 0 ? "+" : ""}${latest.value.toFixed(1)}%` : "—"}</b></header>
@@ -5722,7 +5724,10 @@ function DetailDrawer({
   const isEaWageCard = region === "EA" && spec.id === "ea-wages-card";
   const isUsJoltsCard = region === "US" && spec.id === "us-jolts-card";
   const isUsCpiDriverCard = region === "US" && ["us-cpi", "us-cpi-core"].includes(spec.metricId);
-  const isUsPpiDriverCard = region === "US" && (spec.metricId === "us-ppi-final-demand" || spec.metricId.startsWith("us-ppi-intermediate-"));
+  const detailedPpiCategories = region === "US" && ["us-ppi-final-demand", "us-ppi-core"].includes(spec.metricId)
+    ? DASHBOARD.US.prices.find(item => item.id === "us-ppi-card")?.components?.find(node => node.id === "us-ppi-pce-inputs")?.children ?? []
+    : [];
+  const isUsPpiDriverCard = region === "US" && (["us-ppi-final-demand", "us-ppi-core", "us-ppi-core-mom"].includes(spec.metricId) || spec.metricId.startsWith("us-ppi-intermediate-"));
   const isUkInflationDriverCard = region === "UK" && ["uk-cpi-yoy", "uk-cpih-yoy"].includes(spec.metricId);
   const isUkCoreInflationCard = region === "UK" && spec.id === "uk-core-card";
   const isUkPpiDriverCard = region === "UK" && spec.metricId.startsWith("uk-ppi-");
@@ -5738,7 +5743,7 @@ function DetailDrawer({
     || (region === "EA" && ["ea-retail-sales-total-ex-motor-vehicles", "ea-retail-sales-ex-fuel"].includes(spec.metricId));
   const showDriversOnly = isUsCpiDriverCard || isUkCoreInflationCard || isUsPpiDriverCard || isUkInflationDriverCard || isUkPpiDriverCard || isEaHicpDriverCard || isEaPpiOverviewCard || isUsPceDriverCard;
   const hasDriverView = hasContributions || isUsPpiDriverCard || isUkPpiDriverCard || isEaHicpDriverCard || isEaPpiDriverCard || isRetailDriverCard || isUsPceDriverCard;
-  const usesReleaseDesign = hasContributions || isUsPceDriverCard || isRetailDriverCard;
+  const usesReleaseDesign = isUsPpiDriverCard || hasContributions || isUsPceDriverCard || isRetailDriverCard;
 
   const rateSpec = normalizeUnderlyingInflationDetailSpec(spec);
   const rateRoot = allMetrics[rateSpec.metricId] ?? root;
@@ -6231,7 +6236,7 @@ function DetailDrawer({
             padding: "16px 24px 18px",
           }}
         >
-          {spec.groupOnly ? <p style={{ margin: 0, color: 'var(--muted)', gridColumn: '1 / -1' }}>View the published component indexes below. BLS does not publish an overall Intermediate Demand rate.</p> : isExpectation ? (
+          {spec.groupOnly ? <p style={{ margin: 0, color: 'var(--muted)', gridColumn: '1 / -1' }}>View the separate published component indexes below. This group has no aggregate rate.</p> : isExpectation ? (
             <ExpectationKpis spec={spec} allMetrics={allMetrics} />
           ) : isUSClaimsCard ? (
             <ClaimsKpis
@@ -6311,7 +6316,7 @@ function DetailDrawer({
               <button type="button" aria-pressed={spec.metricId === "uk-cpih-yoy"} onClick={() => onComponentOpen("uk-cpih-yoy")}>CPIH</button>
             </div>}
             {hasDriverView && !isEaPpiComponentCard && !isRetailDriverCard && !showDriversOnly && <div className="component-card-tabs" role="tablist" aria-label="Component card view"><button type="button" role="tab" aria-selected={driverTab === "history"} onClick={() => setDriverTab("history")}>History &amp; components</button><button type="button" role="tab" aria-selected={driverTab === "drivers"} onClick={() => setDriverTab("drivers")}>What’s driving it?</button></div>}
-            {isRetailDriverCard ? <RetailDrivers key={spec.metricId} region={region} components={retailComponentNodes} metrics={allMetrics} onComponentOpen={onComponentOpen} rootMetricId={spec.metricId} onDisplayTitleChange={setReleaseDisplayTitle} initialPeriod={releasePeriod} /> : showDriversOnly || (hasContributions && driverTab === "drivers") ? (isUsPceDriverCard ? <PceDrivers key={spec.metricId} components={isCorePceDriverCard ? corePceComponents : allNodes} metrics={allMetrics} rootMetricId={spec.metricId} core={isCorePceDriverCard} onComponentOpen={onComponentOpen} onDisplayTitleChange={setReleaseDisplayTitle} initialPeriod={releasePeriod} /> : isUsPpiDriverCard || isUkPpiDriverCard || isEaPpiDriverCard || (isEaHicpDriverCard && !hasContributions) ? <PpiDrivers components={isEaHicpDriverCard ? [{ id: spec.metricId, label: spec.title ?? "HICP component", metricId: spec.metricId, momMetricId: spec.momMetricId }] : allNodes.length ? allNodes : [{ id: spec.metricId, label: spec.title ?? "PPI component", metricId: spec.metricId, momMetricId: spec.momMetricId }]} metrics={allMetrics} onComponentOpen={onComponentOpen} rootMetricId={spec.metricId} subtitle={isEaHicpDriverCard ? "Published Eurostat HICP component rates" : undefined} /> : <InflationContributions key={spec.metricId} metricId={spec.metricId} metrics={allMetrics} onComponentOpen={(metricId) => onComponentOpen(metricId)} onDisplayTitleChange={setReleaseDisplayTitle} initialPeriod={releasePeriod} />) : <>
+            {isRetailDriverCard ? <RetailDrivers key={spec.metricId} region={region} components={retailComponentNodes} metrics={allMetrics} onComponentOpen={onComponentOpen} rootMetricId={spec.metricId} onDisplayTitleChange={setReleaseDisplayTitle} initialPeriod={releasePeriod} /> : showDriversOnly || (hasContributions && driverTab === "drivers") ? (isUsPpiDriverCard ? <PpiReleaseCard key={spec.metricId} initialCore={spec.metricId.startsWith("us-ppi-core")} metrics={allMetrics} onComponentOpen={onComponentOpen} onDisplayTitleChange={setReleaseDisplayTitle} initialPeriod={releasePeriod} /> : isUsPceDriverCard ? <PceDrivers key={spec.metricId} components={isCorePceDriverCard ? corePceComponents : allNodes} metrics={allMetrics} rootMetricId={spec.metricId} core={isCorePceDriverCard} onComponentOpen={onComponentOpen} onDisplayTitleChange={setReleaseDisplayTitle} initialPeriod={releasePeriod} /> : isUsPpiDriverCard || isUkPpiDriverCard || isEaPpiDriverCard || (isEaHicpDriverCard && !hasContributions) ? <PpiDrivers components={isEaHicpDriverCard ? [{ id: spec.metricId, label: spec.title ?? "HICP component", metricId: spec.metricId, momMetricId: spec.momMetricId }] : allNodes.length ? allNodes : [{ id: spec.metricId, label: spec.title ?? "PPI component", metricId: spec.metricId, momMetricId: spec.momMetricId }]} metrics={allMetrics} onComponentOpen={onComponentOpen} rootMetricId={spec.metricId} subtitle={isEaHicpDriverCard ? "Published Eurostat HICP component rates" : undefined} /> : <InflationContributions key={spec.metricId} metricId={spec.metricId} metrics={allMetrics} onComponentOpen={(metricId) => onComponentOpen(metricId)} onDisplayTitleChange={setReleaseDisplayTitle} initialPeriod={releasePeriod} />) : <>
             <section
   className="drawer-chart"
   style={{
@@ -6382,7 +6387,7 @@ function DetailDrawer({
 
             {isEaPpiComponentCard && <><div className="component-card-tabs" role="tablist" aria-label="Component card view"><button type="button" role="tab" aria-selected={driverTab === "drivers"} onClick={() => setDriverTab((current) => current === "drivers" ? "history" : "drivers")}>What’s driving it?</button></div>{driverTab === "drivers" && <PpiDrivers components={allNodes.length ? allNodes : [{ id: spec.metricId, label: spec.title ?? "PPI component", metricId: spec.metricId, momMetricId: spec.momMetricId }]} metrics={allMetrics} onComponentOpen={onComponentOpen} rootMetricId={spec.metricId} />}</>}
 
-            {!isUkWageCard && !isEaPpiComponentCard && !isRetailDriverCard && !isExpectation && root?.meta.category?.toLowerCase().includes("inflation") && allNodes.length > 0 && (
+            {!isUsPpiDriverCard && !isUkWageCard && !isEaPpiComponentCard && !isRetailDriverCard && !isExpectation && root?.meta.category?.toLowerCase().includes("inflation") && allNodes.length > 0 && (
               <InflationDistribution nodes={allNodes} metrics={allMetrics} latestPeriod={latestPeriodDate} />
             )}
 
@@ -6393,7 +6398,7 @@ function DetailDrawer({
             }} />}
             {isEaWageCard && <EaWageComponentTable allMetrics={allMetrics} onOpen={(metricId) => onComponentOpen(metricId)} />}
             {isUsJoltsCard && <UsJoltsRateComponentTable allMetrics={allMetrics} onOpen={(metricId) => onComponentOpen(metricId)} />}
-            {!isUkWageCard && !isEaWageCard && !isUsJoltsCard && !isEaPpiComponentCard && !isRetailDriverCard && !spec.spfForecastComponent && flightDeckRows.length > 0 && (
+            {!isUsPpiDriverCard && !isUkWageCard && !isEaWageCard && !isUsJoltsCard && !isEaPpiComponentCard && !isRetailDriverCard && !spec.spfForecastComponent && flightDeckRows.length > 0 && (
               <section className={clsx("flight-deck-field", ["us-retail-sales-card", "uk-retail-sales-card", "ea-retail-sales-card"].includes(spec.id) && "retail-weight-field", isPmiIndexCard && "pmi-index-field")}>
                 {(() => {
                   const isRetailWeightField = ["us-retail-sales-card", "uk-retail-sales-card", "ea-retail-sales-card"].includes(spec.id);
@@ -6457,6 +6462,22 @@ function DetailDrawer({
               </section>
             )}
             </>}
+            {!isUsPpiDriverCard && detailedPpiCategories.length > 0 && <section aria-label="Detailed PPI categories" style={{ marginTop: 24 }}>
+              <div className="drawer-section-head">
+                <h3>Detailed PPI categories</h3>
+                <span>Not seasonally adjusted · select a category for its history</span>
+              </div>
+              <div className="cards-grid">
+                {detailedPpiCategories.filter(node => node.metricId).map(node => <IndicatorCard
+                  key={node.id}
+                  spec={{ id: node.id, metricId: node.metricId!, yoyMetricId: node.metricId, momMetricId: node.momMetricId, title: node.label, components: node.children }}
+                  metric={allMetrics[node.metricId!]}
+                  componentMetrics={allMetrics}
+                  groupLabel="PPI · NSA"
+                  onOpen={() => onComponentOpen(node.metricId!, node.children ?? [])}
+                />)}
+              </div>
+            </section>}
           </div>
         </div>
       </aside>

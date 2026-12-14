@@ -1,0 +1,6 @@
+model,both_correct,n,accuracy_pct
+current_model,37,92,40.21739130434783
+iw_ar12,37,92,40.21739130434783
+iw_mean12,34,92,36.95652173913043
+source_cleanup_only,37,92,40.21739130434783
+validation_selected,34,92,36.95652173913043

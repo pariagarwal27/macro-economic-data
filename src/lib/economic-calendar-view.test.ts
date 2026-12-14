@@ -4,6 +4,39 @@ import type { MetricDef } from "@/catalog/metrics";
 import { buildEconomicCalendar, inheritSharedReleaseSchedules, filterReleaseDiaryEvents, filterScheduledCalendarEvents, isWithinLastSevenCalendarDays, isWithinPastAndNextSevenCalendarDays } from "./economic-calendar-view";
 import { getDashboardCalendarMetrics } from './dashboard-calendar-metrics';
 
+test('approximate publication windows are labeled as estimates', () => {
+  const metric = getDashboardCalendarMetrics().find(item => item.id === 'ea-inactivity')!;
+  const result = buildEconomicCalendar([{
+    metricId: metric.id, metricName: metric.name, source: 'Eurostat', family: 'LFS_MAIN_INDICATORS',
+    nextReleaseDate: '2026-12-11', nextReleaseAt: null,
+    releaseDeadlineAt: '2026-12-11T11:00:00+01:00', releaseTimeKind: 'approximate',
+    status: 'success', officialSource: 'https://ec.europa.eu/eurostat',
+    officialEvidence: 'Eurostat first data refresh; approximate only.', updatedAt: null,
+  }], [], [metric], new Date('2026-12-10T12:00:00Z'));
+  const event = result.allEvents.find(item => item.metricId === metric.id)!;
+  assert.equal(event.scheduledTimeLabel, 'Approx. 10:00');
+  assert.match(event.scheduleNote ?? '', /approximate only/i);
+});
+
+test('stale Fed observations cannot complete the next CPI-day event, even with a durable completion', () => {
+  const ids = ['us-sticky-cpi', 'us-core-sticky-cpi', 'us-cleveland-median-cpi', 'us-cleveland-trimmed-cpi', 'us-cleveland-exp-inf-1y'];
+  const catalog = getDashboardCalendarMetrics().filter(metric => ids.includes(metric.id));
+  assert.equal(catalog.length, ids.length);
+  const schedule = catalog.map(metric => ({ metricId: metric.id, metricName: metric.name, source: 'Fed', family: 'CPI',
+    nextReleaseDate: '2026-12-10', nextReleaseAt: null, status: 'official_date', officialSource: null, updatedAt: null }));
+  const actuals = catalog.map((metric, id) => ({ id, metricId: metric.id,
+    periodDate: metric.id.includes('exp-inf') ? '2026-11-01' : '2026-10-01',
+    releasedAt: '2026-12-10T05:00:00Z', value: 3.1, expectedValue: null, priorPeriodValue: 2.8 }));
+  const completions = actuals.map(actual => ({ metricId: actual.metricId, scheduledAt: '2026-12-10',
+    processedAt: '2026-12-10T05:00:01Z', releaseId: actual.id }));
+  const stale = buildEconomicCalendar(schedule, actuals, catalog, new Date('2026-12-10T06:00:00Z'), { completions });
+  assert.ok(stale.allEvents.every(event => event.status === 'pending' && event.actual === null));
+  const fresh = buildEconomicCalendar(schedule, actuals.map(actual => ({ ...actual,
+    periodDate: actual.metricId.includes('exp-inf') ? '2026-12-01' : '2026-11-01' })),
+    catalog, new Date('2026-12-10T18:00:00Z'), { completions });
+  assert.ok(fresh.allEvents.every(event => event.status === 'released'));
+});
+
 test('Atlanta BIE completed before its expected time appears in release history', () => {
   const metric = getDashboardCalendarMetrics().find(item => item.id === 'us-atlanta-bie-1y')!;
   const schedule = [{ metricId: metric.id, metricName: metric.name, source: 'Special US Macro', family: 'ATLANTA_BIE', nextReleaseDate: '2026-11-18', nextReleaseAt: null, status: 'official_date', officialSource: null, updatedAt: null }];
@@ -164,12 +197,12 @@ test("released event uses the previous observation when the release omits priorP
     officialSource: "", updatedAt: "2026-10-07T16:00:00Z",
   }];
   const result = buildEconomicCalendar(schedule, [{
-    id: 4, metricId: metric.id, periodDate: "2026-09-01", releasedAt: "2026-10-07T16:00:00Z",
+    id: 4, metricId: metric.id, periodDate: "2026-10-01", releasedAt: "2026-10-07T16:00:00Z",
     value: 2.64, expectedValue: null, priorPeriodValue: null,
   }], [metric], new Date("2026-10-12T12:00:00Z"), {
     releaseHistory: new Map([[metric.id, [
-      { periodDate: "2026-09-01", value: 2.64 },
-      { periodDate: "2026-08-01", value: 2.39 },
+      { periodDate: "2026-10-01", value: 2.64 },
+      { periodDate: "2026-09-01", value: 2.39 },
     ]]]),
   });
 

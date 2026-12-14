@@ -1,4 +1,5 @@
 const SOURCE_LABELS: Record<string, string> = {
+  citi_yougov: "Citi/YouGov (Reuters)",
   adp: "ADP",
   atlanta: "Atlanta Fed",
   atlanta_gdpnow: "Atlanta Fed GDPNow",

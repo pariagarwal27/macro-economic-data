@@ -4,7 +4,8 @@ import os
 
 import re
 
-from datetime import datetime, date, timezone
+from datetime import datetime, date, time, timezone
+from zoneinfo import ZoneInfo
 
 from io import BytesIO
 
@@ -1147,6 +1148,15 @@ def discover_lfs_release_pdf():
 
 
 
+def approximate_lfs_release_at(release_date):
+    """Return Eurostat's first daily dissemination window, marked approximate."""
+    return datetime.combine(
+        release_date,
+        time(11, 0),
+        tzinfo=ZoneInfo("Europe/Luxembourg"),
+    ).isoformat()
+
+
 def extract_lfs_next_release():
 
     """
@@ -1301,15 +1311,29 @@ def extract_lfs_next_release():
 
     next_date = future_dates[0]
 
-    # The LFS PDF announces publication dates, not news-release times.
-    next_release_at = None
+    # The LFS PDF gives the date only. Eurostat's official data API refreshes
+    # datasets at 11:00 and 23:00 CET; use the first refresh as an estimate,
+    # while keeping it out of next_release_at so ingestion still polls the
+    # whole release day rather than waiting for an estimated instant.
+    release_deadline_at = approximate_lfs_release_at(next_date)
 
     return {
         "success": True,
         "next_release": next_date.isoformat(),
-        "next_release_at": next_release_at,
+        "next_release_at": None,
+        "release_deadline_at": release_deadline_at,
+        "release_time_kind": "approximate",
         "release_title": "EU Labour Force Survey: LFS main indicators",
         "release_url": pdf_url,
+        "official_evidence": (
+            "The official EU-LFS release calendar announces the date but no "
+            "clock time. Eurostat's official data services refresh datasets "
+            "at 11:00 and 23:00 Europe/Luxembourg time. The first refresh "
+            "is an approximate availability estimate (about 10:00 London); "
+            "these data may not appear until the second refresh. "
+            "https://ec.europa.eu/eurostat/fr/web/user-guides/data-browser/"
+            "api-data-access/api-introduction"
+        ),
         "error": None,
     }
 
@@ -1695,6 +1719,36 @@ def build_metric_results(family_results):
             "next_release_at": (
 
                 family_result.get("next_release_at")
+
+                if family_result
+
+                else None
+
+            ),
+
+            "release_deadline_at": (
+
+                family_result.get("release_deadline_at")
+
+                if family_result
+
+                else None
+
+            ),
+
+            "release_time_kind": (
+
+                family_result.get("release_time_kind")
+
+                if family_result
+
+                else None
+
+            ),
+
+            "official_evidence": (
+
+                family_result.get("official_evidence")
 
                 if family_result
 

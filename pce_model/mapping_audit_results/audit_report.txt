@@ -1,0 +1,24 @@
+Current-regime PCE source mapping audit
+
+{
+  "total_categories": 214,
+  "mapping_types": {
+    "direct": 181,
+    "implicit": 20,
+    "composite": 12,
+    "unresolved_aggregate": 1
+  },
+  "single_source_identities_verified": 181,
+  "changed_source_assignments": 15,
+  "full_author_replication": false,
+  "repository_weight_policy": "Fitted weights are third-party estimates, not recovered BEA weights",
+  "historical_policy": "Current source identity does not establish pre-2026 source concordance"
+}
+
+Evidence: freshly downloaded BEA source guide (identical to cached workbook), BLS CPI item definitions, BLS API series catalogs and Econvitals source map/code. Repository map blob SHA: f0a32631ec9d937332a7e524e833e5b0ecff7faf. BLS confirmed all 30 queried PPI/import source identities; this is identity verification, not proof of exact PCE equivalence.
+
+Corrections include five brokerage series, employment placement PPI, hospital/trust sources, and withdrawal of single-series proxies for laboratories and legal composites. Portfolio is implicit in current revised history. Financial services without payment and NPISH remain BEA-built categories. Source constructions and forecast predictors are recorded separately.
+
+The public repository supplies detailed source candidates, but estimates unavailable composite weights and uses approximation rules. Its weight estimates, calibration offsets, and constants were not adopted as official BEA specifications. The old BLS ELI concordance is a classification crosswalk, not a current monthly series source map.
+
+Scope: current revised source regime only. All selected categories are covered; parent-child composition is exposed. Full historical concordance, seasonal specifications and author estimators remain unverified. Only the paper-method registry consumes this new map automatically. Saved benchmark forecasts and legacy mapping snapshots remain historical artifacts and their accuracy must not be attributed to the new map.

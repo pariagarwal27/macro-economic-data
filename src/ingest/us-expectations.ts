@@ -1,3 +1,4 @@
+import { releaseHttp as fetch } from "./release-http";
 import type { RawPoint } from "./transforms";
 import { load } from "cheerio";
 import * as cheerio from "cheerio";

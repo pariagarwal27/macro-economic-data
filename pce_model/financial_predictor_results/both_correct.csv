@@ -1,0 +1,4 @@
+model,correct,n,exact_accuracy_pct
+component_selected,40,92,43.47826086956522
+portfolio_ppi_always,35,92,38.04347826086957
+rolling_financial_predictors,38,92,41.30434782608695

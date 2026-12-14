@@ -190,6 +190,24 @@ def ism_announced_manufacturing_fallback(today: date | None = None) -> dict[str,
     }}
 
 
+def ism_announced_services_fallback(now=None) -> dict[str, dict]:
+    """Verified November 2026 publisher announcement; expires at publication.
+
+    Verified on 10 December 2026 against ISM's November Services PMI report.
+    This is an explicit one-time announcement, not a recurring date rule.
+    """
+    from datetime import datetime, timezone
+    stamp = "2027-01-07T10:00:00-05:00"
+    if (now or datetime.now(timezone.utc)) >= datetime.fromisoformat(stamp):
+        return {}
+    return {"us-ism-services-pmi": {
+        "next_release": "2027-01-07", "next_release_at": stamp,
+        "status": "official_date",
+        "official_source": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/",
+        "official_evidence": "ISM November 2026 Services PMI report explicitly announces the December-data report for January 7, 2027 at 10:00 a.m. ET. Verified 2026-12-10.",
+    }}
+
+
 def parse_sp() -> dict[str, dict]:
     html = fetch(SP_URL)
     soup = BeautifulSoup(html, "html.parser")
@@ -262,6 +280,8 @@ def main():
         for metric_id, item in fallback.items():
             ism.setdefault(metric_id, item)
         for metric_id, item in ism_announced_manufacturing_fallback().items():
+            ism.setdefault(metric_id, item)
+        for metric_id, item in ism_announced_services_fallback().items():
             ism.setdefault(metric_id, item)
 
     try:

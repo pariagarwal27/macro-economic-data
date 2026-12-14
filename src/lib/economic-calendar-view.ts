@@ -1,7 +1,8 @@
 import type { MetricDef } from "@/catalog/metrics";
 import type { ScheduledCalendarRow } from "./economic-calendar-db";
 import { expectedPcePeriod, PCE_RATE_SOURCES } from "./pce-release";
-import { eurostatScheduledReleaseStage, releaseStageFromNote } from "@/ingest/release-stages";
+import { eurostatExpectedPublicationPeriod, eurostatScheduledReleaseStage, releaseStageFromNote } from "@/ingest/release-stages";
+import { expectedPublicationPeriod } from './release-publication';
 
 export const CALENDAR_TIME_ZONE = "Europe/London";
 export type CalendarActual = { id?: number; metricId: string; periodDate?: string | null; releasedAt: string; value: number | null; expectedValue: number | null; priorPeriodValue: number | null; releaseStage?: ReturnType<typeof releaseStageFromNote> };
@@ -167,7 +168,11 @@ export function buildEconomicCalendar(schedule: ScheduledCalendarRow[], actuals:
     const deadline = row?.releaseDeadlineAt && /(?:Z|[+-]\d{2}:\d{2})$/i.test(row.releaseDeadlineAt) ? new Date(row.releaseDeadlineAt) : null;
     const deadlineAt = deadline && Number.isFinite(deadline.getTime()) ? deadline.toISOString() : null;
     const deadlineTime = deadlineAt ? new Intl.DateTimeFormat('en-GB', {timeZone: CALENDAR_TIME_ZONE, hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date(deadlineAt)) : null;
-    const scheduledTimeLabel = scheduledTime ? `${row?.releaseTimeKind === 'expected' ? 'Expected ' : ''}${scheduledTime}` : (deadlineTime ? `${row?.releaseTimeKind === 'before' ? 'Before' : 'By'} ${deadlineTime}` : 'Time unavailable');
+    const scheduledTimeLabel = scheduledTime
+      ? (row?.releaseTimeKind === 'approximate' ? 'Approx. ' : row?.releaseTimeKind === 'expected' ? 'Expected ' : '') + scheduledTime
+      : deadlineTime
+        ? (row?.releaseTimeKind === 'approximate' ? 'Approx. ' : row?.releaseTimeKind === 'before' ? 'Before ' : 'By ') + deadlineTime
+        : 'Time unavailable';
     const scheduleType = continuous ? (metric.frequency === "hourly" ? "hourly" as const : "daily" as const) : scheduledDate ? "scheduled" as const : row?.status === "source_error" ? "source-error" as const : "unannounced" as const;
     const startMs = scheduledAt ? Date.parse(scheduledAt) : scheduledDate ? Date.parse(`${scheduledDate}T00:00:00Z`) : Infinity;
     const nextMs = Math.min(Infinity, ...knownSchedules.filter(candidate=>candidate.metricId===metric.id).map(candidate=>Date.parse(candidate.nextReleaseAt ?? `${candidate.nextReleaseDate}T00:00:00Z`)).filter(value=>value>startMs));
@@ -178,6 +183,8 @@ export function buildEconomicCalendar(schedule: ScheduledCalendarRow[], actuals:
     // a provider timestamps its data earlier than our eventual ingestion.
     const actual = scheduledDate ? actuals.filter(item => {
       if (item.metricId !== metric.id) return false;
+      const requiredPeriod = expectedPublicationPeriod(metric.id, row?.nextReleaseDate ?? '') ?? (metric.source === 'eurostat' ? eurostatExpectedPublicationPeriod(metric.id, row?.nextReleaseDate ?? '') : undefined);
+      if (requiredPeriod && item.periodDate !== requiredPeriod) return false;
       const pcePeriod = PCE_RATE_SOURCES[metric.id] ? expectedPcePeriod(row?.nextReleaseAt ?? row?.nextReleaseDate ?? "") : null;
       if (pcePeriod && (!item.periodDate || item.periodDate < pcePeriod)) return false;
       if (!Number.isFinite(Date.parse(item.releasedAt))) return false;

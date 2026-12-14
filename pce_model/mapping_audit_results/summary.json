@@ -1,0 +1,14 @@
+{
+  "total_categories": 214,
+  "mapping_types": {
+    "direct": 181,
+    "implicit": 20,
+    "composite": 12,
+    "unresolved_aggregate": 1
+  },
+  "single_source_identities_verified": 181,
+  "changed_source_assignments": 15,
+  "full_author_replication": false,
+  "repository_weight_policy": "Fitted weights are third-party estimates, not recovered BEA weights",
+  "historical_policy": "Current source identity does not establish pre-2026 source concordance"
+}

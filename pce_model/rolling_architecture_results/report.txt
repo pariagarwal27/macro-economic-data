@@ -1,0 +1,36 @@
+Rolling PCE architecture research backtest
+
+  target              model  correct  n  exact_accuracy_pct   mae_pp
+    core component_selected       57 92           61.956522 0.042677
+    core     rolling_direct       54 92           58.695652 0.041639
+    core       rolling_full       54 92           58.695652 0.041637
+    core    rolling_history       54 92           58.695652 0.041789
+    core      rolling_macro       54 92           58.695652 0.041796
+headline component_selected       53 92           57.608696 0.040199
+headline     rolling_direct       53 92           57.608696 0.039544
+headline       rolling_full       53 92           57.608696 0.039553
+headline    rolling_history       54 92           58.695652 0.039691
+headline      rolling_macro       54 92           58.695652 0.039699
+
+Both correct
+             model  correct  n  exact_accuracy_pct
+component_selected       40 92           43.478261
+    rolling_direct       36 92           39.130435
+      rolling_full       36 92           39.130435
+   rolling_history       37 92           40.217391
+     rolling_macro       37 92           40.217391
+
+Paired exact comparisons
+  target           model  rescued  spoiled  change_pp  ci95_low_pp  ci95_high_pp
+    core  rolling_direct        2        5  -3.260870    -9.782609      2.173913
+    core    rolling_full        2        5  -3.260870    -9.782609      2.173913
+    core rolling_history        2        5  -3.260870    -9.782609      2.173913
+    core   rolling_macro        2        5  -3.260870    -8.695652      2.173913
+headline  rolling_direct        3        3   0.000000    -5.434783      5.434783
+headline    rolling_full        3        3   0.000000    -5.434783      5.434783
+headline rolling_history        3        2   1.086957    -3.260870      5.434783
+headline   rolling_macro        3        2   1.086957    -3.260870      5.434783
+
+Methods: fixed 60 calendar month component-MSE validation; fixed 120 month ridge fits; all macro inputs lagged one month. Incomplete validation candidates cannot win. Historical targets are excluded from current-month fits and selection. Direct prices limited to mapping candidates without flagged source/seasonal gaps. No output offsets, rounded-output calibration, pandemic exclusion, aggregate winner tuning or changing Fisher weights. All variants reported; winner not deployed automatically.
+
+Limits: latest revised histories, not release vintages; source concordance not fully reconstructed; reused historical test set. Macro proxies are research inputs, not exact BEA formulas. Rate proxies are not measured bank net interest margins. The downloaded SNDR savings-rate series starts in April 2021 and was excluded before examining scores because it cannot support the historical validation window. Foreign travel remains grouped because detailed composite weights are unavailable. No full X-13 replication or full Cleveland DMS implementation is claimed.

@@ -1,0 +1,18 @@
+{
+  "core": {
+    "config_id": 0,
+    "policy": {
+      "kind": "baseline"
+    },
+    "validation_correct": 26,
+    "validation_months": 36
+  },
+  "headline": {
+    "config_id": 0,
+    "policy": {
+      "kind": "baseline"
+    },
+    "validation_correct": 27,
+    "validation_months": 36
+  }
+}

@@ -1,4 +1,7 @@
+import { releaseHttp as fetch } from "./release-http";
 import type { RawPoint } from "./transforms";
+import { getReleaseFetchContext, withFreshReleaseFetch } from "./release-fetch-context.js";
+import { raceFreshRelease } from "./release-source-race";
 
 const FRED_OBS = "https://api.stlouisfed.org/fred/series/observations";
 const FRED_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv";
@@ -18,6 +21,15 @@ export async function fetchFredSeries(
   opts?: { observationStart?: string }
 ): Promise<FredFetchResult> {
   const apiKey = process.env.FRED_API_KEY;
+  const context = getReleaseFetchContext();
+  if (apiKey && context?.expectedPeriodDate) {
+    const result = await raceFreshRelease([
+      signal => withFreshReleaseFetch(() => fetchViaApi(seriesId, apiKey, opts?.observationStart), { ...context, signal: context.signal ? AbortSignal.any([context.signal, signal]) : signal }),
+      signal => withFreshReleaseFetch(() => fetchViaCsv(seriesId), { ...context, signal: context.signal ? AbortSignal.any([context.signal, signal]) : signal }),
+    ], result => result.points.some(point => point.date >= context.expectedPeriodDate!));
+    if (!result) throw new Error(`FRED publication not yet available for ${seriesId}`);
+    return { ...result, points: result.points.filter(point => !opts?.observationStart || point.date >= opts.observationStart) };
+  }
   if (apiKey) {
     try {
       return await fetchViaApi(seriesId, apiKey, opts?.observationStart);

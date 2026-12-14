@@ -1,0 +1,5 @@
+experiment,model,n,both_correct,accuracy_pct
+locked_static,current_model,92,37,40.21739130434783
+locked_static,locked_static,92,37,40.21739130434783
+exploratory_adaptive,current_model,92,37,40.21739130434783
+exploratory_adaptive,exploratory_adaptive,92,36,39.130434782608695

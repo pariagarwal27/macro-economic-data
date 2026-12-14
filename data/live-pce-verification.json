@@ -1,0 +1,135 @@
+{
+  "state": "waiting",
+  "targetMonth": "2026-11-01",
+  "complete": 196,
+  "total": 214,
+  "updatedAt": "2026-12-11T12:09:09.419Z",
+  "modelHash": "3b261d3d10311b7466e800108006b417bbe7b93d7d417b3b4eb03b5e632c1331",
+  "missing": [
+    {
+      "line": 111,
+      "name": "Standard clothing issued to military personnel",
+      "reason": "Missing BLS:WPU0381 index for 2026-11-01"
+    },
+    {
+      "line": 174,
+      "name": "Physician services",
+      "reason": "Missing BLS:PCU621111621111 index for 2026-11-01"
+    },
+    {
+      "line": 177,
+      "name": "Home health care",
+      "reason": "Missing BLS:PCU621610621610 index for 2026-11-01"
+    },
+    {
+      "line": 180,
+      "name": "Specialty outpatient care facilities and health and allied services",
+      "reason": "Missing BLS:CUUR0000SEMC04 index for 2026-11-01"
+    },
+    {
+      "line": 181,
+      "name": "All other professional medical services",
+      "reason": "Missing BLS:CUUR0000SEMC04 index for 2026-11-01"
+    },
+    {
+      "line": 184,
+      "name": "Nonprofit hospitals' services to households",
+      "reason": "Missing BLS:PCU622---622--- index for 2026-11-01"
+    },
+    {
+      "line": 185,
+      "name": "Proprietary hospitals",
+      "reason": "Missing BLS:PCU622---622--- index for 2026-11-01"
+    },
+    {
+      "line": 186,
+      "name": "Government hospitals",
+      "reason": "Missing BLS:PCU622---622--- index for 2026-11-01"
+    },
+    {
+      "line": 188,
+      "name": "Nonprofit nursing homes' services to households",
+      "reason": "Missing BLS:PCU623110623110 index for 2026-11-01"
+    },
+    {
+      "line": 189,
+      "name": "Proprietary and government nursing homes",
+      "reason": "Missing BLS:PCU623110623110 index for 2026-11-01"
+    },
+    {
+      "line": 207,
+      "name": "Air transportation",
+      "reason": "Missing BLS:PCU4811114811111 index for 2026-11-01"
+    },
+    {
+      "line": 262,
+      "name": "Exchange-listed equities",
+      "reason": "Missing BLS:PCU5231505231501011 index for 2026-11-01"
+    },
+    {
+      "line": 263,
+      "name": "Other direct commissions",
+      "reason": "Missing BLS:PCU5231505231501012 index for 2026-11-01"
+    },
+    {
+      "line": 265,
+      "name": "Over-the-counter equity securities",
+      "reason": "Missing BLS:PCU5231505231502011 index for 2026-11-01"
+    },
+    {
+      "line": 266,
+      "name": "Other imputed commissions",
+      "reason": "Missing BLS:PCU5231505231502012 index for 2026-11-01"
+    },
+    {
+      "line": 267,
+      "name": "Mutual fund sales charges",
+      "reason": "Missing BLS:PCU523150523150102 index for 2026-11-01"
+    },
+    {
+      "line": 269,
+      "name": "Trust, fiduciary, and custody acitivities",
+      "reason": "Missing BLS:PCU5221105221103 index for 2026-11-01"
+    },
+    {
+      "line": 302,
+      "name": "Employment agency services",
+      "reason": "Missing BLS:PCU5613805613802 index for 2026-11-01"
+    }
+  ],
+  "captureStates": [
+    {
+      "family": "cpi",
+      "last_attempt": "2026-12-11T12:08:50.293Z",
+      "last_success": "2026-12-11T12:08:50.293Z",
+      "next_attempt": "2026-12-11T18:08:47.446868Z",
+      "error": null
+    },
+    {
+      "family": "ppi",
+      "last_attempt": "2026-12-11T12:08:50.838Z",
+      "last_success": "2026-12-11T12:08:50.838Z",
+      "next_attempt": "2026-12-11T18:08:50.295620Z",
+      "error": null
+    },
+    {
+      "family": "bea",
+      "last_attempt": "2026-12-11T12:08:57.069Z",
+      "last_success": "2026-12-11T12:08:57.069Z",
+      "next_attempt": "2026-12-11T18:08:50.840159Z",
+      "error": null
+    }
+  ],
+  "realForecastRuns": 0,
+  "parityChecks": {
+    "passed": true,
+    "checks": 648,
+    "maxAbsoluteError": 3.197442310920451e-14,
+    "dates": [
+      "2019-01-01",
+      "2023-01-01",
+      "2026-10-01"
+    ],
+    "scope": "Retained historical source regime. Audited live regime has a distinct model hash and does not inherit the historical accuracy."
+  }
+}

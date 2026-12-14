@@ -1,0 +1,16 @@
+[
+  {
+    "id": "PCU5221105221103",
+    "n": 238,
+    "catalog": {
+      "series_title": "PPI industry data for Commercial banking-Trust services, not seasonally adjusted",
+      "series_id": "PCU5221105221103",
+      "seasonality": "Not Seasonally Adjusted",
+      "survey_name": "PPI Industry Data",
+      "survey_abbreviation": "PC",
+      "measure_data_type": "Trust services",
+      "commerce_industry": "Commercial banking",
+      "item": "Trust services"
+    }
+  }
+]

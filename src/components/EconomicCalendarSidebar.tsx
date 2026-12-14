@@ -61,6 +61,8 @@ type CalendarPayload = {
   error?: string;
 };
 
+type ExpectationHistory = { history?: Array<{ date: string; value: number; releasedAt?: string | null }> };
+
 type Tab = "upcoming" | "history" | "all";
 const COUNTRY_LABEL: Record<CalendarRegionFilter, string> = {
   ALL: "all countries",
@@ -68,6 +70,14 @@ const COUNTRY_LABEL: Record<CalendarRegionFilter, string> = {
   UK: "the United Kingdom",
   EA: "the Euro Area",
 };
+
+const UK_CONSUMER_EXPECTATION_METRICS = [
+  { id: "uk-inflation-exp-1y", label: "Consumer Expectations (BOE Survey) 1Y" },
+  { id: "uk-inflation-exp-2y", label: "Consumer Expectations (BOE Survey) 2Y" },
+  { id: "uk-inflation-exp-5y", label: "Consumer Expectations (BOE Survey) 5Y" },
+  { id: "uk-citi-yougov-inflation-exp-1y", label: "Consumer Expectations (Citi/YouGov) 1Y" },
+  { id: "uk-citi-yougov-inflation-exp-5-10y", label: "Consumer Expectations (Citi/YouGov) 5–10Y" },
+] as const;
 
 /**
  * All economic calendar dates/times displayed in the UI
@@ -143,6 +153,10 @@ function statusLabel(status: CalendarEvent["status"]) {
   return "Past";
 }
 
+function calendarMetricName(event: CalendarEvent) {
+  return UK_CONSUMER_EXPECTATION_METRICS.find(metric => metric.id === event.metricId)?.label ?? event.metricName;
+}
+
 function formatLastUpdated(timestamp: string) {
   const date = new Date(timestamp);
 
@@ -170,8 +184,10 @@ export function EconomicCalendarSidebar({ onReleaseSelect, active = true }: { ac
   const [loading, setLoading] = useState(initialPayload == null);
   const [error, setError] = useState("");
   const [clockNow, setClockNow] = useState<Date | null>(null);
+  const [expectationHistory, setExpectationHistory] = useState<Record<string, { date: string; value: number; releasedAt?: string | null; previousValue: number | null } | null>>({});
   const announced = useRef(new Set<string>());
   const requestInFlight = useRef(false);
+  const releaseRefreshPending = useRef(false);
 
   useEffect(() => {
     if (!active) return;
@@ -181,7 +197,38 @@ export function EconomicCalendarSidebar({ onReleaseSelect, active = true }: { ac
     return () => window.clearInterval(timer);
   }, [active]);
 
-  const load = useCallback(async () => {
+  useEffect(() => {
+    if (!active) return;
+    const controller = new AbortController();
+    const refreshReadings = () => { void Promise.all(UK_CONSUMER_EXPECTATION_METRICS.map(async metric => {
+      try {
+        const response = await fetch(`/api/metrics/${encodeURIComponent(metric.id)}?limit=24`, { cache: "no-store", signal: controller.signal });
+        if (!response.ok) return [metric.id, null] as const;
+        const data = await response.json() as ExpectationHistory;
+        const latestRows = [...new Map((data.history ?? []).filter(point => Number.isFinite(point.value)).map(point => [point.date, point])).values()].sort((a, b) => a.date.localeCompare(b.date));
+        const latest = latestRows.at(-1);
+        const previous = latestRows.at(-2);
+        return [metric.id, latest && Number.isFinite(latest.value) ? {
+          ...latest,
+          previousValue: previous && Number.isFinite(previous.value) ? previous.value : null,
+        } : null] as const;
+      } catch {
+        return [metric.id, null] as const;
+      }
+    })).then(readings => {
+      if (!controller.signal.aborted) setExpectationHistory(Object.fromEntries(readings));
+    }); };
+    refreshReadings();
+    const timer = window.setInterval(refreshReadings, 60_000);
+    window.addEventListener('macrohub:release-updates', refreshReadings);
+    return () => {
+      controller.abort();
+      window.clearInterval(timer);
+      window.removeEventListener('macrohub:release-updates', refreshReadings);
+    };
+  }, [active]);
+
+  const load = useCallback(async (): Promise<void> => {
     if (requestInFlight.current) return;
     requestInFlight.current = true;
     try {
@@ -264,6 +311,10 @@ export function EconomicCalendarSidebar({ onReleaseSelect, active = true }: { ac
     } finally {
       setLoading(false);
       requestInFlight.current = false;
+      if (releaseRefreshPending.current) {
+        releaseRefreshPending.current = false;
+        void load();
+      }
     }
   }, []);
 
@@ -273,19 +324,82 @@ export function EconomicCalendarSidebar({ onReleaseSelect, active = true }: { ac
     if (saved) { setPayload(saved); setLoading(false); }
     void load();
 
+    const onRelease = () => {
+      if (requestInFlight.current) releaseRefreshPending.current = true;
+      else void load();
+    };
+    window.addEventListener("macrohub:release-updates", onRelease);
     // Status changes throughout release day, so refresh the UI
     // without requiring the whole dashboard to reload.
     const timer = window.setInterval(() => {
       void load();
     }, 10_000);
 
-    return () => window.clearInterval(timer);
+    return () => {
+      window.clearInterval(timer);
+      window.removeEventListener("macrohub:release-updates", onRelease);
+    };
   }, [active, load]);
+
+  const consumerExpectationReadings = useMemo(() => {
+    const events = [...(payload?.recentEvents ?? []), ...(payload?.allEvents ?? []), ...(payload?.nextReleaseEvents ?? [])];
+    return UK_CONSUMER_EXPECTATION_METRICS.map(metric => {
+      const matches = events.filter(event => event.metricId === metric.id && event.actual != null);
+      matches.sort((a, b) => (b.actualReleasedAt ?? b.scheduledDate ?? "").localeCompare(a.actualReleasedAt ?? a.scheduledDate ?? ""));
+      const sourceEvent = matches[0];
+      const history = expectationHistory[metric.id];
+      const actual = history?.value ?? sourceEvent?.actual ?? null;
+      // The diary date is the publication timestamp, not the current date or
+      // the survey's reference month. The history API's `date` is a period
+      // date, so only use actual publication timestamps here.
+      const date = history?.releasedAt ?? sourceEvent?.actualReleasedAt ??
+        (sourceEvent?.actual != null ? sourceEvent.scheduledDate : null) ?? null;
+      const publication = date && Number.isFinite(Date.parse(date)) ? new Date(date) : null;
+      const publicationDay = publication ? new Intl.DateTimeFormat('en-CA', { timeZone: DISPLAY_TIME_ZONE, year: 'numeric', month: '2-digit', day: '2-digit' }).format(publication) : null;
+      const publicationTime = publication ? new Intl.DateTimeFormat('en-GB', { timeZone: DISPLAY_TIME_ZONE, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(publication) : null;
+      const event: CalendarEvent = {
+        metricId: metric.id,
+        metricName: metric.label,
+        unit: sourceEvent?.unit ?? "percent",
+        region: "UK",
+        source: sourceEvent?.source ?? null,
+        liveSource: sourceEvent?.liveSource ?? null,
+        family: sourceEvent?.family ?? null,
+        scheduledDate: publicationDay,
+        scheduledTime: publicationTime,
+        scheduledAt: date,
+        scheduledTimeLabel: publicationTime ?? 'Time unavailable',
+        status: actual == null ? "unscheduled" : "released",
+        scheduleType: "scheduled",
+        scheduleNote: null,
+        actual,
+        actualReleasedAt: date,
+        forecast: sourceEvent?.forecast ?? null,
+        previous: sourceEvent?.previous ?? history?.previousValue ?? null,
+        previousChange: sourceEvent?.previousChange ?? null,
+        releasedAt: sourceEvent?.releasedAt ?? date,
+        officialSource: sourceEvent?.officialSource ?? null,
+        updatedAt: sourceEvent?.updatedAt ?? null,
+      };
+      return { ...metric, event };
+    });
+  }, [payload, expectationHistory]);
 
   const diaryGroups = useMemo(() => {
     if (!payload) return [] as { date: string; events: CalendarEvent[] }[];
     if (tab !== "all") {
-      const historyAndUpcoming = [...(payload.recentEvents ?? []), ...(payload.allEvents ?? []), ...(payload.nextReleaseEvents ?? [])];
+      const historyAndUpcoming = [...(payload.recentEvents ?? []), ...(payload.allEvents ?? []), ...(payload.nextReleaseEvents ?? []),
+        ...consumerExpectationReadings.map(reading => reading.event),
+      ].map(event => {
+        if (event.previous != null) return event;
+        const latestExpectation = consumerExpectationReadings.find(reading => reading.id === event.metricId);
+        const previous = event.actual == null
+          ? latestExpectation?.event.actual
+          : latestExpectation?.event.previous;
+        return previous != null
+          ? { ...event, previous }
+          : event;
+      });
       const uniqueEvents = new Map<string, CalendarEvent>();
       for (const event of filterReleaseDiaryEvents(historyAndUpcoming, tab, payload.today, country)) {
         uniqueEvents.set(`${event.metricId}:${event.scheduledDate}`, event);
@@ -300,7 +414,7 @@ export function EconomicCalendarSidebar({ onReleaseSelect, active = true }: { ac
         .map(({ date, events }) => ({ date: formatDay(date), events }));
     }
     return [];
-  }, [payload, tab, country]);
+  }, [payload, tab, country, consumerExpectationReadings]);
 
   const allMetricEvents = useMemo(() => {
     const events = (payload?.nextReleaseEvents ?? []).filter(event => event.region !== "OTHER" && (country === "ALL" || event.region === country));
@@ -310,6 +424,15 @@ export function EconomicCalendarSidebar({ onReleaseSelect, active = true }: { ac
       compareCalendarMetricEvents(a, b));
   }, [payload, country]);
 
+  // History is the shared sizing reference, independent of the selected diary
+  // section or country filter. Upcoming and All Metrics must not resize the
+  // surrounding dashboard when their content changes.
+  const sizingEvents = useMemo(() => payload ? filterReleaseDiaryEvents([
+    ...(payload.recentEvents ?? []), ...(payload.allEvents ?? []), ...(payload.nextReleaseEvents ?? []),
+    ...consumerExpectationReadings.map(reading => reading.event),
+  ], "history", payload.today, "ALL") : consumerExpectationReadings.map(reading => reading.event), [payload, consumerExpectationReadings]);
+  const sizingRef = useCalendarDiarySizing(sizingEvents, active);
+
   const emptyText = tab === "upcoming"
     ? `No scheduled releases for ${COUNTRY_LABEL[country]} today or in the next 7 days.`
     : tab === "history"
@@ -318,6 +441,12 @@ export function EconomicCalendarSidebar({ onReleaseSelect, active = true }: { ac
 
   return (
     <section className="economic-calendar-sidebar">
+      <div ref={sizingRef} className="release-diary-sizer" aria-hidden="true">
+        {sizingEvents.map((event, index) => <div key={`${event.metricId}-${index}`}>
+          <span className="release-diary-time">{event.scheduledTimeLabel ?? formatTime(event.scheduledTime)}</span>
+          <span className="release-diary-name"><i>{FLAG[event.region]}</i><span>{event.metricName}</span></span>
+        </div>)}
+      </div>
       <div className="economic-calendar-head">
         <div>
           <div className="economic-calendar-kicker">
@@ -431,15 +560,69 @@ function regionLabel(region: CalendarEvent["region"]) {
   return region === "US" ? "United States" : region === "UK" ? "United Kingdom" : region === "EA" ? "Euro Area" : "Other";
 }
 
+function useCalendarDiarySizing(content: unknown, active: boolean) {
+  const diaryRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!active) return;
+    const diary = diaryRef.current;
+    const overview = diary?.closest<HTMLElement>(".overview-page, .macro-dashboard-layout");
+    if (!diary || !overview) return;
+    let cancelled = false;
+    const fitNames = () => {
+      if (cancelled) return;
+      const widths = [...diary.querySelectorAll<HTMLElement>(".release-diary-name, .all-metrics-name")].map(name => {
+        const range = document.createRange();
+        range.selectNodeContents(name.querySelector("span") ?? name);
+        return range.getBoundingClientRect().width + (name.querySelector("i")?.getBoundingClientRect().width ?? 0) + 7;
+      });
+      overview.style.setProperty("--diary-release-width", `${Math.ceil(Math.max(widths.length ? 140 : 290, ...widths))}px`);
+      const timeWidths = [...diary.querySelectorAll<HTMLElement>(".release-diary-time, .all-metrics-next-release")].map(time => {
+        const range = document.createRange();
+        range.selectNodeContents(time);
+        return range.getBoundingClientRect().width;
+      });
+      overview.style.setProperty("--diary-time-width", `${Math.ceil(Math.max(timeWidths.length ? 46 : 88, ...timeWidths)) + 2}px`);
+    };
+    fitNames();
+    void document.fonts.ready.then(fitNames);
+    return () => {
+      cancelled = true;
+      overview.style.removeProperty("--diary-release-width");
+      overview.style.removeProperty("--diary-time-width");
+    };
+  }, [content, active]);
+  return diaryRef;
+}
+
 function AllMetricsDiary({ events, onSelect, emptyText }: {
   events: CalendarEvent[];
   onSelect?: (event: { metricId: string; region: string; metricName: string }) => void;
   emptyText: string;
 }) {
+  const listRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const list = listRef.current;
+    if (!list) return;
+    let cancelled = false;
+    const fitNames = () => {
+      if (cancelled) return;
+      const widths = [...list.querySelectorAll(".all-metrics-name")].map(name => {
+        const range = document.createRange();
+        range.selectNodeContents(name);
+        return range.getBoundingClientRect().width;
+      });
+      // This column may scroll inside the fixed sidebar; it never changes
+      // the surrounding dashboard width established by History.
+      list.style.setProperty("--diary-all-metrics-width", `${Math.ceil(Math.max(140, ...widths)) + 2}px`);
+    };
+    fitNames();
+    void document.fonts.ready.then(fitNames);
+    return () => { cancelled = true; };
+  }, [events]);
   if (!events.length) return <div className="economic-calendar-list release-diary"><div className="economic-calendar-empty">{emptyText}</div></div>;
   const groups = new Map<CalendarEvent["region"], CalendarEvent[]>();
   for (const event of events) groups.set(event.region, [...(groups.get(event.region) ?? []), event]);
-  return <div className="economic-calendar-list release-diary all-metrics-diary">
+  return <div ref={listRef} className="economic-calendar-list release-diary all-metrics-diary">
     <div className="all-metrics-diary-head" aria-hidden="true"><span>Next release</span><span>Metric</span><span>Source</span><span>Status</span></div>
     {[...groups.entries()].sort(([a], [b]) => regionOrder(a) - regionOrder(b)).map(([region, regionEvents]) => <section className="release-diary-group" key={region}>
       <h3>{FLAG[region]} {regionLabel(region)} <span>· {regionEvents.length} metrics</span></h3>
@@ -450,7 +633,7 @@ function AllMetricsDiary({ events, onSelect, emptyText }: {
         const canOpen = event.region !== "OTHER";
         return <div key={`${event.metricId}-${index}`} className={`all-metrics-diary-row ${event.status} ${canOpen ? "is-component-link" : ""}`} role={canOpen ? "button" : undefined} tabIndex={canOpen ? 0 : undefined} title={event.scheduleNote ?? undefined} onClick={() => { if (canOpen) onSelect?.(event); }} onKeyDown={keyboardEvent => { if (canOpen && (keyboardEvent.key === "Enter" || keyboardEvent.key === " ")) { keyboardEvent.preventDefault(); onSelect?.(event); } }}>
           <span className="all-metrics-next-release"><b>{dateLabel}</b>{timeLabel && <small>{timeLabel}</small>}</span>
-          <span className="all-metrics-name">{event.metricName}</span>
+          <span className="all-metrics-name">{calendarMetricName(event)}</span>
           <span className="all-metrics-source">{formatLiveSourceLabel(event.liveSource)}</span>
           <span className={`release-diary-status ${event.status}`}><i />{eventStatusLabel}</span>
         </div>;
@@ -479,11 +662,11 @@ function CalendarDiary({ groups, onSelect, emptyText }: {
               ? event.scheduledTimeLabel ?? formatTime(event.scheduledTime)
               : "—";
         const timeUnavailable = timeLabel === "Time unavailable";
-        return <div key={`${event.metricId}-${event.scheduledAt ?? event.scheduledDate ?? index}`} className={`release-diary-row ${event.status} ${canOpen ? "is-component-link" : ""}`} role={canOpen ? "button" : undefined} tabIndex={canOpen ? 0 : undefined} onClick={() => { if (canOpen) onSelect?.(event); }} onKeyDown={keyboardEvent => { if (canOpen && (keyboardEvent.key === "Enter" || keyboardEvent.key === " ")) { keyboardEvent.preventDefault(); onSelect?.(event); } }}>
+        return <div key={`${event.metricId}-${event.scheduledAt ?? event.scheduledDate ?? index}`} className={`release-diary-row ${event.status} ${canOpen ? "is-component-link" : ""}`} role={canOpen ? "button" : undefined} tabIndex={canOpen ? 0 : undefined} title={event.scheduleNote ?? undefined} onClick={() => { if (canOpen) onSelect?.(event); }} onKeyDown={keyboardEvent => { if (canOpen && (keyboardEvent.key === "Enter" || keyboardEvent.key === " ")) { keyboardEvent.preventDefault(); onSelect?.(event); } }}>
           <span className={`release-diary-time${timeUnavailable ? " unavailable" : ""}`}>
             {timeUnavailable ? <>Time<br />unavailable</> : timeLabel}
           </span>
-          <span className="release-diary-name"><i>{FLAG[event.region]}</i><span>{event.metricName}</span></span>
+          <span className="release-diary-name"><i>{FLAG[event.region]}</i><span>{calendarMetricName(event)}</span></span>
           <span className="release-diary-value">{formatCalendarValue(event, event.previous, "previous")}</span>
           <span className="release-diary-value" title="Survey consensus from the public economic calendar feed">{formatCalendarValue(event, event.forecast, "forecast")}</span>
           <span className="release-diary-value">{formatCalendarValue(event, event.actual, "actual")}</span>

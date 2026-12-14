@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getSeriesHistory } from "@/data/dashboard";
 import { executeRead } from "@/db";
 import { METRICS } from "@/catalog/metrics";
+import { metricAvailability } from '@/lib/metric-availability';
 import { buildThreeMonthMethodMap, buildThreeMonthTrend } from "@/lib/three-month-trend";
 
 const THREE_MONTH_METHODS = buildThreeMonthMethodMap(METRICS);
@@ -57,6 +58,6 @@ export async function GET(
         args: [id, revisionPeriod],
       })).rows
     : undefined;
-  return NextResponse.json({ ...data, periodHistory, revisions }, { headers: { "Cache-Control": "no-store" } });
+  return NextResponse.json({ ...data, periodHistory, revisions, dataAvailability: metricAvailability(id, data.history.length > 0) }, { headers: { "Cache-Control": "no-store" } });
 }
 

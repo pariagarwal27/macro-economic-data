@@ -1,4 +1,6 @@
+import { releaseHttp as fetch } from "./release-http";
 import type { RawPoint } from "./transforms";
+import { isFreshReleaseFetch } from "./release-fetch-context.js";
 import { loadEnvConfig } from "@next/env";
 
 loadEnvConfig(process.cwd());
@@ -74,8 +76,9 @@ for (let attempt = 1; attempt <= 3; attempt++) {
     });
 
     if (response.ok) break;
+    if (isFreshReleaseFetch() && response.status !== 429) break;
   } catch (error) {
-    if (attempt === 3) throw error;
+    if (attempt === 3 || isFreshReleaseFetch()) throw error;
   }
 
   await new Promise((resolve) => setTimeout(resolve, 1000 * attempt));

@@ -1,0 +1,6 @@
+model,correct,n,exact_accuracy_pct
+component_selected,40,92,43.47826086956522
+rolling_tax,40,92,43.47826086956522
+rolling_tax_travel,34,92,36.95652173913043
+rolling_travel,35,92,38.04347826086957
+tax_travel_exact_gate,40,92,43.47826086956522

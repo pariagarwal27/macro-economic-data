@@ -1,0 +1,10 @@
+{
+  "series_title": "Major appliances in U.S. city average, all urban consumers, not seasonally adjusted",
+  "series_id": "CUUR0000SEHK01",
+  "seasonality": "Not Seasonally Adjusted",
+  "survey_name": "Consumer Price Index for All Urban Consumers (CPI-U)",
+  "survey_abbreviation": "CU",
+  "measure_data_type": "Major appliances",
+  "area": "U.S. city average",
+  "item": "Major appliances"
+}

@@ -1,0 +1,10 @@
+{
+  "series_title": "Utility (piped) gas service in U.S. city average, all urban consumers, not seasonally adjusted",
+  "series_id": "CUUR0000SEHF02",
+  "seasonality": "Not Seasonally Adjusted",
+  "survey_name": "Consumer Price Index for All Urban Consumers (CPI-U)",
+  "survey_abbreviation": "CU",
+  "measure_data_type": "Utility (piped) gas service",
+  "area": "U.S. city average",
+  "item": "Utility (piped) gas service"
+}

@@ -2064,7 +2064,7 @@
     {
       "id": "uk-cli",
       "name": "UK OECD Composite Leading Indicator",
-      "source": "fred",
+      "source": "oecd",
       "frequency": "monthly",
       "region": "UK",
       "release_name": "OECD CLI",
@@ -2073,11 +2073,11 @@
     {
       "id": "uk-business-confidence",
       "name": "UK Business Confidence",
-      "source": "fred",
+      "source": "oecd",
       "frequency": "monthly",
       "region": "UK",
       "release_name": "Business Confidence",
-      "official_url": "https://www.bankofengland.co.uk"
+      "official_url": "https://www.oecd.org/en/data/indicators/business-confidence-index-bci.html"
     },
     {
       "id": "uk-unemployment",
@@ -2892,20 +2892,20 @@
     {
       "id": "us-breakeven-1y",
       "name": "1-Year Breakeven Inflation Rate",
-      "source": "fred",
+      "source": "treasury",
       "frequency": "monthly",
       "region": "US",
-      "release_name": "TIPS Breakevens",
-      "official_url": "https://www.federalreserve.gov"
+      "release_name": "Treasury Breakeven Inflation Curve",
+      "official_url": "https://home.treasury.gov/data/treasury-coupon-issues-and-corporate-bond-yield-curves/treasury-coupon-issues"
     },
     {
       "id": "us-breakeven-2y",
       "name": "2-Year Breakeven Inflation Rate",
-      "source": "fred",
-      "frequency": "daily",
+      "source": "treasury",
+      "frequency": "monthly",
       "region": "US",
-      "release_name": "TIPS Breakevens",
-      "official_url": "https://www.federalreserve.gov"
+      "release_name": "Treasury Breakeven Inflation Curve",
+      "official_url": "https://home.treasury.gov/data/treasury-coupon-issues-and-corporate-bond-yield-curves/treasury-coupon-issues"
     },
     {
       "id": "us-cleveland-exp-inf-3y",
@@ -2937,20 +2937,20 @@
     {
       "id": "uk-citi-yougov-inflation-exp-1y",
       "name": "Citi/YouGov UK Inflation Expectations 1-Year",
-      "source": "boe",
+      "source": "citi_yougov",
       "frequency": "monthly",
       "region": "UK",
       "release_name": "Citi/YouGov Household Inflation Expectations",
-      "official_url": "https://www.bankofengland.co.uk/monetary-policy-report/monetary-policy-report"
+      "official_url": "https://yougov.com/en-gb/content/economy"
     },
     {
       "id": "uk-citi-yougov-inflation-exp-5-10y",
       "name": "Citi/YouGov UK Inflation Expectations 5–10-Year",
-      "source": "boe",
+      "source": "citi_yougov",
       "frequency": "monthly",
       "region": "UK",
       "release_name": "Citi/YouGov Household Inflation Expectations",
-      "official_url": "https://www.bankofengland.co.uk/monetary-policy-report/monetary-policy-report"
+      "official_url": "https://yougov.com/en-gb/content/economy"
     },
     {
       "id": "uk-dmp-inflation-exp-1y",
@@ -6002,6 +6002,816 @@
       "region": "US",
       "release_name": "Producer Price Index",
       "official_url": "https://www.bls.gov/ppi"
+    },
+    {
+      "id": "us-ppi-pce-hospitals-yoy",
+      "name": "Hospitals YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU622---622---"
+    },
+    {
+      "id": "us-ppi-pce-hospitals-mom",
+      "name": "Hospitals MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU622---622---"
+    },
+    {
+      "id": "us-ppi-pce-hospitals-index",
+      "name": "Hospitals index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU622---622---"
+    },
+    {
+      "id": "us-ppi-pce-physicians-yoy",
+      "name": "Physician services YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU621111621111"
+    },
+    {
+      "id": "us-ppi-pce-physicians-mom",
+      "name": "Physician services MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU621111621111"
+    },
+    {
+      "id": "us-ppi-pce-physicians-index",
+      "name": "Physician services index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU621111621111"
+    },
+    {
+      "id": "us-ppi-pce-home-health-yoy",
+      "name": "Home health care YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU621610621610"
+    },
+    {
+      "id": "us-ppi-pce-home-health-mom",
+      "name": "Home health care MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU621610621610"
+    },
+    {
+      "id": "us-ppi-pce-home-health-index",
+      "name": "Home health care index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU621610621610"
+    },
+    {
+      "id": "us-ppi-pce-nursing-care-yoy",
+      "name": "Nursing care facilities YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU623110623110"
+    },
+    {
+      "id": "us-ppi-pce-nursing-care-mom",
+      "name": "Nursing care facilities MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU623110623110"
+    },
+    {
+      "id": "us-ppi-pce-nursing-care-index",
+      "name": "Nursing care facilities index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU623110623110"
+    },
+    {
+      "id": "us-ppi-pce-medical-laboratories-yoy",
+      "name": "Medical laboratories YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU621511621511"
+    },
+    {
+      "id": "us-ppi-pce-medical-laboratories-mom",
+      "name": "Medical laboratories MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU621511621511"
+    },
+    {
+      "id": "us-ppi-pce-medical-laboratories-index",
+      "name": "Medical laboratories index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU621511621511"
+    },
+    {
+      "id": "us-ppi-pce-diagnostic-imaging-yoy",
+      "name": "Diagnostic imaging centers YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU621512621512"
+    },
+    {
+      "id": "us-ppi-pce-diagnostic-imaging-mom",
+      "name": "Diagnostic imaging centers MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU621512621512"
+    },
+    {
+      "id": "us-ppi-pce-diagnostic-imaging-index",
+      "name": "Diagnostic imaging centers index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU621512621512"
+    },
+    {
+      "id": "us-ppi-pce-airfares-domestic-yoy",
+      "name": "Domestic passenger airfares YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU4811114811111"
+    },
+    {
+      "id": "us-ppi-pce-airfares-domestic-mom",
+      "name": "Domestic passenger airfares MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU4811114811111"
+    },
+    {
+      "id": "us-ppi-pce-airfares-domestic-index",
+      "name": "Domestic passenger airfares index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU4811114811111"
+    },
+    {
+      "id": "us-ppi-pce-airfares-international-yoy",
+      "name": "International passenger airfares YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU4811114811112"
+    },
+    {
+      "id": "us-ppi-pce-airfares-international-mom",
+      "name": "International passenger airfares MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU4811114811112"
+    },
+    {
+      "id": "us-ppi-pce-airfares-international-index",
+      "name": "International passenger airfares index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU4811114811112"
+    },
+    {
+      "id": "us-ppi-pce-trust-services-yoy",
+      "name": "Commercial bank trust services YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5221105221103"
+    },
+    {
+      "id": "us-ppi-pce-trust-services-mom",
+      "name": "Commercial bank trust services MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5221105221103"
+    },
+    {
+      "id": "us-ppi-pce-trust-services-index",
+      "name": "Commercial bank trust services index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5221105221103"
+    },
+    {
+      "id": "us-ppi-pce-brokerage-equities-yoy",
+      "name": "Brokerage services: equities and ETFs YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5231505231501011"
+    },
+    {
+      "id": "us-ppi-pce-brokerage-equities-mom",
+      "name": "Brokerage services: equities and ETFs MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5231505231501011"
+    },
+    {
+      "id": "us-ppi-pce-brokerage-equities-index",
+      "name": "Brokerage services: equities and ETFs index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5231505231501011"
+    },
+    {
+      "id": "us-ppi-pce-brokerage-other-securities-yoy",
+      "name": "Brokerage services: other securities YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5231505231501012"
+    },
+    {
+      "id": "us-ppi-pce-brokerage-other-securities-mom",
+      "name": "Brokerage services: other securities MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5231505231501012"
+    },
+    {
+      "id": "us-ppi-pce-brokerage-other-securities-index",
+      "name": "Brokerage services: other securities index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5231505231501012"
+    },
+    {
+      "id": "us-ppi-pce-mutual-fund-sales-yoy",
+      "name": "Other securities services and mutual fund sales YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU523150523150102"
+    },
+    {
+      "id": "us-ppi-pce-mutual-fund-sales-mom",
+      "name": "Other securities services and mutual fund sales MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU523150523150102"
+    },
+    {
+      "id": "us-ppi-pce-mutual-fund-sales-index",
+      "name": "Other securities services and mutual fund sales index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU523150523150102"
+    },
+    {
+      "id": "us-ppi-pce-dealer-equities-yoy",
+      "name": "Dealer transactions: equity securities YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5231505231502011"
+    },
+    {
+      "id": "us-ppi-pce-dealer-equities-mom",
+      "name": "Dealer transactions: equity securities MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5231505231502011"
+    },
+    {
+      "id": "us-ppi-pce-dealer-equities-index",
+      "name": "Dealer transactions: equity securities index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5231505231502011"
+    },
+    {
+      "id": "us-ppi-pce-dealer-debt-yoy",
+      "name": "Dealer transactions: debt and other trading YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5231505231502012"
+    },
+    {
+      "id": "us-ppi-pce-dealer-debt-mom",
+      "name": "Dealer transactions: debt and other trading MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5231505231502012"
+    },
+    {
+      "id": "us-ppi-pce-dealer-debt-index",
+      "name": "Dealer transactions: debt and other trading index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5231505231502012"
+    },
+    {
+      "id": "us-ppi-pce-health-insurance-yoy",
+      "name": "Direct health and medical insurance YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU524114524114"
+    },
+    {
+      "id": "us-ppi-pce-health-insurance-mom",
+      "name": "Direct health and medical insurance MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU524114524114"
+    },
+    {
+      "id": "us-ppi-pce-health-insurance-index",
+      "name": "Direct health and medical insurance index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU524114524114"
+    },
+    {
+      "id": "us-ppi-pce-auto-insurance-yoy",
+      "name": "Private passenger auto insurance YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5241265241261"
+    },
+    {
+      "id": "us-ppi-pce-auto-insurance-mom",
+      "name": "Private passenger auto insurance MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5241265241261"
+    },
+    {
+      "id": "us-ppi-pce-auto-insurance-index",
+      "name": "Private passenger auto insurance index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5241265241261"
+    },
+    {
+      "id": "us-ppi-pce-homeowners-insurance-yoy",
+      "name": "Homeowners insurance YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5241265241262"
+    },
+    {
+      "id": "us-ppi-pce-homeowners-insurance-mom",
+      "name": "Homeowners insurance MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5241265241262"
+    },
+    {
+      "id": "us-ppi-pce-homeowners-insurance-index",
+      "name": "Homeowners insurance index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5241265241262"
+    },
+    {
+      "id": "us-ppi-pce-workers-compensation-yoy",
+      "name": "Workers compensation insurance YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5241265241266"
+    },
+    {
+      "id": "us-ppi-pce-workers-compensation-mom",
+      "name": "Workers compensation insurance MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5241265241266"
+    },
+    {
+      "id": "us-ppi-pce-workers-compensation-index",
+      "name": "Workers compensation insurance index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5241265241266"
+    },
+    {
+      "id": "us-ppi-pce-legal-real-estate-yoy",
+      "name": "Real estate legal services YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5411105411102"
+    },
+    {
+      "id": "us-ppi-pce-legal-real-estate-mom",
+      "name": "Real estate legal services MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5411105411102"
+    },
+    {
+      "id": "us-ppi-pce-legal-real-estate-index",
+      "name": "Real estate legal services index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5411105411102"
+    },
+    {
+      "id": "us-ppi-pce-legal-civil-negligence-yoy",
+      "name": "Civil negligence legal services YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5411105411103"
+    },
+    {
+      "id": "us-ppi-pce-legal-civil-negligence-mom",
+      "name": "Civil negligence legal services MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5411105411103"
+    },
+    {
+      "id": "us-ppi-pce-legal-civil-negligence-index",
+      "name": "Civil negligence legal services index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5411105411103"
+    },
+    {
+      "id": "us-ppi-pce-legal-estate-planning-yoy",
+      "name": "Wills, estate planning and probate YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5411105411106"
+    },
+    {
+      "id": "us-ppi-pce-legal-estate-planning-mom",
+      "name": "Wills, estate planning and probate MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5411105411106"
+    },
+    {
+      "id": "us-ppi-pce-legal-estate-planning-index",
+      "name": "Wills, estate planning and probate index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5411105411106"
+    },
+    {
+      "id": "us-ppi-pce-legal-labor-yoy",
+      "name": "Labor and employment legal services YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU541110541110A"
+    },
+    {
+      "id": "us-ppi-pce-legal-labor-mom",
+      "name": "Labor and employment legal services MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU541110541110A"
+    },
+    {
+      "id": "us-ppi-pce-legal-labor-index",
+      "name": "Labor and employment legal services index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU541110541110A"
+    },
+    {
+      "id": "us-ppi-pce-legal-other-yoy",
+      "name": "Other legal services YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU541110541110C"
+    },
+    {
+      "id": "us-ppi-pce-legal-other-mom",
+      "name": "Other legal services MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU541110541110C"
+    },
+    {
+      "id": "us-ppi-pce-legal-other-index",
+      "name": "Other legal services index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU541110541110C"
+    },
+    {
+      "id": "us-ppi-pce-employment-placement-yoy",
+      "name": "Employment placement services YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5613805613802"
+    },
+    {
+      "id": "us-ppi-pce-employment-placement-mom",
+      "name": "Employment placement services MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5613805613802"
+    },
+    {
+      "id": "us-ppi-pce-employment-placement-index",
+      "name": "Employment placement services index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5613805613802"
+    },
+    {
+      "id": "us-ppi-pce-travel-agencies-yoy",
+      "name": "Travel agency flight bookings YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5615105615101"
+    },
+    {
+      "id": "us-ppi-pce-travel-agencies-mom",
+      "name": "Travel agency flight bookings MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5615105615101"
+    },
+    {
+      "id": "us-ppi-pce-travel-agencies-index",
+      "name": "Travel agency flight bookings index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU5615105615101"
+    },
+    {
+      "id": "us-ppi-pce-apparel-yoy",
+      "name": "Apparel YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/WPU0381"
+    },
+    {
+      "id": "us-ppi-pce-apparel-mom",
+      "name": "Apparel MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/WPU0381"
+    },
+    {
+      "id": "us-ppi-pce-apparel-index",
+      "name": "Apparel index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/WPU0381"
+    },
+    {
+      "id": "us-ppi-pce-game-software-yoy",
+      "name": "Game software publishing YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/WPU34210401"
+    },
+    {
+      "id": "us-ppi-pce-game-software-mom",
+      "name": "Game software publishing MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/WPU34210401"
+    },
+    {
+      "id": "us-ppi-pce-game-software-index",
+      "name": "Game software publishing index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/WPU34210401"
+    },
+    {
+      "id": "us-ppi-pce-hosting-yoy",
+      "name": "Hosting and IT infrastructure services YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/WPU38110101"
+    },
+    {
+      "id": "us-ppi-pce-hosting-mom",
+      "name": "Hosting and IT infrastructure services MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/WPU38110101"
+    },
+    {
+      "id": "us-ppi-pce-hosting-index",
+      "name": "Hosting and IT infrastructure services index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/WPU38110101"
+    },
+    {
+      "id": "us-ppi-pce-portfolio-management-yoy",
+      "name": "Portfolio management YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/WPU402"
+    },
+    {
+      "id": "us-ppi-pce-portfolio-management-mom",
+      "name": "Portfolio management MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/WPU402"
+    },
+    {
+      "id": "us-ppi-pce-portfolio-management-index",
+      "name": "Portfolio management index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/WPU402"
+    },
+    {
+      "id": "us-ppi-pce-portfolio-investment-advice-yoy",
+      "name": "Portfolio management and investment advice YoY",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU523940523940"
+    },
+    {
+      "id": "us-ppi-pce-portfolio-investment-advice-mom",
+      "name": "Portfolio management and investment advice MoM",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU523940523940"
+    },
+    {
+      "id": "us-ppi-pce-portfolio-investment-advice-index",
+      "name": "Portfolio management and investment advice index (NSA)",
+      "source": "bls",
+      "frequency": "monthly",
+      "region": "US",
+      "release_name": "Producer Price Index",
+      "official_url": "https://data.bls.gov/timeseries/PCU523940523940"
     },
     {
       "id": "ea-ppi-capital-goods-yoy",

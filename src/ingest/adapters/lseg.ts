@@ -1,3 +1,4 @@
+import { releaseHttp as fetch } from "../release-http";
 /**
  * LSEG adapter bridge.
  *

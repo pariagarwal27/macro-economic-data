@@ -1,0 +1,16 @@
+{
+  "id": "PCU4811114811111",
+  "realtime_start": "2026-12-09",
+  "realtime_end": "2026-12-09",
+  "title": "Producer Price Index by Industry: Scheduled Passenger Air Transportation: Domestic",
+  "observation_start": "1989-12-01",
+  "observation_end": "2026-10-01",
+  "frequency": "Monthly",
+  "frequency_short": "M",
+  "units": "Index Dec 1989=100",
+  "units_short": "Index Dec 1989=100",
+  "seasonal_adjustment": "Not Seasonally Adjusted",
+  "seasonal_adjustment_short": "NSA",
+  "last_updated": "2026-11-13 09:20:18-06",
+  "popularity": 6
+}

@@ -1,0 +1,10 @@
+{
+  "series_title": "Processed fruits and vegetables in U.S. city average, all urban consumers, seasonally adjusted",
+  "series_id": "CUSR0000SEFM",
+  "seasonality": "Seasonally Adjusted",
+  "survey_name": "Consumer Price Index for All Urban Consumers (CPI-U)",
+  "survey_abbreviation": "CU",
+  "measure_data_type": "Processed fruits and vegetables",
+  "area": "U.S. city average",
+  "item": "Processed fruits and vegetables"
+}

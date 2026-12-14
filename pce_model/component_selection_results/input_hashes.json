@@ -1,0 +1,16 @@
+{
+  "backtest.py": "ee520e738155fb09b0b0700869f0f3dba492c20eb62c4257bc72fcf4e99a8331",
+  "component_select.py": "3ca65761db73f8208771b86b408342fa3f59b4d8fb1eddec1a58afde61d6feb6",
+  "data\\PCU4811114811111.csv": "17114ff911a9e466e32872c8e1cb7365b0bfa884817e951cd7fe5fa42888438a",
+  "data\\U20404.json": "e4eedfa7005c9367d9c71159a0a1116928ba0595e75155fc54e0277a398ca80c",
+  "data\\U20405.json": "b1fa0cbb24f5cbfd1501bee7e63c6a48c381c99bec266f274a9044ccf3903250",
+  "data\\WPU402.csv": "f6f23cafdea9d8f70ce02274a2b7ed4ffbf0c4219428affbd88c5bff91ef86c9",
+  "data\\WPU451101.csv": "b02cba10cbcb1eada6a47ad6ac57c75d95d1314583352f57a9a2cad9b241be13",
+  "detailed_flash.py": "9068b25f0ab19404c31070d5db85f37fb7be6e682f13f9a751fe3925949c5418",
+  "detailed_results\\component_mapping.json": "6be84d5e6a0c58ab4afb06b8f271231bce06863b41341a6356b14ea919e82bea",
+  "detailed_results\\component_predictions.csv": "64f29f4522af0324d0dc0f910262be5d4ee7f4b4530d395ca84c0505eb13669a",
+  "exact_pce.py": "b24198e39d82d7762f1b1e0ea81fb6246dc72f4a316891887ed734e3ea2c779a",
+  "revised_pce.py": "8f3ae9f2e63d60a2f59e94816ef7a9321f7f34a5b9f741bba20e861abb44b9b8",
+  "revised_results\\component_changes.csv": "f46363e09d36a6794fc33fe7b306ece9d61b22d059fe264299e540f196d9551a",
+  "revised_results\\monthly_predictions.csv": "88b47a668b8f233cd619bb1e8b195273feb328652deaea9962a1dca2d2943fa2"
+}

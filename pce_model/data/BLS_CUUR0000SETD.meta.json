@@ -1,0 +1,10 @@
+{
+  "series_title": "Motor vehicle maintenance and repair in U.S. city average, all urban consumers, not seasonally adjusted",
+  "series_id": "CUUR0000SETD",
+  "seasonality": "Not Seasonally Adjusted",
+  "survey_name": "Consumer Price Index for All Urban Consumers (CPI-U)",
+  "survey_abbreviation": "CU",
+  "measure_data_type": "Motor vehicle maintenance and repair",
+  "area": "U.S. city average",
+  "item": "Motor vehicle maintenance and repair"
+}

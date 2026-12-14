@@ -1,0 +1,11 @@
+line,name,target,rescued,spoiled,delta_mae_pp
+180,Specialty outpatient care facilities and health and allied services,core,0,1,7.824818917991777e-05
+180,Specialty outpatient care facilities and health and allied services,headline,0,1,7.28287958038365e-05
+181,All other professional medical services,core,0,0,2.938940547506097e-05
+181,All other professional medical services,headline,0,0,2.7671008221707982e-05
+224,Video streaming and rental,core,0,0,-6.50768578374511e-06
+224,Video streaming and rental,headline,0,0,-2.9321996183884202e-06
+301,Tax preparation and other related services,core,0,0,0.0003770425949493686
+301,Tax preparation and other related services,headline,0,2,0.000275877907527769
+334,Foreign travel by U.S. residents,core,4,6,-0.0004738241992710279
+334,Foreign travel by U.S. residents,headline,1,6,1.955920381949139e-05

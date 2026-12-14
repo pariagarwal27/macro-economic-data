@@ -1,0 +1,39 @@
+Aggregate retention gate
+
+  target              model  correct  n  exact_accuracy_pct   mae_pp
+    core     aggregate_gate       57 92           61.956522 0.042967
+    core component_selected       57 92           61.956522 0.042677
+    core  previous_all_gaps       53 92           57.608696 0.042696
+headline     aggregate_gate       52 92           56.521739 0.040439
+headline component_selected       53 92           57.608696 0.040199
+headline  previous_all_gaps       47 92           51.086957 0.040503
+
+Both correct
+             model  correct  n  exact_accuracy_pct
+    aggregate_gate       39 92           42.391304
+component_selected       40 92           43.478261
+ previous_all_gaps       32 92           34.782609
+
+Single-category diagnostic changes
+ line                                                                name   target  rescued  spoiled  delta_mae_pp
+  180 Specialty outpatient care facilities and health and allied services     core        0        1      0.000078
+  180 Specialty outpatient care facilities and health and allied services headline        0        1      0.000073
+  181                             All other professional medical services     core        0        0      0.000029
+  181                             All other professional medical services headline        0        0      0.000028
+  224                                          Video streaming and rental     core        0        0     -0.000007
+  224                                          Video streaming and rental headline        0        0     -0.000003
+  301                          Tax preparation and other related services     core        0        0      0.000377
+  301                          Tax preparation and other related services headline        0        2      0.000276
+  334                                    Foreign travel by U.S. residents     core        4        6     -0.000474
+  334                                    Foreign travel by U.S. residents headline        1        6      0.000020
+
+Adaptive period only
+  target              model  correct  n
+    core     aggregate_gate       21 32
+    core component_selected       21 32
+    core  previous_all_gaps       20 32
+headline     aggregate_gate       23 32
+headline component_selected       24 32
+headline  previous_all_gaps       21 32
+
+Root cause: component squared error is not exact aggregate rounding loss; changing components alters cancellation against other model errors. Correction: treat baseline as a full aggregate candidate; past60 scored-month validation rejects any configuration with worse core, headline or joint accuracy; ties favor fewer changed groups. All16 configurations are fixed combinations of four named groups, not fitted test offsets. Warmup retains baseline until2024. One configuration serves both targets. No scored-period-wide best configuration is deployed. Diagnosis and new architecture were informed by the reused benchmark, so this is not untouched out-of-sample evidence. Data are latest revised histories, not original release vintages. X13/foreign blend specifications remain research adaptations.

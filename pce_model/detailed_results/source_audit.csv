@@ -1,0 +1,186 @@
+line,pce_component,source_id,source_title,metadata_status,proxy
+7,New domestic autos,CUSR0000SS45011,"New cars in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+8,New foreign autos,CUSR0000SS45011,"New cars in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+9,New light trucks,CUSR0000SS45021,"New trucks in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+14,Net transactions in used autos,CUSR0000SETA02,"Used cars and trucks in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+15,Used auto margin,CUSR0000SETA02,"Used cars and trucks in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+16,Employee reimbursement,CUSR0000SETA04,"Car and truck rental in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+18,Net transactions in used trucks,CUSR0000SETA02,"Used cars and trucks in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+19,Used truck margin,CUSR0000SETA02,"Used cars and trucks in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+21,Tires,CUUR0000SETC01,"Tires in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+22,Accessories and parts,CUUR0000SS48021,"Vehicle parts and equipment other than tires in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+25,Furniture,CUUR0000SEHJ,"Furniture and bedding in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+26,"Clocks, lamps, lighting fixtures, and other household decorative items",CUUR0000SEHL01,"Clocks, lamps, and decorator items in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+27,Carpets and other floor coverings,CUUR0000SEHH01,"Floor coverings in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+28,Window coverings,CUUR0000SEHH02,"Window coverings in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+30,Major household appliances,CUSR0000SEHK01,"Major appliances in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+31,Small electric household appliances,CUSR0000SEHK02,"Other appliances in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+33,Dishes and flatware,CUUR0000SEHL03,"Dishes and flatware in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+34,Nonelectric cookware and tableware,CUSR0000SEHL04,"Nonelectric cookware and tableware in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+36,"Tools, hardware, and supplies",CUSR0000SEHM01,"Tools, hardware and supplies in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+37,Outdoor equipment and supplies,CUUR0000SEHM02,"Outdoor equipment and supplies in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+41,Televisions,CUSR0000SERA01,"Televisions in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+42,Other video equipment,CUSR0000SERA03,"Other video equipment in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+43,Audio equipment,CUUR0000SERA05,"Audio equipment in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+45,"Audio discs, tapes, vinyl, and permanent digital downloads",CUUR0000SERA06,"Recorded music and music subscriptions in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+46,"Video discs, tapes, and permanent digital downloads",CUUR0000SS31022,"Video discs and other media in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+47,Photographic equipment,CUUR0000SS61023,"Photographic equipment in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+49,Personal computers/tablets and peripheral equipment,CUUR0000SEEE01,"Computers, peripherals, and smart home assistants in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+51,"Calculators, typewriters, and other information processing equipment",CUSR0000SEEE04,"Telephone hardware, calculators, and other consumer information items in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+52,"Sporting equipment, supplies, guns, and ammunition",CUUR0000SERC02,"Sports equipment in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+54,Motorcycles,CUUR0000SS45031,,unavailable source; monthly fallback required,False
+55,Bicycles and accessories,CUUR0000SERC01,"Sports vehicles including bicycles in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+57,Pleasure boats,CUUR0000SERC01,"Sports vehicles including bicycles in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+58,Pleasure aircraft,CUUR0000SERC01,"Sports vehicles including bicycles in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+59,Other recreational vehicles,CUUR0000SERC01,"Sports vehicles including bicycles in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+60,Recreational books,CUUR0000SERG02,"Recreational books in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+61,Musical instruments,CUUR0000SERE03,"Music instruments and accessories in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+64,Jewelry,CUSR0000SEAG02,"Jewelry in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+65,Watches,CUUR0000SEAG01,"Watches in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+67,Therapeutic medical equipment,CUUR0000SEMG,"Medical equipment and supplies in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+68,Corrective eyeglasses and contact lenses,CUUR0000SEMC03,"Eyeglasses and eye care in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+69,Educational books,CUUR0000SEEA,"Educational books and supplies in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+70,Luggage and similar personal items,CUSR0000SEGE,"Miscellaneous personal goods in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+71,Telephone and related communication equipment,CUSR0000SEEE04,"Telephone hardware, calculators, and other consumer information items in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+77,Cereals,CUSR0000SEFA,"Cereals and cereal products in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+78,Bakery products,CUUR0000SEFB,"Bakery products in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+80,Beef and veal,CUSR0000SEFC,"Beef and veal in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+81,Pork,CUSR0000SEFD,"Pork in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+82,Other meats,CUSR0000SEFE,"Other meats in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+83,Poultry,CUSR0000SEFF,"Poultry in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+84,Fish and seafood,CUUR0000SEFG,"Fish and seafood in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+86,Fresh milk,CUUR0000SEFJ01,"Milk in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+88,Eggs,CUSR0000SEFH,"Eggs in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+89,Fats and oils,CUSR0000SEFS,"Fats and oils in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+91,Fruit (fresh),CUSR0000SEFK,"Fresh fruits in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+92,Vegetables (fresh),CUSR0000SEFL,"Fresh vegetables in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+93,Processed fruits and vegetables,CUSR0000SEFM,"Processed fruits and vegetables in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+94,Sugar and sweets,CUSR0000SEFR,"Sugar and sweets in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+97,"Coffee, tea, and other beverage materials",CUSR0000SEFP,"Beverage materials including coffee and tea in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+98,"Mineral waters, soft drinks, and vegetable juices",CUSR0000SEFN,"Juices and nonalcoholic drinks in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+100,Spirits,CUUR0000SEFW02,"Distilled spirits at home in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+101,Wine,CUSR0000SEFW03,"Wine at home in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+102,Beer,CUUR0000SEFW01,"Beer, ale, and other malt beverages at home in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+106,Women's and girls' clothing,CUSR0000SAA2,"Women's and girls' apparel in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+107,Men's and  boys' clothing,CUSR0000SAA1,"Men's and boys' apparel in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+108,Children's and infants' clothing,CUSR0000SEAF,"Infants' and toddlers' apparel in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+110,Clothing materials,CUUR0000SERE02,"Sewing machines, fabric and supplies in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+111,Standard clothing issued to military personnel,WPU0381,Producer Price Index by Commodity: Textile Products and Apparel: Apparel,official FRED title recorded,False
+112,Shoes and other footwear,CUSR0000SEAE,"Footwear in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+115,Gasoline and other motor fuel,CUSR0000SETB,"Motor fuel in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+116,Lubricants and fluids,CUUR0000SS47021,"Motor oil, coolant, and fluids in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+118,Fuel oil,CUSR0000SEHE01,"Fuel oil in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+119,Other fuels,CUSR0000SEHE02,"Propane, kerosene, and firewood in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+123,Prescription drugs,CUUR0000SEMF01,"Prescription drugs in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+124,Nonprescription drugs,CUSR0000SEMF02,"Nonprescription drugs in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+125,Other medical products,CUUR0000SEMG,"Medical equipment and supplies in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+127,"Games, toys, and hobbies",CUSR0000SERE01,"Toys in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+128,Pets and related products,CUUR0000SERB01,"Pets and pet products in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+129,"Flowers, seeds, and potted plants",CUSR0000SEHL02,"Indoor plants and flowers in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+130,Film and photographic supplies,CUUR0000SS61021,"Film and photographic supplies in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+132,Household cleaning products,CUUR0000SEHN01,"Household cleaning products in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+133,Household paper products,CUUR0000SEHN02,"Household paper products in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+134,Household linens,CUSR0000SEHH03,"Other linens in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+135,Sewing items,CUUR0000SERE02,"Sewing machines, fabric and supplies in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+136,Miscellaneous household products,CUUR0000SEHN03,"Miscellaneous household products in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+138,"Hair, dental, shaving, and miscellaneous personal care products except electrical products",CUUR0000SEGB01,"Hair, dental, shaving, and miscellaneous personal care products in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+139,Cosmetic/perfumes/bath/nail preparations and implements,CUUR0000SEGB02,"Cosmetics, perfume, bath, nail preparations and implements in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+140,Electric appliances for personal care,CUUR0000SEGB01,"Hair, dental, shaving, and miscellaneous personal care products in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+141,Tobacco,CUUR0000SEGA,"Tobacco and smoking products in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+143,Newspapers and periodicals,CUUR0000SERG01,"Newspapers and magazines in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+144,Stationery and miscellaneous printed materials,CUSR0000SS33032,"Stationery, stationery supplies, gift wrap in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+149,Less: Personal remittances in kind to nonresidents,CUSR0000SAC,"Commodities in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+155,Tenant-occupied mobile homes,CUSR0000SEHA,"Rent of primary residence in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+156,Tenant-occupied stationary homes and landlord durables,CUSR0000SEHA,"Rent of primary residence in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,True
+161,Owner-occupied mobile homes,CUSR0000SEHC01,"Owners' equivalent rent of primary residence in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+162,Owner-occupied stationary homes,CUSR0000SEHC01,"Owners' equivalent rent of primary residence in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+164,Group housing,CUSR0000SEHA,"Rent of primary residence in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+167,Water supply and sewage maintenance,CUUR0000SEHG01,"Water and sewerage maintenance in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+168,Garbage and trash collection,CUUR0000SEHG02,"Garbage and trash collection in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+170,Electricity,CUSR0000SEHF01,"Electricity in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+171,Natural gas,CUSR0000SEHF02,"Utility (piped) gas service in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+174,Physician services,PCU621111621111,"Producer Price Index by Industry: Offices of Physicians, Except Mental Health",official FRED title recorded,False
+175,Dental services,CUUR0000SEMC02,"Dental services in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+177,Home health care,PCU621610621610,Producer Price Index by Industry: Home Health Care Services,official FRED title recorded,False
+178,Medical laboratories,WPU511102,Producer Price Index by Commodity: Health Care Services: Medical Laboratory and Diagnostic Imaging Center Care,official FRED title recorded,True
+180,Specialty outpatient care facilities and health and allied services,CUUR0000SEMC04,"Services by other medical professionals in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+181,All other professional medical services,CUUR0000SEMC04,"Services by other medical professionals in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+184,Nonprofit hospitals' services to households,PCU622110622110,Producer Price Index by Industry: General Medical and Surgical Hospitals,official FRED title recorded,True
+185,Proprietary hospitals,PCU622110622110,Producer Price Index by Industry: General Medical and Surgical Hospitals,official FRED title recorded,True
+186,Government hospitals,PCU622110622110,Producer Price Index by Industry: General Medical and Surgical Hospitals,official FRED title recorded,True
+188,Nonprofit nursing homes' services to households,PCU623110623110,Producer Price Index by Industry: Nursing Care Facilities,official FRED title recorded,False
+189,Proprietary and government nursing homes,PCU623110623110,Producer Price Index by Industry: Nursing Care Facilities,official FRED title recorded,False
+192,Motor vehicle maintenance and repair,CUUR0000SETD,"Motor vehicle maintenance and repair in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+195,Auto leasing,CUUR0000SETA03,"Leased cars and trucks in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+196,Truck leasing,CUUR0000SETA03,"Leased cars and trucks in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+197,Motor vehicle rental,CUSR0000SETA04,"Car and truck rental in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+198,Parking fees and tolls,CUSR0000SS52051,"Parking fees and tolls in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+201,Railway transportation,CUSR0000SETG02,"Other intercity transportation in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+203,Intercity buses,CUSR0000SETG02,"Other intercity transportation in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+204,Taxicabs and ride sharing services,CUUR0000SETG03,"Intracity transportation in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+205,Intracity mass transit,CUUR0000SETG03,"Intracity transportation in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+206,Other road transportation service,CUSR0000SETG02,"Other intercity transportation in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+207,Air transportation,PCU4811114811111,Producer Price Index by Industry: Scheduled Passenger Air Transportation: Domestic,official FRED title recorded,False
+208,Water transportation,CUSR0000SETG02,"Other intercity transportation in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+211,Membership clubs and participant sports centers,CUSR0000SERF01,"Club membership for shopping clubs, fraternal, or other organizations, or participant sports fees in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+212,"Amusement parks, campgrounds, and related recreational services",CUSR0000SERF,"Other recreation services in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+214,Motion picture theaters,CUUR0000SS62031,"Admission to movies, theaters, and concerts in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+215,"Live entertainment, excluding sports",CUUR0000SS62031,"Admission to movies, theaters, and concerts in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+216,Spectator sports,CUUR0000SS62032,"Admission to sporting events in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+217,Museums and libraries,CUUR0000SS62031,"Admission to movies, theaters, and concerts in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+219,"Cable, satellite, and other live television services",CUSR0000SERA02,"Cable, satellite, and live streaming television service in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+220,Photo processing,CUUR0000SS62052,"Photo processing in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+221,Photo studios,CUUR0000SS62051,"Photographer fees in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+222,"Repair and rental of audio-visual, photographic, and information processing equipment",CUSR0000SERA,"Video and audio in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+224,Video streaming and rental,CUUR0000SS62055,"Subscription and rental of video and video games in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+225,Audio streaming and radio services (including satellite radio),CUUR0000SERA06,"Recorded music and music subscriptions in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+227,Casino gambling,CUSR0000SA0,"All items in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+228,Lotteries,CUSR0000SA0,"All items in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+229,Pari-mutuel net receipts,CUSR0000SA0,"All items in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+231,Veterinary and other services for pets,CUSR0000SERB02,"Pet services including veterinary in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+232,Package tours,CUSR0000SERF,"Other recreation services in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+233,Maintenance and repair of recreational vehicles and sports equipment,CUUR0000SERC,"Sporting goods in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+239,Elementary and secondary school lunches,CUUR0000SEFV03,"Food at employee sites and schools in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+240,Higher education school lunches,CUUR0000SEFV01,"Full service meals and snacks in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+242,Meals at limited service eating places,CUUR0000SEFV02,"Limited service meals and snacks in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+243,Meals at other eating places,CUUR0000SEFV01,"Full service meals and snacks in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+244,Meals at drinking places,CUUR0000SEFV01,"Full service meals and snacks in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+245,Alcohol in purchased meals,CUUR0000SEFX,"Alcoholic beverages away from home in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+247,Food supplied civilians,CUUR0000SEFV01,"Full service meals and snacks in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+248,Food supplied military,CUUR0000SEFV01,"Full service meals and snacks in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+250,Hotels and motels,CUSR0000SEHB02,"Other lodging away from home including hotels and motels in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+251,Housing at schools,CUSR0000SEHB01,"Lodging while at school in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+259,Financial service charges and fees,CUUR0000SS68021,"Checking account and other bank services in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+262,Exchange-listed equities,PCU523120523120101,"Producer Price Index by Industry: Investment Banking and Securities Intermediation: Brokerage Services, Equities and ETFs",official FRED title recorded,False
+263,Other direct commissions,PCU523120523120102,"Producer Price Index by Industry: Investment Banking and Securities Intermediation: Brokerage Services, All Other Securities",official FRED title recorded,False
+265,Over-the-counter equity securities,PCU523110523110201,"Producer Price Index by Industry: Investment Banking and Securities Intermediation: Dealer Transactions, Equity Securities",official FRED title recorded,False
+266,Other imputed commissions,PCU523110523110202,"Producer Price Index by Industry: Investment Banking and Securities Intermediation: Dealer Transactions, Debt Securities and All Other Trading",official FRED title recorded,False
+267,Mutual fund sales charges,PCU5231205231204,Producer Price Index by Industry: Investment Banking and Securities Intermediation: Other Securities Related Services Including Margin Lending and Mutual Fund Sales,official FRED title recorded,False
+268,Portfolio management and investment advice services,WPU402,Producer Price Index by Commodity: Investment Services: Portfolio Management,official FRED title recorded,False
+272,Net household insurance,PCU5241265241262,Producer Price Index by Industry: Direct Property and Casualty Insurers: Homeowner's Insurance,official FRED title recorded,False
+283,"Land-line telephone services, local charges",CUUR0000SEED04,"Residential telephone services in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+284,"Land-line telephone services, long-distance charges",CUUR0000SEED04,"Residential telephone services in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+287,First class postal service (by U.S. Postal Service),CUSR0000SEEC01,"Postage in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+288,Other delivery services (by non-U.S. postal facilities),CUSR0000SEEC02,"Delivery services in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+289,Internet access,CUUR0000SEEE03,"Internet services and electronic information providers in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+292,Proprietary and public higher education,CUSR0000SEEB01,"College tuition and fees in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+293,Nonprofit private higher education services to households,CUSR0000SEEB01,"College tuition and fees in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+295,Elementary and secondary schools,CUSR0000SEEB02,"Elementary and high school tuition and fees in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+296,Day care and nursery schools,CUSR0000SEEB03,"Day care and preschool in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+297,Commercial and vocational schools,CUSR0000SEEB04,"Technical and vocational school tuition and fixed fees in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+299,Legal services,WPU451101,Producer Price Index by Commodity: Professional Services (Partial): Legal Services,official FRED title recorded,True
+301,Tax preparation and other related services,CUSR0000SS68023,"Tax return preparation and other accounting fees in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+302,Employment agency services,WPU461101,Producer Price Index by Commodity: Employment Services: Employment Placement Services,official FRED title recorded,False
+303,Other personal business services,CUUR0000SEGD,"Miscellaneous personal services in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+305,Professional association dues,WPU451101,Producer Price Index by Commodity: Professional Services (Partial): Legal Services,official FRED title recorded,True
+306,Funeral and burial services,CUUR0000SEGD02,"Funeral expenses in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+309,Hairdressing salons and personal grooming establishments,CUUR0000SEGC01,"Haircuts and other personal care services in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+310,Miscellaneous personal care services,CUUR0000SEGD04,"Apparel services other than laundry and dry cleaning in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+312,Laundry and drycleaning services,CUUR0000SEGD03,"Laundry and dry cleaning services in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+313,"Clothing repair, rental, and alterations",CUUR0000SEGD04,"Apparel services other than laundry and dry cleaning in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+314,Repair and hire of footwear,CUUR0000SEGD04,"Apparel services other than laundry and dry cleaning in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+316,Child care,CUSR0000SEEB03,"Day care and preschool in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+329,"Moving, storage, and freight services",CUSR0000SEHP03,"Moving, storage, freight expense in U.S. city average, all urban consumers, seasonally adjusted",validated CPI item,False
+330,"Repair of furniture, furnishings, and floor coverings",CUUR0000SEHP04,"Repair of household items in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+331,Repair of household appliances,CUUR0000SEHP04,"Repair of household items in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False
+332,Other household services,CUUR0000SEHP,"Household operations in U.S. city average, all urban consumers, not seasonally adjusted",validated CPI item,False

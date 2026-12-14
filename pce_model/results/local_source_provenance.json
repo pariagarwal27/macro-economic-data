@@ -1,0 +1,52 @@
+[
+  {
+    "file": "local_us-cpi-education-commodities.csv",
+    "metric_id": "us-cpi-education-commodities",
+    "bls_series_id": "CUSR0000SAEC",
+    "name": "CPI \u2014 Education & Communication Commodities",
+    "provider": "bls",
+    "database_last_ingested_at": "2026-11-10T13:31:05.542Z",
+    "snapshot_sha256": "a63401b32bdaa1d6d5ca868e5acf4fdfeff6244b6b269b39b065b3af1c6d1dba",
+    "provenance": "Frozen extraction from local database; original per-file retrieval time not recorded"
+  },
+  {
+    "file": "local_us-cpi-education-services.csv",
+    "metric_id": "us-cpi-education-services",
+    "bls_series_id": "CUSR0000SAES",
+    "name": "CPI \u2014 Education & Communication Services",
+    "provider": "bls",
+    "database_last_ingested_at": "2026-11-10T13:30:20.844Z",
+    "snapshot_sha256": "4bb1783b56670aa614a863a2d07a13bfd56b7f04a1fe5b997d1cd796bb4feafa",
+    "provenance": "Frozen extraction from local database; original per-file retrieval time not recorded"
+  },
+  {
+    "file": "local_us-cpi-other-goods.csv",
+    "metric_id": "us-cpi-other-goods",
+    "bls_series_id": "CUSR0000SAGC",
+    "name": "CPI \u2014 Other Goods",
+    "provider": "bls",
+    "database_last_ingested_at": "2026-11-10T13:31:19.458Z",
+    "snapshot_sha256": "2b4cfa081ababf93e378431c6824e936ffd718f9923c2efe0c957e328d577c18",
+    "provenance": "Frozen extraction from local database; original per-file retrieval time not recorded"
+  },
+  {
+    "file": "local_us-cpi-recreation-commodities.csv",
+    "metric_id": "us-cpi-recreation-commodities",
+    "bls_series_id": "CUSR0000SARC",
+    "name": "CPI \u2014 Recreation Commodities",
+    "provider": "bls",
+    "database_last_ingested_at": "2026-11-10T13:31:24.020Z",
+    "snapshot_sha256": "0436c0dcdeb0b085d3516bdca11e90eede3a8a360c6f376e7ef15e2425d1e9e2",
+    "provenance": "Frozen extraction from local database; original per-file retrieval time not recorded"
+  },
+  {
+    "file": "local_us-cpi-recreation-services.csv",
+    "metric_id": "us-cpi-recreation-services",
+    "bls_series_id": "CUSR0000SARS",
+    "name": "CPI \u2014 Recreation Services",
+    "provider": "bls",
+    "database_last_ingested_at": "2026-10-21T13:16:12.200Z",
+    "snapshot_sha256": "1127d85f7992687b6be106766b28b73ef892bf8b8660a63fb02711cfac1b6977",
+    "provenance": "Frozen extraction from local database; original per-file retrieval time not recorded"
+  }
+]

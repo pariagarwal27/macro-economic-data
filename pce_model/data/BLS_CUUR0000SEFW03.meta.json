@@ -1,0 +1,10 @@
+{
+  "series_title": "Wine at home in U.S. city average, all urban consumers, not seasonally adjusted",
+  "series_id": "CUUR0000SEFW03",
+  "seasonality": "Not Seasonally Adjusted",
+  "survey_name": "Consumer Price Index for All Urban Consumers (CPI-U)",
+  "survey_abbreviation": "CU",
+  "measure_data_type": "Wine at home",
+  "area": "U.S. city average",
+  "item": "Wine at home"
+}

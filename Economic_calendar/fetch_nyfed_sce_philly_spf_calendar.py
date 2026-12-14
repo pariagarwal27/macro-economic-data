@@ -18,9 +18,12 @@ Output:
 from __future__ import annotations
 
 import calendar
+import csv
+import io
 import json
 import re
-from datetime import date, datetime
+from datetime import date, datetime, timezone
+from zoneinfo import ZoneInfo
 
 from release_time_utils import extract_release_time, combine_date_time
 from html.parser import HTMLParser
@@ -30,6 +33,7 @@ from urllib.request import Request, urlopen
 
 
 CALENDAR_BASE = "https://www.newyorkfed.org/research/calendars"
+CMD_CALENDAR_URL = "https://www.newyorkfed.org/medialibrary/research/interactives/data/cmdCalendar/cmdCalendar.csv"
 OUTPUT_FILE = Path("nyfed_sce_philly_spf_fetch_results.json")
 TIMEOUT = 20
 MONTHS_TO_CHECK = 15
@@ -264,11 +268,53 @@ def fetch_philadelphia_spf_release():
     return min(candidates, key=lambda item: item["release_at"])
 
 
+def parse_cmd_sce_calendar(text, now=None):
+    """Read the CSV used by the official CMD calendar's Angular component.
+
+    Only the core monthly SCE event may schedule these monthly chart metrics;
+    supplementary labor/household-spending surveys have separate calendars.
+    """
+    now = now or datetime.now(timezone.utc)
+    candidates = []
+    for row in csv.DictReader(io.StringIO(text.lstrip('\ufeff'))):
+        product = (row.get('Product') or '').strip()
+        target = (row.get('URL') or '').strip().rstrip('/')
+        if target != '/microeconomics/sce' or not product.casefold().startswith('survey of consumer expectations:'):
+            continue
+        value = (row.get('Date') or '').strip()
+        match = re.fullmatch(r'(\d{1,2}/\d{1,2}/\d{4})(?:\s+(\d{1,2}:\d{2}))?', value)
+        if not match:
+            continue
+        try:
+            day = datetime.strptime(match[1], '%m/%d/%Y').date()
+        except ValueError:
+            continue
+        clock = match[2]
+        stamp = combine_date_time(day, clock, 'America/New_York')
+        if stamp and datetime.fromisoformat(stamp) <= now:
+            continue
+        if day < now.astimezone(ZoneInfo('America/New_York')).date():
+            continue
+        candidates.append({'date': day.isoformat(), 'release_time': clock, 'release_at': stamp,
+                           'release_name': 'Survey of Consumer Expectations',
+                           'official_source': CMD_CALENDAR_URL,
+                           'official_evidence': f'Official CMD calendar CSV: {value} | {product} | {target}'})
+    return min(candidates, key=lambda item: item['date']) if candidates else None
+
+
 def find_next_family_release(family: str) -> dict:
     if family == "PHILLY_SPF":
         return fetch_philadelphia_spf_release()
     today = date.today()
     errors = []
+    if family == 'SCE':
+        try:
+            from official_calendar_http import fetch_official_text
+            result = parse_cmd_sce_calendar(fetch_official_text(CMD_CALENDAR_URL))
+            if result:
+                return result
+        except Exception as exc:
+            errors.append(f'{CMD_CALENDAR_URL}: {exc}')
 
     for year, month in month_sequence(today, MONTHS_TO_CHECK):
         url = month_url(year, month)

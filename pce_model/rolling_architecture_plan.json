@@ -1,0 +1,16 @@
+{
+  "intent": "Evaluate useful suggested changes with past-only rolling selection against the existing component-selected benchmark",
+  "choices_fixed_before_scoring": {
+    "validation_window_months": 60,
+    "selection_objective": "component mean squared forecast error; same 60 calendar months for every eligible candidate",
+    "macro_fit_window_months": 120,
+    "macro_minimum_complete_rows": 48,
+    "macro_timing": "All wage, interest-rate and FX predictors lagged one month conservatively; latest revised history",
+    "direct_scope": "Only source registry candidates without flagged source or seasonal requirements; actual outages use observed same-parent donors",
+    "comparisons": ["rolling_history", "rolling_direct", "rolling_macro", "rolling_full"],
+    "test_sample": "Same 92 months as component_selected, 2019-01 through 2026-10",
+    "no_test_score_based_choice": true
+  },
+  "limitations": ["Revised history cannot establish original release-vintage accuracy", "Existing test benchmark previously inspected; this is a research comparison", "Full author replication specifications remain incomplete"],
+  "steps": ["Write leakage tests", "Cache public macro inputs", "Generate past-only candidate forecasts", "Select by preceding 60 months", "Fisher aggregation", "Matched exact rounding comparison and paired uncertainty", "Verify baseline replay and audit ledgers"]
+}

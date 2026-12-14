@@ -1,0 +1,10 @@
+{
+  "series_title": "Motor fuel in U.S. city average, all urban consumers, seasonally adjusted",
+  "series_id": "CUSR0000SETB",
+  "seasonality": "Seasonally Adjusted",
+  "survey_name": "Consumer Price Index for All Urban Consumers (CPI-U)",
+  "survey_abbreviation": "CU",
+  "measure_data_type": "Motor fuel",
+  "area": "U.S. city average",
+  "item": "Motor fuel"
+}

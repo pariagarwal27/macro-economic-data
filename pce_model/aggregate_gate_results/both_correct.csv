@@ -1,0 +1,4 @@
+model,correct,n,exact_accuracy_pct
+aggregate_gate,39,92,42.391304347826086
+component_selected,40,92,43.47826086956522
+previous_all_gaps,32,92,34.78260869565217

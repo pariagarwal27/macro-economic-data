@@ -1,0 +1,31 @@
+series_id,pce_categories,dashboard_metric_ids,dashboard_present,research_csv_present
+PCU4811114811111,Air transportation; Less: Expenditures in the United States by nonresidents,,False,True
+PCU4811114811112,Foreign travel by U.S. residents,,False,True
+PCU5221105221103,"Trust, fiduciary, and custody acitivities",,False,True
+PCU5231505231501011,Exchange-listed equities,,False,False
+PCU5231505231501012,Other direct commissions,,False,False
+PCU523150523150102,Mutual fund sales charges,,False,False
+PCU5231505231502011,Over-the-counter equity securities,,False,False
+PCU5231505231502012,Other imputed commissions,,False,False
+PCU524114524114,Net health insurance,,False,False
+PCU5241265241261,Net motor vehicle (MV) and other transportation insurance,,False,False
+PCU5241265241262,Net household insurance,,False,True
+PCU5241265241266,Net health insurance,,False,False
+PCU5411105411102,Legal services; Professional association dues,,False,False
+PCU5411105411103,Legal services; Professional association dues,,False,False
+PCU5411105411106,Legal services; Professional association dues,,False,False
+PCU541110541110A,Legal services; Professional association dues,,False,False
+PCU541110541110C,Legal services; Professional association dues,,False,False
+PCU5613805613802,Employment agency services,,False,False
+PCU5615105615101,Less: Expenditures in the United States by nonresidents,,False,False
+PCU621111621111,Physician services,,False,True
+PCU621511621511,Medical laboratories,,False,False
+PCU621512621512,Medical laboratories,,False,False
+PCU621610621610,Home health care,,False,True
+PCU622---622---,Government hospitals; Nonprofit hospitals' services to households; Proprietary hospitals,,False,True
+PCU623110623110,Nonprofit nursing homes' services to households; Proprietary and government nursing homes,,False,True
+WPU0381,Standard clothing issued to military personnel,,False,True
+WPU34210401,Computer software and accessories,,False,False
+WPU38110101,Computer software and accessories,,False,False
+WPU402,Portfolio management PPI research predictor,,False,True
+PCU523940523940,Portfolio management and investment advice PPI research predictor,,False,True

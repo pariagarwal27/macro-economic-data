@@ -1,3 +1,4 @@
+import { releaseHttp as fetch } from "./release-http";
 import type { RawPoint } from "./transforms";
 import { parseOnsCsv } from "./ons-csv";
 import {
@@ -9,6 +10,8 @@ import { fetchUkLabourMarketBulletinUe } from "./ons-labour-bulletin";
 import { fetchOnsJobOpeningsRate } from "./ons-vacs02";
 import * as XLSX from "xlsx";
 import { load } from "cheerio";
+import { getReleaseFetchContext } from "./release-fetch-context.js";
+import { fetchOnsReleaseSeries } from "./ons-release";
 
 /**
  * ONS public CSV generator — more reliable than the legacy JSON API.
@@ -242,9 +245,13 @@ if (seriesId === "PAYE_EMP_CHANGE") {
   const uri = SERIES_URI[seriesId];
   if (!uri) throw new Error(`No ONS URI mapping for ${seriesId}`);
 
-  const points = await fetchOnsCsvSeries(uri, seriesId, onsUsesMonthlyObservations(seriesId));
+  const release = getReleaseFetchContext();
+  const points = release?.scheduledAt
+    ? await fetchOnsReleaseSeries(uri, seriesId, { ...release, scheduledAt: release.scheduledAt, monthlyOnly: onsUsesMonthlyObservations(seriesId) })
+    : await fetchOnsCsvSeries(uri, seriesId, onsUsesMonthlyObservations(seriesId));
   if (seriesId === "MGSX") {
-    return mergeUkUnemploymentBulletin(points.map(point => ({ ...point, date: normalizeUkUnemploymentPeriod(point.date) })));
+    const normalized = points.map(point => ({ ...point, date: normalizeUkUnemploymentPeriod(point.date) }));
+    return release?.scheduledAt ? normalized : mergeUkUnemploymentBulletin(normalized);
   }
   return points;
 }

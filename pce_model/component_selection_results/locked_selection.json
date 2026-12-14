@@ -1,0 +1,17 @@
+{
+  "validation_start": "2013-01-01",
+  "validation_end": "2018-12-01",
+  "objective": "component MSE",
+  "methods": {
+    "50": "incumbent",
+    "207": "incumbent",
+    "255": "individual_ar12",
+    "256": "iw_mean12",
+    "268": "incumbent",
+    "299": "iw_mean12",
+    "305": "iw_mean12",
+    "334": "pooled_ar12",
+    "338": "pooled_ar12",
+    "342": "iw_ar12"
+  }
+}

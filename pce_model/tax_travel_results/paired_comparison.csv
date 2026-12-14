@@ -1,0 +1,9 @@
+target,model,rescued,spoiled,change_pp,ci95_low_pp,ci95_high_pp
+core,rolling_tax,0,0,0.0,0.0,0.0
+core,rolling_tax_travel,2,4,-2.1739130434782608,-6.521739130434782,3.260869565217391
+core,rolling_travel,3,4,-1.0869565217391304,-6.521739130434782,4.3478260869565215
+core,tax_travel_exact_gate,0,0,0.0,0.0,0.0
+headline,rolling_tax,0,0,0.0,0.0,0.0
+headline,rolling_tax_travel,1,6,-5.434782608695652,-10.869565217391305,-1.0869565217391304
+headline,rolling_travel,1,6,-5.434782608695652,-11.956521739130435,0.0
+headline,tax_travel_exact_gate,0,0,0.0,0.0,0.0

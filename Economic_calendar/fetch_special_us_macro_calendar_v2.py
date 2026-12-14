@@ -242,13 +242,26 @@ def next_date_from_bls_cpi() -> dict:
 
 
 def fetch_cpi_derived(family: str) -> dict:
-    d = date.fromisoformat(next_date_from_bls_cpi()["date"])
+    bls_schedule = next_date_from_bls_cpi()
+    d = date.fromisoformat(bls_schedule["date"])
     descriptions = {
         "ATLANTA_CPI": "Atlanta Fed publishes sticky-price CPI by 11:00 a.m. ET on the CPI release day; this is a deadline, not an exact release time.",
         "CLEVELAND_CPI": "Cleveland Fed derives median/trimmed CPI from the monthly BLS CPI report; no exact publication time established.",
         "CLEVELAND_INFLATION_EXPECTATIONS": "Cleveland Fed runs the inflation expectations model on CPI release day and publishes before 4 p.m.; this is a deadline, not an exact release time.",
     }
     value = result(d, URLS[family], descriptions[family])
+    if family == "CLEVELAND_CPI" and bls_schedule.get("next_release_at"):
+        value["release_deadline_at"] = bls_schedule["next_release_at"]
+        value["release_time_kind"] = "approximate"
+        value["official_evidence"] = (
+            "Cleveland Fed says its median and trimmed-mean measures are calculated "
+            "from the monthly BLS CPI report. Its own posting time is not stated; "
+            "the approximate earliest availability is the BLS CPI publication at "
+            "08:30 Eastern. This is a dependency-based estimate, not a Cleveland "
+            "Fed publication-time commitment. BLS schedule: "
+            "https://www.bls.gov/schedule/news_release/cpi.htm"
+        )
+        return value
     if family in {"ATLANTA_CPI", "CLEVELAND_INFLATION_EXPECTATIONS"}:
         try:
             policy = visible_text(fetch(URLS[family]))

@@ -112,6 +112,7 @@ const LSEG: MetricSourceConfig[] = [
   // Euro area employment uses the official Eurostat LFS employment series.
   ["ea-retail-sales-mom","EURSL=ECI"],
 ].filter(([metricId]) =>
+  METRICS.find(metric => metric.id === metricId)?.source !== "oecd" &&
   !OFFICIAL_US_LABOR_METRICS.has(metricId) &&
   !OFFICIAL_EA_RETAIL_METRICS.has(metricId) &&
   metricId !== 'us-umich-sentiment' &&
@@ -231,6 +232,14 @@ export const SOURCE_REGISTRY_MAP = new Map(
 export function getSourceConfig(metricId: string) {
   if (isExcludedFromDashboardReleasePolling(metricId)) return null;
   const metric = METRICS.find((item) => item.id === metricId);
+  const configured = SOURCE_REGISTRY_MAP.get(metricId);
+  const publicMapping = LIVE_MAP[metricId];
+  if (metric && configured?.adapter === "lseg" && metric.source.toLowerCase() !== "lseg") {
+    const mapped = publicMapping && publicMapping.provider !== "lseg" ? publicMapping : null;
+    return { metricId, adapter: "pipeline" as const, source: mapped?.provider ?? metric.source,
+      sourceId: mapped?.seriesId ?? metric.seriesId, releaseStrategy: "release-day-poll" as const,
+      pollSeconds: 15, notes: "Use the configured public source without requiring the licensed bridge." };
+  }
   // Keep every U.S. retail series on Census MARTS so detail rows refresh from
   // the same official release as the headline instead of lagging LSEG snapshots.
   if (metric?.source === "census") return {
@@ -299,7 +308,7 @@ export function isUsCpiLsegOnlyMetric(metricId: string) {
 
 /** CPI backfills may return a shorter LSEG history than the database already has. */
 export function shouldMergeHistoricalBackfill(metricId: string) {
-  return isUsCpiLsegOnlyMetric(metricId) || EA_MARKET_METRIC_IDS.includes(metricId);
+  return isUsCpiLsegOnlyMetric(metricId) || EA_MARKET_METRIC_IDS.includes(metricId) || metricId.startsWith('us-ppi-pce-');
 }
 
 /**

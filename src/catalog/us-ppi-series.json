@@ -404,6 +404,308 @@
       "key": "stage-4-construction",
       "label": "Construction inputs to stage 4 intermediate demand",
       "seriesId": "WPUID59413"
+    },
+    {
+      "key": "pce-hospitals",
+      "label": "Hospitals",
+      "seriesId": "PCU622---622---",
+      "saSeriesId": "PCU622---622---",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU622---622---"
+    },
+    {
+      "key": "pce-physicians",
+      "label": "Physician services",
+      "seriesId": "PCU621111621111",
+      "saSeriesId": "PCU621111621111",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU621111621111"
+    },
+    {
+      "key": "pce-home-health",
+      "label": "Home health care",
+      "seriesId": "PCU621610621610",
+      "saSeriesId": "PCU621610621610",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU621610621610"
+    },
+    {
+      "key": "pce-nursing-care",
+      "label": "Nursing care facilities",
+      "seriesId": "PCU623110623110",
+      "saSeriesId": "PCU623110623110",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU623110623110"
+    },
+    {
+      "key": "pce-medical-laboratories",
+      "label": "Medical laboratories",
+      "seriesId": "PCU621511621511",
+      "saSeriesId": "PCU621511621511",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU621511621511"
+    },
+    {
+      "key": "pce-diagnostic-imaging",
+      "label": "Diagnostic imaging centers",
+      "seriesId": "PCU621512621512",
+      "saSeriesId": "PCU621512621512",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU621512621512"
+    },
+    {
+      "key": "pce-airfares-domestic",
+      "label": "Domestic passenger airfares",
+      "seriesId": "PCU4811114811111",
+      "saSeriesId": "PCU4811114811111",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU4811114811111"
+    },
+    {
+      "key": "pce-airfares-international",
+      "label": "International passenger airfares",
+      "seriesId": "PCU4811114811112",
+      "saSeriesId": "PCU4811114811112",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU4811114811112"
+    },
+    {
+      "key": "pce-trust-services",
+      "label": "Commercial bank trust services",
+      "seriesId": "PCU5221105221103",
+      "saSeriesId": "PCU5221105221103",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU5221105221103"
+    },
+    {
+      "key": "pce-brokerage-equities",
+      "label": "Brokerage services: equities and ETFs",
+      "seriesId": "PCU5231505231501011",
+      "saSeriesId": "PCU5231505231501011",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU5231505231501011"
+    },
+    {
+      "key": "pce-brokerage-other-securities",
+      "label": "Brokerage services: other securities",
+      "seriesId": "PCU5231505231501012",
+      "saSeriesId": "PCU5231505231501012",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU5231505231501012"
+    },
+    {
+      "key": "pce-mutual-fund-sales",
+      "label": "Other securities services and mutual fund sales",
+      "seriesId": "PCU523150523150102",
+      "saSeriesId": "PCU523150523150102",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU523150523150102"
+    },
+    {
+      "key": "pce-dealer-equities",
+      "label": "Dealer transactions: equity securities",
+      "seriesId": "PCU5231505231502011",
+      "saSeriesId": "PCU5231505231502011",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU5231505231502011"
+    },
+    {
+      "key": "pce-dealer-debt",
+      "label": "Dealer transactions: debt and other trading",
+      "seriesId": "PCU5231505231502012",
+      "saSeriesId": "PCU5231505231502012",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU5231505231502012"
+    },
+    {
+      "key": "pce-health-insurance",
+      "label": "Direct health and medical insurance",
+      "seriesId": "PCU524114524114",
+      "saSeriesId": "PCU524114524114",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU524114524114"
+    },
+    {
+      "key": "pce-auto-insurance",
+      "label": "Private passenger auto insurance",
+      "seriesId": "PCU5241265241261",
+      "saSeriesId": "PCU5241265241261",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU5241265241261"
+    },
+    {
+      "key": "pce-homeowners-insurance",
+      "label": "Homeowners insurance",
+      "seriesId": "PCU5241265241262",
+      "saSeriesId": "PCU5241265241262",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU5241265241262"
+    },
+    {
+      "key": "pce-workers-compensation",
+      "label": "Workers compensation insurance",
+      "seriesId": "PCU5241265241266",
+      "saSeriesId": "PCU5241265241266",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU5241265241266"
+    },
+    {
+      "key": "pce-legal-real-estate",
+      "label": "Real estate legal services",
+      "seriesId": "PCU5411105411102",
+      "saSeriesId": "PCU5411105411102",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU5411105411102"
+    },
+    {
+      "key": "pce-legal-civil-negligence",
+      "label": "Civil negligence legal services",
+      "seriesId": "PCU5411105411103",
+      "saSeriesId": "PCU5411105411103",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU5411105411103"
+    },
+    {
+      "key": "pce-legal-estate-planning",
+      "label": "Wills, estate planning and probate",
+      "seriesId": "PCU5411105411106",
+      "saSeriesId": "PCU5411105411106",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU5411105411106"
+    },
+    {
+      "key": "pce-legal-labor",
+      "label": "Labor and employment legal services",
+      "seriesId": "PCU541110541110A",
+      "saSeriesId": "PCU541110541110A",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU541110541110A"
+    },
+    {
+      "key": "pce-legal-other",
+      "label": "Other legal services",
+      "seriesId": "PCU541110541110C",
+      "saSeriesId": "PCU541110541110C",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU541110541110C"
+    },
+    {
+      "key": "pce-employment-placement",
+      "label": "Employment placement services",
+      "seriesId": "PCU5613805613802",
+      "saSeriesId": "PCU5613805613802",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU5613805613802"
+    },
+    {
+      "key": "pce-travel-agencies",
+      "label": "Travel agency flight bookings",
+      "seriesId": "PCU5615105615101",
+      "saSeriesId": "PCU5615105615101",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU5615105615101"
+    },
+    {
+      "key": "pce-apparel",
+      "label": "Apparel",
+      "seriesId": "WPU0381",
+      "saSeriesId": "WPU0381",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/WPU0381"
+    },
+    {
+      "key": "pce-game-software",
+      "label": "Game software publishing",
+      "seriesId": "WPU34210401",
+      "saSeriesId": "WPU34210401",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/WPU34210401"
+    },
+    {
+      "key": "pce-hosting",
+      "label": "Hosting and IT infrastructure services",
+      "seriesId": "WPU38110101",
+      "saSeriesId": "WPU38110101",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/WPU38110101"
+    },
+    {
+      "key": "pce-portfolio-management",
+      "label": "Portfolio management",
+      "seriesId": "WPU402",
+      "saSeriesId": "WPU402",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/WPU402"
+    },
+    {
+      "key": "pce-portfolio-investment-advice",
+      "label": "Portfolio management and investment advice",
+      "seriesId": "PCU523940523940",
+      "saSeriesId": "PCU523940523940",
+      "seasonalAdjustment": "NSA",
+      "pceInput": true,
+      "sourceUrl": "https://data.bls.gov/timeseries/PCU523940523940"
     }
+  ],
+  "pceInputs": [
+    "pce-hospitals",
+    "pce-physicians",
+    "pce-home-health",
+    "pce-nursing-care",
+    "pce-medical-laboratories",
+    "pce-diagnostic-imaging",
+    "pce-airfares-domestic",
+    "pce-airfares-international",
+    "pce-trust-services",
+    "pce-brokerage-equities",
+    "pce-brokerage-other-securities",
+    "pce-mutual-fund-sales",
+    "pce-dealer-equities",
+    "pce-dealer-debt",
+    "pce-health-insurance",
+    "pce-auto-insurance",
+    "pce-homeowners-insurance",
+    "pce-workers-compensation",
+    "pce-legal-real-estate",
+    "pce-legal-civil-negligence",
+    "pce-legal-estate-planning",
+    "pce-legal-labor",
+    "pce-legal-other",
+    "pce-employment-placement",
+    "pce-travel-agencies",
+    "pce-apparel",
+    "pce-game-software",
+    "pce-hosting",
+    "pce-portfolio-management",
+    "pce-portfolio-investment-advice"
   ]
 }

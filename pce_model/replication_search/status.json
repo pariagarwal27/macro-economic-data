@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/mrmikerbrown-maker/flash-pce/tree/f577a143952e3ac55043d94761e0025d61e517e0",
+  "author_replication_verified": false,
+  "inspected_source_sha256": "6e5f81577814d47a61269a157c8168b8cbea6d0232108d8d201c7d1042c31054",
+  "status_counts": {
+    "unresolved": 41,
+    "partially resolved": 3,
+    "source resolved": 1
+  },
+  "strict_backtest_completed": false,
+  "reason": "Remaining unspecified estimators/composite weights/seasonal settings; executing independent choices would violate paper-only constraint"
+}

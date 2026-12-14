@@ -1,0 +1,19 @@
+{
+  "intent": "Improve tax301 and outgoing foreign travel334 with documented damping and forecast combination",
+  "sources": {
+    "individual_pooled_models_and_combination": "https://www.chicagofed.org/publications/economic-perspectives/2023/3",
+    "tax_damping": "https://github.com/econvitals/replication/blob/main/measures/pce-tracking-estimate/replicate.py",
+    "disaggregation_and_fisher": "https://www.chicagofed.org/publications/chicago-fed-letter/2026/529"
+  },
+  "fixed_choices": {
+    "tax": "existing five-year slope0..1 source regression on concurrent X13 CPI; blend with history by inverse prior12-month squared errors",
+    "travel": "replace parent334 with children335/336/337 in microforecast panel; fit documented12-month individual/pooled AR and means; combine child source and IW-AR forecasts using prior12-month squared errors",
+    "source_blend_disclosure": "Applying IW-style weights to source-vs-history forecasts is our adaptation; paper combines individual and pooled forecasts",
+    "category_validation": "prior60 calendar months component MSE, baseline-reference-first ties",
+    "aggregate_validation": "same prior60 scored-month exact retention protocol as previous experiment; one configuration for both targets; baseline during warmup",
+    "panel": "216-series project adaptation of paper172-series panel; original exclusions preserved",
+    "no_test_tuning": true,
+    "sample": "same92 scored months2019-01 to2026-10"
+  },
+  "limitations": ["latest revised data", "reused benchmark", "generic X13 specification", "estimated airfare blend weights"]
+}

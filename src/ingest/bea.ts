@@ -1,3 +1,4 @@
+import { releaseHttp as fetch } from "./release-http";
 import type { RawPoint } from "./transforms";
 import { isFreshReleaseFetch } from "./release-fetch-context.js";
 
@@ -210,7 +211,7 @@ async function fetchBeaJsonUncached(
         },
       });
     } catch (error) {
-      if (attempt === maxAttempts) {
+      if (attempt === maxAttempts || isFreshReleaseFetch()) {
         throw error;
       }
 
@@ -261,7 +262,7 @@ async function fetchBeaJsonUncached(
       continue;
     }
 
-    if (res.status >= 500 && attempt < maxAttempts) {
+    if (res.status >= 500 && attempt < maxAttempts && !isFreshReleaseFetch()) {
       const delay = backoffDelay(attempt);
 
       console.warn(

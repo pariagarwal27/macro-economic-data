@@ -1,0 +1,6 @@
+model,correct,n,exact_accuracy_pct
+component_selected,40,92,43.47826086956522
+rolling_direct,36,92,39.130434782608695
+rolling_full,36,92,39.130434782608695
+rolling_history,37,92,40.21739130434783
+rolling_macro,37,92,40.21739130434783

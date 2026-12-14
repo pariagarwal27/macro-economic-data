@@ -1,0 +1,10 @@
+{
+  "series_title": "Fresh vegetables in U.S. city average, all urban consumers, seasonally adjusted",
+  "series_id": "CUSR0000SEFL",
+  "seasonality": "Seasonally Adjusted",
+  "survey_name": "Consumer Price Index for All Urban Consumers (CPI-U)",
+  "survey_abbreviation": "CU",
+  "measure_data_type": "Fresh vegetables",
+  "area": "U.S. city average",
+  "item": "Fresh vegetables"
+}

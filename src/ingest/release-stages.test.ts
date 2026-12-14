@@ -4,6 +4,14 @@ import { eurostatExpectedPublicationPeriod, eurostatScheduledReleaseStage } from
 import { eurostatGdpScheduleFallbacks, missingEurostatGdpScheduleFallbacks } from "./eurostat-release-schedules";
 import { fetchEurostatPreset } from "./eurostat";
 
+test('LFS release polling requires the newly published quarter across year boundaries', () => {
+  for (const id of ['ea-employment-yoy', 'ea-employment-qoq', 'ea-inactivity', 'ea-inactive-population']) {
+    assert.equal(eurostatExpectedPublicationPeriod(id, '2026-12-11'), '2026-07-01');
+    assert.equal(eurostatExpectedPublicationPeriod(id, '2027-03-19'), '2026-10-01');
+    assert.equal(eurostatExpectedPublicationPeriod(id, '2027-06-11'), '2027-01-01');
+  }
+});
+
 test("Eurostat GDP schedules distinguish flash, regular, and later revised releases", () => {
   assert.equal(eurostatScheduledReleaseStage("ea-gdp-qoq", "Preliminary flash estimate GDP - EU and euro area, Q3/2026"), "flash");
   assert.equal(eurostatScheduledReleaseStage("ea-gdp-yoy", "Flash estimate GDP and employment - EU and euro area"), "flash");

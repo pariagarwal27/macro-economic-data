@@ -34,8 +34,10 @@
   "include": [
     "**/*.ts",
     "**/*.tsx",
+    ".next-dev-ppi-review/types/**/*.ts",
     ".next-dev/types/**/*.ts",
     ".next-nfp-production-auto-refresh/types/**/*.ts",
+    ".next-nfp-production-failure-audit/types/**/*.ts",
     ".next-nfp-production-history/types/**/*.ts",
     ".next-nfp-production-lifecycle/types/**/*.ts",
     ".next-nfp-production-official/types/**/*.ts",
@@ -47,8 +49,7 @@
     ".next-recovered-final2-20261208/types/**/*.ts",
     ".next-recovered-final3-20261208/types/**/*.ts",
     ".next/types/**/*.ts",
-    "next-env.d.ts",
-    ".next-nfp-production-failure-audit/types/**/*.ts"
+    "next-env.d.ts"
   ],
   "exclude": [
     "node_modules",

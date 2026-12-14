@@ -1,0 +1,48 @@
+{
+  "status": "REQUEST_SUCCEEDED",
+  "message": [],
+  "series": [
+    {
+      "id": "PCU622---622---",
+      "n": 238,
+      "catalog": {
+        "series_title": "PPI industry sub-sector data for Hospitals, not seasonally adjusted",
+        "series_id": "PCU622---622---",
+        "seasonality": "Not Seasonally Adjusted",
+        "survey_name": "PPI Industry Data",
+        "survey_abbreviation": "PC",
+        "measure_data_type": "Hospitals",
+        "commerce_industry": "Hospitals",
+        "item": "Hospitals"
+      }
+    },
+    {
+      "id": "PCU621511621511",
+      "n": 238,
+      "catalog": {
+        "series_title": "PPI industry data for Medical laboratories, not seasonally adjusted",
+        "series_id": "PCU621511621511",
+        "seasonality": "Not Seasonally Adjusted",
+        "survey_name": "PPI Industry Data",
+        "survey_abbreviation": "PC",
+        "measure_data_type": "Medical laboratories",
+        "commerce_industry": "Medical laboratories",
+        "item": "Medical laboratories"
+      }
+    },
+    {
+      "id": "PCU621512621512",
+      "n": 238,
+      "catalog": {
+        "series_title": "PPI industry data for Diagnostic imaging centers, not seasonally adjusted",
+        "series_id": "PCU621512621512",
+        "seasonality": "Not Seasonally Adjusted",
+        "survey_name": "PPI Industry Data",
+        "survey_abbreviation": "PC",
+        "measure_data_type": "Diagnostic imaging centers",
+        "commerce_industry": "Diagnostic imaging centers",
+        "item": "Diagnostic imaging centers"
+      }
+    }
+  ]
+}

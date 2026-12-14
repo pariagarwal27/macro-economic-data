@@ -1,0 +1,7 @@
+{
+  "source_series": 30,
+  "full_precision_source_observations": 9696,
+  "dashboard_observations_verified": 24380,
+  "dashboard_history_policy": "2001 onward; one-decimal storage. Source archive retains full history and precision.",
+  "validation": "passed"
+}

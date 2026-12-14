@@ -61,11 +61,18 @@ class UkCalendarSourceTests(unittest.TestCase):
         self.assertEqual(row["status"], "fetch_failed")
         self.assertIn("offline", row["error"])
 
-    def test_citi_publisher_listing_without_survey_is_unknown(self):
+    def test_citi_publisher_listing_without_survey_is_unannounced(self):
         with patch.object(boe, "fetch_html", return_value='<a href="/en-gb/content/economy">Economy and business</a>'):
             result = boe.fetch_citi_yougov_date()
-        self.assertEqual(result["status"], "source_unavailable")
+        self.assertEqual(result["status"], "not_announced")
+        self.assertTrue(result["source_checked"])
         self.assertIsNone(result["date"])
+
+    def test_citi_publisher_fetch_failure_remains_a_source_error(self):
+        with patch.object(boe, "fetch_html", side_effect=requests.ConnectionError("offline")):
+            result = boe.fetch_citi_yougov_date()
+        self.assertEqual(result["status"], "fetch_failed")
+        self.assertFalse(result["source_checked"])
 
     def test_boe_expired_same_day_timed_release_not_upcoming(self):
         html = '<p>Will be published on 19 October 2099 at 7:00am.</p>'

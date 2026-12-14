@@ -20,6 +20,7 @@ export function formatValue(value: number | null | undefined, unit: string): str
   const abs = Math.abs(value);
   const digits = abs >= 100 ? 1 : abs >= 10 ? 2 : 2;
   if (unit === "percent") return `${value.toFixed(digits)}%`;
+  if (unit === 'pp') return `${value.toFixed(digits)} pp`;
   if (unit === "thousands" || unit === "number") {
     return new Intl.NumberFormat("en-US", { maximumFractionDigits: 0 }).format(value);
   }

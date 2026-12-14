@@ -1,3 +1,4 @@
+import { releaseHttp as fetch } from "../release-http";
 const BLS_URL = "https://api.bls.gov/publicAPI/v2/timeseries/data";
 
 type BlsObservation = {

@@ -1,0 +1,25 @@
+{
+  "categories": 214,
+  "routes": {
+    "direct": 181,
+    "history": 20,
+    "unresolved_composite": 13
+  },
+  "candidates_without_flagged_gaps": 77,
+  "full_author_replication": false,
+  "partition_checks": [
+    {
+      "target": "headline",
+      "max_spending_gap_million": 12.0,
+      "maximum_relative_gap_pct": 7.890170924772742e-05
+    },
+    {
+      "target": "core",
+      "max_spending_gap_million": 10.0,
+      "maximum_relative_gap_pct": 0.00010984625588487585
+    }
+  ],
+  "grouping": "project 214-category partition; authors grouping unavailable",
+  "date_basis": "revised BEA source regime; pre-update paper regime not interchangeable",
+  "source": "https://www.chicagofed.org/publications/chicago-fed-letter/2026/529"
+}

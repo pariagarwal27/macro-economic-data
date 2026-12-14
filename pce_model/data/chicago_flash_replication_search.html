@@ -1,0 +1,2320 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+  
+
+    <meta charset="utf-8"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <meta name="viewport" content="width=device-width, initial-scale=1"> <meta http-equiv="Content-Language" content="en-us"> <meta http-equiv="imagetoolbar" content="false"> <meta name="MSSmartTagsPreventParsing" content="true"> <meta name="robots" content="index, follow"> <meta name="google-site-verification" content="VxDqAhtsy11WBtllzLFHn7vU5iSLUfQ1w6RQ6KHlaEQ" /> <meta name="google-site-verification" content="5okRoSAu5prwTjUhAqW8ZtNyzX5gEUtvEc39V_05OOs" /> <style>     html {         visibility: hidden;         opacity: 0;     } </style> <link rel="preconnect" href="https://fonts.googleapis.com"> <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <link     href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Roboto+Condensed:wght@300;400;700&display=block"     rel="stylesheet"> <script src="https://ajax.googleapis.com/ajax/libs/webfont/1/webfont.js?"></script> <link rel="stylesheet" type="text/css" href="/~/media/admin/css/bootstrapmin.css"> <link rel="stylesheet" type="text/css" href="/~/media/admin/css/grid-pro.css"> <link rel="stylesheet" type="text/css" href="/~/media/admin/css/chicagofed.css?a=ox"> <link rel="stylesheet" type="text/css" href="/~/media/admin/css/SitecoreCssClasses.css"> <script src="/~/media/admin/scripts/jquery341min.js"></script> <script type="text/javascript" src="/~/media/admin/scripts/bootstrapbundlemin.js"></script> <script type="text/javascript" src="/~/media/admin/scripts/application.js"></script> <link href="/favicon.ico" rel="icon" type="image/x-icon"> <meta name="og:image" content="https://www.chicagofed.org/-/media/admin/images/footer/chicagofedseal-png.svg"> <meta name="facebook-domain-verification" content="1zrkqvmrz2td8xcwo4ve6x0rl26nzp" />
+    <meta content="For the better part of the twenty-first century, the Federal Reserve has targeted inflation as measured by the Personal Consumption Expenditures Price Index (PCEPI). Although the U.S. Bureau of Labor Statistics (BLS) releases the Consumer Price Index (CPI) and Producer Price Index (PPI) in the middle of each month, the U.S. Bureau of Economic Analysis (BEA) does not release PCE data until the end of the month—creating a lag of approximately two weeks during which policymakers have some price information but remain in the dark about the Fed’s preferred inflation measure. In this article, we show how to exploit the substantial overlap between the CPI, PPI, and PCEPI to construct &quot;Flash PCE,&quot; a high-fidelity nowcast of PCE inflation available at mid-month." name="description">
+    <meta content="Personal Consumption Expenditures Price Index (PCEPI), PCE data, nowcast" name="keywords">
+    <title>
+Flash PCE: A Mid-Month Inflation Nowcast - Federal Reserve Bank of Chicago    </title>
+</head>
+<body>
+    <div class="container-fluid cfedContainerFluid">
+            <div class="container">
+                
+        <div class="nav justify-content-end">
+                <div class="nav-item">
+                            <a class="nav-link" href="/utilities/about-us/office-of-the-president/office-of-the-president-home">
+            Office of the President
+
+        </a>
+
+                </div>
+                <div class="nav-item">
+                            <a class="nav-link" href="/education/money-museum/index">
+            Money Museum
+
+        </a>
+
+                </div>
+        </div>
+
+
+
+
+            </div>
+        <div class="row cfedHeaderContainerRow">
+            <div class="col">
+                <!-- mobile logo -->
+<div class="row d-block d-md-none">
+    <div class="col">
+        <a href="/" title="Home"><img class="cfedLogo cfedLogo--small" alt="Federal Reserve Bank of Chicago" src="/-/media/admin/images/header/chicago-fed-logo-png.svg?h=33&amp;w=570&amp;sc_lang=en&amp;hash=4497DBA67FD97304EAC3580002229ED2" /></a>
+    </div>
+</div>
+<!-- begin header for all sizes above xs -->
+        
+
+
+<div class="cfedContentLimiter d-none d-md-block"> <!-- restart contentLimiter -->
+<div class="row cfedHeader__logoRow">
+    <div class="col-sm-8 cfedHeader__logoRowColumn">
+        <a href="/" title="Home"><img class="cfedLogo" alt="Federal Reserve Bank of Chicago" src="/-/media/admin/images/header/chicago-fed-logo-png.svg?sc_lang=en&amp;hash=7A0BD35555EFBD4BC75901A5B7BC7BD5" /></a>
+    </div>
+<!-- housekeeping links -->
+
+    <div class="col-sm-4 cfedHeader__logoRowColumn cfedHeader__logoRowColumn--icons">
+
+      
+ <div class="cfedSearchContainer" id="search"> 
+          
+            <div class="cfedSearchFormElementWrapper">
+                <label for="searchbox" class="sr-only">Search</label>
+                <input name="searchbox" id="searchbox" type="text" value="" class="cfedSearchbox" />
+        
+            </div>
+            <div class="cfedSearchFormElementWrapper">
+    			<input type="image" id="searchButtonFull" class="cfedHeaderSearchButton" src="~/media/admin/images/icons/search-icon" name="submit" alt="Search" />
+    			</div>
+            
+        		
+            </div>
+
+
+
+
+    </div>
+    
+    
+    
+</div>
+</div>
+
+
+
+
+
+
+            </div>
+        </div>
+        <div class="row cfedTopNavigationContainerRow">
+            <div class="col">
+                <div class="cfedContentLimiter">
+                    
+                    
+
+
+
+
+
+
+
+
+        <!--- Mobile Nav -->
+        <nav class="navbar cfedNavbar d-block d-md-none" style="z-index:9999">
+            <div class="navbar-header">
+                <div class="row">
+                    <div class="col-6 cfedSmallMenuIcon--left">
+                        <button class="navbar-toggle cfedHamburgerButton" data-target="#cfedNavbarMenu" data-toggle="collapse" type="button" aria-controls="cfedNavbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+                            <div class="cfedIconBar">
+                                ☰ Menu
+                            </div>
+                        </button>
+                    </div>
+                    <div class="col-6 cfedSmallMenuIcon--right">
+                        <button class="navbar-toggle cfedHamburgerButton" data-target="#cfedSearch" data-toggle="collapse" type="button" id="visibleSearchBoxToggle">
+                            <div class="cfedIconBar">
+                                <img alt="Search" src="/~/media/admin/images/header/search.svg?h=24&amp;w=38&amp;la=en" class="cfedIconImage" />Search
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div id="cfedSearch" class="collapse navbar-collapse cfedNavbarCollapse cfedNavbarSearch">
+                <ul class="nav navbar-nav ">
+                    <li class="dropdown cfedDropdown open">
+                        <ul class="dropdown-menu cfedPlatterContainer cfedSearchPlatter">
+                            <li>
+                                <!-- Begin Search Box -->
+                                <div class="input-group search-bar">
+                                    <input id="Search-bar" tabindex="1">
+                                    <span class="input-group-btn">
+                                        <button id="searchButton" class="btn btn-default" type="button">
+                                            <span class="glyphicon glyphicon-search" aria-hidden="true"></span>
+                                        </button>
+                                    </span>
+                                </div>
+                                <!-- End Search Box -->
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <div id="cfedNavbarMenu" class="collapse navbar-collapse cfedNavbarCollapse">
+                <ul class="nav navbar-nav cfedNavbar__nav--desktop">
+
+                        <li class="dropdown cfedDropdown" id="bankingDropdownMobile">
+                            <a href="#collapseBankingMobile" class="cfedNavbarLink--small collapsed" data-toggle="collapse">
+                                Banking
+                            </a>
+
+                            <ul id="collapseBankingMobile" class="cfedPlatter__navigation collapse">
+                                
+                                            <li>
+                <div class="cfedPlatter">
+                    <div class="row">
+                        <div class="col-md-3 cfedPlatterColumn">
+        <a class="cfedNavigation__link" href="/banking/index">
+            Banking
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+        </a>
+        <a href="#collapseBankingResourcesMobile" class="cfedNavbarLink--small collapsed" data-toggle="collapse">Banking Resources</a>
+        <ul class="cfedPlatter__navigation collapse" id="collapseBankingResourcesMobile">
+                            <li>
+                            <a class="cfedNavigation__link" href="/banking/banker-resources/index">
+            Banking Resources
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="https://www.frbdiscountwindow.org/">
+            Federal Reserve Discount Window
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="https://www.frbservices.org/index.html">
+            Federal Reserve Bank Services
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/banking/banker-resources/regulatory-applications-and-membership-information-preview">
+            Regulatory Applications And Membership Information
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/banking/banker-resources/tools-resources-data">
+            Banker Training And Resources
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/utilities/about-us/supervision-and-regulation/index">
+            Supervision And Regulation
+
+        </a>
+
+                </li>
+
+        </ul>
+        <a href="#collapseConsumerResourcesMobile" class="cfedNavbarLink--small collapsed" data-toggle="collapse">Consumer Resources</a>
+        <ul class="cfedPlatter__navigation collapse" id="collapseConsumerResourcesMobile">
+                            <li>
+                            <a class="cfedNavigation__link" href="/banking/consumer-banking/index">
+            Consumer Resources
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="http://www.consumerfinance.gov/">
+            Consumer Financial Protection Bureau
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/banking/consumer-banking/consumer-information">
+            Consumer Information
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="https://federalreserveconsumerhelp.gov/?District=7">
+            Federal Reserve Consumer Help
+
+        </a>
+
+                </li>
+
+        </ul>
+        <a class="cfedNavigation__link" href="/markets/payments-policy/payments-policy-group">
+            Payments
+
+        </a>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown cfedDropdown" id="researchDropdownMobile">
+                            <a href="#collapseResearchMobile" class="cfedNavbarLink--small collapsed" data-toggle="collapse">
+                                Research
+                            </a>
+
+                            <ul id="collapseResearchMobile" class="cfedPlatter__navigation collapse">
+                                
+                                            <li>
+                <div class="cfedPlatter">
+                    <div class="row">
+                        <div class="col-md-3 cfedPlatterColumn">
+        <a class="cfedNavigation__link" href="/research/index">
+            Research
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+        </a>
+        <a href="#collapseOurPeopleMobile" class="cfedNavbarLink--small collapsed" data-toggle="collapse">Our People</a>
+        <ul class="cfedPlatter__navigation collapse" id="collapseOurPeopleMobile">
+                            <li>
+                            <a href="#collapseResearchTeamsMobile" class="cfedNavbarLink--small collapsed" data-toggle="collapse">Research Teams</a>
+        <ul class="cfedPlatter__navigation collapse" id="collapseResearchTeamsMobile">
+                            <li>
+                            <a class="cfedNavigation__link" href="/research/research-teams">
+            Research Teams
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="https://www.chicagofed.org/people/teams/research-leadership/index">
+            Leadership
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/teams/financial-economics/index">
+            Financial Economics
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/teams/macroeconomics/index">
+            Macroeconomics
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/teams/microeconomics/index">
+            Microeconomics
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/teams/community-development/index">
+            Community Development
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/teams/regional-analysis-and-engagement/index">
+            Regional Analysis and Engagement
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/teams/regional-research/index">
+            Regional Research
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/teams/financial-markets-group/index">
+            Financial Markets Group
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/teams/monetary-policy-and-communications/index">
+            Monetary Policy and Communications
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/content-areas/mobility/team">
+            Economic Mobility Project
+
+        </a>
+
+                </li>
+
+        </ul>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/economists">
+            Economists
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/policy-professionals">
+            Policy Professionals
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/resident-and-visiting-scholars">
+            Resident And Visiting Scholars
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/research-assistants">
+            Research Assistants
+
+        </a>
+
+                </li>
+
+        </ul>
+        <a href="#collapseEconomicDataMobile" class="cfedNavbarLink--small collapsed" data-toggle="collapse">Economic Data</a>
+        <ul class="cfedPlatter__navigation collapse" id="collapseEconomicDataMobile">
+                            <li>
+                            <a class="cfedNavigation__link" href="/research/data/index">
+            Economic Data
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/data/beige-book/current-data">
+            Beige Book
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/publications/carts/index">
+            Chicago Fed Advance Retail Trade Summary (CARTS)
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/data/chicago-fed-labor-market-indicators/latest-release">
+            Chicago Fed Labor Market Indicators
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/data/cfnai/current-data">
+            Chicago Fed National Activity Index (CFNAI)
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/data/cfsec/current-data">
+            Chicago Fed Survey Of Economic Conditions (CFSEC)
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/data/ag-conditions/index">
+            Chicago Fed Survey: Agricultural Conditions
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/data/nfci/current-data">
+            National Financial Conditions Index (NFCI)
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/data/data-release-calendar">
+            Economic Data Release Calendar
+
+        </a>
+
+                </li>
+
+        </ul>
+        <a href="#collapsePublicationsMobile" class="cfedNavbarLink--small collapsed" data-toggle="collapse">Publications</a>
+        <ul class="cfedPlatter__navigation collapse" id="collapsePublicationsMobile">
+                            <li>
+                            <a class="cfedNavigation__link" href="/publications/index">
+            Publications
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/publications/agletter/index">
+            AgLetter
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/publications/chicago-fed-insights/index">
+            Chicago Fed Insights
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/publications/chicago-fed-letter/index">
+            Chicago Fed Letter
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/publications/economic-perspectives/index">
+            Economic Perspectives
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/publications/working-papers/index">
+            Working Papers
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/publications/archives">
+            Archives
+
+        </a>
+
+                </li>
+
+        </ul>
+        <a href="#collapseSpecialtyResearchMobile" class="cfedNavbarLink--small collapsed" data-toggle="collapse">Specialty Research</a>
+        <ul class="cfedPlatter__navigation collapse" id="collapseSpecialtyResearchMobile">
+                            <li>
+                            <a class="cfedNavigation__link" href="/research/specialty-research">
+            Specialty Research
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/content-areas/mobility/about">
+            Economic Mobility
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/content-areas/lead/about">
+            Lead Service Line Replacement
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/content-areas/chicago-fed-munitrack/current-data">
+            MuniTrack
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/content-areas/childcare/spotlight-on-childcare-and-the-labor-market">
+            Spotlight on Childcare and the Labor Market
+
+        </a>
+
+                </li>
+
+        </ul>
+        <a class="cfedNavigation__link" href="/research/content-areas/agriculture/index">
+            Agricultural Sector
+
+        </a>
+        <a class="cfedNavigation__link" href="/research/content-areas/automotive/index">
+            Automotive Industry
+
+        </a>
+        <a class="cfedNavigation__link" href="/research/content-areas/chicago-fed-insurance-research-center/index">
+            Chicago Fed Insurance Research Center
+
+        </a>
+        <a class="cfedNavigation__link" href="/people/teams/financial-markets-group/index">
+            Financial Markets
+
+        </a>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown cfedDropdown" id="eventsDropdownMobile">
+                            <a href="#collapseEventsMobile" class="cfedNavbarLink--small collapsed" data-toggle="collapse">
+                                Events
+                            </a>
+
+                            <ul id="collapseEventsMobile" class="cfedPlatter__navigation collapse">
+                                
+                                            <li>
+                <div class="cfedPlatter">
+                    <div class="row">
+                        <div class="col-md-3 cfedPlatterColumn">
+        <a class="cfedNavigation__link" href="/events/index">
+            Events
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+        </a>
+        <a class="cfedNavigation__link" href="/events/upcoming-events">
+            Upcoming Events
+
+        </a>
+        <a class="cfedNavigation__link" href="/events/past-events">
+            Past Events
+
+        </a>
+        <a class="cfedNavigation__link" href="/utilities/about-us/office-of-the-president/office-of-the-president-speaking">
+            President Goolsbee
+
+        </a>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown cfedDropdown" id="educationDropdownMobile">
+                            <a href="#collapseEducationMobile" class="cfedNavbarLink--small collapsed" data-toggle="collapse">
+                                Education
+                            </a>
+
+                            <ul id="collapseEducationMobile" class="cfedPlatter__navigation collapse">
+                                
+                                            <li>
+                <div class="cfedPlatter">
+                    <div class="row">
+                        <div class="col-md-3 cfedPlatterColumn">
+        <a class="cfedNavigation__link" href="/education/index">
+            Education
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+        </a>
+        <a class="cfedNavigation__link" href="/education/educator">
+            Educator Resources
+
+        </a>
+        <a class="cfedNavigation__link" href="/education/fed-challenge/college-fed-challenge">
+            Fed Challenge
+
+        </a>
+        <a class="cfedNavigation__link" href="/education/money-museum/index">
+            Chicago Money Museum
+
+        </a>
+        <a class="cfedNavigation__link" href="/education/money-museum/branch-visitor-center/index">
+            Detroit Visitor Center
+
+        </a>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown cfedDropdown" id="RegionDropdownMobile">
+                            <a href="#collapseRegionMobile" class="cfedNavbarLink--small collapsed" data-toggle="collapse">
+                                Region &amp; Communities
+                            </a>
+
+                            <ul id="collapseRegionMobile" class="cfedPlatter__navigation collapse">
+                                
+                                            <li>
+                <div class="cfedPlatter">
+                    <div class="row">
+                        <div class="col-md-3 cfedPlatterColumn">
+        <a class="cfedNavigation__link" href="/region/index">
+            Region &amp; Communities
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+        </a>
+        <a class="cfedNavigation__link" href="/region/regional-economy">
+            Regional Economy
+
+        </a>
+        <a class="cfedNavigation__link" href="/region/community-development">
+            Community Development
+
+        </a>
+        <a class="cfedNavigation__link" href="https://www.chicagofed.org/snapshot#/seventh_federal_reserve_district">
+            Local Economic Snapshot
+
+        </a>
+        <a class="cfedNavigation__link" href="/research/content-areas/childcare/spotlight-on-childcare-and-the-labor-market">
+            Spotlight on Childcare and the Labor Market
+
+        </a>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown cfedDropdown" id="careersDropdownMobile">
+                            <a href="#collapseCareersMobile" class="cfedNavbarLink--small collapsed" data-toggle="collapse">
+                                Careers
+                            </a>
+
+                            <ul id="collapseCareersMobile" class="cfedPlatter__navigation collapse">
+                                
+                                            <li>
+                <div class="cfedPlatter">
+                    <div class="row">
+                        <div class="col-md-3 cfedPlatterColumn">
+        <a class="cfedNavigation__link" href="/Careers">
+            Careers
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+        </a>
+        <a class="cfedNavigation__link" href="https://rb.wd5.myworkdayjobs.com/FRS?hiringCompany=7186c32a743f01e4caeeb8caaf01430c">
+            Search Jobs
+
+        </a>
+        <a class="cfedNavigation__link" href="/careers/areasofwork">
+            Areas Of Work
+
+        </a>
+        <a class="cfedNavigation__link" href="/careers/thebenefits">
+            Benefits
+
+        </a>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown cfedDropdown" id="aboutusDropdownMobile">
+                            <a href="#collapseAboutUsMobile" class="cfedNavbarLink--small collapsed" data-toggle="collapse">
+                                About Us
+                            </a>
+
+                            <ul id="collapseAboutUsMobile" class="cfedPlatter__navigation collapse">
+                                
+                                            <li>
+                <div class="cfedPlatter">
+                    <div class="row">
+                        <div class="col-md-3 cfedPlatterColumn">
+        <a class="cfedNavigation__link" href="/utilities/about-us/index">
+            About Us
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+        </a>
+        <a class="cfedNavigation__link" href="/people/board-of-directors/index">
+            Board Of Directors
+
+        </a>
+        <a href="#collapsePeopleMobile" class="cfedNavbarLink--small collapsed" data-toggle="collapse">People</a>
+        <ul class="cfedPlatter__navigation collapse" id="collapsePeopleMobile">
+                            <li>
+                            <a class="cfedNavigation__link" href="/people/board-of-directors/members">
+            Board Members
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/utilities/about-us/office-of-the-president/office-of-the-president-home">
+            President Austan D. Goolsbee
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/teams/senior-executives">
+            Senior Executives
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/economists">
+            Economists
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/policy-professionals">
+            Policy Professionals
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/academic-advisory-council">
+            Academic Advisory Council
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/financial-stability-council">
+            Financial Stability Advisory Council
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/speakers-bureau">
+            Speakers Bureau
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/advisory-council">
+            Chicago Fed Advisory Council
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/cdiac">
+            Community Depository Institutions Advisory Council
+
+        </a>
+
+                </li>
+
+        </ul>
+        <a class="cfedNavigation__link" href="https://www.chicagofed.org/utilities/about-us/about-our-history">
+            Our History
+
+        </a>
+        <a class="cfedNavigation__link" href="/publications/annual-report/index">
+            Financial Statements
+
+        </a>
+        <a class="cfedNavigation__link" href="/utilities/about-us/omwi-reports">
+            OMWI
+
+        </a>
+        <a class="cfedNavigation__link" href="/utilities/about-us/financial-disclosures">
+            Ethics Policies &amp; Disclosures
+
+        </a>
+        <a class="cfedNavigation__link" href="/utilities/newsroom/newsroom-home">
+            Newsroom
+
+        </a>
+        <a class="cfedNavigation__link" href="/utilities/about-us/federal-reserve-calendars">
+            Federal Reserve Calendars
+
+        </a>
+        <a class="cfedNavigation__link" href="/utilities/contactus">
+            Contact Us
+
+        </a>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+                            </ul>
+                        </li>
+
+                            <ul>
+                                        <a class="nav-link" href="/utilities/about-us/office-of-the-president/office-of-the-president-home">
+            Office of the President
+
+        </a>
+
+                            </ul>
+                            <ul>
+                                        <a class="nav-link" href="/education/money-museum/index">
+            Money Museum
+
+        </a>
+
+                            </ul>
+
+                </ul>
+            </div>
+        </nav>
+        <!--- Desktop Nav-->
+        <nav role="navigation" style="z-index:100; padding-left:35px; padding-right:35px;" class="d-none d-md-block">
+            <div id="menuGroup">
+                <ul class="cfedNavigation">
+
+                        <li class="cfedNavigation__item2" id="bankingDropdown">
+                            <a href="#collapseBanking" class="cfedNavigation__menuLink cfedNavigation__menuLink--large collapsed" data-toggle="collapse" aria-expanded="false">
+                                Banking
+                            </a>
+
+
+
+                            <ul id="collapseBanking" class="cfedNavigation__submenu2 collapse" data-parent="#menuGroup">
+                                
+                                            <li class="cfedNavigation__submenuItem">
+
+                <div class="row">
+                    <div class="col-12">
+        <a class="cfedNavigation__link" href="/banking/index">
+            Banking
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+
+        </a>
+        <a href="#collapseBankingResources" class="cfedNavbarLink--small collapsed" data-toggle="collapse">Banking Resources</a>
+        <ul class="collapse" id="collapseBankingResources">
+                            <li>
+                            <a class="cfedNavigation__link" href="/banking/banker-resources/index">
+            Banking Resources
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="https://www.frbdiscountwindow.org/">
+            Federal Reserve Discount Window
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="https://www.frbservices.org/index.html">
+            Federal Reserve Bank Services
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/banking/banker-resources/regulatory-applications-and-membership-information-preview">
+            Regulatory Applications And Membership Information
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/banking/banker-resources/tools-resources-data">
+            Banker Training And Resources
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/utilities/about-us/supervision-and-regulation/index">
+            Supervision And Regulation
+
+        </a>
+
+                </li>
+
+        </ul>
+        <a href="#collapseConsumerResources" class="cfedNavbarLink--small collapsed" data-toggle="collapse">Consumer Resources</a>
+        <ul class="collapse" id="collapseConsumerResources">
+                            <li>
+                            <a class="cfedNavigation__link" href="/banking/consumer-banking/index">
+            Consumer Resources
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="http://www.consumerfinance.gov/">
+            Consumer Financial Protection Bureau
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/banking/consumer-banking/consumer-information">
+            Consumer Information
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="https://federalreserveconsumerhelp.gov/?District=7">
+            Federal Reserve Consumer Help
+
+        </a>
+
+                </li>
+
+        </ul>
+        <a class="cfedNavigation__link" href="/markets/payments-policy/payments-policy-group">
+            Payments
+
+        </a>
+                    </div>
+                </div>
+            </li>
+
+                            </ul>
+                        </li>
+                        <li class="cfedNavigation__item2" id="researchDropdown">
+                            <a href="#collapseResearch" class="cfedNavigation__menuLink cfedNavigation__menuLink--large collapsed" data-toggle="collapse" aria-expanded="false">
+                                Research
+                            </a>
+
+
+
+                            <ul id="collapseResearch" class="cfedNavigation__submenu2 collapse" data-parent="#menuGroup">
+                                
+                                            <li class="cfedNavigation__submenuItem">
+
+                <div class="row">
+                    <div class="col-12">
+        <a class="cfedNavigation__link" href="/research/index">
+            Research
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+
+        </a>
+        <a href="#collapseOurPeople" class="cfedNavbarLink--small collapsed" data-toggle="collapse">Our People</a>
+        <ul class="collapse" id="collapseOurPeople">
+                            <li>
+                            <a href="#collapseResearchTeams" class="cfedNavbarLink--small collapsed" data-toggle="collapse">Research Teams</a>
+        <ul class="collapse" id="collapseResearchTeams">
+                            <li>
+                            <a class="cfedNavigation__link" href="/research/research-teams">
+            Research Teams
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="https://www.chicagofed.org/people/teams/research-leadership/index">
+            Leadership
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/teams/financial-economics/index">
+            Financial Economics
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/teams/macroeconomics/index">
+            Macroeconomics
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/teams/microeconomics/index">
+            Microeconomics
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/teams/community-development/index">
+            Community Development
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/teams/regional-analysis-and-engagement/index">
+            Regional Analysis and Engagement
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/teams/regional-research/index">
+            Regional Research
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/teams/financial-markets-group/index">
+            Financial Markets Group
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/teams/monetary-policy-and-communications/index">
+            Monetary Policy and Communications
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/content-areas/mobility/team">
+            Economic Mobility Project
+
+        </a>
+
+                </li>
+
+        </ul>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/economists">
+            Economists
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/policy-professionals">
+            Policy Professionals
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/resident-and-visiting-scholars">
+            Resident And Visiting Scholars
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/research-assistants">
+            Research Assistants
+
+        </a>
+
+                </li>
+
+        </ul>
+        <a href="#collapseEconomicData" class="cfedNavbarLink--small collapsed" data-toggle="collapse">Economic Data</a>
+        <ul class="collapse" id="collapseEconomicData">
+                            <li>
+                            <a class="cfedNavigation__link" href="/research/data/index">
+            Economic Data
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/data/beige-book/current-data">
+            Beige Book
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/publications/carts/index">
+            Chicago Fed Advance Retail Trade Summary (CARTS)
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/data/chicago-fed-labor-market-indicators/latest-release">
+            Chicago Fed Labor Market Indicators
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/data/cfnai/current-data">
+            Chicago Fed National Activity Index (CFNAI)
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/data/cfsec/current-data">
+            Chicago Fed Survey Of Economic Conditions (CFSEC)
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/data/ag-conditions/index">
+            Chicago Fed Survey: Agricultural Conditions
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/data/nfci/current-data">
+            National Financial Conditions Index (NFCI)
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/data/data-release-calendar">
+            Economic Data Release Calendar
+
+        </a>
+
+                </li>
+
+        </ul>
+        <a href="#collapsePublications" class="cfedNavbarLink--small collapsed" data-toggle="collapse">Publications</a>
+        <ul class="collapse" id="collapsePublications">
+                            <li>
+                            <a class="cfedNavigation__link" href="/publications/index">
+            Publications
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/publications/agletter/index">
+            AgLetter
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/publications/chicago-fed-insights/index">
+            Chicago Fed Insights
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/publications/chicago-fed-letter/index">
+            Chicago Fed Letter
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/publications/economic-perspectives/index">
+            Economic Perspectives
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/publications/working-papers/index">
+            Working Papers
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/publications/archives">
+            Archives
+
+        </a>
+
+                </li>
+
+        </ul>
+        <a href="#collapseSpecialtyResearch" class="cfedNavbarLink--small collapsed" data-toggle="collapse">Specialty Research</a>
+        <ul class="collapse" id="collapseSpecialtyResearch">
+                            <li>
+                            <a class="cfedNavigation__link" href="/research/specialty-research">
+            Specialty Research
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/content-areas/mobility/about">
+            Economic Mobility
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/content-areas/lead/about">
+            Lead Service Line Replacement
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/content-areas/chicago-fed-munitrack/current-data">
+            MuniTrack
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/content-areas/childcare/spotlight-on-childcare-and-the-labor-market">
+            Spotlight on Childcare and the Labor Market
+
+        </a>
+
+                </li>
+
+        </ul>
+        <a class="cfedNavigation__link" href="/research/content-areas/agriculture/index">
+            Agricultural Sector
+
+        </a>
+        <a class="cfedNavigation__link" href="/research/content-areas/automotive/index">
+            Automotive Industry
+
+        </a>
+        <a class="cfedNavigation__link" href="/research/content-areas/chicago-fed-insurance-research-center/index">
+            Chicago Fed Insurance Research Center
+
+        </a>
+        <a class="cfedNavigation__link" href="/people/teams/financial-markets-group/index">
+            Financial Markets
+
+        </a>
+                    </div>
+                </div>
+            </li>
+
+                            </ul>
+                        </li>
+                        <li class="cfedNavigation__item2" id="eventsDropdown">
+                            <a href="#collapseEvents" class="cfedNavigation__menuLink cfedNavigation__menuLink--large collapsed" data-toggle="collapse" aria-expanded="false">
+                                Events
+                            </a>
+
+
+
+                            <ul id="collapseEvents" class="cfedNavigation__submenu2 collapse" data-parent="#menuGroup">
+                                
+                                            <li class="cfedNavigation__submenuItem">
+
+                <div class="row">
+                    <div class="col-12">
+        <a class="cfedNavigation__link" href="/events/index">
+            Events
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+
+        </a>
+        <a class="cfedNavigation__link" href="/events/upcoming-events">
+            Upcoming Events
+
+        </a>
+        <a class="cfedNavigation__link" href="/events/past-events">
+            Past Events
+
+        </a>
+        <a class="cfedNavigation__link" href="/utilities/about-us/office-of-the-president/office-of-the-president-speaking">
+            President Goolsbee
+
+        </a>
+                    </div>
+                </div>
+            </li>
+
+                            </ul>
+                        </li>
+                        <li class="cfedNavigation__item2" id="educationDropdown">
+                            <a href="#collapseEducation" class="cfedNavigation__menuLink cfedNavigation__menuLink--large collapsed" data-toggle="collapse" aria-expanded="false">
+                                Education
+                            </a>
+
+
+
+                            <ul id="collapseEducation" class="cfedNavigation__submenu2 collapse" data-parent="#menuGroup">
+                                
+                                            <li class="cfedNavigation__submenuItem">
+
+                <div class="row">
+                    <div class="col-12">
+        <a class="cfedNavigation__link" href="/education/index">
+            Education
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+
+        </a>
+        <a class="cfedNavigation__link" href="/education/educator">
+            Educator Resources
+
+        </a>
+        <a class="cfedNavigation__link" href="/education/fed-challenge/college-fed-challenge">
+            Fed Challenge
+
+        </a>
+        <a class="cfedNavigation__link" href="/education/money-museum/index">
+            Chicago Money Museum
+
+        </a>
+        <a class="cfedNavigation__link" href="/education/money-museum/branch-visitor-center/index">
+            Detroit Visitor Center
+
+        </a>
+                    </div>
+                </div>
+            </li>
+
+                            </ul>
+                        </li>
+                        <li class="cfedNavigation__item2" id="RegionDropdown">
+                            <a href="#collapseRegion" class="cfedNavigation__menuLink cfedNavigation__menuLink--large collapsed" data-toggle="collapse" aria-expanded="false">
+                                Region &amp; Communities
+                            </a>
+
+
+
+                            <ul id="collapseRegion" class="cfedNavigation__submenu2 collapse submenu-right" data-parent="#menuGroup">
+                                
+                                            <li class="cfedNavigation__submenuItem">
+
+                <div class="row">
+                    <div class="col-12">
+        <a class="cfedNavigation__link" href="/region/index">
+            Region &amp; Communities
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+
+        </a>
+        <a class="cfedNavigation__link" href="/region/regional-economy">
+            Regional Economy
+
+        </a>
+        <a class="cfedNavigation__link" href="/region/community-development">
+            Community Development
+
+        </a>
+        <a class="cfedNavigation__link" href="https://www.chicagofed.org/snapshot#/seventh_federal_reserve_district">
+            Local Economic Snapshot
+
+        </a>
+        <a class="cfedNavigation__link" href="/research/content-areas/childcare/spotlight-on-childcare-and-the-labor-market">
+            Spotlight on Childcare and the Labor Market
+
+        </a>
+                    </div>
+                </div>
+            </li>
+
+                            </ul>
+                        </li>
+                        <li class="cfedNavigation__item2" id="careersDropdown">
+                            <a href="#collapseCareers" class="cfedNavigation__menuLink cfedNavigation__menuLink--large collapsed" data-toggle="collapse" aria-expanded="false">
+                                Careers
+                            </a>
+
+
+
+                            <ul id="collapseCareers" class="cfedNavigation__submenu2 collapse submenu-right" data-parent="#menuGroup">
+                                
+                                            <li class="cfedNavigation__submenuItem">
+
+                <div class="row">
+                    <div class="col-12">
+        <a class="cfedNavigation__link" href="/Careers">
+            Careers
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+
+        </a>
+        <a class="cfedNavigation__link" href="https://rb.wd5.myworkdayjobs.com/FRS?hiringCompany=7186c32a743f01e4caeeb8caaf01430c">
+            Search Jobs
+
+        </a>
+        <a class="cfedNavigation__link" href="/careers/areasofwork">
+            Areas Of Work
+
+        </a>
+        <a class="cfedNavigation__link" href="/careers/thebenefits">
+            Benefits
+
+        </a>
+                    </div>
+                </div>
+            </li>
+
+                            </ul>
+                        </li>
+                        <li class="cfedNavigation__item2" id="aboutusDropdown">
+                            <a href="#collapseAboutUs" class="cfedNavigation__menuLink cfedNavigation__menuLink--large collapsed" data-toggle="collapse" aria-expanded="false">
+                                About Us
+                            </a>
+
+
+
+                            <ul id="collapseAboutUs" class="cfedNavigation__submenu2 collapse submenu-right" data-parent="#menuGroup">
+                                
+                                            <li class="cfedNavigation__submenuItem">
+
+                <div class="row">
+                    <div class="col-12">
+        <a class="cfedNavigation__link" href="/utilities/about-us/index">
+            About Us
+                    <img src="/~/media/admin/images/icons/house-icon" alt="Home" class="menu-icon" />
+
+        </a>
+        <a class="cfedNavigation__link" href="/people/board-of-directors/index">
+            Board Of Directors
+
+        </a>
+        <a href="#collapsePeople" class="cfedNavbarLink--small collapsed" data-toggle="collapse">People</a>
+        <ul class="collapse" id="collapsePeople">
+                            <li>
+                            <a class="cfedNavigation__link" href="/people/board-of-directors/members">
+            Board Members
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/utilities/about-us/office-of-the-president/office-of-the-president-home">
+            President Austan D. Goolsbee
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/teams/senior-executives">
+            Senior Executives
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/economists">
+            Economists
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/research/policy-professionals">
+            Policy Professionals
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/academic-advisory-council">
+            Academic Advisory Council
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/financial-stability-council">
+            Financial Stability Advisory Council
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/speakers-bureau">
+            Speakers Bureau
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/advisory-council">
+            Chicago Fed Advisory Council
+
+        </a>
+
+                </li>
+                <li>
+                            <a class="cfedNavigation__link" href="/people/cdiac">
+            Community Depository Institutions Advisory Council
+
+        </a>
+
+                </li>
+
+        </ul>
+        <a class="cfedNavigation__link" href="https://www.chicagofed.org/utilities/about-us/about-our-history">
+            Our History
+
+        </a>
+        <a class="cfedNavigation__link" href="/publications/annual-report/index">
+            Financial Statements
+
+        </a>
+        <a class="cfedNavigation__link" href="/utilities/about-us/omwi-reports">
+            OMWI
+
+        </a>
+        <a class="cfedNavigation__link" href="/utilities/about-us/financial-disclosures">
+            Ethics Policies &amp; Disclosures
+
+        </a>
+        <a class="cfedNavigation__link" href="/utilities/newsroom/newsroom-home">
+            Newsroom
+
+        </a>
+        <a class="cfedNavigation__link" href="/utilities/about-us/federal-reserve-calendars">
+            Federal Reserve Calendars
+
+        </a>
+        <a class="cfedNavigation__link" href="/utilities/contactus">
+            Contact Us
+
+        </a>
+                    </div>
+                </div>
+            </li>
+
+                            </ul>
+                        </li>
+                </ul>
+
+            </div>
+        </nav>
+
+
+
+
+<style>
+    @ media screen and (max-width:900px) and (min-width:768px) {
+        .cfedNavigation__item2 .cfedNavigation__menuLink {
+            font-size: 0.9rem
+        }
+    }
+</style>
+
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <div class="cfedContentLimiter">
+            <div class="row content-row">
+                <div class="col">
+                    
+                </div>
+            </div>
+            <div class="row content-row">
+                <div class="col-lg-9">
+                    <div class="content">
+
+<div class="row">
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+        <div class="utils">
+                <ul class="cfedUtilityList">
+                    <li><a href="javascript:window.print()" class="cfedUtilityLink"><img src="/~/media/39df90b53b15455eb3289d3e1be5247e.ashx?h=36&w=58" alt="Print" /></a></li>
+                    <li><a href="mailto:?subject=The Chicago Fed has posted something interesting!&amp;body=Hi,%0A%0ACheck out this link from the Federal Reserve Bank of Chicago’s public website:%0A%0Ahttps://www.chicagofed.org//publications/chicago-fed-letter/2026/529" class="cfedUtilityLink"><img src="/~/media/7dc1ebf91d0345cf870ff478fbbd8f3c.ashx?h=36&w=58" alt="Email" /></a></li>
+                    
+                </ul>
+                <hr class="cfedHR" />
+        </div>
+    </div>
+</div>
+
+
+    <div class="row">
+        
+        <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+            <div>
+                
+                <div class="cfedArticle_cite">
+                            <span class="cfedArticle__cite__title">Chicago Fed Letter</span><span class="cfedArticle__cite__title__separator">, </span>
+                            <span class="cfedArticle__cite__issueNumber">No. 529, </span>
+                            <span class="cfedArticle__cite__month">September </span>
+                            <span class="cfedArticle__cite__year">2026</span>
+                            <span class="cfedArticle__cite__crossref pull-right"><a href="https://doi.org/10.21033/cfl-2026-529">Crossref</a></span>
+
+                </div>
+
+                
+                <div class="articleText">
+                        <input type="hidden" id="pubJELCodes" value="E,C" />
+                        <div class="cfedArticle__title">Flash PCE: A Mid-Month Inflation Nowcast</div>
+                            <div class="cfedArticle__authorBlock">
+                                By
+                                        <a class="cfedArticle__authorBlock__name" href="/people/b/barlevy-gadi">Gadi Barlevy</a>
+<span>,</span>                                        <a class="cfedArticle__authorBlock__name" href="/people/h/hobijn-bart">Bart Hobijn</a>
+<span>,</span>                                        <a class="cfedArticle__authorBlock__name" href="/people/p/pennington-will">Will Pennington</a>
+<span>,</span>                                        <a class="cfedArticle__authorBlock__name" href="/people/r/royal-jim">Jim Royal</a>
+                            </div>
+                <div class="cfedArticle__tagBlock">
+                    
+                                <a class="cfedArticle__tagLink" href="/research/content-areas/jel-topics/macroeconomics-and-monetary-economics">Macroeconomics and Monetary Economics</a>
+                                <a class="cfedArticle__tagLink" href="/research/content-areas/jel-topics/mathematical-and-quantitative-methods">Mathematical and Quantitative Methods</a>
+                </div>
+
+                                        
+
+                                <div class="articleText">
+                                        <input type="hidden" id="articleJELCodes_0" value="" />
+                                                    <div class="paragraphContainer">
+                                                        <div class="cfedStandardSpacing tex2jax_ignore">
+
+    <p>For the better part of the twenty-first century, the Federal Reserve has targeted inflation as measured by the
+        Personal Consumption Expenditures Price Index (PCEPI). Although the U.S. Bureau of Labor Statistics (BLS)
+        releases the Consumer Price Index (CPI) and Producer Price Index (PPI) in the middle of each month, the U.S.
+        Bureau of Economic Analysis (BEA) does not release PCE data until the end of the month—creating a lag of
+        approximately two weeks during which policymakers have some price information but remain in the dark about the
+        Fed’s preferred inflation measure. In this article, we show how to exploit the substantial overlap between the
+        CPI, PPI, and PCEPI to construct "Flash PCE," a high-fidelity nowcast of PCE inflation available at mid-month.
+    </p>
+
+    <p>We find that our granular approach, which forecasts PCE inflation at a disaggregated level, produces relatively
+        accurate estimates of headline and core PCE inflation<sup><a href="#ftn1" id="ftnref1">1</a></sup>—ahead of the
+        official release—with a root mean squared error (RMSE) of around 0.6 percentage points at an annual rate (the
+        smaller the RMSE, the better the model’s forecast accuracy). The model performs especially well for aggregates
+        such as housing and core goods (i.e., goods other than food and energy items)—where nearly all underlying price
+        data comes from the BLS. Our analysis also reveals that month-to-month movements in PCE inflation are driven
+        overwhelmingly by changes in prices rather than shifts in expenditure patterns and that missing BLS data
+        represent a volatile and time-varying source of forecast uncertainty.</p>
+
+    <h2>Two major consumer price indexes: CPI and PCEPI</h2>
+
+    <p>In the United States, two major indexes track the prices consumers face. The Consumer Price Index, which is
+        published by the U.S. Bureau of Labor Statistics, measures the prices of goods and services purchased
+        out-of-pocket by urban consumers. The Personal Consumption Expenditures Price Index, which is published by the
+        U.S. Bureau of Economic Analysis, measures prices for total household consumption. </p>
+
+    <p>The PCEPI tracks expenditures beyond those made directly by American households—e.g., employer-provided health
+        care and spending by <a href="https://www.bea.gov/help/glossary/nonprofit-institutions-serving-households-npishs">nonprofit
+            institutions serving households</a> (NPISHs). This makes the PCEPI the broader measure of the prices
+        American consumers face. Constructing such a comprehensive monthly price index covering all household
+        expenditures in the <i>National Income and Product Accounts of the United States</i> (NIPAs) is a major
+        undertaking and challenge for a statistical agency. The PCEPI stands out as an achievement of the BEA; most
+        other countries do not produce a comparable monthly price index with such breadth. </p>
+
+    <p>The Fed has paid particular attention to core inflation as measured by the PCEPI (or core PCE for short)—which
+        excludes the volatile food and energy categories (see note 1)—to better identify underlying inflation trends.
+        Trends in core PCE, as well as its subcomponents—core goods, housing, and core services excluding housing—can be
+        informative about medium-run inflation dynamics: Inflation in the core goods categories can reflect supply
+        disruptions or elevated demand for manufactured items, for instance, while core services inflation is closely
+        linked to labor market conditions.<sup><a href="#ftn2" id="ftnref2">2</a></sup></p>
+
+    <p>One major challenge for monetary policymakers, who rely on the monthly PCE release to inform economic forecasts
+        and policy discussions, is that while the BLS releases CPI and PPI data in the middle of the month, the BEA does
+        not release PCE data until the end of each month. The result is a lag of approximately 15 days during which
+        policymakers have some information on prices and yet remain in the dark regarding the Fed’s preferred measure of
+        inflation.</p>
+
+    <p>As it turns out, the mid-month releases of the CPI and PPI contain the great majority of the price data the BEA
+        uses to construct the PCEPI, making it possible to generate accurate mid-month forecasts of PCE inflation.
+        Private forecasters, such as investment banks, routinely report this sort of forecast, but often they do not
+        disclose the models they use; moreover, they seldom generate forecasts for the detailed PCE subcomponents that
+        contain rich information about the various dimensions of price pressures.</p>
+
+    <p>In this article, we exploit the overlap between the CPI, PPI, and PCEPI to construct Flash PCE, a high-fidelity,
+        granular PCE nowcast. We call it Flash PCE in the spirit of the Flash HICP<sup><a href="#ftn3" id="ftnref3">3</a></sup> estimates commonly used in the euro area, which are early estimates of
+        inflation ahead of the final release for a given month. Our aim is to explain how BLS data can be used to
+        produce a nowcast of PCE inflation, demonstrate the historical effectiveness of our nowcast, and discuss what
+        this exercise reveals about the PCEPI more generally.</p>
+
+    <h2>How PCE inflation is constructed<sup><a href="#ftn4" id="ftnref4">4</a></sup></h2>
+
+    <p>The PCEPI aims to measure the monthly change in the cost of all goods and services purchased by U.S. households
+        and the institutions that serve them. It considers the impact on prices of consumers adjusting their spending
+        patterns in response to different price changes across goods and services. Tracking the cost of all household
+        expenditures requires data on two things: first, the prices of the goods and services in the basket, and second,
+        the composition of expenditures. This requires information about spending and price changes for a wide variety
+        of categories covering goods, such as dishes and flatware, and services, such as childcare and legal services.
+    </p>
+
+    <h3><i>Source data: Prices</i></h3>
+
+    <p>Of the two data inputs used to construct PCEPI, the price data are more readily available for nowcasting
+        purposes. While the BEA pulls price data from a variety of sources, the majority are released by the BLS in the
+        middle of each month—approximately two weeks before the BEA publishes the official PCE release. This means that
+        much of the price information the BEA uses to construct PCE inflation is available mid-month.</p>
+
+    <p>For most expenditure categories where the PCEPI covers out-of-pocket spending by households, the price data come
+        directly from the CPI. About half of the services categories and almost all the goods categories belong to this
+        group. The BLS collects prices for these categories primarily through surveys of retail establishments and
+        service providers, tracking what households actually pay at the points of purchase. Because these price quotes
+        are released mid-month as part of the CPI report, the Flash PCE model can incorporate them directly with minimal
+        adjustment.<sup><a href="#ftn5" id="ftnref5">5</a></sup></p>
+
+    <p>Because the CPI covers only out-of-pocket expenditures, the BEA must turn to other sources of price data for PCE
+        categories in which expenditures are made on behalf of households by third parties such as employers, health
+        insurance companies, nonprofits, and the government. For some of these categories, price quotes come from the
+        PPI. Examples of PCE categories with PPI-sourced price data include physician services, hospitals, home health
+        care, and military-issued clothing. Like the CPI, the PPI is released by the BLS in the middle of each month,
+        which means these price data are also available for the Flash PCE forecast.</p>
+
+    <p>For the remaining categories where expenditures are not out-of-pocket and suitable CPI or PPI data are
+        unavailable, the BEA relies on its own price indexes or imputes prices using estimates of input costs. In some
+        cases, the BEA constructs its own price indexes from alternative data sources—e.g., food produced and consumed
+        on farms, which is computed using data from the U.S. Department of Agriculture. In other cases, the BEA imputes
+        prices based on input costs, an approach used for certain financial services categories such as life insurance
+        and financial services furnished without payment, for most social services categories, and for all categories of
+        expenditures made by nonprofit institutions serving households. Because these price estimates are constructed by
+        the BEA as part of its own process (and because they are not available from the BLS in the middle of the month),
+        the Flash PCE model must forecast them using historical PCE data. This introduces additional uncertainty into
+        the nowcast, especially for aggregates that rely heavily on these series.</p>
+
+    <p>Figure 1 summarizes the price data sources within select aggregates of PCE inflation. The top aggregate in figure
+        1—representing all series taken together—makes it clear that the majority of PCE series, accounting for over 90%
+        of expenditures, rely on price data from the BLS that are available mid-month.<sup><a href="#ftn6" id="ftnref6">6</a></sup> The bulk of the PCEPI is based on CPI data, with PPI data playing a smaller
+        but important role for certain categories where expenditures are made on behalf of households. Series for which
+        price data are taken from other sources are concentrated in select subaggregates of core services excluding
+        housing—particularly financial services and other services. This distribution of data sources helps explain the
+        variation in forecast accuracy across different PCE components: Aggregates composed primarily of BLS-sourced
+        series can be nowcasted with high precision, while those relying more heavily on BEA-sourced or -imputed prices
+        face greater forecast uncertainty.</p>
+
+    <figure>
+        <h3>1. Distribution of price data sources across PCE aggregates</h3>
+        <img src="/-/media/publications/chicago-fed-letter/2026/cfl529-fig1.jpg?sc_lang=en&amp;hash=00E11175A463E1ECB6291EAC00594F74" alt="Figure 1 is a horizontal bar chart showing, for each of several PCE aggregates and subaggregates, the percentage of total expenditures accounted for by series with price data available from the CPI (blue bars), PPI (red bars), and BEA (light teal bars), with the number of series groupings (N) from each of these three sources labeled at the end of each bar. The aggregates, which have bolded labels along the vertical axis, are all, core, core goods, housing, and core services excluding housing. The subaggregates of core services excluding housing, which have nonbolded labels along the vertical axis, are health services, transportation services, recreation services, food services, financial services, and other services. Across nearly every category of PCE aggregate (including all and core) or subaggregate, CPI coverage of expenditures is by far the largest, followed by PPI, with BEA generally providing the smallest share and fewest number of series groupings. Some categories, such as housing, recreation services, and food services, have only a CPI bar with no corresponding PPI or BEA bar. Health services and financial services stand out as exceptions where PPI covers a notably larger share of expenditures than CPI." />
+        <figcaption class="caption">
+            Notes: PCE stands for Personal Consumption Expenditures (shorthand for the Personal Consumption Expenditures
+            Price Index, or PCEPI); CPI, Consumer Price Index; PPI, Producer Price Index; and BEA, U.S. Bureau of
+            Economic Analysis. The bar size reflects the share of total expenditures, and the bar labels reflect the
+            number of series groupings present in that (sub)aggregate (indicated by the N value). The nonbolded labels
+            along the vertical axis are for select subaggregates of core services excluding housing (ex housing). Core
+            goods, housing, and core services ex housing are subaggregates of core PCE (see note 1). The data reflect
+            sources for the PCEPI as of August 2026, before the <a href="https://www.bea.gov/news/blog/2026-08-17/annual-update-gdp-industry-and-state-stats-publicly-available-starting-sept-30">BEA
+                adjustments set to take effect on September 30, 2026</a>.
+            <br />
+            Source: Authors’ calculations based on data from the U.S. Bureau of Economic Analysis.
+        </figcaption>
+    </figure>
+
+    <h3><i>Source data: Expenditures</i></h3>
+
+    <p>To build aggregate measures of PCE inflation in a given month, the BEA needs information on nominal spending in
+        addition to price quotes for each individual PCE series. The BEA compiles expenditure data from a variety of
+        sources, including U.S. Census Bureau surveys on durables and retail sales, as well as its own business surveys.
+        Fortunately for PCE nowcasters, expenditure patterns typically do not change dramatically from month to month,
+        which means that the previous month’s expenditure shares serve as reasonable proxies for the current month’s
+        spending shares. See <a href="https://www.jstor.org/stable/2117351">Wilcox (1992)</a> for a discussion of
+        smoothness in consumption data. There are exceptions: When energy or food prices rise rapidly, households must
+        spend more on these items because substitutes are limited, causing notable shifts in expenditure shares. For the
+        Flash PCE nowcast, we rely on lagged expenditure shares, which introduces some potential forecast error when
+        such large relative price changes occur, but generally provides a close approximation of the true expenditure
+        weights.</p>
+
+    <h3><i>Computing inflation</i></h3>
+
+    <p>Once the BEA has assembled price and expenditure data for all PCE categories, it aggregates them into a measure
+        of overall inflation. The BEA uses the <a href="https://www.bea.gov/help/glossary/fisher-ideal-price-index">Fisher ideal price index</a>, which is
+        calculated as the geometric mean of two simpler indexes: the Laspeyres index (which uses base-period expenditure
+        weights) and the Paasche index (which uses current-period expenditure weights). In practice, this means the
+        Fisher ideal index accounts for changes in spending patterns over time by incorporating information from both
+        the beginning and end of the measurement period.<sup><a href="#ftn7" id="ftnref7">7</a></sup></p>
+
+    <h2>Constructing the Flash PCE nowcast</h2>
+
+    <p>To generate the Flash PCE nowcast following each month’s CPI and PPI releases, we obtain estimates for prices and
+        expenditures in each disaggregated series, aiming for the most granular level of PCE. We then follow the BEA’s
+        Fisher ideal approach, substituting our estimates of current-month inflation rates and expenditure shares for
+        each category into the PCE calculation formula.<sup><a href="#ftn8" id="ftnref8">8</a></sup> This allows us to
+        construct inflation aggregates, including headline PCE inflation, core PCE inflation, and subcomponents of core
+        PCE (core goods, housing, and core services excluding housing).</p>
+
+    <p>As we described previously, price data for the majority of PCE price series—those covering out-of-pocket
+        expenditures and certain representative spending categories—are sourced directly from the BLS releases for CPI
+        and PPI and are thus available at mid-month. For these series, we use the published BLS data with minimal
+        adjustment; we replicate the BEA’s seasonal adjustment procedures where applicable. For the remaining series,
+        where the BEA constructs its own price indexes or imputes prices from input costs, we forecast current-month
+        inflation using univariate methods applied to historical PCE data. </p>
+
+    <p>A complicating factor is that price data from the CPI and PPI are sometimes missing; this happens when BLS
+        response rates are too low to meet publication standards. When this occurs, the BEA uses an inflation estimate
+        based on a judgmental interpretation of the unpublished data provided to them by the BLS. In practice, the
+        inflation rates the BEA inserts when the BLS data are missing tend to be very volatile and, therefore, hard to
+        predict. For the Flash PCE model, we handle series with missing source data by filling missing entries with an
+        expenditure-weighted average of other series within the same BEA aggregate category. For example, when the
+        source data for PCE legal services are missing because of a dearth of data for CPI legal services, our model
+        substitutes in average inflation across other series within legal services’ parent category, namely,
+        professional and other services. Contrary to the other sources of uncertainty in the Flash PCE nowcast, this one
+        varies by month depending on the number of BLS source series with missing data. In some months, outages may
+        affect only one or two series, while in other months they can be more widespread, leading to larger and more
+        variable forecast errors.</p>
+
+    <p>With expenditure shares estimated by their current values from the previous month and with inflation rates
+        estimated as described previously, we apply the Fisher ideal formula to aggregate across all disaggregated
+        series and produce our Flash PCE estimates.</p>
+
+    <p>The Flash PCE model performs well in predicting core PCE inflation. Figure 2 compares our Flash PCE estimates
+        with actual core PCE inflation releases since January 2019. Since the start of 2019, our Flash PCE model has
+        captured most of the month-to-month variation in actual core PCE inflation and issued consistently accurate
+        nowcasts across different inflation environments. Over this time period, our model has achieved an R-squared of
+        0.98, a mean absolute error of 0.45 percentage points at an annual rate, and an RMSE of 0.59 percentage points
+        at an annual rate with respect to month-over-month core PCE inflation—which together indicate a high degree of
+        forecast accuracy.<sup><a href="#ftn9" id="ftnref9">9</a></sup> Our model’s ability to leverage the PCE price
+        data ahead of time allows for considerable improvement over models that rely on other indicators. For example,
+        <a href="https://doi.org/10.26509/frbc-ec-202306">Knotek and Zaman (2023)</a> report that the <a href="https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting">Cleveland Fed’s Inflation
+            Nowcasting model</a>, which takes into account a variety of inflation indicators but not the disaggregated
+        data we use, yields a mid-month PCE nowcast that achieves an RMSE of 0.194 percentage ponts in 12-month core PCE
+        inflation; our Flash PCE model improves upon this mark, achieving an RMSE of just 0.06 percentage points as a
+        predictor of 12-month core PCE inflation since January 2019.
+    </p>
+
+    <figure>
+        <h3>2. Actual PCE inflation and the Flash PCE estimate</h3>
+        <img src="/-/media/publications/chicago-fed-letter/2026/cfl529-fig2.jpg?sc_lang=en&amp;hash=0AC578969F27F7291052B7F75D6A3369" alt="Figure 2 is a line chart comparing monthly published PCE inflation (blue line) with the Flash PCE estimate (red line) from January 2019 through July 2026, measured in percent. The two lines track each other very closely throughout the vast majority of the period, indicating that in general the Flash PCE estimate closely anticipates published PCE inflation. Both lines fall sharply into negative territory during the 2020 recession, reaching between –4% and –5%, before rebounding quickly. During 2021 and 2022, both series rise, surging to around 7% in mid-2021 and again in mid-2022. From 2023 through 2026, both lines trend somewhat lower, but with continued month-to-month volatility, fluctuating mostly between 1% and 5%. The Flash PCE estimate and published value remain close together in 2023 and 2024, yet there are more months with somewhat larger gaps between them in 2025 and 2026." />
+        <figcaption class="caption">
+            Notes: PCE stands for Personal Consumption Expenditures (shorthand for the Personal Consumption Expenditures
+            Price Index, or PCEPI). The Flash PCE estimate series is the one-month-ahead nowcast that uses only past
+            data relative to each date. The gray shaded bar marks the U.S. recession in early 2020 as identified by the
+            National Bureau of Economic Research. This figure covers the period January 2019–July 2026.
+            <br />
+            Sources: Authors’ calculations based on data from the U.S. Bureau of Economic Analysis and U.S. Bureau of
+            Labor Statistics.
+        </figcaption>
+    </figure>
+
+    <h2>Sources of nowcast errors</h2>
+
+    <p>Because we use the same index formula as the BEA, forecast errors in Flash PCE come from three main sources: 1)
+        changes in expenditure shares from month to month, as a result of our reliance on lagged shares rather than
+        current values; 2) forecast errors for inflation rates in categories where the BEA uses its own price measures
+        that are not known at the time of the nowcast; and 3) forecast errors for inflation rates in categories where
+        the BEA price does not coincide with the number reported by the BLS or where the BLS did not report a number for
+        that month because of outages or insufficient response rates. The total error we make can be decomposed into
+        parts due to each of these three sources as well as a component due to conversion into an additive index.<sup><a href="#ftn10" id="ftnref10">10</a></sup> We use this decomposition to understand the relative importance
+        of each error source.</p>
+
+    <p>Figure 3 decomposes Flash PCE nowcast errors into contributions from price estimation errors versus expenditure
+        share estimation errors. The results show that nowcast misses come overwhelmingly from errors in our price
+        estimates rather than from our use of lagged expenditure shares. Price estimation errors explain over 99% of the
+        variance in core PCE nowcast error since January 2019, while expenditure share mismatches contribute minimally
+        to such error. This latter finding reflects the fact that expenditure shares tend to move slowly over
+        time—even when relative prices shift, the month-to-month changes in spending patterns are typically small
+        compared with the changes in prices themselves. These results imply that the bulk of mid-month uncertainty about
+        PCE inflation stems from uncertainty about the inflation rates for different goods and services categories
+        rather than from uncertainty about how households allocate their spending across those categories.</p>
+
+    <figure>
+        <h3>3. Core PCE nowcast error decomposed in terms of nonlinear effects, expenditure shares, and inflation rates
+        </h3>
+        <img src="/-/media/publications/chicago-fed-letter/2026/cfl529-fig3.jpg?sc_lang=en&amp;hash=CC578E31BCF97D86C57DF8C74C40AE3F" alt="Figure 3 is a bar and line chart showing the Flash PCE forecast error (black line, in percentage points) from January 2025 through July 2026. In each month, the Flash PCE forecast error is decomposed into contributions from prices (green bars), weights (pink bars), and the mismatch between the PCE index and the Törnqvist index (gray bars). The Flash PCE forecast error varies somewhat randomly, ranging from almost –2.0 percentage points to a little less than 1.0 percentage point at an annual rate. In the vast majority of months, the green bars are the largest component of Flash PCE error, followed by the gray bars, with the pink bars being the smallest." />
+        <figcaption class="caption">
+            Notes: PCE stands for Personal Consumption Expenditures (shorthand for the Personal Consumption Expenditures
+            Price Index, or PCEPI). This figure features the Flash PCE model’s one-month core PCE nowcast error, at an
+            annual rate, decomposed into contributions from prices and expenditure weights. This figure covers the
+            period January 2019–July 2026. The index mismatch effects arise from the difference between the Fisher ideal
+            price index formula and the Törnqvist approximation, which allows for an additive decomposition (for more
+            details, see the <a href="/-/media/publications/chicago-fed-letter/2026/cfl529-appendix.pdf?sc_lang=en&amp;hash=2103D22FB3F9B6DE18B41A899D25C3D9">technical appendix</a>).
+            <br />
+            Sources: Authors’ calculations based on data from the U.S. Bureau of Economic Analysis and U.S. Bureau of
+            Labor Statistics.
+        </figcaption>
+    </figure>
+
+    <p>To better understand where this price-related uncertainty originates, we decompose forecast errors by the
+        underlying source of price information and report the results in figure 4. Recall that PCE series fall into
+        three categories: those sourced directly from BLS releases (which are available mid-month and account for
+        roughly 90% of core PCE expenditures), those sourced or imputed by the BEA (which are unavailable mid-month and
+        make up about 9% of expenditures), and BLS series with missing (or discontinued) data (which make up
+        approximately 1% to 2% of expenditures in most months). Several patterns emerge from this decomposition. First,
+        errors from nonmissing BLS-sourced series and errors from BEA-sourced (or -imputed) series, while stable over
+        time, are similar in magnitude despite the vast difference in expenditure coverage, each explaining about 35% of
+        forecast error variance. This underscores that having actual price data available, even for a large share of the
+        basket, does not eliminate forecast error entirely. Second, and more strikingly, BLS series with missing (or
+        discontinued) data represent a volatile and disproportionate source of error. Despite covering typically less
+        than 2% of expenditures, these series can account for the majority of forecast errors in certain months. In
+        January and February of 2026, for instance, widespread BLS data outages led these series to dominate as sources
+        for the overall forecast miss, highlighting how data availability issues introduce time-varying uncertainty into
+        the nowcast.</p>
+
+    <figure>
+        <h3>4. Core PCE nowcast error decomposed by price data source</h3>
+        <img src="/-/media/publications/chicago-fed-letter/2026/cfl529-fig4.jpg?sc_lang=en&amp;hash=9A6B61DCACC5D0D388FC694116BE0740" alt="Figure 4 is a bar and line chart showing the Flash PCE forecast error (black line, in percentage points) from January 2025 through July 2026. In each month, the Flash PCE forecast error is decomposed into contributions from missing BLS series (blue bars), BLS series included in the data release (dark navy bars), BEA series (yellow bars), and the mismatch between the PCE index and the Törnqvist index (gray bars). The Flash PCE forecast error varies somewhat randomly, ranging from almost –2.0 percentage points to a little less than 1.0 percentage point at an annual rate. In some months, the blue bar contributes the most to Flash PCE error (for example, in January, February, and May 2026). In other months, the dark navy bar (for example, in April, July, and August 2025) or the gold bar (for example, in May and June 2025) dominates." />
+        <figcaption class="caption">
+            Notes: PCE stands for Personal Consumption Expenditures (shorthand for the Personal Consumption Expenditures
+            Price Index, or PCEPI); BLS, U.S. Bureau of Labor Statistics; and BEA, U.S. Bureau of Economic Analysis.
+            This figure features the Flash PCE model’s one-month core PCE nowcast error, at an annual rate, decomposed
+            by price data source. This figure covers the period January 2019–July 2026. The index mismatch effects arise
+            from the difference between the Fisher ideal price index formula and the Törnqvist approximation, which
+            allows for an additive decomposition (for more details, see the <a href="/-/media/publications/chicago-fed-letter/2026/cfl529-appendix.pdf?sc_lang=en&amp;hash=2103D22FB3F9B6DE18B41A899D25C3D9">technical appendix</a>).
+            <br />
+            Sources: Authors’ calculations based on data from the U.S. Bureau of Economic Analysis and U.S. Bureau of
+            Labor Statistics.
+        </figcaption>
+    </figure>
+
+    <p>We can further underscore the significant role individual categories play in nowcast misses by decomposing error
+        variance at the series level. Figure 5 shows that the top ten series by contribution to error variance account
+        for over 97% of total variance between January 2025 and July 2026, indicating that mid-month PCE uncertainty is
+        highly concentrated in just a few categories. Strikingly, eight of these ten series are ones for which we lack
+        source data at the time of the nowcast—either because the BEA publishes its own price measures independently or
+        because BLS data are missing (or discontinued). This concentration reinforces the key finding from figure 4:
+        While BLS-sourced series with available data cover the vast majority of expenditures, they contribute relatively
+        little to forecast uncertainty because we can observe their values directly. Instead, the bulk of nowcast risk
+        stems from the small share of the basket where we must rely on series that have been forecasted or imputed.</p>
+
+    <figure>
+        <h3>5. Top ten contributing categories to variance in nowcast errors of Flash PCE</h3>
+        <div class="table-responsive">
+            <table class="table mb-0">
+                <caption class="caption">
+                    Notes: PCE stands for Personal Consumption Expenditures (shorthand for the Personal Consumption
+                    Expenditures Price Index, or PCEPI); CPI, Consumer Price Index; BLS, U.S. Bureau of Labor
+                    Statistics; NPISHs, nonprofit institutions serving households; and BEA, U.S. Bureau of Economic
+                    Analysis. The series for U.S. travel outside the United States captures U.S. residents’ spending for
+                    travel outside the United States. The average share (in the second-to-last column) is the average of
+                    expenditure shares between January 2025 and July 2026. The contribution to error variance (in the
+                    last column) represents shares from the decomposition of the Flash PCE one-month-ahead forecast
+                    error (from January 2025 through July 2026). Contributions of all series plus the mismatch between
+                    the Fisher ideal price index and the Törnqvist approximation sum to 100%. (For more details on the
+                    Fisher ideal price index and the Törnqvist approximation, see the <a href="/-/media/publications/chicago-fed-letter/2026/cfl529-appendix.pdf?sc_lang=en&amp;hash=2103D22FB3F9B6DE18B41A899D25C3D9">technical appendix</a>.)
+                    <br />
+                    Sources: Authors’ calculations based on data from the U.S. Bureau of Economic Analysis and U.S.
+                    Bureau of Labor Statistics.
+                </caption>
+                <colgroup>
+                </colgroup>
+                <thead>
+                    <tr class="cfedTable--rowBorderBottom font-weight-bold align-bottom">
+                        <th>Series</th>
+                        <th class="text-center">Price data source</th>
+                        <th class="text-center">Reason for high error</th>
+                        <th class="text-center">Average share (%)</th>
+                        <th class="text-center">Contribution to variance (%)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Legal services</td>
+                        <td>CPI legal services</td>
+                        <td>Missing BLS data</td>
+                        <td class="text-center">0.73</td>
+                        <td class="text-center">21.88</td>
+                    </tr>
+                    <tr>
+                        <td>Final consumption expenditures of NPISHs</td>
+                        <td>BEA input cost index</td>
+                        <td>Do not have source data</td>
+                        <td class="text-center">2.99</td>
+                        <td class="text-center">17.62</td>
+                    </tr>
+                    <tr>
+                        <td>Tax preparation and other related services</td>
+                        <td>CPI tax preparation and other accounting fees</td>
+                        <td>Idiosyncratic BEA–BLS differences</td>
+                        <td class="text-center">0.23</td>
+                        <td class="text-center">15.1</td>
+                    </tr>
+                    <tr>
+                        <td>Specialty outpatient care facilities and health and allied services</td>
+                        <td>CPI services of other medical professionals</td>
+                        <td>Missing BLS data</td>
+                        <td class="text-center">1.20</td>
+                        <td class="text-center">9.77</td>
+                    </tr>
+                    <tr>
+                        <td>U.S. travel outside the United States</td>
+                        <td>BEA composite index</td>
+                        <td>Do not have source data</td>
+                        <td class="text-center">0.59</td>
+                        <td class="text-center">7.16</td>
+                    </tr>
+                    <tr>
+                        <td>Domestic services</td>
+                        <td>CPI domestic services</td>
+                        <td>Missing BLS data</td>
+                        <td class="text-center">0.21</td>
+                        <td class="text-center">6.88</td>
+                    </tr>
+                    <tr>
+                        <td>Other depository institutions and regulated investment companies</td>
+                        <td>BEA annual composite index</td>
+                        <td>Do not have source data</td>
+                        <td class="text-center">1.08</td>
+                        <td class="text-center">5.85</td>
+                    </tr>
+                    <tr>
+                        <td>Passenger fares for foreign travel</td>
+                        <td>Weighted average of BLS indexes</td>
+                        <td>Do not have source data</td>
+                        <td class="text-center">0.37</td>
+                        <td class="text-center">5.57</td>
+                    </tr>
+                    <tr>
+                        <td>All other professional medical services</td>
+                        <td>CPI services of other medical professionals</td>
+                        <td>Missing BLS data</td>
+                        <td class="text-center">0.49</td>
+                        <td class="text-center">3.89</td>
+                    </tr>
+                    <tr>
+                        <td>Video streaming and rental</td>
+                        <td>CPI subscription and rental of video and video games</td>
+                        <td>Idiosyncratic BEA–BLS differences</td>
+                        <td class="text-center">0.24</td>
+                        <td class="text-center">3.39</td>
+                    </tr>
+                    <tr class="cfedTable--rowBorderTop">
+                        <td><i>Total</i></td>
+                        <td></td>
+                        <td></td>
+                        <td class="text-center"><i>8.13</i></td>
+                        <td class="text-center"><i>97.11</i></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </figure>
+
+
+    <p>Given the outsized contribution of select series to overall forecast error, it is reasonable to expect that the
+        forthcoming annual update to the National Economic Accounts data, set to make improvements to the price data for
+        legal services and two other PCE categories, will constitute a major improvement to the Flash PCE model.<sup><a href="#ftn11" id="ftnref11">11</a></sup> As it stands, the legal services category is the single biggest
+        contributor to forecast error variance: It’s accounted for over one-fifth of total variance from January 2025
+        through July 2026. The BEA’s September 2026 update should make our forecast substantially more precise by
+        demystifying the source data for legal services alone. </p>
+
+    <h2>Conclusion</h2>
+
+    <p>The Personal Consumption Expenditures Price Index stands as a remarkable achievement by the U.S. Bureau of
+        Economic Analysis—a comprehensive monthly measure of all household consumption expenditures that few other
+        countries produce at similar frequency and breadth.</p>
+
+    <p>Our Flash PCE exercise reveals that much of the information the BEA uses to construct this index is available
+        mid-month, approximately two weeks before the official PCE release. Over 90% of PCE expenditures rely on BLS
+        price data published in the CPI and PPI releases. However, the comprehensiveness of the PCEPI requires the BEA
+        to construct certain price indexes and impute others for categories where the BLS does not provide suitable
+        detailed data, particularly in financial services, social services, and nonprofit expenditures.</p>
+
+    <p>This data availability pattern means we can produce relatively accurate mid-month estimates of PCE inflation,
+        with a root mean squared error of approximately 0.6 percentage points at an annual rate for core PCE. However,
+        substantial uncertainty remains about inflation in several categories, leading to occasional sizable nowcast
+        misses. Our error decomposition shows these misses stem largely from forecasting difficulties for subcomponents
+        of core services excluding housing—categories where the BEA constructs its own price measures or where BLS data
+        are frequently unavailable. Though small in expenditure shares, these categories’ volatility gives them outsized
+        influence on headline inflation, highlighting both the utility and inherent limitations of mid-month PCE
+        nowcasting.</p>
+
+
+    <hr />
+
+    <h2>Notes</h2>
+
+    <p><sup><a href="#ftnref1" id="ftn1">1</a></sup> Core PCE inflation excludes the volatile food and energy
+        categories; further details from the BEA on this measure of inflation are <a href="https://www.bea.gov/help/faq/518">available online</a>.</p>
+    <p><sup><a href="#ftnref2" id="ftn2">2</a></sup> Former Chair Jerome Powell’s November 2022 speech highlights the
+        importance of prices changes in core goods, housing, and core services excluding housing for understanding inflation dynamics
+        (<a href="https://www.federalreserve.gov/newsevents/speech/powell20221130a.htm">Powell, 2022</a>).</p>
+    <p><sup><a href="#ftnref3" id="ftn3">3</a></sup> HICP stands for Harmonised Index of Consumer Prices; this index was
+        first published by the European Union’s Eurostat in <a href="https://circabc.europa.eu/sd/a/c15cb284-5315-42ab-a094-ab6b7781066f/1997-No 22-First results-EN.pdf">March
+            1997</a>; more information from Eurostat on the HICP is <a href="https://ec.europa.eu/eurostat/web/hicp">available online</a>. The Flash HICP was first published by
+        Eurostat in <a href="https://circabc.europa.eu/sd/a/914cffcb-4e55-4a08-aa13-fbaa9e8f83cb/2001-10 FE EN.pdf">November
+            2001</a>. The procedure for generating the Flash HICP estimate is explained by <a href="https://stats.unece.org/ottawagroup/download/f395.pdf">Ferreira and Gramaglia (2013)</a>. </p>
+    <p><sup><a href="#ftnref4" id="ftn4">4</a></sup> For more details regarding the construction of the PCEPI, see <a href="https://www.bea.gov/resources/methodologies/nipa-handbook/pdf/chapter-05.pdf">chapter 5</a> of the
+        <cite><a href="https://www.bea.gov/resources/methodologies/nipa-handbook/">NIPA Handbook: Concepts and Methods
+                of the U.S. National Income and Product Accounts</a></cite>.
+    </p>
+    <p><sup><a href="#ftnref5" id="ftn5">5</a></sup> For a small number of CPI-sourced series, the BEA applies its own
+        seasonal adjustment to the raw data, which our model replicates to ensure consistency with BEA methodology.</p>
+    <p><sup><a href="#ftnref6" id="ftn6">6</a></sup> The total number of series reflected by the bar labels in figure 1
+        does not exactly correspond to the number of PCE series covered by <a href="https://apps.bea.gov/iTable/?reqid=19&step=2&isuri=1&categories=underlying&_gl=1*1lazbw6*_ga*MTczMzgyMzU2NS4xNzU0MDY1MTcy*_ga_J4698JNNFT*czE3OTAxOTE0NDQkbzI5JGcxJHQxNzkwMTkxNDg5JGoxNSRsMCRoMA..">section
+            2 of the NIPAs</a>. In some cases (e.g., when the source for two or more series is the same), the Flash PCE
+        model groups multiple underlying series together.</p>
+    <p><sup><a href="#ftnref7" id="ftn7">7</a></sup> See the <a href="/-/media/publications/chicago-fed-letter/2026/cfl529-appendix.pdf?sc_lang=en&amp;hash=2103D22FB3F9B6DE18B41A899D25C3D9">technical appendix</a> for further details on the
+        Fisher ideal price index.</p>
+    <p><sup><a href="#ftnref8" id="ftn8">8</a></sup> See the <a href="/-/media/publications/chicago-fed-letter/2026/cfl529-appendix.pdf?sc_lang=en&amp;hash=2103D22FB3F9B6DE18B41A899D25C3D9">technical appendix</a> for the precise formulas and
+        mathematical details.</p>
+    <p><sup><a href="#ftnref9" id="ftn9">9</a></sup> For some subaggregates of PCE that source price data almost
+        entirely from the BLS (e.g., housing, health services, transportation services, recreation services, and food
+        services), we can forecast inflation with even stronger precision. Conversely, the Flash PCE model performs
+        relatively poorly when nowcasting aggregates that heavily rely on series sourced by the BEA (e.g., financial
+        services and final consumption expenditures of NPISHs). </p>
+    <p><sup><a href="#ftnref10" id="ftn10">10</a></sup> This decomposition is included in the <a href="/-/media/publications/chicago-fed-letter/2026/cfl529-appendix.pdf?sc_lang=en&amp;hash=2103D22FB3F9B6DE18B41A899D25C3D9">technical appendix</a>. </p>
+    <p><sup><a href="#ftnref11" id="ftn11">11</a></sup> The BEA announced on June 24, 2026, that its annual update of
+        the National Economic Accounts, set to take effect on September 30, 2026, will include improvements to price
+        data sources for three PCE categories: portfolio management and investment advice services, legal services, and
+        computer software and accessories (<a href="https://apps.bea.gov/scb/issues/2026/06-june/0626-nea-preview.htm">Mataloni, 2026</a>). </p>
+
+
+    <hr />
+
+    <h3 class="text-center">Opinions expressed in this article are those of the author(s) and do not necessarily
+        reflect the views of the Federal Reserve Bank of Chicago or the Federal Reserve System.</h3>
+
+</div>
+                                                    </div>
+
+                                </div>
+                    <div class="articleFooter">
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <input type="hidden" id="allJELCodes" value="E,C" />
+
+</div>
+                </div>
+                <div class="col-lg-3 cfedSidebarColumn">
+                    <div class="cfedSidebar">
+
+
+    <div class="cfedSidebar--noBigHeader" id="publication-download">
+        <h5 class="cfedSidebar__standardTitle">Download</h5>
+                <ul class="cfedSidebarUnorderedList">
+                        <li><a href="/-/media/publications/chicago-fed-letter/2026/cfl529.pdf?sc_lang=en">Download Entire Publication</a></li>
+                                <li><a href="/-/media/publications/chicago-fed-letter/2026/cfl529-appendix.pdf?sc_lang=en&amp;hash=2103D22FB3F9B6DE18B41A899D25C3D9">Download Appendix</a></li>
+
+                </ul>
+
+    </div>
+
+<div class="cfedSidebar--noBigHeader">
+
+    <h5 class="cfedSidebar__standardTitle">Subscribe Now</h5>
+
+    <div class="cfedSidebar__subscribeText"><span id="govDeliveryDeleteMarker"><p>Register to receive email alerts when new issues are published.</p>
+<p><a class="cfedDefaultButton--sidebar" href="https://public.govdelivery.com/accounts/USFRBCHICAGO/subscriber/new">Subscribe</a></p></span></div>
+</div>
+
+                    <!--googleoff: all-->
+                  <div class="cfedSidebar--noBigHeader">
+
+    <h5 class="cfedSidebar__standardTitle">Related Topics</h5>
+                        
+                            <ul>
+                                        <li><a href="/publications/working-papers/2026/2026-21">AI, Expectations, and Optimal Interest Rates</a></li>
+                                        <li><a href="/publications/chicago-fed-letter/2026/527">How Do Market Expectations React to the FOMC Dot Plot?</a></li>
+                                        <li><a href="/publications/chicago-fed-letter/2026/528">The AI Revolution and Monetary Policy</a></li>
+                                        <li><a href="/publications/working-papers/2026/2026-19">Optimal Mirrlees Taxation over the Business Cycle</a></li>
+
+                            </ul>
+                            
+                            <a class="all" href="/publications/publication-listing?filter_topic=E,C">View All</a>
+
+                        
+                    </div>
+                    <!--googleon: all-->
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row cfedFooterContainerRow">
+            <div class="col cfedFooterContainerColumn">
+                <div class="cfedContentLimiter">
+                    
+<a class="visibleOnFocus" title="Having trouble accessing something on this page? Please send us an email and we will get back to you as quickly as we can." href="mailto:accessibility@chi.frb.org">Having trouble accessing something on this page? Please send us an email and
+    we will get back to you as quickly as we can.</a>
+
+
+<div class="cfedContentLimiter">
+    <!-- restart content limiter -->
+    <div class="cfedFooter visible-lg-block visible-md-block hidden-sm hidden-xs">
+        <!-- begin cfedFooter for lg -->
+        <div class="row">
+            <div class="col-lg-3 col-md-3">
+                <ul class="cfedFooter__navigation">
+                    <!-- <li><a href="/"  class="cfedFooter__sectionLink">Home&nbsp;</a></li> -->
+                    <li><a href="/banking/index" class="cfedFooter__sectionLink">Banking</a></li>
+                    <li><a href="/research/index" class="cfedFooter__sectionLink">Research</a></li>
+
+                    <li><a href="/events/index" class="cfedFooter__sectionLink">Events</a></li>
+                    <li><a href="/education/index" class="cfedFooter__sectionLink">Education</a></li>
+                    <li><a href="/region/index" class="cfedFooter__sectionLink">Region &amp; Community</a></li>
+                    <li><a href="/careers" class="cfedFooter__sectionLink">Careers</a></li>
+                    <li><a href="/utilities/about-us/index" class="cfedFooter__sectionLink">About Us</a></li>
+
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-3">
+                <ul class="cfedFooter__navigation">
+
+                    <li><a href="/utilities/contactus" class="cfedFooter__sectionLink">Contact Us</a></li>
+                    <li><a href="https://video.chicagofed.org/" class="cfedFooter__sectionLink">Video</a>
+                    </li>
+
+                    <li><a href="/utilities/newsroom/newsroom-home" class="cfedFooter__sectionLink">Newsroom</a>
+                    </li>
+                    <li><a href="/education/money-museum/index" class="cfedFooter__sectionLink">Museum</a></li>
+
+                    <li><a href="https://frb.us5.list-manage.com/subscribe?u=e3564c9b3f383a0334b281608&id=0ad7cf1cd2" class="cfedFooter__sectionLink">Subscribe</a></li> 
+<!--                    <li><a href="/utilities/about-us/style-guide" class="cfedFooter__sectionLink">Style Guide</a></li>-->
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-3">
+                <div class="cfedFooter__heading">Follow Us</div>
+                <ul class="cfedFooter__iconLinks cfedFooter__iconLinks--4across">
+                    <li><a href="https://x.com/ChicagoFed" class="cfedFooter__iconAnchor">
+                            <img class="cfedFooter__iconImage" alt="Twitter" src="/-/media/admin/images/footer/twitter-png.svg?sc_lang=en&amp;hash=C5CE9D9E7E099C582FA847B9321AEE6E" />
+                        </a></li>
+                    <li><a href="https://www.youtube.com/@chicagofed" class="cfedFooter__iconAnchor">
+                            <img class="cfedFooter__iconImage" alt="YouTube" src="/-/media/admin/images/footer/youtube-png.svg?sc_lang=en&amp;hash=B5E296FA3E370D176D6FC4E7F7EBD91F" />
+                        </a></li>
+                    <li><a href="https://www.facebook.com/frbchicago/" class="cfedFooter__iconAnchor">
+                            <img class="cfedFooter__iconImage" alt="FaceBook" src="/-/media/admin/images/footer/facebook-png.svg?sc_lang=en&amp;hash=EDD821009FFBDA5FD93C52F791C9BA9D" />
+                        </a></li>
+                    <li><a href="https://www.linkedin.com/company/federal-reserve-bank-of-chicago" class="cfedFooter__iconAnchor">
+                            <img class="cfedFooter__iconImage" alt="LinkedIn" src="/-/media/admin/images/footer/linkedin-png.svg?sc_lang=en&amp;hash=6834AB815FCE0EE31A4867246E73C560" />
+                        </a></li>
+                    <li><a href="https://www.instagram.com/chicagofed/" class="cfedFooter__iconAnchor">
+                            <img class="cfedFooter__iconImage" alt="Instagram" src="/-/media/admin/images/footer/instagram-png.svg?sc_lang=en&amp;hash=50065911870FADC3260DBFF955ACC49F" />
+                        </a></li>
+
+                    <li><a href="/rss" class="cfedFooter__iconAnchor">
+                            <img class="cfedFooter__iconImage" alt="RSS" src="/-/media/admin/images/footer/rss-png.svg?sc_lang=en&amp;hash=6A76818A37C7C443BE74C249BB1D4EEB" />
+                        </a></li>
+                </ul>
+               
+            </div>
+            <div class="col-lg-3 col-md-3 cfedFooter__ornamentColumn">
+                <img alt="" class="cfedFooter__ornament" src="/-/media/admin/images/footer/chicagofedseal-png.svg?sc_lang=en&amp;hash=E4AB87F37CC95CE4152B4298195AB481" />
+                <div>Our Values
+                    <hr />
+                </div>
+                <div>Integrity</div>
+                <div>Respect</div>
+                <div>Responsibility</div>
+                <div>Excellence</div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- end cfedFooter for md-lg -->
+
+    <!-- end cfedFooter for xs-md -->
+</div>
+<!-- end content limiter -->
+<hr class="cfedFooterHR" />
+<div class="cfedContentLimiter">
+    <!-- restart content limiter -->
+    <div class="cfedFooter">
+        <div class="row">
+            <div class="col-md-12 cfedFooter__info">
+                <p>Federal Reserve Bank of Chicago, 230 South LaSalle Street, Chicago, Illinois 60604-1413, USA. Tel.
+                    (312) 322-5322</p>
+                <p>Copyright © 2026. All rights reserved.</p>
+                <p>Please review our <a href="/utilities/privacy-policy">Privacy Policy</a> | <a href="/utilities/legal-notices">Legal Notices</a></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-970V6TDQ5K"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-970V6TDQ5K');
+    </script>
+
+    <div class="device-xs visible-xs"></div>
+    <div class="device-sm visible-sm"></div>
+    <div class="device-md visible-md"></div>
+    <div class="device-lg visible-lg"></div>
+
+    
+<script type="text/javascript"  src="/5eIhGD/Sl3nzZ/wqrs8/Dxmjm/P6Kr0/5Nuzcfpk4Sffkk/ORoxZ2Ms/ZG/koA2YhKDw"></script></body>
+</html>

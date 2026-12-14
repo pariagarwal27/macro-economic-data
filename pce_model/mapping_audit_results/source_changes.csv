@@ -1,0 +1,16 @@
+line,name,old_source,new_source,mapping_type
+178,Medical laboratories,WPU511102,,composite
+184,Nonprofit hospitals' services to households,PCU622110622110,PCU622---622---,direct
+185,Proprietary hospitals,PCU622110622110,PCU622---622---,direct
+186,Government hospitals,PCU622110622110,PCU622---622---,direct
+262,Exchange-listed equities,PCU523120523120101,PCU5231505231501011,direct
+263,Other direct commissions,PCU523120523120102,PCU5231505231501012,direct
+265,Over-the-counter equity securities,PCU523110523110201,PCU5231505231502011,direct
+266,Other imputed commissions,PCU523110523110202,PCU5231505231502012,direct
+267,Mutual fund sales charges,PCU5231205231204,PCU523150523150102,direct
+268,Portfolio management and investment advice services,WPU402,,implicit
+269,"Trust, fiduciary, and custody acitivities",,PCU5221105221103,direct
+272,Net household insurance,PCU5241265241262,,composite
+299,Legal services,WPU451101,,composite
+302,Employment agency services,WPU461101,PCU5613805613802,direct
+305,Professional association dues,WPU451101,,composite

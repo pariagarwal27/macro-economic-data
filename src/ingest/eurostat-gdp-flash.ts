@@ -1,3 +1,4 @@
+import { releaseHttp as fetch } from "./release-http";
 import type { ReleaseStage } from "./release-stages";
 
 const GDP_Q3_2026_FLASH_URL = "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-30102026-ap";

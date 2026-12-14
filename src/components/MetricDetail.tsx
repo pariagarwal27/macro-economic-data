@@ -11,6 +11,7 @@ import { formatLiveSourceLabel } from "@/lib/live-source-label";
 import { displayReleaseStage, isPreliminaryReleaseStage, type ReleaseStage } from "@/ingest/release-stages";
 import { releaseCardTarget } from "@/lib/release-card-targets";
 import { MetricReleaseDetail } from "./MetricReleaseDetail";
+import { metricAvailability } from '@/lib/metric-availability';
 
 type SeriesPayload = {
   meta: {
@@ -120,6 +121,7 @@ function StandardMetricDetail({ id }: { id: string }) {
     priorPeriodDate,
   } = data;
   const latest = history[history.length - 1];
+  const availability = metricAvailability(meta.id, history.length > 0);
   const prior = history[history.length - 2];
   const delta =
     latest && prior ? latest.value - prior.value : null;
@@ -148,6 +150,11 @@ function StandardMetricDetail({ id }: { id: string }) {
         <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[var(--muted)]">
           {meta.description}
         </p>
+        {availability.reason && (
+          <p role="status" className="mt-3 max-w-3xl text-sm leading-relaxed text-[var(--muted)]">
+            {availability.reason}
+          </p>
+        )}
 
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
           <div className="rounded-xl bg-[var(--paper)]/70 p-4">

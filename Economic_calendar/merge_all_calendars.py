@@ -491,6 +491,35 @@ def complete_catalog(records, catalog):
 # MAIN MERGE
 # ============================================================
 
+def overlay_verified_announcements(records, now=None):
+    """Recover missing/stale provider output from unexpired official evidence.
+
+    A fresh provider schedule (including a tentative announcement) wins over
+    the retained snapshot. Only catalog rows already present are updated.
+    """
+    from refresh_verified_schedules import verified_records
+    now = now or datetime.now(timezone.utc)
+    verified = {row['metric_id']: row for row in verified_records(now=now)}
+    result = []
+    for record in records:
+        fallback = verified.get(record['metric_id'])
+        if not fallback:
+            result.append(record)
+            continue
+        day = record.get('next_release')
+        stamp = clean_datetime_value(record.get('next_release_at'))
+        future = (datetime.fromisoformat(stamp) > now) if stamp else bool(day and day >= now.date().isoformat())
+        source_error = record.get('release_status') in {'source_error', 'fetch_failed', 'parse_failed', 'error', 'source_unavailable'}
+        if future and not source_error:
+            result.append(record)
+            continue
+        restored = normalize_record(fallback['source'], fallback)
+        updated = {**record, **restored, 'metric': record.get('metric') or restored.get('metric')}
+        updated.pop('error', None)
+        result.append(updated)
+    return result
+
+
 def main():
 
     print("=" * 70)
@@ -681,6 +710,7 @@ def main():
     catalog_file = Path("catalog_metrics.json")
     if catalog_file.exists():
         canonical_records = complete_catalog(canonical_records, load_json(catalog_file)["metrics"])
+    canonical_records = overlay_verified_announcements(canonical_records)
 
     # Sort for stable output
     # --------------------------------------------------------

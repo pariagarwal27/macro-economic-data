@@ -1,4 +1,5 @@
 import { getNiceTickDomain, getNiceTicks, getTickPrecision } from "./chart-axis";
+import { estimatedSeasonalAnnualizedRates } from "./three-month-trend";
 
 export type OverviewRegion = "US" | "UK" | "EA";
 export type OverviewIndicator = "inflation" | "gdp" | "unemployment" | "wage" | "retail";
@@ -500,9 +501,7 @@ export function buildOverviewInflationSeries(payload: OverviewPayload, mode: Ove
     }
     byKey.set(series.key, values);
 
-    // Match each source's available trend: US CPI uses the seasonally adjusted
-    // index for 3m/3m SAAR; UK and Euro Area use a three-observation mean of
-    // their published YoY rates (HICP is not seasonally adjusted).
+    // Reuse the country-tab seasonal estimator for UK/EA; US uses its SA index.
     if (mode === "yoy") {
       const trendMetricId = INFLATION_SERIES_IDS.yoy[series.key]!;
       const trendMetric = payload[trendMetricId];
@@ -513,26 +512,26 @@ export function buildOverviewInflationSeries(payload: OverviewPayload, mode: Ove
         if (index >= 0 && index <= latestAllowed && Number.isFinite(point.value)) observations.set(index, point.value);
       }
       const trendValues = new Map<number, number>();
-      for (const index of values.keys()) {
+      // Trend availability depends on its own source window, not on a YoY
+      // denominator twelve months ago (which may be missing).
+      for (const index of observations.keys()) {
         if (series.region === "US" && trendMetric?.meta?.unit === "index") {
           const window = [0, 1, 2, 3].map(lag => observations.get(index - 3 + lag));
           if (window.every((value): value is number => value != null && Number.isFinite(value)) && window[0]! > 0) {
             const rate = (Math.pow(window[3]! / window[0]!, 4) - 1) * 100;
             if (Number.isFinite(rate)) trendValues.set(index, rate);
           }
-        } else if (series.region === "UK") {
-          const window = [observations.get(index - 2), observations.get(index - 1), observations.get(index)];
-          if (window.every((value): value is number => value != null && Number.isFinite(value))) {
-            trendValues.set(index, window.reduce((sum, value) => sum + value, 0) / 3);
-          }
-        } else if (series.region === "EA") {
-          const window = [observations.get(index - 2), observations.get(index - 1), observations.get(index)];
-          if (window.every((value): value is number => value != null && Number.isFinite(value))) {
-            trendValues.set(index, window.reduce((sum, value) => sum + value, 0) / 3);
-          }
+        }
+      }
+      if (series.region !== "US") {
+        const monthly = indexedMonthlyHistory(payload, INFLATION_SERIES_IDS.mom[series.key]!, now);
+        for (const point of estimatedSeasonalAnnualizedRates(monthly)) {
+          const period = observationMonth(point.date)!;
+          trendValues.set(period.year * 12 + period.month - 1, point.value);
         }
       }
       threeMonthByKey.set(series.key, trendValues);
+      allPeriods.push(...trendValues.keys());
     }
   }
   if (!allPeriods.length) return [];

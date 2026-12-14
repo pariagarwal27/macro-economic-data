@@ -1,0 +1,3 @@
+model,target,correct,n,exact_accuracy_pct
+current_detailed_statistical_bridge,core,51,92,55.434782608695656
+current_detailed_statistical_bridge,headline,52,92,56.52173913043478

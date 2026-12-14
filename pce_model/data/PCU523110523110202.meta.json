@@ -1,0 +1,16 @@
+{
+  "id": "PCU523110523110202",
+  "realtime_start": "2026-12-09",
+  "realtime_end": "2026-12-09",
+  "title": "Producer Price Index by Industry: Investment Banking and Securities Intermediation: Dealer Transactions, Debt Securities and All Other Trading",
+  "observation_start": "1999-12-01",
+  "observation_end": "2026-10-01",
+  "frequency": "Monthly",
+  "frequency_short": "M",
+  "units": "Index Jun 2000=100",
+  "units_short": "Index Jun 2000=100",
+  "seasonal_adjustment": "Not Seasonally Adjusted",
+  "seasonal_adjustment_short": "NSA",
+  "last_updated": "2026-11-13 09:19:59-06",
+  "popularity": 2
+}

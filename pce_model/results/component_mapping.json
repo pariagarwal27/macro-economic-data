@@ -1,0 +1,371 @@
+[
+  {
+    "name": "New vehicles",
+    "line": 5,
+    "cpi": [
+      "CUSR0000SETA01"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Used vehicles",
+    "line": 12,
+    "cpi": [
+      "CUSR0000SETA02"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Vehicle parts",
+    "line": 20,
+    "cpi": [
+      "CUSR0000SETD",
+      "CPIAUCSL"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Furnishings",
+    "line": 23,
+    "cpi": [
+      "CUSR0000SAH3"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Recreational goods",
+    "line": 38,
+    "cpi": [
+      "local:us-cpi-recreation-commodities",
+      "CUSR0000SEEE01"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Other durable goods",
+    "line": 62,
+    "cpi": [
+      "CUSR0000SAM1",
+      "local:us-cpi-education-commodities",
+      "local:us-cpi-other-goods"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Food and beverages at home",
+    "line": 73,
+    "cpi": [
+      "CUSR0000SAF11",
+      "CUSR0000SAF116"
+    ],
+    "ppi": [],
+    "excluded_from_core": true
+  },
+  {
+    "name": "Clothing",
+    "line": 104,
+    "cpi": [
+      "CPIAPPSL"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Energy goods",
+    "line": 113,
+    "cpi": [
+      "CUSR0000SETB01",
+      "CUSR0000SEHF"
+    ],
+    "ppi": [],
+    "excluded_from_core": true
+  },
+  {
+    "name": "Other nondurables",
+    "line": 120,
+    "cpi": [
+      "CUSR0000SAM1",
+      "local:us-cpi-other-goods",
+      "CPILFESL"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Tenant housing",
+    "line": 154,
+    "cpi": [
+      "CUSR0000SEHA"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Owner housing",
+    "line": 160,
+    "cpi": [
+      "CUSR0000SEHC"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Farm housing",
+    "line": 163,
+    "cpi": [
+      "CUSR0000SEHC"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Group housing",
+    "line": 164,
+    "cpi": [
+      "CUSR0000SEHA"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Water and sanitation",
+    "line": 166,
+    "cpi": [
+      "CUSR0000SEHG"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Electricity",
+    "line": 170,
+    "cpi": [
+      "CUSR0000SEHF01"
+    ],
+    "ppi": [],
+    "excluded_from_core": true
+  },
+  {
+    "name": "Natural gas",
+    "line": 171,
+    "cpi": [
+      "CUSR0000SEHF02"
+    ],
+    "ppi": [],
+    "excluded_from_core": true
+  },
+  {
+    "name": "Physicians",
+    "line": 174,
+    "cpi": [
+      "CUSR0000SAM2"
+    ],
+    "ppi": [
+      "WPU511101"
+    ],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Dental",
+    "line": 175,
+    "cpi": [
+      "CUSR0000SEMD"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Home health care",
+    "line": 177,
+    "cpi": [
+      "CUSR0000SAM2"
+    ],
+    "ppi": [
+      "PCU621610621610"
+    ],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Medical laboratories",
+    "line": 178,
+    "cpi": [
+      "CUSR0000SAM2"
+    ],
+    "ppi": [
+      "WPU511101"
+    ],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Other professional medical",
+    "line": 179,
+    "cpi": [
+      "CUSR0000SAM2"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Hospitals",
+    "line": 183,
+    "cpi": [
+      "CUSR0000SAM2"
+    ],
+    "ppi": [
+      "PCU622110622110"
+    ],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Nursing homes",
+    "line": 187,
+    "cpi": [
+      "CUSR0000SAM2"
+    ],
+    "ppi": [
+      "PCU6231106231101"
+    ],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Motor vehicle services",
+    "line": 191,
+    "cpi": [
+      "CUSR0000SETD",
+      "CUSR0000SAS4"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Ground transport",
+    "line": 200,
+    "cpi": [
+      "CUSR0000SAS4"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Air transport",
+    "line": 207,
+    "cpi": [
+      "CUSR0000SAS4"
+    ],
+    "ppi": [
+      "PCU481111481111"
+    ],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Water transport",
+    "line": 208,
+    "cpi": [
+      "CUSR0000SAS4"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Recreation services",
+    "line": 209,
+    "cpi": [
+      "local:us-cpi-recreation-services",
+      "CUSR0000SASL2RS"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Food services",
+    "line": 235,
+    "cpi": [
+      "CUSR0000SEFV"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Accommodations",
+    "line": 249,
+    "cpi": [
+      "CUSR0000SEHB"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Financial services without payment",
+    "line": 254,
+    "cpi": [],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Bank fees",
+    "line": 259,
+    "cpi": [
+      "CUSR0000SAS367"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Securities commissions",
+    "line": 260,
+    "cpi": [],
+    "ppi": [
+      "WPU401"
+    ],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Portfolio management",
+    "line": 268,
+    "cpi": [],
+    "ppi": [
+      "WPU402"
+    ],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Trust and fiduciary services",
+    "line": 269,
+    "cpi": [],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Insurance",
+    "line": 270,
+    "cpi": [
+      "CUSR0000SAS367"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "Other services",
+    "line": 280,
+    "cpi": [
+      "local:us-cpi-education-services",
+      "CUSR0000SAS367",
+      "CUSR0000SASL2RS"
+    ],
+    "ppi": [],
+    "excluded_from_core": false
+  },
+  {
+    "name": "NPISH final consumption",
+    "line": 342,
+    "cpi": [],
+    "ppi": [],
+    "excluded_from_core": false
+  }
+]

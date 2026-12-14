@@ -1,0 +1,10 @@
+{
+  "series_title": "Video and audio in U.S. city average, all urban consumers, not seasonally adjusted",
+  "series_id": "CUUR0000SERA",
+  "seasonality": "Not Seasonally Adjusted",
+  "survey_name": "Consumer Price Index for All Urban Consumers (CPI-U)",
+  "survey_abbreviation": "CU",
+  "measure_data_type": "Video and audio",
+  "area": "U.S. city average",
+  "item": "Video and audio"
+}

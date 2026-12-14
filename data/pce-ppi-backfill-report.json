@@ -1,0 +1,737 @@
+{
+  "generatedAt": "2026-12-11T09:04:24.488Z",
+  "backup": "C:\\Users\\pari.agarwal\\Downloads\\macro_economic_data_patched\\macro_economic_data - Copy\\data\\backups\\macro-before-pce-ppi-2026-12-11T09-04-17-414Z.db",
+  "summary": {
+    "runId": 8568,
+    "mode": "backfill",
+    "metricsProcessed": 90,
+    "observationsUpserted": 28680,
+    "liveHits": 90,
+    "fredFallbacks": 0,
+    "failures": []
+  },
+  "sourceCoverage": [
+    {
+      "seriesId": "PCU622---622---",
+      "observations": 407,
+      "first": "1992-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU621111621111",
+      "observations": 395,
+      "first": "1993-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU621610621610",
+      "observations": 359,
+      "first": "1996-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU623110623110",
+      "observations": 383,
+      "first": "1994-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU621511621511",
+      "observations": 275,
+      "first": "2003-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU621512621512",
+      "observations": 275,
+      "first": "2003-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU4811114811111",
+      "observations": 443,
+      "first": "1989-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU4811114811112",
+      "observations": 323,
+      "first": "1989-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU5221105221103",
+      "observations": 275,
+      "first": "2003-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU5231505231501011",
+      "observations": 317,
+      "first": "1999-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU5231505231501012",
+      "observations": 317,
+      "first": "1999-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU523150523150102",
+      "observations": 316,
+      "first": "2000-06-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU5231505231502011",
+      "observations": 316,
+      "first": "2000-06-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU5231505231502012",
+      "observations": 314,
+      "first": "1999-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU524114524114",
+      "observations": 287,
+      "first": "2002-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU5241265241261",
+      "observations": 341,
+      "first": "1998-06-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU5241265241262",
+      "observations": 341,
+      "first": "1998-06-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU5241265241266",
+      "observations": 341,
+      "first": "1998-06-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU5411105411102",
+      "observations": 359,
+      "first": "1996-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU5411105411103",
+      "observations": 359,
+      "first": "1996-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU5411105411106",
+      "observations": 359,
+      "first": "1996-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU541110541110A",
+      "observations": 143,
+      "first": "2014-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU541110541110C",
+      "observations": 143,
+      "first": "2014-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU5613805613802",
+      "observations": 275,
+      "first": "2003-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU5615105615101",
+      "observations": 443,
+      "first": "1989-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "WPU0381",
+      "observations": 958,
+      "first": "1947-01-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "WPU34210401",
+      "observations": 155,
+      "first": "2013-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "WPU38110101",
+      "observations": 215,
+      "first": "2008-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "WPU402",
+      "observations": 215,
+      "first": "2008-12-01",
+      "last": "2026-10-01"
+    },
+    {
+      "seriesId": "PCU523940523940",
+      "observations": 47,
+      "first": "2022-12-01",
+      "last": "2026-10-01"
+    }
+  ],
+  "coverage": [
+    {
+      "metric_id": "us-ppi-pce-airfares-domestic-index",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-airfares-domestic-mom",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-airfares-domestic-yoy",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-airfares-international-index",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-airfares-international-mom",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-airfares-international-yoy",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-apparel-index",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-apparel-mom",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-apparel-yoy",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-auto-insurance-index",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-auto-insurance-mom",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-auto-insurance-yoy",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-brokerage-equities-index",
+      "observations": 309,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-brokerage-equities-mom",
+      "observations": 308,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-brokerage-equities-yoy",
+      "observations": 303,
+      "first_period": "2001-06-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-brokerage-other-securities-index",
+      "observations": 309,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-brokerage-other-securities-mom",
+      "observations": 308,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-brokerage-other-securities-yoy",
+      "observations": 303,
+      "first_period": "2001-06-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-dealer-debt-index",
+      "observations": 306,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-dealer-debt-mom",
+      "observations": 305,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-dealer-debt-yoy",
+      "observations": 297,
+      "first_period": "2001-06-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-dealer-equities-index",
+      "observations": 309,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-dealer-equities-mom",
+      "observations": 308,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-dealer-equities-yoy",
+      "observations": 303,
+      "first_period": "2001-06-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-diagnostic-imaging-index",
+      "observations": 275,
+      "first_period": "2003-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-diagnostic-imaging-mom",
+      "observations": 274,
+      "first_period": "2004-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-diagnostic-imaging-yoy",
+      "observations": 263,
+      "first_period": "2004-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-employment-placement-index",
+      "observations": 275,
+      "first_period": "2003-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-employment-placement-mom",
+      "observations": 274,
+      "first_period": "2004-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-employment-placement-yoy",
+      "observations": 263,
+      "first_period": "2004-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-game-software-index",
+      "observations": 155,
+      "first_period": "2013-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-game-software-mom",
+      "observations": 154,
+      "first_period": "2014-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-game-software-yoy",
+      "observations": 143,
+      "first_period": "2014-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-health-insurance-index",
+      "observations": 287,
+      "first_period": "2002-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-health-insurance-mom",
+      "observations": 286,
+      "first_period": "2003-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-health-insurance-yoy",
+      "observations": 275,
+      "first_period": "2003-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-home-health-index",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-home-health-mom",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-home-health-yoy",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-homeowners-insurance-index",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-homeowners-insurance-mom",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-homeowners-insurance-yoy",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-hospitals-index",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-hospitals-mom",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-hospitals-yoy",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-hosting-index",
+      "observations": 215,
+      "first_period": "2008-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-hosting-mom",
+      "observations": 214,
+      "first_period": "2009-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-hosting-yoy",
+      "observations": 203,
+      "first_period": "2009-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-legal-civil-negligence-index",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-legal-civil-negligence-mom",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-legal-civil-negligence-yoy",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-legal-estate-planning-index",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-legal-estate-planning-mom",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-legal-estate-planning-yoy",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-legal-labor-index",
+      "observations": 143,
+      "first_period": "2014-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-legal-labor-mom",
+      "observations": 142,
+      "first_period": "2015-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-legal-labor-yoy",
+      "observations": 131,
+      "first_period": "2015-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-legal-other-index",
+      "observations": 143,
+      "first_period": "2014-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-legal-other-mom",
+      "observations": 142,
+      "first_period": "2015-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-legal-other-yoy",
+      "observations": 131,
+      "first_period": "2015-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-legal-real-estate-index",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-legal-real-estate-mom",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-legal-real-estate-yoy",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-medical-laboratories-index",
+      "observations": 275,
+      "first_period": "2003-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-medical-laboratories-mom",
+      "observations": 274,
+      "first_period": "2004-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-medical-laboratories-yoy",
+      "observations": 263,
+      "first_period": "2004-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-mutual-fund-sales-index",
+      "observations": 309,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-mutual-fund-sales-mom",
+      "observations": 308,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-mutual-fund-sales-yoy",
+      "observations": 303,
+      "first_period": "2001-06-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-nursing-care-index",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-nursing-care-mom",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-nursing-care-yoy",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-physicians-index",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-physicians-mom",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-physicians-yoy",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-portfolio-investment-advice-index",
+      "observations": 47,
+      "first_period": "2022-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-portfolio-investment-advice-mom",
+      "observations": 46,
+      "first_period": "2023-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-portfolio-investment-advice-yoy",
+      "observations": 35,
+      "first_period": "2023-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-portfolio-management-index",
+      "observations": 215,
+      "first_period": "2008-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-portfolio-management-mom",
+      "observations": 214,
+      "first_period": "2009-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-portfolio-management-yoy",
+      "observations": 203,
+      "first_period": "2009-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-travel-agencies-index",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-travel-agencies-mom",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-travel-agencies-yoy",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-trust-services-index",
+      "observations": 275,
+      "first_period": "2003-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-trust-services-mom",
+      "observations": 274,
+      "first_period": "2004-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-trust-services-yoy",
+      "observations": 263,
+      "first_period": "2004-12-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-workers-compensation-index",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-workers-compensation-mom",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    },
+    {
+      "metric_id": "us-ppi-pce-workers-compensation-yoy",
+      "observations": 310,
+      "first_period": "2001-01-01",
+      "latest_period": "2026-10-01"
+    }
+  ]
+}

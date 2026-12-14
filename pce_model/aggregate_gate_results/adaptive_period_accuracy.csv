@@ -1,0 +1,7 @@
+target,model,correct,n
+core,aggregate_gate,21,32
+core,component_selected,21,32
+core,previous_all_gaps,20,32
+headline,aggregate_gate,23,32
+headline,component_selected,24,32
+headline,previous_all_gaps,21,32

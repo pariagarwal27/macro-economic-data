@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-12-11T12:21:14.628Z",
+  "targetMonth": "2026-11-01",
+  "BLS": [
+    {
+      "seriesId": "CUSR0000SEHB02",
+      "seasonality": "Seasonally Adjusted",
+      "octoberIndex": 396.544,
+      "novemberIndex": 416.398,
+      "novemberMom": 5.006758392511301
+    },
+    {
+      "seriesId": "CUUR0000SEHB02",
+      "seasonality": "Not Seasonally Adjusted",
+      "octoberIndex": 379.529,
+      "novemberIndex": 381.946,
+      "novemberMom": 0.6368419804547276
+    }
+  ],
+  "mapping": {
+    "line": 250,
+    "name": "Hotels and motels",
+    "source": "CPI Other lodging away from home including hotels and motels",
+    "seasonal": "SA",
+    "source_id": "CUSR0000SEHB02",
+    "source_options": [
+      "CUSR0000SEHB02",
+      "CUUR0000SEHB02"
+    ]
+  },
+  "octoberExpenditureUSDMillions": {
+    "hotels": 165182.0,
+    "corePCE": 20059244.0,
+    "headlinePCE": 22562164.0
+  },
+  "officialCoreWeightPct": 0.8234707150478852,
+  "modelCoreWeightPct": 0.8234705918921084,
+  "modelPartitionCoreTotal": 20059247.0,
+  "storedInputChanges": [],
+  "hotelForecastMom": 4.963987573359562,
+  "hotelApproxCoreContributionPp": 0.04087697785179469,
+  "before": {
+    "mom": 0.1870240205593232,
+    "printedMom": 0.2,
+    "yoy": 3.293409374682499,
+    "printedYoy": 3.3
+  },
+  "after": {
+    "mom": 0.1870240205593232,
+    "printedMom": 0.2,
+    "yoy": 3.293409374682499,
+    "printedYoy": 3.3
+  },
+  "status": "verified; no hotel input correction needed",
+  "forecastKind": "Provisional; missing required current sources remain forecast with the retained history bridge"
+}

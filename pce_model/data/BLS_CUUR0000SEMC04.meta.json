@@ -1,0 +1,10 @@
+{
+  "series_title": "Services by other medical professionals in U.S. city average, all urban consumers, not seasonally adjusted",
+  "series_id": "CUUR0000SEMC04",
+  "seasonality": "Not Seasonally Adjusted",
+  "survey_name": "Consumer Price Index for All Urban Consumers (CPI-U)",
+  "survey_abbreviation": "CU",
+  "measure_data_type": "Services by other medical professionals",
+  "area": "U.S. city average",
+  "item": "Services by other medical professionals"
+}

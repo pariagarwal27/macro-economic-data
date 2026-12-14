@@ -1,0 +1,10 @@
+{
+  "series_title": "PPI industry sub-sector data for Hospitals, not seasonally adjusted",
+  "series_id": "PCU622---622---",
+  "seasonality": "Not Seasonally Adjusted",
+  "survey_name": "PPI Industry Data",
+  "survey_abbreviation": "PC",
+  "measure_data_type": "Hospitals",
+  "commerce_industry": "Hospitals",
+  "item": "Hospitals"
+}

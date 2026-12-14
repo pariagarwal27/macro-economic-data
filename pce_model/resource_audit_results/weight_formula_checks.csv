@@ -1,0 +1,4 @@
+check,target,max_absolute_gap_million,max_relative_gap_pct,max_absolute_gap
+disjoint spending partition,headline,12.0,7.890170924772742e-05,
+disjoint spending partition,core,10.0,0.00010984625588487585,
+Fisher against independent price/quantity formula,all,,,4.440892098500626e-16

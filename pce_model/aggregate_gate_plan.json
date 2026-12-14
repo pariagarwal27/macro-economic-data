@@ -1,0 +1,13 @@
+{
+  "root_cause_hypothesis": "Component MSE selection improves some individual forecasts but changes aggregate error cancellation and decimal rounding; current baseline absent as aggregate retention candidate",
+  "fixed_protocol": {
+    "groups": [[180,181],[224],[301],[334]],
+    "configurations": "all16 baseline/change combinations, no new target shifts or coefficients",
+    "validation": "last60 prior scored months, beginning2019; keep baseline until60 prior observations exist",
+    "selection": "reject configurations with fewer core, headline or joint exact matches than baseline in validation; rank by joint matches, total matches, fewer changed groups, stable mask order; ties retain baseline",
+    "same_selection_for_both_targets": true,
+    "test_period": "same92 historical scored months; adaptive switches begin2024 at earliest",
+    "reporting": "diagnostic single-category ablations and all16 configurations are descriptive only; no test-wide configuration selected"
+  },
+  "limits": ["Latest revised data, no original release vintages", "Reused benchmark and diagnosis informed by its errors; prospective validation required", "This gate is our validation protocol, not a claimed published Flash PCE formula"]
+}

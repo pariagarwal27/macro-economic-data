@@ -273,16 +273,16 @@ html[data-theme="dark"] .editorial-dashboard .detail-button {
 .editorial-dashboard .detail-button:hover { background: transparent; color: var(--ink); }
 .editorial-dashboard .macro-footer { background: transparent; border-radius: 0; border-top: 1px solid var(--line); max-width: 1824px; }
 
-.editorial-dashboard .economic-calendar-sidebar { border-radius: 2px; background: var(--panel); box-shadow: none; }
-.editorial-dashboard .economic-calendar-head { background: transparent; padding: 20px 18px 16px; }
-.editorial-dashboard .economic-calendar-kicker { color: var(--muted); font-size: 9px; font-weight: 500; }
-.editorial-dashboard .economic-calendar-head h2 { font: 500 28px/1.2 var(--font-display); letter-spacing: -.03em; }
-.editorial-dashboard .economic-calendar-subtitle { font-size: 11px; }
-.editorial-dashboard .economic-calendar-refresh { border-radius: 2px; background: transparent; width: 30px; height: 30px; }
-.editorial-dashboard .economic-calendar-country-filter { padding: 9px 14px; font-size: 10px; }
-.editorial-dashboard .economic-calendar-country-filter select { border-radius: 2px; padding-block: 6px; font-size: 10px; }
-.editorial-dashboard .economic-calendar-tabs { padding: 0 14px; gap: 8px; }
-.editorial-dashboard .economic-calendar-tabs button {
+.economic-calendar-sidebar { border-radius: 2px; background: var(--panel); box-shadow: none; }
+.economic-calendar-head { background: transparent; padding: 20px 18px 16px; }
+.economic-calendar-kicker { color: var(--muted); font-size: 9px; font-weight: 500; }
+.economic-calendar-head h2 { font: 500 28px/1.2 var(--font-display); letter-spacing: -.03em; }
+.economic-calendar-subtitle { font-size: 11px; }
+.economic-calendar-refresh { border-radius: 2px; background: transparent; width: 30px; height: 30px; }
+.economic-calendar-country-filter { padding: 9px 14px; font-size: 10px; }
+.economic-calendar-country-filter select { border-radius: 2px; padding-block: 6px; font-size: 10px; }
+.economic-calendar-tabs { padding: 0 14px; gap: 8px; }
+.economic-calendar-tabs button {
   font-size: 10px;
   font-weight: 500;
   background: transparent;
@@ -290,16 +290,16 @@ html[data-theme="dark"] .editorial-dashboard .detail-button {
   border-bottom: 2px solid transparent;
   padding: 12px 0;
 }
-.editorial-dashboard .economic-calendar-tabs button.active { color: var(--country-series); background: transparent; border-bottom-color: var(--country-series); }
-.editorial-dashboard .economic-calendar-date-heading,
-.editorial-dashboard .economic-calendar-day-title { padding: 11px 16px; font-size: 10px; background: var(--panel-2); }
-.editorial-dashboard .economic-calendar-event,
-.editorial-dashboard .economic-calendar-event.compact { padding: 16px; column-gap: 10px; grid-template-columns: 58px minmax(0, 1fr); }
-.editorial-dashboard .economic-calendar-event-name { font-size: 12px; font-weight: 600; }
-.editorial-dashboard .economic-calendar-time { font-size: 10px; }
-.editorial-dashboard .economic-calendar-values { font-size: 10px; }
-.editorial-dashboard .economic-calendar-status { font-size: 9px; border-radius: 2px; }
-.editorial-dashboard .economic-calendar-footer { background: transparent; font-size: 9px; padding: 12px 16px; }
+.economic-calendar-tabs button.active { color: var(--country-series); background: transparent; border-bottom-color: var(--country-series); }
+.economic-calendar-date-heading,
+.economic-calendar-day-title { padding: 11px 16px; font-size: 10px; background: var(--panel-2); }
+.economic-calendar-event,
+.economic-calendar-event.compact { padding: 16px; column-gap: 10px; grid-template-columns: 58px minmax(0, 1fr); }
+.economic-calendar-event-name { font-size: 12px; font-weight: 600; }
+.economic-calendar-time { font-size: 10px; }
+.economic-calendar-values { font-size: 10px; }
+.economic-calendar-status { font-size: 9px; border-radius: 2px; }
+.economic-calendar-footer { background: transparent; font-size: 9px; padding: 12px 16px; }
 
 .editorial-dashboard .detail-drawer { border-radius: 3px !important; background: var(--panel); }
 .editorial-dashboard .detail-drawer .drawer-title-row h2 { font-family: var(--font-display); font-weight: 500; }
@@ -356,7 +356,7 @@ html[data-theme="dark"] .editorial-dashboard .detail-button {
   .editorial-dashboard .cards-grid { grid-template-columns: minmax(0, 1fr) !important; gap: 12px !important; }
   .editorial-dashboard .macro-card { min-height: 260px !important; padding: 18px !important; }
   .editorial-dashboard .macro-card h3 { font-size: 16px !important; }
-  .editorial-dashboard .economic-calendar-sidebar { min-height: 0; }
+  .economic-calendar-sidebar { min-height: 0; }
 }
 
 /* Editorial overview: aligned country columns and the three 2026 charts. */
@@ -365,7 +365,7 @@ html[data-theme="dark"] .editorial-dashboard .detail-button {
 .site-header .site-brand { flex-shrink: 0; }
 .site-header .editorial-primary-nav a { padding-block: 8px; }
 .site-header .editorial-primary-nav a[aria-current="page"] { border-bottom-color: var(--country-ea); }
-.overview-page { display: grid; grid-template-columns: minmax(0, 1fr) minmax(420px, 430px); align-items: start; gap: 16px; width:100%; max-width:none; margin-inline:auto; padding:28px 16px 36px 28px; }
+.overview-page { display: grid; grid-template-columns: minmax(0, 1fr) max-content; align-items: start; gap: 16px; width:100%; max-width:none; margin-inline:auto; padding:28px 16px 36px 28px; }
 .latest-updated-page { max-width:1900px; margin-inline:auto; padding:28px 3vw 36px; }
 .latest-updated-heading { margin:0 0 14px; }
 .latest-updated-heading h1 { margin:0; font:600 clamp(30px,3vw,42px)/1.05 var(--font-display); letter-spacing:-.035em; }
@@ -500,6 +500,11 @@ html[data-theme="dark"] .editorial-dashboard .detail-button {
 .overview-expectations .overview-expectations-plot { height: 100%; }
 .overview-chart-inflation .overview-chart-unit { margin-top: 8px; }
 .overview-chart-inflation .overview-chart-plot { height: 100%; }
+.inflation-combined-chart { height: 100%; display: flex; flex-direction: column; min-width: 0; }
+.inflation-combined-chart .overview-chart-plot { flex: 1; min-height: 0; height: auto; }
+.inflation-axis-labels { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 16px; padding: 10px 0 4px; font-size: 10px; color: var(--muted); }
+.inflation-axis-labels span:last-child:not(:first-child) { color: var(--country-us); }
+.inflation-paired-tooltip small { display: block; margin-top: 8px; color: var(--muted); font-size: 10px; }
 .overview-inflation-controls { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 6px; }
 .overview-inflation-period, .overview-inflation-series { display: flex; align-items: center; gap: 5px; }
 .overview-inflation-period button { padding: 6px 10px; border: 1px solid var(--line); background: transparent; color: var(--muted); font-size: 10px; cursor: pointer; }
@@ -694,9 +699,9 @@ html[data-theme="dark"] .editorial-dashboard .detail-button {
 .chapter-landmark { margin:auto -18px 0 -20px; height:min(46vh,390px); display:flex; align-items:flex-end; justify-content:center; overflow:hidden; color:color-mix(in srgb,var(--country-series) 24%,transparent); font:240px/.82 Georgia,serif; opacity:.5; mask-image:linear-gradient(to bottom,transparent 0%,black 24%,black 78%,transparent 100%); user-select:none; }
 .editorial-dashboard .macro-dashboard-layout > .macro-content { min-width:0; }
 .editorial-dashboard .macro-calendar-sidebar { position:sticky; top:72px; height:calc(100dvh - 82px); min-height:0; overflow:hidden; padding:14px 0 0 !important; }
-.editorial-dashboard .economic-calendar-sidebar { height:100%; min-height:0; overflow:hidden; }
-.editorial-dashboard .economic-calendar-list,.editorial-dashboard .economic-calendar-week { min-height:0; flex:1 1 auto; overflow-y:auto; overscroll-behavior:contain; }
-.editorial-dashboard .economic-calendar-footer { flex-shrink:0; }
+.economic-calendar-sidebar { height:100%; min-height:0; overflow:hidden; }
+.economic-calendar-list,.economic-calendar-week { min-height:0; flex:1 1 auto; overflow-y:auto; overscroll-behavior:contain; }
+.economic-calendar-footer { flex-shrink:0; }
 .component-search { position:relative; display:flex; align-items:center; gap:8px; width:min(260px,22vw); min-width:170px; height:34px; padding:0 10px; border:1px solid var(--line-strong); background:var(--panel); color:var(--muted); }
 .component-search:focus-within { border-color:var(--country-series); }
 .component-search input { width:100%; min-width:0; border:0; outline:0; color:var(--ink); background:transparent; font:11px var(--font-body); }
@@ -758,7 +763,7 @@ html[data-theme="dark"] .editorial-dashboard .detail-button {
 .inflation-chart-legend { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:8px 14px; }
 .inflation-chart-legend > span { display:inline-flex; align-items:center; gap:5px; color:var(--muted); font-size:10px; }
 .inflation-chart-legend i { width:12px; height:3px; border-radius:2px; }
-.inflation-data-layout { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr); align-items:stretch; }
+.inflation-data-layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(430px,480px); align-items:start; }
 .inflation-studio { container-type:inline-size; }
 .editorial-dashboard .macro-content { container:country-content / inline-size; }
 @container country-content (max-width: 1000px) {
@@ -775,10 +780,11 @@ html[data-theme="dark"] .editorial-dashboard .detail-button {
 .inflation-plot { height:370px; padding:6px 14px 12px; }
 .inflation-data-note { margin:0 16px 12px; padding:8px 10px; border-left:2px solid var(--country-series); background:var(--panel-2); color:var(--muted); font-size:10px; line-height:1.45; }
 .inflation-no-selection { display:grid; height:100%; place-items:center; color:var(--muted); font-size:12px; }
-.inflation-reading-heading { padding-top:12px; }
-.inflation-reading-wrap { overflow:auto; margin:8px 12px 12px; border:1px solid var(--line); }
+.inflation-reading-heading { padding:10px 10px 0; gap:4px 10px; flex-wrap:wrap; }
+.inflation-reading-heading h3 { font-size:16px; }
+.inflation-reading-wrap { overflow:auto; margin:6px 8px 8px; border:1px solid var(--line); }
 .inflation-reading-table { width:100%; min-width:0; table-layout:fixed; border-collapse:collapse; font-size:9px; }
-.inflation-reading-table th,.inflation-reading-table td { padding:7px 5px; text-align:right; border-bottom:1px solid var(--line); font-weight:400; font-variant-numeric:tabular-nums; overflow-wrap:anywhere; }
+.inflation-reading-table th,.inflation-reading-table td { padding:5px 4px; text-align:right; border-bottom:1px solid var(--line); font-weight:400; font-variant-numeric:tabular-nums; overflow-wrap:normal; }
 .inflation-reading-table thead th { position:sticky; top:0; color:var(--muted); background:var(--panel-2); font-size:9px; font-weight:600; }
 .inflation-reading-table th:first-child,.inflation-reading-table td:first-child { text-align:left; }
 .inflation-reading-table th:first-child { width:27%; }
@@ -787,12 +793,12 @@ html[data-theme="dark"] .editorial-dashboard .detail-button {
 .inflation-reading-table th:nth-child(6) { width:13%; }
 .inflation-reading-table th:last-child { width:5%; }
 .inflation-reading-table.has-three-rates { table-layout:fixed; }
-.inflation-reading-table.has-three-rates th:first-child { width:24%; }
+.inflation-reading-table.has-three-rates th:first-child { width:22%; }
 .inflation-reading-table.has-three-rates th:nth-child(2),.inflation-reading-table.has-three-rates th:nth-child(3) { width:8%; }
-.inflation-reading-table.has-three-rates th:nth-child(4) { width:11%; }
-.inflation-reading-table.has-three-rates th:nth-child(5),.inflation-reading-table.has-three-rates th:nth-child(6) { width:14%; }
+.inflation-reading-table.has-three-rates th:nth-child(4) { width:12%; }
+.inflation-reading-table.has-three-rates th:nth-child(5),.inflation-reading-table.has-three-rates th:nth-child(6) { width:16%; }
 .inflation-reading-table.has-three-rates th:nth-child(7) { width:12%; }
-.inflation-reading-table.has-three-rates th:last-child { width:5%; }
+.inflation-reading-table.has-three-rates th:last-child { width:6%; }
 .inflation-reading-table tbody th { display:table-cell; font-weight:600; }
 .inflation-reading-table tbody th i { margin-right:7px; vertical-align:middle; }
 .inflation-reading-table .reading-meta { display:block; margin-top:3px; color:var(--muted); font-size:8px; line-height:1.25; white-space:nowrap; }
@@ -883,8 +889,8 @@ button.economic-calendar-event-name { border:0; padding:0; background:transparen
 @media(max-width:1100px) {
   .inflation-data-layout { grid-template-columns:minmax(0,1fr); }
   .inflation-reading-panel { border-top:1px solid var(--line); border-left:0; }
-  .inflation-reading-table { min-width:620px; table-layout:auto; white-space:nowrap; font-size:10px; }
-  .inflation-reading-table th,.inflation-reading-table td { padding:8px 9px; overflow-wrap:normal; }
+  .inflation-reading-table { min-width:460px; table-layout:auto; white-space:nowrap; font-size:10px; }
+  .inflation-reading-table th,.inflation-reading-table td { padding:5px 4px; overflow-wrap:normal; }
 }
 .labour-studio[data-category="labour"] .recharts-legend-wrapper { display:none !important; }
 
@@ -932,6 +938,8 @@ button.economic-calendar-event-name { border:0; padding:0; background:transparen
 .release-diary-row { min-height: 40px; padding: 5px 4px; border-bottom: 1px solid var(--line); font-size: 10px; font-variant-numeric: tabular-nums; }
 .release-diary-row:hover { background: var(--accent-soft); }
 .release-diary-time { color: var(--muted); white-space: nowrap; }
+.release-diary-sizer { position:absolute; visibility:hidden; pointer-events:none; height:0; overflow:hidden; width:max-content; font-size:10px; font-variant-numeric:tabular-nums; }
+.release-diary-sizer .release-diary-name { width:max-content; }
 .release-diary-time.unavailable { white-space: normal; line-height: 1.15; }
 .release-diary-name { display: flex; min-width: 0; align-items: flex-start; gap: 5px; }
 .release-diary-name > i { flex: 0 0 auto; font-style: normal; }
@@ -983,11 +991,59 @@ button.economic-calendar-event-name { border:0; padding:0; background:transparen
   .release-diary-head,.release-diary-row { min-width:390px; grid-template-columns:46px 90px 50px 50px 44px 64px; column-gap:6px; }
 }
 @media (min-width:440px) and (max-width:600px) {
-  .overview-release-sidebar { width:calc(100vw - 10px); max-width:none; }
-  .overview-release-sidebar .economic-calendar-list.release-diary { overflow-x:hidden; }
+  .overview-release-sidebar { width:100%; max-width:100%; }
+}
+
+/* Give release names and approximate times their own space in the overview. */
+.overview-release-sidebar .release-diary-head,
+.overview-release-sidebar .release-diary-row { min-width: 0; grid-template-columns: 90px var(--diary-release-width, 290px) 54px 54px 44px 64px; column-gap: 8px; }
+.overview-release-sidebar .release-diary-name { align-items: center; }
+.overview-release-sidebar .release-diary-name > span { white-space: nowrap; overflow: visible; text-overflow: clip; }
+.overview-release-sidebar .economic-calendar-list.release-diary { overflow-x: auto; }
+.overview-release-sidebar { width: calc(var(--diary-release-width, 290px) + var(--diary-time-width, 90px) + 250px); }
+@media (max-width: 1350px) {
+  .overview-page { grid-template-columns: minmax(0, 1fr); }
+  .overview-release-sidebar { position: relative; top: auto; width: 100%; height: 520px; min-height: 0; padding-top: 0; }
 }
 
 /* Concept C: compact component flight deck for metric detail dialogs. */
+.economic-calendar-sidebar .all-metrics-diary-head,
+.economic-calendar-sidebar .all-metrics-diary-row {
+  grid-template-columns: var(--diary-time-width, 90px) max(var(--diary-release-width, 290px), var(--diary-all-metrics-width, 290px)) 72px 128px;
+  column-gap: 6px;
+  min-width: max-content;
+}
+.economic-calendar-sidebar .all-metrics-name { white-space: nowrap; overflow-wrap: normal; }
+.economic-calendar-sidebar .economic-calendar-list { overflow-x: auto; }
+.economic-calendar-sidebar .economic-calendar-tabs button.active {
+  color: var(--ink); background: transparent; border-radius: 0;
+  border-bottom: 2px solid var(--chart-green, #17624f);
+}
+:is(.macro-calendar-sidebar, .overview-release-sidebar) .release-diary-head,
+:is(.macro-calendar-sidebar, .overview-release-sidebar) .release-diary-row {
+  grid-template-columns: var(--diary-time-width, 90px) 6px var(--diary-release-width, 290px) 8px 44px 4px 44px 4px 38px 4px 64px;
+  column-gap: 0;
+  min-width: max-content;
+}
+:is(.macro-calendar-sidebar, .overview-release-sidebar) .release-diary-name > span { white-space: nowrap; overflow: visible; text-overflow: clip; }
+:is(.macro-calendar-sidebar, .overview-release-sidebar) .release-diary-head > :nth-child(1),
+:is(.macro-calendar-sidebar, .overview-release-sidebar) .release-diary-row > :nth-child(1) { grid-column: 1; }
+:is(.macro-calendar-sidebar, .overview-release-sidebar) .release-diary-head > :nth-child(2),
+:is(.macro-calendar-sidebar, .overview-release-sidebar) .release-diary-row > :nth-child(2) { grid-column: 3; }
+:is(.macro-calendar-sidebar, .overview-release-sidebar) .release-diary-head > :nth-child(3),
+:is(.macro-calendar-sidebar, .overview-release-sidebar) .release-diary-row > :nth-child(3) { grid-column: 5; }
+:is(.macro-calendar-sidebar, .overview-release-sidebar) .release-diary-head > :nth-child(4),
+:is(.macro-calendar-sidebar, .overview-release-sidebar) .release-diary-row > :nth-child(4) { grid-column: 7; }
+:is(.macro-calendar-sidebar, .overview-release-sidebar) .release-diary-head > :nth-child(5),
+:is(.macro-calendar-sidebar, .overview-release-sidebar) .release-diary-row > :nth-child(5) { grid-column: 9; }
+:is(.macro-calendar-sidebar, .overview-release-sidebar) .release-diary-head > :nth-child(6),
+:is(.macro-calendar-sidebar, .overview-release-sidebar) .release-diary-row > :nth-child(6) { grid-column: 11; }
+:is(.macro-calendar-sidebar, .overview-release-sidebar) .economic-calendar-list.release-diary { overflow-x: auto; }
+@media (min-width: 1101px) {
+  .editorial-dashboard .macro-dashboard-layout {
+    grid-template-columns: 165px minmax(0, 1fr) calc(var(--diary-release-width, 290px) + var(--diary-time-width, 90px) + 250px) !important;
+  }
+}
 .detail-drawer.flight-deck-drawer:not(.flight-deck-series-dialog) .expectation-series-details { display:none !important; }
 .detail-drawer.flight-deck-drawer .drawer-kpis { gap:10px !important; padding-top:12px !important; padding-bottom:12px !important; }
 .detail-drawer.flight-deck-drawer.flight-deck-expectations .drawer-kpis { display:none !important; }

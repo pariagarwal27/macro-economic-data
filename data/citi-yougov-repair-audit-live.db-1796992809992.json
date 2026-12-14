@@ -1,0 +1,147 @@
+{
+  "capturedAt": "2026-12-11T12:40:09.992Z",
+  "records": {
+    "observations": [
+      {
+        "id": 14077882,
+        "metric_id": "uk-citi-yougov-inflation-exp-1y",
+        "date": "2026-10-01",
+        "value": 4.2,
+        "raw_value": 4.2,
+        "released_at": "2026-12-11T06:35:51.313Z",
+        "vintage_date": null,
+        "is_latest": 1
+      },
+      {
+        "id": 14077881,
+        "metric_id": "uk-citi-yougov-inflation-exp-5-10y",
+        "date": "2026-10-01",
+        "value": 4,
+        "raw_value": 4,
+        "released_at": "2026-12-11T06:35:48.736Z",
+        "vintage_date": null,
+        "is_latest": 1
+      }
+    ],
+    "releases": [
+      {
+        "id": 18882,
+        "metric_id": "uk-citi-yougov-inflation-exp-1y",
+        "period_date": "2026-10-01",
+        "released_at": "2026-12-11T06:35:51.313Z",
+        "value": 4.2,
+        "expected_value": null,
+        "prior_period_value": 4.5,
+        "prior_period_date": "2026-09-01",
+        "prior_release_value": null,
+        "change_vs_prior_period": -0.3,
+        "change_vs_prior_release": null,
+        "supporting_doc_url": "https://www.bankofengland.co.uk/monetary-policy-report/monetary-policy-report",
+        "notes": "[first-publication] Live BoE CITI_YOUGOV_INFLATION_1Y"
+      },
+      {
+        "id": 18881,
+        "metric_id": "uk-citi-yougov-inflation-exp-5-10y",
+        "period_date": "2026-10-01",
+        "released_at": "2026-12-11T06:35:48.736Z",
+        "value": 4,
+        "expected_value": null,
+        "prior_period_value": 4.3,
+        "prior_period_date": "2026-09-01",
+        "prior_release_value": null,
+        "change_vs_prior_period": -0.3,
+        "change_vs_prior_release": null,
+        "supporting_doc_url": "https://www.bankofengland.co.uk/monetary-policy-report/monetary-policy-report",
+        "notes": "[first-publication] Live BoE CITI_YOUGOV_INFLATION_5_10Y"
+      }
+    ],
+    "source_release_records": [
+      {
+        "source_release_id": 34633,
+        "metric_id": "uk-citi-yougov-inflation-exp-1y",
+        "reference_period": "2026-10-01",
+        "released_at": "2026-12-11T06:35:51.313Z",
+        "value": 4.2,
+        "expected_value": null,
+        "prior_period_value": 4.5,
+        "prior_period_date": "2026-09-01",
+        "prior_release_value": null,
+        "change_vs_prior_period": -0.3,
+        "change_vs_prior_release": null,
+        "supporting_doc_url": "https://www.bankofengland.co.uk/monetary-policy-report/monetary-policy-report",
+        "notes": "[first-publication] Live BoE CITI_YOUGOV_INFLATION_1Y"
+      },
+      {
+        "source_release_id": 34632,
+        "metric_id": "uk-citi-yougov-inflation-exp-5-10y",
+        "reference_period": "2026-10-01",
+        "released_at": "2026-12-11T06:35:48.736Z",
+        "value": 4,
+        "expected_value": null,
+        "prior_period_value": 4.3,
+        "prior_period_date": "2026-09-01",
+        "prior_release_value": null,
+        "change_vs_prior_period": -0.3,
+        "change_vs_prior_release": null,
+        "supporting_doc_url": "https://www.bankofengland.co.uk/monetary-policy-report/monetary-policy-report",
+        "notes": "[first-publication] Live BoE CITI_YOUGOV_INFLATION_5_10Y"
+      }
+    ],
+    "metric_release_vintages": [
+      {
+        "metric_id": "uk-citi-yougov-inflation-exp-1y",
+        "reference_period": "2026-10-01",
+        "vintage_at": "2026-12-11T06:35:51.313Z",
+        "source": "first-release",
+        "source_url": null,
+        "value": 4.2,
+        "original_value": "4.173",
+        "is_first_release": 1
+      },
+      {
+        "metric_id": "uk-citi-yougov-inflation-exp-5-10y",
+        "reference_period": "2026-10-01",
+        "vintage_at": "2026-12-11T06:35:48.736Z",
+        "source": "first-release",
+        "source_url": null,
+        "value": 4,
+        "original_value": "4.028",
+        "is_first_release": 1
+      }
+    ],
+    "metric_period_values": [
+      {
+        "metric_id": "uk-citi-yougov-inflation-exp-1y",
+        "reference_period": "2026-10-01",
+        "consensus_value": null,
+        "consensus_source": null,
+        "consensus_captured_at": null,
+        "first_release_value": 4.2,
+        "first_release_at": "2026-12-11T06:35:51.313Z",
+        "revision_1_value": null,
+        "revision_1_at": null,
+        "final_revision_value": 4.2,
+        "revised_released_at": "2026-12-11T06:35:51.313Z",
+        "revised_vintage_date": null,
+        "source_raw_value": 4.2,
+        "source_observation_id": 14077882
+      },
+      {
+        "metric_id": "uk-citi-yougov-inflation-exp-5-10y",
+        "reference_period": "2026-10-01",
+        "consensus_value": null,
+        "consensus_source": null,
+        "consensus_captured_at": null,
+        "first_release_value": 4,
+        "first_release_at": "2026-12-11T06:35:48.736Z",
+        "revision_1_value": null,
+        "revision_1_at": null,
+        "final_revision_value": 4,
+        "revised_released_at": "2026-12-11T06:35:48.736Z",
+        "revised_vintage_date": null,
+        "source_raw_value": 4,
+        "source_observation_id": 14077881
+      }
+    ]
+  }
+}

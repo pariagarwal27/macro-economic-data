@@ -1,0 +1,14 @@
+date,target,base_prediction,actual,actual_print,baseline_print,optimized_print,baseline_correct,optimized_correct,changed,selected_expert,expert_policy,latest_used_outcome,window,baseline_bonus
+2022-06-01,core,0.5380882257167263,0.6181155400586391,0.6,0.5,0.6,False,True,True,4,"{""kind"": ""offset"", ""window"": 24}",2022-05-01,12,0.5
+2022-10-01,core,0.4350279877367136,0.3966230870928955,0.4,0.4,0.5,True,False,True,2,"{""kind"": ""offset"", ""window"": 72}",2022-09-01,12,0.5
+2025-08-01,core,0.2548669487686394,0.2239579623782184,0.2,0.3,0.2,False,True,True,3,"{""kind"": ""offset"", ""window"": 48}",2025-07-01,12,0.5
+2026-05-01,core,0.2623182179720906,0.3099037829900508,0.3,0.3,0.2,True,False,True,2,"{""kind"": ""offset"", ""window"": 72}",2026-04-01,12,0.5
+2026-07-01,core,0.1590240853945435,0.1377251498434262,0.1,0.2,0.1,False,True,True,2,"{""kind"": ""offset"", ""window"": 72}",2026-06-01,12,0.5
+2021-12-01,headline,0.5371715372987085,0.5859918338044556,0.6,0.5,0.6,False,True,True,4,"{""kind"": ""offset"", ""window"": 24}",2021-11-01,60,1.0
+2022-02-01,headline,0.5465873524303388,0.6141394060952488,0.6,0.5,0.6,False,True,True,4,"{""kind"": ""offset"", ""window"": 24}",2022-01-01,60,1.0
+2022-03-01,headline,0.8463197494688712,0.9305812825262328,0.9,0.8,0.9,False,True,True,4,"{""kind"": ""offset"", ""window"": 24}",2022-02-01,60,1.0
+2022-05-01,headline,0.6453461888509482,0.621686662946419,0.6,0.6,0.7,True,False,True,4,"{""kind"": ""offset"", ""window"": 24}",2022-04-01,60,1.0
+2022-08-01,headline,0.2146450370130725,0.2348906986712418,0.2,0.2,0.3,True,False,True,4,"{""kind"": ""offset"", ""window"": 24}",2022-07-01,60,1.0
+2022-09-01,headline,0.3411506373746986,0.3275632034483999,0.3,0.3,0.4,True,False,True,4,"{""kind"": ""offset"", ""window"": 24}",2022-08-01,60,1.0
+2022-10-01,headline,0.5390588125455675,0.5072161081606463,0.5,0.5,0.6,True,False,True,4,"{""kind"": ""offset"", ""window"": 24}",2022-09-01,60,1.0
+2022-12-01,headline,0.1425111018246605,0.1277268843944856,0.1,0.1,0.2,True,False,True,4,"{""kind"": ""offset"", ""window"": 24}",2022-11-01,60,1.0

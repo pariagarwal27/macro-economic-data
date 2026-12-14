@@ -15,6 +15,9 @@ export type Transform =
   | "diff_3m"
   | "none";
 export type Source =
+  | "citi_yougov"
+  | "treasury"
+  | "oecd"
   | "fred"
   | "bls"
   | "bea"
@@ -2736,8 +2739,8 @@ id: "ea-safe-input-cost-exp-1y",
     name: "UK OECD Composite Leading Indicator",
     shortName: "UK CLI",
     description: "OECD composite leading indicator for the United Kingdom.",
-    source: "fred",
-    seriesId: "GBRLOLITOAASTSAM",
+    source: "oecd",
+    seriesId: "GBR.M.LI.IX._Z.AA.IX._Z.H",
     transform: "level",
     frequency: "monthly",
     unit: "index",
@@ -2754,14 +2757,14 @@ id: "ea-safe-input-cost-exp-1y",
     name: "UK Business Confidence",
     shortName: "UK Biz Conf",
     description: "OECD business confidence indicator for the UK.",
-    source: "fred",
-    seriesId: "BSCICP02GBM460S",
+    source: "oecd",
+    seriesId: "GBR.M.BCICP.IX._Z.AA.IX._Z.H",
     transform: "level",
     frequency: "monthly",
     unit: "index",
     importance: "high",
-    officialUrl: BOE,
-    docsUrl: `${ONS}/economy`,
+    officialUrl: "https://www.oecd.org/en/data/indicators/business-confidence-index-bci.html",
+    docsUrl: "https://sdmx.oecd.org/public/rest/v1/data/OECD.SDD.STES,DSD_STES@DF_CLI,4.1/",
     releaseName: "Business Confidence",
   },
 
@@ -4275,20 +4278,20 @@ id: "ea-safe-input-cost-exp-1y",
     region: "US", category: "inflation", subcategory: "expectations_market",
     name: "1-Year Breakeven Inflation Rate",
     shortName: "1Y BE",
-    description: "One-year market-based inflation compensation rate.",
-    source: "fred", seriesId: "T1YIE",
+    description: "U.S. Treasury TBI curve monthly average spot breakeven inflation rate at 1-year maturity, derived from the TNC and TRC curves.",
+    source: "treasury", seriesId: "TBI_MONTHLY_AVERAGE_1Y",
     transform: "level", frequency: "monthly", unit: "percent", importance: "high",
-    officialUrl: FED, docsUrl: fred("T1YIE"), releaseName: "TIPS Breakevens",
+    officialUrl: "https://home.treasury.gov/data/treasury-coupon-issues-and-corporate-bond-yield-curves/treasury-coupon-issues", docsUrl: "https://home.treasury.gov/data/treasury-coupon-issues-and-corporate-bond-yield-curves/treasury-coupon-issues", releaseName: "Treasury Breakeven Inflation Curve",
   },
   {
     id: "us-breakeven-2y",
     region: "US", category: "inflation", subcategory: "expectations_market",
     name: "2-Year Breakeven Inflation Rate",
     shortName: "2Y BE",
-    description: "Two-year market-based inflation compensation rate.",
-    source: "fred", seriesId: "T2YIE",
-    transform: "level", frequency: "daily", unit: "percent", importance: "high",
-    officialUrl: FED, docsUrl: fred("T2YIE"), releaseName: "TIPS Breakevens",
+    description: "U.S. Treasury TBI curve monthly average spot breakeven inflation rate at 2-year maturity, derived from the TNC and TRC curves.",
+    source: "treasury", seriesId: "TBI_MONTHLY_AVERAGE_2Y",
+    transform: "level", frequency: "monthly", unit: "percent", importance: "high",
+    officialUrl: "https://home.treasury.gov/data/treasury-coupon-issues-and-corporate-bond-yield-curves/treasury-coupon-issues", docsUrl: "https://home.treasury.gov/data/treasury-coupon-issues-and-corporate-bond-yield-curves/treasury-coupon-issues", releaseName: "Treasury Breakeven Inflation Curve",
   },
   // Model-based: Cleveland Fed term structure; FRED is the current catalog transport.
   {
@@ -4328,16 +4331,16 @@ id: "ea-safe-input-cost-exp-1y",
     releaseName: "BoE Inflation Attitudes Survey",
   },
   // Consumer: Citi/YouGov monthly household inflation expectations.
-  // The Bank's MPR chart-data package carries the underlying Citi/YouGov series.
+  // Current monthly releases are reported by Reuters; BoE MPR is a delayed archive.
   {
     id: "uk-citi-yougov-inflation-exp-1y",
     region: "UK", category: "inflation", subcategory: "expectations_consumer",
     name: "Citi/YouGov UK Inflation Expectations 1-Year",
     shortName: "Citi/YouGov 1Y",
     description: "Citi/YouGov monthly household inflation expectation over the next 12 months.",
-    source: "boe", seriesId: "CITI_YOUGOV_INFLATION_1Y",
+    source: "citi_yougov", seriesId: "CITI_YOUGOV_INFLATION_1Y",
     transform: "level", frequency: "monthly", unit: "percent", importance: "critical",
-    officialUrl: `${BOE}/monetary-policy-report/monetary-policy-report`, docsUrl: `${BOE}/monetary-policy-report/monetary-policy-report`,
+    officialUrl: "https://yougov.com/en-gb/content/economy", docsUrl: "https://live.euronext.com/en/financial-news",
     releaseName: "Citi/YouGov Household Inflation Expectations",
   },
   {
@@ -4346,9 +4349,9 @@ id: "ea-safe-input-cost-exp-1y",
     name: "Citi/YouGov UK Inflation Expectations 5–10-Year",
     shortName: "Citi/YouGov 5–10Y",
     description: "Citi/YouGov monthly household inflation expectation over the longer term, five to ten years ahead.",
-    source: "boe", seriesId: "CITI_YOUGOV_INFLATION_5_10Y",
+    source: "citi_yougov", seriesId: "CITI_YOUGOV_INFLATION_5_10Y",
     transform: "level", frequency: "monthly", unit: "percent", importance: "high",
-    officialUrl: `${BOE}/monetary-policy-report/monetary-policy-report`, docsUrl: `${BOE}/monetary-policy-report/monetary-policy-report`,
+    officialUrl: "https://yougov.com/en-gb/content/economy", docsUrl: "https://live.euronext.com/en/financial-news",
     releaseName: "Citi/YouGov Household Inflation Expectations",
   },
   // Business: Decision Maker Panel inflation expectations.
@@ -4501,9 +4504,9 @@ id: "ea-safe-input-cost-exp-1y",
     region: "EA", category: "inflation", subcategory: "expectations_consumer",
     name: "ECB CES Inflation Uncertainty",
     shortName: "ECB CES Uncertainty",
-    description: "ECB Consumer Expectations Survey measure of uncertainty around household inflation expectations.",
+    description: "ECB CES median implied interquartile range of households' subjective inflation distributions, measured in percentage points.",
     source: "ecb", seriesId: "CES_HICP_UNCERTAINTY",
-    transform: "level", frequency: "monthly", unit: "percent", importance: "medium",
+    transform: "level", frequency: "monthly", unit: "pp", importance: "medium",
     officialUrl: "https://data.ecb.europa.eu/data/datasets/CES", docsUrl: "https://www.ecb.europa.eu/stats/ecb_surveys/consumer_exp_survey/html/index.en.html",
     releaseName: "ECB Consumer Expectations Survey",
   },
@@ -4513,7 +4516,7 @@ id: "ea-safe-input-cost-exp-1y",
     region: "EA", category: "inflation", subcategory: "expectations_business",
     name: "ECB SAFE Business Inflation Expectation 1-Year",
     shortName: "ECB SAFE 1Y",
-    description: "ECB SAFE — firms' expected selling-price / inflation developments over the next 12 months.",
+    description: "ECB SAFE whole-sample median expected inflation 1 year(s) ahead; excludes the separate panel-firm median and mean.",
     source: "ecb", seriesId: "SAFE_INFL_EXP_1Y",
     transform: "level", frequency: "quarterly", unit: "percent", importance: "critical",
     officialUrl: "https://www.ecb.europa.eu/stats/ecb_surveys/safe/html/index.en.html", docsUrl: "https://data.ecb.europa.eu/data/datasets/SAFE",
@@ -4524,7 +4527,7 @@ id: "ea-safe-input-cost-exp-1y",
     region: "EA", category: "inflation", subcategory: "expectations_business",
     name: "ECB SAFE Business Inflation Expectation 3-Year",
     shortName: "ECB SAFE 3Y",
-    description: "ECB SAFE — longer-horizon business inflation expectation where available in the published survey dataset.",
+    description: "ECB SAFE whole-sample median expected inflation 3 year(s) ahead; excludes the separate panel-firm median and mean.",
     source: "ecb", seriesId: "SAFE_INFL_EXP_3Y",
     transform: "level", frequency: "quarterly", unit: "percent", importance: "high",
     officialUrl: "https://www.ecb.europa.eu/stats/ecb_surveys/safe/html/index.en.html", docsUrl: "https://data.ecb.europa.eu/data/datasets/SAFE",
@@ -4535,7 +4538,7 @@ id: "ea-safe-input-cost-exp-1y",
     region: "EA", category: "inflation", subcategory: "expectations_business",
     name: "ECB SAFE Business Inflation Expectation 5-Year",
     shortName: "ECB SAFE 5Y",
-    description: "ECB SAFE — longer-horizon business inflation expectation where available in the published survey dataset.",
+    description: "ECB SAFE whole-sample median expected inflation 5 year(s) ahead; excludes the separate panel-firm median and mean.",
     source: "ecb", seriesId: "SAFE_INFL_EXP_5Y",
     transform: "level", frequency: "quarterly", unit: "percent", importance: "medium",
     officialUrl: "https://www.ecb.europa.eu/stats/ecb_surveys/safe/html/index.en.html", docsUrl: "https://data.ecb.europa.eu/data/datasets/SAFE",
@@ -6331,6 +6334,19 @@ for (const series of US_PPI_SERIES) {
   }
   if (!METRICS.some(metric => metric.id === series.momId)) {
     METRICS.push(ppiMetric('US', series.momId, `${series.label} MoM`, 'bls', series.saSeriesId, 'pct_change_mom'));
+  }
+  if (series.pceInput && series.indexId) {
+    for (const id of [series.id, series.momId]) {
+      const metric = METRICS.find(metric => metric.id === id)!;
+      metric.description = `${series.label}: official BLS index, not seasonally adjusted (NSA). ${id === series.id ? 'Year-over-year' : 'Month-over-month'} change uses the matching prior calendar period. PCE forecasting source input; not a weighted contribution.`;
+      metric.officialUrl = series.sourceUrl;
+      metric.docsUrl = `${BLS}/ppi/`;
+    }
+    if (!METRICS.some(metric => metric.id === series.indexId)) {
+      METRICS.push({ ...ppiMetric('US', series.indexId, `${series.label} index (NSA)`, 'bls', series.seriesId, 'index'),
+        unit: 'index', importance: 'supporting', officialUrl: series.sourceUrl, docsUrl: `${BLS}/ppi/`,
+        description: `${series.label}: official BLS monthly price-index level, not seasonally adjusted (NSA). Preserves the published index base and available history for PCE forecasting.` });
+    }
   }
 }
 

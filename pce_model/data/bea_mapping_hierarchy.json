@@ -1,0 +1,2494 @@
+[
+  {
+    "line": 1,
+    "name": "Personal consumption expenditures by type of product",
+    "source": "",
+    "seasonal": "",
+    "depth": 0
+  },
+  {
+    "line": 2,
+    "name": "Goods",
+    "source": "",
+    "seasonal": "",
+    "depth": 1
+  },
+  {
+    "line": 3,
+    "name": "Durable goods",
+    "source": "",
+    "seasonal": "",
+    "depth": 2
+  },
+  {
+    "line": 4,
+    "name": "Motor vehicles and parts",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 5,
+    "name": "New motor vehicles",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 6,
+    "name": "New autos",
+    "source": "",
+    "seasonal": "",
+    "depth": 5
+  },
+  {
+    "line": 7,
+    "name": "New domestic autos",
+    "source": "CPI New cars",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 8,
+    "name": "New foreign autos",
+    "source": "CPI New cars",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 9,
+    "name": "New light trucks",
+    "source": "CPI New trucks",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 10,
+    "name": "New domestic light trucks",
+    "source": "CPI New trucks",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 11,
+    "name": "New foreign light trucks",
+    "source": "CPI New trucks",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 12,
+    "name": "Net purchases of used motor vehicles",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 13,
+    "name": "Used autos",
+    "source": "",
+    "seasonal": "",
+    "depth": 5
+  },
+  {
+    "line": 14,
+    "name": "Net transactions in used autos",
+    "source": "CPI Used cars and trucks",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 15,
+    "name": "Used auto margin",
+    "source": "CPI Used cars and trucks",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 16,
+    "name": "Employee reimbursement",
+    "source": "CPI Car and truck rental",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 17,
+    "name": "Used light trucks",
+    "source": "",
+    "seasonal": "",
+    "depth": 5
+  },
+  {
+    "line": 18,
+    "name": "Net transactions in used trucks",
+    "source": "CPI Used cars and trucks",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 19,
+    "name": "Used truck margin",
+    "source": "CPI Used cars and trucks",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 20,
+    "name": "Motor vehicles parts and accessories",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 21,
+    "name": "Tires",
+    "source": "CPI Tires",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 22,
+    "name": "Accessories and parts",
+    "source": "CPI Vehicle parts and equipment other than tires",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 23,
+    "name": "Furnishings and durable household equipment",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 24,
+    "name": "Furniture and furnishings",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 25,
+    "name": "Furniture",
+    "source": "CPI Furniture and bedding",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 26,
+    "name": "Clocks, lamps, lighting fixtures, and other household decorative items",
+    "source": "CPI Clocks, lamps, and decorator items",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 27,
+    "name": "Carpets and other floor coverings",
+    "source": "CPI Floor coverings",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 28,
+    "name": "Window coverings",
+    "source": "CPI Window coverings",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 29,
+    "name": "Household appliances",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 30,
+    "name": "Major household appliances",
+    "source": "CPI Major appliances",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 31,
+    "name": "Small electric household appliances",
+    "source": "CPI Other appliances",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 32,
+    "name": "Glassware, tableware, and household utensils",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 33,
+    "name": "Dishes and flatware",
+    "source": "CPI Dishes and flatware",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 34,
+    "name": "Nonelectric cookware and tableware",
+    "source": "CPI Nonelectric cookware and tableware",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 35,
+    "name": "Tools and equipment for house and garden",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 36,
+    "name": "Tools, hardware, and supplies",
+    "source": "CPI Tools, hardware, and supplies",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 37,
+    "name": "Outdoor equipment and supplies",
+    "source": "CPI Outdoor equipment and supplies",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 38,
+    "name": "Recreational goods and vehicles",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 39,
+    "name": "Video, audio, photographic, and information processing equipment and media",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 40,
+    "name": "Video and audio equipment",
+    "source": "",
+    "seasonal": "",
+    "depth": 5
+  },
+  {
+    "line": 41,
+    "name": "Televisions",
+    "source": "CPI Televisions",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 42,
+    "name": "Other video equipment",
+    "source": "CPI Other video equipment",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 43,
+    "name": "Audio equipment",
+    "source": "CPI Audio equipment",
+    "seasonal": "NSA",
+    "depth": 6
+  },
+  {
+    "line": 44,
+    "name": "Recording media",
+    "source": "",
+    "seasonal": "",
+    "depth": 6
+  },
+  {
+    "line": 45,
+    "name": "Audio discs, tapes, vinyl, and permanent digital downloads",
+    "source": "CPI Recorded music and music subscriptions",
+    "seasonal": "NSA",
+    "depth": 7
+  },
+  {
+    "line": 46,
+    "name": "Video discs, tapes, and permanent digital downloads",
+    "source": "CPI Video discs and other media",
+    "seasonal": "NSA",
+    "depth": 7
+  },
+  {
+    "line": 47,
+    "name": "Photographic equipment",
+    "source": "CPI Photographic equipment",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 48,
+    "name": "Information processing equipment",
+    "source": "",
+    "seasonal": "",
+    "depth": 5
+  },
+  {
+    "line": 49,
+    "name": "Personal computers/tablets and peripheral equipment",
+    "source": "CPI Computers, peripherals, and smart home assistants",
+    "seasonal": "NSA",
+    "depth": 6
+  },
+  {
+    "line": 50,
+    "name": "Computer software and accessories",
+    "source": "BEA Composite index of CPI/PPIs (Fixed-weighted CPI for Computer software and accessories, and PPIs for Game software publishing and for Hosting, ASP, and other IT infrastructure provisioning services",
+    "seasonal": "SA by BEA",
+    "depth": 6
+  },
+  {
+    "line": 51,
+    "name": "Calculators, typewriters, and other information processing equipment",
+    "source": "CPI Telephone hardware, calculators, and other consumer information items",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 52,
+    "name": "Sporting equipment, supplies, guns, and ammunition",
+    "source": "CPI Sports equipment",
+    "seasonal": "NSA",
+    "depth": 4
+  },
+  {
+    "line": 53,
+    "name": "Sports and recreational vehicles",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 54,
+    "name": "Motorcycles",
+    "source": "CPI New motorcycles",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 55,
+    "name": "Bicycles and accessories",
+    "source": "CPI Sports vehicles including bicycles",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 56,
+    "name": "Pleasure boats, aircraft, and other recreational vehicles",
+    "source": "",
+    "seasonal": "",
+    "depth": 5
+  },
+  {
+    "line": 57,
+    "name": "Pleasure boats",
+    "source": "CPI Sports vehicles including bicycles",
+    "seasonal": "NSA",
+    "depth": 6
+  },
+  {
+    "line": 58,
+    "name": "Pleasure aircraft",
+    "source": "CPI Sports vehicles including bicycles",
+    "seasonal": "NSA",
+    "depth": 6
+  },
+  {
+    "line": 59,
+    "name": "Other recreational vehicles",
+    "source": "CPI Sports vehicles including bicycles",
+    "seasonal": "NSA",
+    "depth": 6
+  },
+  {
+    "line": 60,
+    "name": "Recreational books",
+    "source": "CPI Recreational books",
+    "seasonal": "NSA",
+    "depth": 4
+  },
+  {
+    "line": 61,
+    "name": "Musical instruments",
+    "source": "CPI Music instruments and accessories",
+    "seasonal": "NSA",
+    "depth": 4
+  },
+  {
+    "line": 62,
+    "name": "Other durable goods",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 63,
+    "name": "Jewelry and watches",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 64,
+    "name": "Jewelry",
+    "source": "CPI Jewelry",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 65,
+    "name": "Watches",
+    "source": "CPI Watches",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 66,
+    "name": "Therapeutic appliances and equipment",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 67,
+    "name": "Therapeutic medical equipment",
+    "source": "CPI Medical equipment and supplies",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 68,
+    "name": "Corrective eyeglasses and contact lenses",
+    "source": "CPI Eyeglasses and eyecare",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 69,
+    "name": "Educational books",
+    "source": "CPI Educational books and supplies",
+    "seasonal": "NSA",
+    "depth": 4
+  },
+  {
+    "line": 70,
+    "name": "Luggage and similar personal items",
+    "source": "CPI Miscellaneous personal goods",
+    "seasonal": "SA",
+    "depth": 4
+  },
+  {
+    "line": 71,
+    "name": "Telephone and related communication equipment",
+    "source": "CPI Telephone hardware, calculators, and other consumer information items",
+    "seasonal": "SA",
+    "depth": 4
+  },
+  {
+    "line": 72,
+    "name": "Nondurable goods",
+    "source": "",
+    "seasonal": "",
+    "depth": 2
+  },
+  {
+    "line": 73,
+    "name": "Food and beverages purchased for off-premises consumption",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 74,
+    "name": "Food and nonalcoholic beverages purchased for off-premises consumption",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 75,
+    "name": "Food purchased for off-premises consumption",
+    "source": "",
+    "seasonal": "",
+    "depth": 5
+  },
+  {
+    "line": 76,
+    "name": "Cereals and bakery products",
+    "source": "",
+    "seasonal": "",
+    "depth": 6
+  },
+  {
+    "line": 77,
+    "name": "Cereals",
+    "source": "CPI Cereals and cereal products",
+    "seasonal": "SA",
+    "depth": 7
+  },
+  {
+    "line": 78,
+    "name": "Bakery products",
+    "source": "CPI Bakery products",
+    "seasonal": "NSA",
+    "depth": 7
+  },
+  {
+    "line": 79,
+    "name": "Meats and poultry",
+    "source": "",
+    "seasonal": "",
+    "depth": 6
+  },
+  {
+    "line": 80,
+    "name": "Beef and veal",
+    "source": "CPI Beef and veal",
+    "seasonal": "SA",
+    "depth": 7
+  },
+  {
+    "line": 81,
+    "name": "Pork",
+    "source": "CPI Pork",
+    "seasonal": "SA",
+    "depth": 7
+  },
+  {
+    "line": 82,
+    "name": "Other meats",
+    "source": "CPI Other meats",
+    "seasonal": "SA",
+    "depth": 7
+  },
+  {
+    "line": 83,
+    "name": "Poultry",
+    "source": "CPI Poultry",
+    "seasonal": "SA",
+    "depth": 7
+  },
+  {
+    "line": 84,
+    "name": "Fish and seafood",
+    "source": "CPI Fish and seafood",
+    "seasonal": "NSA",
+    "depth": 6
+  },
+  {
+    "line": 85,
+    "name": "Milk, dairy products, and eggs",
+    "source": "",
+    "seasonal": "",
+    "depth": 6
+  },
+  {
+    "line": 86,
+    "name": "Fresh milk",
+    "source": "CPI Milk",
+    "seasonal": "NSA",
+    "depth": 7
+  },
+  {
+    "line": 87,
+    "name": "Processed dairy products",
+    "source": "BEA Composite index of CPIs (Fixed-weighted CPIs for Cheese and related products, for Ice cream and related products, and for Other dairy and related products)",
+    "seasonal": "NSA CPI for cheese; SA CPI for ice cream; SA CPI Other dairy",
+    "depth": 7
+  },
+  {
+    "line": 88,
+    "name": "Eggs",
+    "source": "CPI Eggs",
+    "seasonal": "SA",
+    "depth": 7
+  },
+  {
+    "line": 89,
+    "name": "Fats and oils",
+    "source": "CPI Fats and oils",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 90,
+    "name": "Fresh fruits and vegetables",
+    "source": "",
+    "seasonal": "",
+    "depth": 6
+  },
+  {
+    "line": 91,
+    "name": "Fruit (fresh)",
+    "source": "CPI Fresh fruits",
+    "seasonal": "SA",
+    "depth": 7
+  },
+  {
+    "line": 92,
+    "name": "Vegetables (fresh)",
+    "source": "CPI Fresh vegetables",
+    "seasonal": "SA",
+    "depth": 7
+  },
+  {
+    "line": 93,
+    "name": "Processed fruits and vegetables",
+    "source": "CPI Processed fruits and vegetables",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 94,
+    "name": "Sugar and sweets",
+    "source": "CPI Sugar and sweets",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 95,
+    "name": "Food products, not elsewhere classified",
+    "source": "Unpublished detailed categories deflated using the following CPIs below:",
+    "seasonal": "",
+    "depth": 6
+  },
+  {
+    "line": 96,
+    "name": "Nonalcoholic beverages purchased for off-premises consumption",
+    "source": "",
+    "seasonal": "",
+    "depth": 5
+  },
+  {
+    "line": 97,
+    "name": "Coffee, tea, and other beverage materials",
+    "source": "CPI Beverage materials including coffee and tea",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 98,
+    "name": "Mineral waters, soft drinks, and vegetable juices",
+    "source": "CPI Juices and nonalcoholic drinks",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 99,
+    "name": "Alcoholic beverages purchased for off-premises consumption",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 100,
+    "name": "Spirits",
+    "source": "CPI Distilled spirits at home",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 101,
+    "name": "Wine",
+    "source": "CPI Wine at home",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 102,
+    "name": "Beer",
+    "source": "CPI Beer, ale, and other malt beverages at home",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 103,
+    "name": "Food produced and consumed on farms",
+    "source": "BEA Composite of USDA prices received by farmers (Fixed-weighted average of USDA prices for Fruits and nuts, Commercial vegetables, Potatoes and dry beans, Meat animals, Dairy products, and Poultry and eggs)",
+    "seasonal": "SA by BEA",
+    "depth": 4
+  },
+  {
+    "line": 104,
+    "name": "Clothing and footwear",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 105,
+    "name": "Garments",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 106,
+    "name": "Women's and girls' clothing",
+    "source": "CPI Women's and girls' apparel",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 107,
+    "name": "Men's and  boys' clothing",
+    "source": "CPI Men's and boys' apparel",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 108,
+    "name": "Children's and infants' clothing",
+    "source": "CPI Infants' and toddlers' apparel",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 109,
+    "name": "Other clothing materials and footwear",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 110,
+    "name": "Clothing materials",
+    "source": "CPI Sewing machines, fabrics, and supplies",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 111,
+    "name": "Standard clothing issued to military personnel",
+    "source": "PPI Apparel",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 112,
+    "name": "Shoes and other footwear",
+    "source": "CPI Footwear",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 113,
+    "name": "Gasoline and other energy goods",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 114,
+    "name": "Motor vehicle fuels, lubricants, and fluids",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 115,
+    "name": "Gasoline and other motor fuel",
+    "source": "CPI Motor fuel",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 116,
+    "name": "Lubricants and fluids",
+    "source": "CPI Motor oil, coolant, and fluids",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 117,
+    "name": "Fuel oil and other fuels",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 118,
+    "name": "Fuel oil",
+    "source": "CPI Fuel oil",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 119,
+    "name": "Other fuels",
+    "source": "CPI Propane, kerosene, and other firewood",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 120,
+    "name": "Other nondurable goods",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 121,
+    "name": "Pharmaceutical and other medical products",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 122,
+    "name": "Pharmaceutical products",
+    "source": "",
+    "seasonal": "",
+    "depth": 5
+  },
+  {
+    "line": 123,
+    "name": "Prescription drugs",
+    "source": "CPI Prescription drugs",
+    "seasonal": "NSA",
+    "depth": 6
+  },
+  {
+    "line": 124,
+    "name": "Nonprescription drugs",
+    "source": "CPI Nonprescription drugs",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 125,
+    "name": "Other medical products",
+    "source": "CPI Medical equipment and supplies",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 126,
+    "name": "Recreational items",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 127,
+    "name": "Games, toys, and hobbies",
+    "source": "CPI Toys",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 128,
+    "name": "Pets and related products",
+    "source": "CPI Pets and pet products",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 129,
+    "name": "Flowers, seeds, and potted plants",
+    "source": "CPI Indoor plants and flowers",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 130,
+    "name": "Film and photographic supplies",
+    "source": "CPI Film and photographic supplies",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 131,
+    "name": "Household supplies",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 132,
+    "name": "Household cleaning products",
+    "source": "CPI Household cleaning products",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 133,
+    "name": "Household paper products",
+    "source": "CPI Household paper products",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 134,
+    "name": "Household linens",
+    "source": "CPI Other linens",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 135,
+    "name": "Sewing items",
+    "source": "CPI Sewing machines, fabrics, and supplies",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 136,
+    "name": "Miscellaneous household products",
+    "source": "CPI Miscellaneous household products",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 137,
+    "name": "Personal care products",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 138,
+    "name": "Hair, dental, shaving, and miscellaneous personal care products except electrical products",
+    "source": "CPI Hair, dental, shaving, and miscellaneous personal care products",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 139,
+    "name": "Cosmetic/perfumes/bath/nail preparations and implements",
+    "source": "CPI Cosmetics/perfumes/bath/nail preparations and implements",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 140,
+    "name": "Electric appliances for personal care",
+    "source": "CPI Hair, dental, shaving, and miscellaneous personal care products",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 141,
+    "name": "Tobacco",
+    "source": "CPI Tobacco and smoking products",
+    "seasonal": "NSA",
+    "depth": 4
+  },
+  {
+    "line": 142,
+    "name": "Magazines, newspapers, and stationery",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 143,
+    "name": "Newspapers and periodicals",
+    "source": "CPI Newspapers and magazines",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 144,
+    "name": "Stationery and miscellaneous printed materials",
+    "source": "CPI Stationery, stationery supplies, and gift wrap",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 145,
+    "name": "Net expenditures abroad by U.S. residents",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 146,
+    "name": "Expenditures abroad by U.S. residents",
+    "source": "",
+    "seasonal": "",
+    "depth": 5
+  },
+  {
+    "line": 147,
+    "name": "Government employees' expenditures abroad",
+    "source": "BEA index for installation support services",
+    "seasonal": "NSA",
+    "depth": 6
+  },
+  {
+    "line": 148,
+    "name": "Private employees' expenditures abroad",
+    "source": "BEA index for installation support services",
+    "seasonal": "NSA",
+    "depth": 6
+  },
+  {
+    "line": 149,
+    "name": "Less: Personal remittances in kind to nonresidents",
+    "source": "CPI Commodities",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 150,
+    "name": "Services",
+    "source": "",
+    "seasonal": "",
+    "depth": 0
+  },
+  {
+    "line": 151,
+    "name": "Household consumption expenditures (for services)",
+    "source": "",
+    "seasonal": "",
+    "depth": 1
+  },
+  {
+    "line": 152,
+    "name": "Housing and utilities",
+    "source": "",
+    "seasonal": "",
+    "depth": 2
+  },
+  {
+    "line": 153,
+    "name": "Housing",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 154,
+    "name": "Rental of tenant-occupied nonfarm housing",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 155,
+    "name": "Tenant-occupied mobile homes",
+    "source": "CPI Rent of primary residence",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 156,
+    "name": "Tenant-occupied stationary homes and landlord durables",
+    "source": "",
+    "seasonal": "",
+    "depth": 5
+  },
+  {
+    "line": 157,
+    "name": "Tenant-occupied stationary homes",
+    "source": "CPI Rent of primary residence",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 158,
+    "name": "Tenant landlord durables",
+    "source": "CPI Major appliances",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 159,
+    "name": "Tenant-occupied, including landlord durables",
+    "source": "CPI Rent of primary residence",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 160,
+    "name": "Imputed rental of owner-occupied nonfarm housing",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 161,
+    "name": "Owner-occupied mobile homes",
+    "source": "CPI Owners' equivalent rent of primary residence",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 162,
+    "name": "Owner-occupied stationary homes",
+    "source": "CPI Owners' equivalent rent of primary residence",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 163,
+    "name": "Rental value of farm dwellings",
+    "source": "Implicit. Quantity extrapolation based on annual real-dollar net stock of farm housing from BEA capital stock estimates. Current-dollar extrapolation based on gross rental value of farm dwellings from USDA. \"Out months\" based on CPI owners equivalent rent of primary residence.",
+    "seasonal": "SA",
+    "depth": 4
+  },
+  {
+    "line": 164,
+    "name": "Group housing",
+    "source": "CPI Rent of primary residence",
+    "seasonal": "SA",
+    "depth": 4
+  },
+  {
+    "line": 165,
+    "name": "Household utilities",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 166,
+    "name": "Water supply and sanitation",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 167,
+    "name": "Water supply and sewage maintenance",
+    "source": "CPI Water and sewage maintenance",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 168,
+    "name": "Garbage and trash collection",
+    "source": "CPI Garbage and trash collection",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 169,
+    "name": "Electricity and gas",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 170,
+    "name": "Electricity",
+    "source": "CPI Electricity",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 171,
+    "name": "Natural gas",
+    "source": "CPI Utility (piped) gas service",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 172,
+    "name": "Health care",
+    "source": "",
+    "seasonal": "",
+    "depth": 2
+  },
+  {
+    "line": 173,
+    "name": "Outpatient services",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 174,
+    "name": "Physician services",
+    "source": "PPI Offices of physicians",
+    "seasonal": "SA by BEA",
+    "depth": 4
+  },
+  {
+    "line": 175,
+    "name": "Dental services",
+    "source": "CPI Dental services",
+    "seasonal": "NSA",
+    "depth": 4
+  },
+  {
+    "line": 176,
+    "name": "Paramedical services",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 177,
+    "name": "Home health care",
+    "source": "PPI Home health care services",
+    "seasonal": "SA by BEA",
+    "depth": 5
+  },
+  {
+    "line": 178,
+    "name": "Medical laboratories",
+    "source": "BEA Composite index of fixed-weighted PPIs for Medical laboratories and for Diagnostic imaging centers",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 179,
+    "name": "Other professional medical services",
+    "source": "",
+    "seasonal": "",
+    "depth": 5
+  },
+  {
+    "line": 180,
+    "name": "Specialty outpatient care facilities and health and allied services",
+    "source": "CPI Services by other medical professionals",
+    "seasonal": "NSA",
+    "depth": 6
+  },
+  {
+    "line": 181,
+    "name": "All other professional medical services",
+    "source": "CPI Services by other medical professionals",
+    "seasonal": "NSA",
+    "depth": 6
+  },
+  {
+    "line": 182,
+    "name": "Hospital and nursing homes services",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 183,
+    "name": "Hospitals",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 184,
+    "name": "Nonprofit hospitals' services to households",
+    "source": "PPI Hospitals",
+    "seasonal": "SA by BEA",
+    "depth": 5
+  },
+  {
+    "line": 185,
+    "name": "Proprietary hospitals",
+    "source": "PPI Hospitals",
+    "seasonal": "SA by BEA",
+    "depth": 5
+  },
+  {
+    "line": 186,
+    "name": "Government hospitals",
+    "source": "PPI Hospitals",
+    "seasonal": "SA by BEA",
+    "depth": 5
+  },
+  {
+    "line": 187,
+    "name": "Nursing homes",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 188,
+    "name": "Nonprofit nursing homes' services to households",
+    "source": "PPI Nursing care facilities",
+    "seasonal": "SA by BEA",
+    "depth": 5
+  },
+  {
+    "line": 189,
+    "name": "Proprietary and government nursing homes",
+    "source": "PPI Nursing care facilities",
+    "seasonal": "SA by BEA",
+    "depth": 5
+  },
+  {
+    "line": 190,
+    "name": "Transportation services",
+    "source": "",
+    "seasonal": "",
+    "depth": 2
+  },
+  {
+    "line": 191,
+    "name": "Motor vehicle services",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 192,
+    "name": "Motor vehicle maintenance and repair",
+    "source": "CPI Motor vehicle maintenance and repair",
+    "seasonal": "NSA",
+    "depth": 4
+  },
+  {
+    "line": 193,
+    "name": "Other motor vehicle services",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 194,
+    "name": "Motor vehicle leasing",
+    "source": "",
+    "seasonal": "",
+    "depth": 5
+  },
+  {
+    "line": 195,
+    "name": "Auto leasing",
+    "source": "CPI Leased cars and trucks",
+    "seasonal": "NSA",
+    "depth": 6
+  },
+  {
+    "line": 196,
+    "name": "Truck leasing",
+    "source": "CPI Leased cars and trucks",
+    "seasonal": "NSA",
+    "depth": 6
+  },
+  {
+    "line": 197,
+    "name": "Motor vehicle rental",
+    "source": "CPI Car and truck rental",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 198,
+    "name": "Parking fees and tolls",
+    "source": "CPI Parking fees and tolls",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 199,
+    "name": "Public transportation",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 200,
+    "name": "Ground transportation",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 201,
+    "name": "Railway transportation",
+    "source": "CPI Other intercity transportation",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 202,
+    "name": "Road transportation",
+    "source": "",
+    "seasonal": "",
+    "depth": 5
+  },
+  {
+    "line": 203,
+    "name": "Intercity buses",
+    "source": "CPI Other intercity transportation",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 204,
+    "name": "Taxicabs and ride sharing services",
+    "source": "CPI Intracity transportation",
+    "seasonal": "NSA",
+    "depth": 6
+  },
+  {
+    "line": 205,
+    "name": "Intracity mass transit",
+    "source": "CPI Intracity transportation",
+    "seasonal": "NSA",
+    "depth": 6
+  },
+  {
+    "line": 206,
+    "name": "Other road transportation service",
+    "source": "CPI Other intercity transportation",
+    "seasonal": "SA",
+    "depth": 6
+  },
+  {
+    "line": 207,
+    "name": "Air transportation",
+    "source": "PPI Domestic scheduled passenger air transportation",
+    "seasonal": "SA by BEA",
+    "depth": 4
+  },
+  {
+    "line": 208,
+    "name": "Water transportation",
+    "source": "CPI Other intercity transportation",
+    "seasonal": "SA",
+    "depth": 4
+  },
+  {
+    "line": 209,
+    "name": "Recreation services",
+    "source": "",
+    "seasonal": "",
+    "depth": 2
+  },
+  {
+    "line": 210,
+    "name": "Membership clubs, sports centers, parks, theaters and museums",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 211,
+    "name": "Membership clubs and participant sports centers",
+    "source": "CPI Club membership for shopping clubs, fraternal, or other organizations, or participant sports fees",
+    "seasonal": "SA",
+    "depth": 4
+  },
+  {
+    "line": 212,
+    "name": "Amusement parks, campgrounds, and related recreational services",
+    "source": "CPI Other recreation services",
+    "seasonal": "SA",
+    "depth": 4
+  },
+  {
+    "line": 213,
+    "name": "Admissions to specified spectator amusements",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 214,
+    "name": "Motion picture theaters",
+    "source": "CPI Admission to movies, theaters, and concerts",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 215,
+    "name": "Live entertainment, excluding sports",
+    "source": "CPI Admission to movies, theaters, and concerts",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 216,
+    "name": "Spectator sports",
+    "source": "CPI Admission to sporting events & judgmental trend",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 217,
+    "name": "Museums and libraries",
+    "source": "CPI Admission to movies, theaters, and concerts",
+    "seasonal": "NSA",
+    "depth": 4
+  },
+  {
+    "line": 218,
+    "name": "Audio-video, photographic, and information processing equipment services",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 219,
+    "name": "Cable, satellite, and other live television services",
+    "source": "CPI Cable, satellite, and live streaming television service",
+    "seasonal": "SA",
+    "depth": 4
+  },
+  {
+    "line": 220,
+    "name": "Photo processing",
+    "source": "CPI Photo processing",
+    "seasonal": "NSA",
+    "depth": 4
+  },
+  {
+    "line": 221,
+    "name": "Photo studios",
+    "source": "CPI Photographer fees",
+    "seasonal": "NSA",
+    "depth": 4
+  },
+  {
+    "line": 222,
+    "name": "Repair and rental of audio-visual, photographic, and information processing equipment",
+    "source": "CPI Video and audio",
+    "seasonal": "SA",
+    "depth": 4
+  },
+  {
+    "line": 223,
+    "name": "Video and audio streaming and rental",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 224,
+    "name": "Video streaming and rental",
+    "source": "CPI Subscription and rental of video and video games",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 225,
+    "name": "Audio streaming and radio services (including satellite radio)",
+    "source": "CPI Recorded music and music subscriptions",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 226,
+    "name": "Gambling",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 227,
+    "name": "Casino gambling",
+    "source": "CPI All Items",
+    "seasonal": "SA",
+    "depth": 4
+  },
+  {
+    "line": 228,
+    "name": "Lotteries",
+    "source": "CPI All Items",
+    "seasonal": "SA",
+    "depth": 4
+  },
+  {
+    "line": 229,
+    "name": "Pari-mutuel net receipts",
+    "source": "CPI All Items",
+    "seasonal": "SA",
+    "depth": 4
+  },
+  {
+    "line": 230,
+    "name": "Other recreational services",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 231,
+    "name": "Veterinary and other services for pets",
+    "source": "CPI Pet services including veterinary",
+    "seasonal": "SA",
+    "depth": 4
+  },
+  {
+    "line": 232,
+    "name": "Package tours",
+    "source": "CPI Other recreation services",
+    "seasonal": "SA",
+    "depth": 4
+  },
+  {
+    "line": 233,
+    "name": "Maintenance and repair of recreational vehicles and sports equipment",
+    "source": "CPI Sporting goods",
+    "seasonal": "NSA",
+    "depth": 4
+  },
+  {
+    "line": 234,
+    "name": "Food services and accommodations",
+    "source": "",
+    "seasonal": "",
+    "depth": 2
+  },
+  {
+    "line": 235,
+    "name": "Food services",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 236,
+    "name": "Purchased meals and beverages",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 237,
+    "name": "Meals and nonalcoholic beverages",
+    "source": "",
+    "seasonal": "",
+    "depth": 5
+  },
+  {
+    "line": 238,
+    "name": "Meals at schools",
+    "source": "",
+    "seasonal": "",
+    "depth": 6
+  },
+  {
+    "line": 239,
+    "name": "Elementary and secondary school lunches",
+    "source": "CPI Food at employee sites and schools",
+    "seasonal": "NSA",
+    "depth": 7
+  },
+  {
+    "line": 240,
+    "name": "Higher education school lunches",
+    "source": "CPI Full service meals and snacks",
+    "seasonal": "NSA",
+    "depth": 7
+  },
+  {
+    "line": 241,
+    "name": "Other purchased meals",
+    "source": "",
+    "seasonal": "",
+    "depth": 6
+  },
+  {
+    "line": 242,
+    "name": "Meals at limited service eating places",
+    "source": "CPI Limited service meals and snacks",
+    "seasonal": "NSA",
+    "depth": 7
+  },
+  {
+    "line": 243,
+    "name": "Meals at other eating places",
+    "source": "CPI Full service meals and snacks",
+    "seasonal": "NSA",
+    "depth": 7
+  },
+  {
+    "line": 244,
+    "name": "Meals at drinking places",
+    "source": "CPI Full service meals and snacks",
+    "seasonal": "NSA",
+    "depth": 7
+  },
+  {
+    "line": 245,
+    "name": "Alcohol in purchased meals",
+    "source": "CPI Alcoholic beverages away from home",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 246,
+    "name": "Food furnished to employees (including military)",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 247,
+    "name": "Food supplied civilians",
+    "source": "CPI Full service meals and snacks",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 248,
+    "name": "Food supplied military",
+    "source": "CPI Full service meals and snacks",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 249,
+    "name": "Accommodations",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 250,
+    "name": "Hotels and motels",
+    "source": "CPI Other lodging away from home including hotels and motels",
+    "seasonal": "SA",
+    "depth": 4
+  },
+  {
+    "line": 251,
+    "name": "Housing at schools",
+    "source": "CPI Housing at school, excluding board",
+    "seasonal": "SA",
+    "depth": 4
+  },
+  {
+    "line": 252,
+    "name": "Financial services and insurance",
+    "source": "",
+    "seasonal": "",
+    "depth": 2
+  },
+  {
+    "line": 253,
+    "name": "Financial services",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 254,
+    "name": "Financial services furnished without payment",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 255,
+    "name": "Commercial banks",
+    "source": "Implicit: Quantity extrapolation based on BLS banking output index. Current-dollar extrapolation based on quarterly FDIC interest paid and interest received data. \"Out months\" based on judgmental trend.",
+    "seasonal": "SA by BEA",
+    "depth": 5
+  },
+  {
+    "line": 256,
+    "name": "Other depository institutions and regulated investment companies",
+    "source": "BEA annual composite index.  For other depository institutions, the annual price index is based on the PCE deflator for financial services furnished without payment by commercial banks.  For regulated investment companies, the annual price index is based on a fixed-weighted input cost index of BLS CES and PPIs.  \"Out months\" based on judgmental trend.",
+    "seasonal": "SA by BEA",
+    "depth": 5
+  },
+  {
+    "line": 257,
+    "name": "Pension funds",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 5
+  },
+  {
+    "line": 258,
+    "name": "Financial service charges, fees, and commissions",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 259,
+    "name": "Financial service charges and fees",
+    "source": "CPI Checking account and other bank services",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 260,
+    "name": "Securities commissions",
+    "source": "",
+    "seasonal": "",
+    "depth": 5
+  },
+  {
+    "line": 261,
+    "name": "Direct commissions",
+    "source": "",
+    "seasonal": "",
+    "depth": 6
+  },
+  {
+    "line": 262,
+    "name": "Exchange-listed equities",
+    "source": "PPI Brokerage services, equities and ETFs",
+    "seasonal": "NSA",
+    "depth": 7
+  },
+  {
+    "line": 263,
+    "name": "Other direct commissions",
+    "source": "PPI Brokerage services, all other securities",
+    "seasonal": "NSA",
+    "depth": 7
+  },
+  {
+    "line": 264,
+    "name": "Indirect commissions",
+    "source": "",
+    "seasonal": "",
+    "depth": 6
+  },
+  {
+    "line": 265,
+    "name": "Over-the-counter equity securities",
+    "source": "PPI Dealer transactions, equities securities",
+    "seasonal": "NSA",
+    "depth": 7
+  },
+  {
+    "line": 266,
+    "name": "Other imputed commissions",
+    "source": "PPI Dealer transactions, debt securities and all other trading",
+    "seasonal": "NSA",
+    "depth": 7
+  },
+  {
+    "line": 267,
+    "name": "Mutual fund sales charges",
+    "source": "PPI Other securities related services including margin lending and mutual fund sales",
+    "seasonal": "NSA",
+    "depth": 6
+  },
+  {
+    "line": 268,
+    "name": "Portfolio management and investment advice services",
+    "source": "Implicit: Quantity extrapolation based on CES employment and hours data. Current-dollar extrapolation based on quarterly QSS data and judgmental trend. \"Out months informed by market indicators and judgmental trend.",
+    "seasonal": "SA by BEA",
+    "depth": 5
+  },
+  {
+    "line": 269,
+    "name": "Trust, fiduciary, and custody acitivities",
+    "source": "PPI Commercial bank trust services",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 270,
+    "name": "Insurance",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 271,
+    "name": "Life insurance",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA SA PPI's",
+    "depth": 4
+  },
+  {
+    "line": 272,
+    "name": "Net household insurance",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 273,
+    "name": "Household insurance premiums and premium supplements",
+    "source": "PPI Homeowner's insurance",
+    "seasonal": "SA by BEA",
+    "depth": 5
+  },
+  {
+    "line": 274,
+    "name": "Less: Household insurance normal losses",
+    "source": "PPI Homeowner's insurance",
+    "seasonal": "SA by BEA",
+    "depth": 5
+  },
+  {
+    "line": 275,
+    "name": "Net health insurance",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 276,
+    "name": "Medical care and hospitalization",
+    "source": "",
+    "seasonal": "",
+    "depth": 5
+  },
+  {
+    "line": 277,
+    "name": "Income loss",
+    "source": "",
+    "seasonal": "",
+    "depth": 5
+  },
+  {
+    "line": 278,
+    "name": "Workers' compensation (WC)",
+    "source": "",
+    "seasonal": "",
+    "depth": 5
+  },
+  {
+    "line": 279,
+    "name": "Net motor vehicle (MV) and other transportation insurance",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 280,
+    "name": "Other services",
+    "source": "",
+    "seasonal": "",
+    "depth": 2
+  },
+  {
+    "line": 281,
+    "name": "Communication",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 282,
+    "name": "Telecommunication services",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 283,
+    "name": "Land-line telephone services, local charges",
+    "source": "CPI Land-line telephone services",
+    "seasonal": "SA by BEA",
+    "depth": 5
+  },
+  {
+    "line": 284,
+    "name": "Land-line telephone services, long-distance charges",
+    "source": "CPI Land-line telephone services",
+    "seasonal": "SA by BEA",
+    "depth": 5
+  },
+  {
+    "line": 285,
+    "name": "Cellular telephone services",
+    "source": "Fixed weighted average of CPI Wireless telephone services and CPI Smartphones",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 286,
+    "name": "Postal and delivery services",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 287,
+    "name": "First class postal service (by U.S. Postal Service)",
+    "source": "CPI Postage",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 288,
+    "name": "Other delivery services (by non-U.S. postal facilities)",
+    "source": "CPI Delivery services",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 289,
+    "name": "Internet access",
+    "source": "CPI Internet services and electronic information providers",
+    "seasonal": "NSA",
+    "depth": 4
+  },
+  {
+    "line": 290,
+    "name": "Education services",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 291,
+    "name": "Higher education",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 292,
+    "name": "Proprietary and public higher education",
+    "source": "CPI College tuition and fees",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 293,
+    "name": "Nonprofit private higher education services to households",
+    "source": "CPI College tuition and fees",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 294,
+    "name": "Nursery, elementary, and secondary schools",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 295,
+    "name": "Elementary and secondary schools",
+    "source": "CPI Elementary and high school tuition and fixed fees",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 296,
+    "name": "Day care and nursery schools",
+    "source": "CPI Day care and preschool",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 297,
+    "name": "Commercial and vocational schools",
+    "source": "CPI Technical and business school tuition and fees",
+    "seasonal": "SA",
+    "depth": 4
+  },
+  {
+    "line": 298,
+    "name": "Professional and other services",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 299,
+    "name": "Legal services",
+    "source": "BEA Composite index of PPIs (Fixed-weighted PPIs for Civil negligence legal services, for Other legal services, for Wills, estate planning, and probate, for Real estate legal services, and for Labor and employment legal services.",
+    "seasonal": "SA by BEA",
+    "depth": 4
+  },
+  {
+    "line": 300,
+    "name": "Accounting and other business services",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 301,
+    "name": "Tax preparation and other related services",
+    "source": "CPI Tax preparation and other accounting fees & judgmental trend",
+    "seasonal": "SA by BEA",
+    "depth": 5
+  },
+  {
+    "line": 302,
+    "name": "Employment agency services",
+    "source": "PPI Employment placement services",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 303,
+    "name": "Other personal business services",
+    "source": "CPI Miscellaneous personal services",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 304,
+    "name": "Labor organization dues",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 4
+  },
+  {
+    "line": 305,
+    "name": "Professional association dues",
+    "source": "BEA Composite index of PPIs (Fixed-weighted PPIs for Civil negligence legal services, for Other legal services, for Wills, estate planning, and probate, for Real estate legal services, and for Labor and employment legal services.",
+    "seasonal": "SA by BEA",
+    "depth": 4
+  },
+  {
+    "line": 306,
+    "name": "Funeral and burial services",
+    "source": "CPI Funeral expenses",
+    "seasonal": "NSA",
+    "depth": 4
+  },
+  {
+    "line": 307,
+    "name": "Personal care and clothing services",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 308,
+    "name": "Personal care services",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 309,
+    "name": "Hairdressing salons and personal grooming establishments",
+    "source": "CPI Haircuts and other personal care services",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 310,
+    "name": "Miscellaneous personal care services",
+    "source": "CPI Apparel services other than laundry and drycleaning",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 311,
+    "name": "Clothing and footwear services",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 312,
+    "name": "Laundry and drycleaning services",
+    "source": "CPI Laundry and drycleaning services",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 313,
+    "name": "Clothing repair, rental, and alterations",
+    "source": "CPI Apparel services other than laundry and drycleaning",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 314,
+    "name": "Repair and hire of footwear",
+    "source": "CPI Apparel services other than laundry and drycleaning",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 315,
+    "name": "Social services and religious activities",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 316,
+    "name": "Child care",
+    "source": "CPI Day care and preschool",
+    "seasonal": "SA",
+    "depth": 4
+  },
+  {
+    "line": 317,
+    "name": "Social assistance",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 318,
+    "name": "Homes for the elderly",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 5
+  },
+  {
+    "line": 319,
+    "name": "Residential mental health and substance abuse",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 5
+  },
+  {
+    "line": 320,
+    "name": "Individual and family services",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 5
+  },
+  {
+    "line": 321,
+    "name": "Vocational rehabilitation services",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 5
+  },
+  {
+    "line": 322,
+    "name": "Community food and housing/emergency/other relief services",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 5
+  },
+  {
+    "line": 323,
+    "name": "Other social assistance, not elsewhere classified",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 5
+  },
+  {
+    "line": 324,
+    "name": "Social advocacy and civic and social organizations",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 4
+  },
+  {
+    "line": 325,
+    "name": "Religious organizations' services to households",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 4
+  },
+  {
+    "line": 326,
+    "name": "Foundations and grantmaking and giving services to households",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 4
+  },
+  {
+    "line": 327,
+    "name": "Household maintenance",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 328,
+    "name": "Domestic services",
+    "source": "CPIs for Domestic services, for Food at home, and for Laundry and dry cleaning services",
+    "seasonal": "NSA CPI Domestic services; SA CPI Food at home;  NSA CPI Laundry and dry cleaning",
+    "depth": 4
+  },
+  {
+    "line": 329,
+    "name": "Moving, storage, and freight services",
+    "source": "CPI Moving, storage, and freight expenses",
+    "seasonal": "SA",
+    "depth": 4
+  },
+  {
+    "line": 330,
+    "name": "Repair of furniture, furnishings, and floor coverings",
+    "source": "CPI Repair of household items",
+    "seasonal": "NSA",
+    "depth": 4
+  },
+  {
+    "line": 331,
+    "name": "Repair of household appliances",
+    "source": "CPI Repair of household items",
+    "seasonal": "NSA",
+    "depth": 4
+  },
+  {
+    "line": 332,
+    "name": "Other household services",
+    "source": "CPI Household operations",
+    "seasonal": "NSA",
+    "depth": 4
+  },
+  {
+    "line": 333,
+    "name": "Net foreign travel",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 334,
+    "name": "Foreign travel by U.S. residents",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 335,
+    "name": "Passenger fares for foreign travel",
+    "source": "Weighted average of BLS import price index for air travel and PPI for international scheduled air passenger fares.",
+    "seasonal": "SA by BEA",
+    "depth": 5
+  },
+  {
+    "line": 336,
+    "name": "U.S. travel outside the United States",
+    "source": "BEA composite index of foreign consumer price indexes (exchange-rate adjusted)",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 337,
+    "name": "U.S. student expenditures",
+    "source": "BEA composite index of foreign consumer price indexes (exchange-rate adjusted)",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 338,
+    "name": "Less: Expenditures in the United States by nonresidents",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 339,
+    "name": "Foreign travel in the United States",
+    "source": "BEA composite index of fixed-weighted travel-related CPIs and PPI's for domestic scheduled air passenger fares and for travel agencies.",
+    "seasonal": "BLS SA CPI's & BEA SA PPI's",
+    "depth": 5
+  },
+  {
+    "line": 340,
+    "name": "Medical expenditures of foreigners",
+    "source": "CPI Hospital and related services",
+    "seasonal": "NSA",
+    "depth": 5
+  },
+  {
+    "line": 341,
+    "name": "Expenditure of foreign students in the United States",
+    "source": "CPI College tuition and fees",
+    "seasonal": "SA",
+    "depth": 5
+  },
+  {
+    "line": 342,
+    "name": "Final consumption expenditures of nonprofit institutions serving households (NPISH)",
+    "source": "",
+    "seasonal": "",
+    "depth": 2
+  },
+  {
+    "line": 343,
+    "name": "Gross output of nonprofit institutions",
+    "source": "",
+    "seasonal": "",
+    "depth": 3
+  },
+  {
+    "line": 344,
+    "name": "Health, gross output",
+    "source": "",
+    "seasonal": "",
+    "depth": 4
+  },
+  {
+    "line": 345,
+    "name": "Outpatient services, gross output",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 5
+  },
+  {
+    "line": 346,
+    "name": "Nonprofit hospitals, gross output",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS ECI data, PPIs, and CPIs.",
+    "seasonal": "BLS SA ECI, CPI's; BEA SA PPI's",
+    "depth": 5
+  },
+  {
+    "line": 347,
+    "name": "Nonprofit nursing homes, gross output",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS ECI data, PPIs, and CPIs.",
+    "seasonal": "BLS SA ECI, CPI's; BEA SA PPI's",
+    "depth": 5
+  },
+  {
+    "line": 348,
+    "name": "Recreation services, gross output",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 4
+  },
+  {
+    "line": 349,
+    "name": "Education services, gross output",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 4
+  },
+  {
+    "line": 350,
+    "name": "Social services, gross output",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 4
+  },
+  {
+    "line": 351,
+    "name": "Religious organizations, gross output",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 4
+  },
+  {
+    "line": 352,
+    "name": "Foundations and grantmaking and giving organizations, gross output",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 4
+  },
+  {
+    "line": 353,
+    "name": "Social advocacy establishments, gross output",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 4
+  },
+  {
+    "line": 354,
+    "name": "Civic and social organizations, gross output",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 4
+  },
+  {
+    "line": 355,
+    "name": "Professional advocacy, gross output",
+    "source": "BEA input cost index.  Fixed-weighted index of BLS CES data, PPIs, and CPIs.",
+    "seasonal": "BLS SA CES, CPI's; BEA PPI's",
+    "depth": 4
+  },
+  {
+    "line": 356,
+    "name": "Less: Receipts from sales of goods and services by nonprofit institutions",
+    "source": "Details for these categories can be found in the relevant section of the Household consumption expenditures (for services) estimates.",
+    "seasonal": "",
+    "depth": 3
+  }
+]

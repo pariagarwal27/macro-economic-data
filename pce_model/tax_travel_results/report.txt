@@ -1,0 +1,33 @@
+Tax preparation and foreign travel documented-method experiment
+
+  target                 model  correct  n  exact_accuracy_pct   mae_pp
+    core    component_selected       57 92           61.956522 0.042677
+    core           rolling_tax       57 92           61.956522 0.042685
+    core    rolling_tax_travel       55 92           59.782609 0.042226
+    core        rolling_travel       56 92           60.869565 0.042229
+    core tax_travel_exact_gate       57 92           61.956522 0.042677
+headline    component_selected       53 92           57.608696 0.040199
+headline           rolling_tax       53 92           57.608696 0.040195
+headline    rolling_tax_travel       48 92           52.173913 0.040041
+headline        rolling_travel       48 92           52.173913 0.040093
+headline tax_travel_exact_gate       53 92           57.608696 0.040199
+
+Both correct
+                model  correct  n  exact_accuracy_pct
+   component_selected       40 92           43.478261
+          rolling_tax       40 92           43.478261
+   rolling_tax_travel       34 92           36.956522
+       rolling_travel       35 92           38.043478
+tax_travel_exact_gate       40 92           43.478261
+
+Component MAE
+ line                  method  n   mae_pp
+  301 adaptive_source_history 92 0.741221
+  301                baseline 92 0.970349
+  301           damped_source 92 0.714494
+  334                baseline 92 1.078244
+  334       children_adaptive 92 0.729295
+  334          children_iw_ar 92 1.045777
+  334        children_iw_mean 92 1.096383
+
+Tax: five-year bounded source regression and inverse preceding12-month error combination with historical bridge. Travel: individual/pooled12-month models and inverse-error combination on216-component panel replacing parent with three children; combine source forecasts and IW-AR child forecasts. Source-vs-history blending adapts the published IW principle; it is not the authors exact source model. Category selection uses prior60 calendar months; aggregate exact gate uses prior60 scored months and retains baseline during warmup. All variants reported without selecting a test-wide winner. Latest revised inputs, reused benchmark, estimated airfare weights and generic concurrent X13 limit claims of author replication or live accuracy.

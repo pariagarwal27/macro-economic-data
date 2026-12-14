@@ -1,3 +1,5 @@
+import { releaseHttp as fetch } from "./release-http";
+import { releaseValueForStorage } from './release-value';
 import { and, eq } from "drizzle-orm";
 import { getDb } from "@/db";
 import {
@@ -352,7 +354,7 @@ export async function refreshJoltsIfNew(): Promise<{
    * This is a normal subsequent cron check.
    */
   if (
-    Number(previous.value) === value
+    Number(previous.value) === await releaseValueForStorage(value)
   ) {
     return {
       updated: false,

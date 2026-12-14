@@ -1,0 +1,16 @@
+{
+  "id": "PCU6231106231101",
+  "realtime_start": "2026-12-09",
+  "realtime_end": "2026-12-09",
+  "title": "Producer Price Index by Industry: Nursing Care Facilities: Medicare and Medicaid Patients",
+  "observation_start": "1994-12-01",
+  "observation_end": "2026-10-01",
+  "frequency": "Monthly",
+  "frequency_short": "M",
+  "units": "Index Dec 1994=100",
+  "units_short": "Index Dec 1994=100",
+  "seasonal_adjustment": "Not Seasonally Adjusted",
+  "seasonal_adjustment_short": "NSA",
+  "last_updated": "2026-11-13 09:19:48-06",
+  "popularity": 1
+}

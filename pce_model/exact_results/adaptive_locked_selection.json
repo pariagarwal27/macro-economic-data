@@ -1,0 +1,22 @@
+{
+  "core": {
+    "config_id": 10,
+    "settings": {
+      "window": 12,
+      "baseline_bonus": 0.5
+    },
+    "validation_correct": 27,
+    "validation_n": 36,
+    "validation_baseline_correct": 26
+  },
+  "headline": {
+    "config_id": 0,
+    "settings": {
+      "window": 60,
+      "baseline_bonus": 1.0
+    },
+    "validation_correct": 27,
+    "validation_n": 36,
+    "validation_baseline_correct": 27
+  }
+}

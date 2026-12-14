@@ -1,0 +1,122 @@
+{
+  "config": {
+    "255": [
+      "rates",
+      "deposit_spreads"
+    ],
+    "256": [
+      "rates",
+      "deposit_spreads"
+    ],
+    "257": [
+      "rates",
+      "deposit_spreads"
+    ],
+    "268": [
+      "portfolio_ppi",
+      "portfolio_ppi_equity",
+      "portfolio_industry_ppi",
+      "portfolio_equity"
+    ],
+    "342": [
+      "wages",
+      "wages_rates",
+      "wages_deposit"
+    ]
+  },
+  "features": {
+    "rates": {
+      "columns": [
+        "fed_change",
+        "gs2_change",
+        "yield_spread"
+      ],
+      "first_complete_month": "2001-03-01 00:00:00"
+    },
+    "deposit_spreads": {
+      "columns": [
+        "fed_deposit_spread",
+        "treasury_deposit_spread",
+        "deposit_change",
+        "deposit_definition"
+      ],
+      "first_complete_month": "2009-07-01 00:00:00"
+    },
+    "wages": {
+      "columns": [
+        "health_education_wage",
+        "private_wage"
+      ],
+      "first_complete_month": "2006-05-01 00:00:00"
+    },
+    "wages_rates": {
+      "columns": [
+        "health_education_wage",
+        "private_wage",
+        "fed_change",
+        "gs2_change",
+        "yield_spread"
+      ],
+      "first_complete_month": "2006-05-01 00:00:00"
+    },
+    "wages_deposit": {
+      "columns": [
+        "health_education_wage",
+        "private_wage",
+        "fed_deposit_spread",
+        "treasury_deposit_spread",
+        "deposit_change",
+        "deposit_definition"
+      ],
+      "first_complete_month": "2009-07-01 00:00:00"
+    },
+    "portfolio_ppi": {
+      "columns": [
+        "portfolio_ppi_current",
+        "portfolio_ppi_lag1",
+        "portfolio_ppi_lag2"
+      ],
+      "first_complete_month": "2009-03-01 00:00:00"
+    },
+    "portfolio_ppi_equity": {
+      "columns": [
+        "portfolio_ppi_current",
+        "portfolio_ppi_lag1",
+        "portfolio_ppi_lag2",
+        "sp500_lag1",
+        "sp500_lag2",
+        "sp500_lag3"
+      ],
+      "first_complete_month": "2017-04-01 00:00:00"
+    },
+    "portfolio_industry_ppi": {
+      "columns": [
+        "ppi_current",
+        "ppi_lag1"
+      ],
+      "first_complete_month": "2023-02-01 00:00:00"
+    },
+    "portfolio_equity": {
+      "columns": [
+        "sp500_lag1",
+        "sp500_lag2",
+        "sp500_lag3"
+      ],
+      "first_complete_month": "2017-04-01 00:00:00"
+    }
+  },
+  "validation_months": 60,
+  "fit_months": 120,
+  "min_fit_rows": 48,
+  "selection": "component MSE, incumbent first ties",
+  "current_ppi": "post-PPI timing assumed; NSA PPI enters regression with month indicators, not direct SA pass-through",
+  "macros": "prior-month reference only; no future target outcomes",
+  "deposit_break": "SAVNRNJ to SNDR April2021; break change NaN, separate definition indicator",
+  "AUM": "not included: no suitable monthly public historical AUM vintage series acquired",
+  "limitations": [
+    "latest revised data",
+    "reused benchmark",
+    "not exact BEA reconstruction",
+    "SP500 and industry PPI histories restrict candidate eligibility"
+  ]
+}

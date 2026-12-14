@@ -79,6 +79,17 @@ class CalendarParserTests(unittest.TestCase):
         self.assertEqual(value['release_deadline_at'], '2026-10-14T11:00:00-04:00')
         self.assertEqual(value['release_time_kind'], 'by')
 
+    def test_cleveland_cpi_shows_approximate_bls_dependency_time(self):
+        with patch.object(special, 'next_date_from_bls_cpi', return_value={
+            'date': '2027-01-13',
+            'next_release_at': '2027-01-13T08:30:00-05:00',
+        }):
+            value = special.fetch_cpi_derived('CLEVELAND_CPI')
+        self.assertIsNone(value['next_release_at'], 'approximate time must not become an exact fetch gate')
+        self.assertEqual(value['release_deadline_at'], '2027-01-13T08:30:00-05:00')
+        self.assertEqual(value['release_time_kind'], 'approximate')
+        self.assertIn('Cleveland Fed publication-time commitment', value['official_evidence'])
+
     def test_deadline_policy_is_refetched_not_hardcoded(self):
         with patch.object(special, 'next_date_from_bls_cpi', return_value={'date': '2026-10-14'}), patch.object(special, 'fetch', return_value='The model results are released before 3 pm on that day.'):
             value = special.fetch_cpi_derived('CLEVELAND_INFLATION_EXPECTATIONS')

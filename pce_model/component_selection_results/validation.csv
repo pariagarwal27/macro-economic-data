@@ -1,0 +1,71 @@
+line,method,n,mse_pp2,mae_pp,validation_end,name,selected
+50,incumbent,72,1.7557129920147825,1.0275069874483722,2018-12-01,Computer software and accessories,True
+50,individual_ar12,72,1.9815559638580997,1.1492924051374227,2018-12-01,Computer software and accessories,False
+50,individual_mean12,72,1.8421378484365845,1.069026877630864,2018-12-01,Computer software and accessories,False
+50,iw_ar12,72,1.7981950158480453,1.0809520480270787,2018-12-01,Computer software and accessories,False
+50,iw_mean12,72,1.7780848569821563,1.0623939260255328,2018-12-01,Computer software and accessories,False
+50,pooled_ar12,72,1.8581550839733312,1.0865663135510073,2018-12-01,Computer software and accessories,False
+50,pooled_mean12,72,1.8241017585136652,1.0747181675824753,2018-12-01,Computer software and accessories,False
+207,incumbent,72,0.5094408185609635,0.5800559515844952,2018-12-01,Air transportation,True
+207,individual_ar12,72,5.252651926575841,1.6352817009852718,2018-12-01,Air transportation,False
+207,individual_mean12,72,4.50351575312135,1.5591354795133237,2018-12-01,Air transportation,False
+207,iw_ar12,72,4.432254726249037,1.5451597842053209,2018-12-01,Air transportation,False
+207,iw_mean12,72,4.315465186710996,1.5237884275447746,2018-12-01,Air transportation,False
+207,pooled_ar12,72,4.141497323937875,1.4937873814558844,2018-12-01,Air transportation,False
+207,pooled_mean12,72,4.169337823861543,1.497507634944071,2018-12-01,Air transportation,False
+255,incumbent,72,0.7417805814209504,0.6628870208633154,2018-12-01,Commercial banks,False
+255,individual_ar12,72,0.5575436974812846,0.5342728516822112,2018-12-01,Commercial banks,True
+255,individual_mean12,72,0.6812183984998571,0.6225975078295032,2018-12-01,Commercial banks,False
+255,iw_ar12,72,0.6616278768820563,0.6036501873628928,2018-12-01,Commercial banks,False
+255,iw_mean12,72,0.7372513737883777,0.6709404684746916,2018-12-01,Commercial banks,False
+255,pooled_ar12,72,1.4324774033243501,1.0273854387125771,2018-12-01,Commercial banks,False
+255,pooled_mean12,72,1.4970933411240503,1.0581142984856384,2018-12-01,Commercial banks,False
+256,incumbent,72,0.43123670121426433,0.525230670913417,2018-12-01,Other depository institutions and regulated investment companies,False
+256,individual_ar12,72,0.4684915180389806,0.5600288027449765,2018-12-01,Other depository institutions and regulated investment companies,False
+256,individual_mean12,72,0.43022166553266306,0.5379899771001136,2018-12-01,Other depository institutions and regulated investment companies,False
+256,iw_ar12,72,0.41519757175386485,0.5206882535667946,2018-12-01,Other depository institutions and regulated investment companies,False
+256,iw_mean12,72,0.40799773319250626,0.5099262655729808,2018-12-01,Other depository institutions and regulated investment companies,True
+256,pooled_ar12,72,0.4356232286149203,0.513946005348425,2018-12-01,Other depository institutions and regulated investment companies,False
+256,pooled_mean12,72,0.45197915388872484,0.5256149426653725,2018-12-01,Other depository institutions and regulated investment companies,False
+268,incumbent,72,0.08082431965705238,0.22249609683569135,2018-12-01,Portfolio management and investment advice services,True
+268,individual_ar12,72,1.9030982519465367,1.0016833168436567,2018-12-01,Portfolio management and investment advice services,False
+268,individual_mean12,72,1.6772699634828143,0.9564069091243955,2018-12-01,Portfolio management and investment advice services,False
+268,iw_ar12,72,1.7237164825557558,0.9751645306700587,2018-12-01,Portfolio management and investment advice services,False
+268,iw_mean12,72,1.6517301427237387,0.9524030718232771,2018-12-01,Portfolio management and investment advice services,False
+268,pooled_ar12,72,1.8528987279925941,1.0220221771139277,2018-12-01,Portfolio management and investment advice services,False
+268,pooled_mean12,72,1.836841381681057,1.0189523315674334,2018-12-01,Portfolio management and investment advice services,False
+299,incumbent,72,0.3390857089810212,0.3983480507059532,2018-12-01,Legal services,False
+299,individual_ar12,72,0.42448931567917225,0.4495575786175983,2018-12-01,Legal services,False
+299,individual_mean12,72,0.3453558303814519,0.40320404104275465,2018-12-01,Legal services,False
+299,iw_ar12,72,0.35183288074543345,0.3921992515815092,2018-12-01,Legal services,False
+299,iw_mean12,72,0.33872803152758224,0.3819546283659714,2018-12-01,Legal services,True
+299,pooled_ar12,72,0.34618940139809795,0.3628248209122912,2018-12-01,Legal services,False
+299,pooled_mean12,72,0.35367812004559074,0.36662785844175133,2018-12-01,Legal services,False
+305,incumbent,72,0.3390174503085826,0.39836563395286373,2018-12-01,Professional association dues,False
+305,individual_ar12,72,0.4254759333373726,0.4497848998995065,2018-12-01,Professional association dues,False
+305,individual_mean12,72,0.3455219190371888,0.4035179839937665,2018-12-01,Professional association dues,False
+305,iw_ar12,72,0.35218754275957465,0.3926719918041017,2018-12-01,Professional association dues,False
+305,iw_mean12,72,0.33893156562511356,0.3825018511021072,2018-12-01,Professional association dues,True
+305,pooled_ar12,72,0.3464059498794215,0.36318970171946025,2018-12-01,Professional association dues,False
+305,pooled_mean12,72,0.353872363758853,0.36703733644237585,2018-12-01,Professional association dues,False
+334,incumbent,72,0.8469527549707461,0.7301791958514868,2018-12-01,Foreign travel by U.S. residents,False
+334,individual_ar12,72,0.5992501243123006,0.622731887721864,2018-12-01,Foreign travel by U.S. residents,False
+334,individual_mean12,72,0.5770703424916084,0.6156207513330768,2018-12-01,Foreign travel by U.S. residents,False
+334,iw_ar12,72,0.5554735210532203,0.5995279134218043,2018-12-01,Foreign travel by U.S. residents,False
+334,iw_mean12,72,0.5582992126263798,0.6026570907217077,2018-12-01,Foreign travel by U.S. residents,False
+334,pooled_ar12,72,0.5518902319788869,0.5835340111445225,2018-12-01,Foreign travel by U.S. residents,True
+334,pooled_mean12,72,0.5592315896046179,0.5895191263884936,2018-12-01,Foreign travel by U.S. residents,False
+338,incumbent,72,0.4144508496264103,0.4860248928001569,2018-12-01,Less: Expenditures in the United States by nonresidents,False
+338,individual_ar12,72,0.36537220840299384,0.46284160272530905,2018-12-01,Less: Expenditures in the United States by nonresidents,False
+338,individual_mean12,72,0.33417141817994167,0.43619900759938773,2018-12-01,Less: Expenditures in the United States by nonresidents,False
+338,iw_ar12,72,0.33049979458680745,0.4392640367157153,2018-12-01,Less: Expenditures in the United States by nonresidents,False
+338,iw_mean12,72,0.321305212541622,0.4296185423877894,2018-12-01,Less: Expenditures in the United States by nonresidents,False
+338,pooled_ar12,72,0.31111628642317524,0.42694774655472084,2018-12-01,Less: Expenditures in the United States by nonresidents,True
+338,pooled_mean12,72,0.31233051777138193,0.42736824436956006,2018-12-01,Less: Expenditures in the United States by nonresidents,False
+342,incumbent,72,0.3068651528301172,0.3808173164547207,2018-12-01,Final consumption expenditures of nonprofit institutions serving households (NPISH),False
+342,individual_ar12,72,0.2837114282655117,0.36490970942307116,2018-12-01,Final consumption expenditures of nonprofit institutions serving households (NPISH),False
+342,individual_mean12,72,0.2995728685025345,0.3849860064561902,2018-12-01,Final consumption expenditures of nonprofit institutions serving households (NPISH),False
+342,iw_ar12,72,0.26945180153877796,0.3599034306627913,2018-12-01,Final consumption expenditures of nonprofit institutions serving households (NPISH),True
+342,iw_mean12,72,0.29030098360952183,0.38387732650065176,2018-12-01,Final consumption expenditures of nonprofit institutions serving households (NPISH),False
+342,pooled_ar12,72,0.3001503897667061,0.4001208771716445,2018-12-01,Final consumption expenditures of nonprofit institutions serving households (NPISH),False
+342,pooled_mean12,72,0.2968914896363958,0.39342405459202867,2018-12-01,Final consumption expenditures of nonprofit institutions serving households (NPISH),False

@@ -11,6 +11,7 @@ export function formatExpectationValue(
   if (value == null || !Number.isFinite(value)) return "—";
 
   const unit = payload?.meta?.unit?.toLowerCase() ?? "";
+  if (unit === 'pp' || unit.includes('percentage point')) return `${value.toFixed(2)} pp`;
 
   if (
     unit.includes("%") ||

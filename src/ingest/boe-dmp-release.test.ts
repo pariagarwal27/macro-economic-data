@@ -193,7 +193,7 @@ test('all six DMP metrics retry October, persist November, and deduplicate a rep
       await processFetchedRelease({ metricId, result: dmpResult });
       const stale = await processFetchedRelease({ metricId, scheduledAt, result: dmpResult });
       assert.equal(stale.updated, false, metricId);
-      assert.equal(stale.reason, 'no-new-release', metricId);
+      assert.equal(stale.reason, 'unexpected-release-period', metricId);
     }
     published = true;
     for (const metricId of ids) {

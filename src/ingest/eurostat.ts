@@ -1,4 +1,6 @@
+import { releaseHttp as fetch } from "./release-http";
 import type { RawPoint } from "./transforms";
+import { isFreshReleaseFetch } from "./release-fetch-context.js";
 
 const BASE = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data";
 
@@ -77,6 +79,7 @@ export async function fetchEurostatSeries(
       );
     } catch (error) {
       lastError = error;
+      if (isFreshReleaseFetch()) throw error;
 
       if (attempt < 3) {
         const delayMs = attempt === 1 ? 3000 : 6000;

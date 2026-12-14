@@ -1,0 +1,10 @@
+{
+  "series_title": "Watches in U.S. city average, all urban consumers, not seasonally adjusted",
+  "series_id": "CUUR0000SEAG01",
+  "seasonality": "Not Seasonally Adjusted",
+  "survey_name": "Consumer Price Index for All Urban Consumers (CPI-U)",
+  "survey_abbreviation": "CU",
+  "measure_data_type": "Watches",
+  "area": "U.S. city average",
+  "item": "Watches"
+}

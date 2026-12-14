@@ -1,6 +1,8 @@
+import { releaseHttp as fetch } from "./release-http";
 import type { RawPoint } from "./transforms";
 import { load } from "cheerio";
 import * as XLSX from "xlsx";
+import { isFreshReleaseFetch } from "./release-fetch-context.js";
 
 const BASE = "https://data-api.ecb.europa.eu/service/data";
 
@@ -91,6 +93,7 @@ const SPF_PATHS: Partial<Record<EcbSpfSeries, string>> = {
 
 const SPF_ARCHIVE_URL = "https://www.ecb.europa.eu/stats/ecb_surveys/survey_of_professional_forecasters/html/all_data.en.html";
 let calendarYearHistoryCache: { expiresAt: number; promise: Promise<Record<string, RawPoint[]>> } | undefined;
+let releaseHistoryRequest: Promise<Record<string, RawPoint[]>> | null = null;
 
 /**
  * Read the ECB's official results table for each survey round. Unlike the
@@ -100,6 +103,15 @@ let calendarYearHistoryCache: { expiresAt: number; promise: Promise<Record<strin
 export async function fetchEcbSpfCalendarYearHistory(series: EcbSpfSeries): Promise<RawPoint[]> {
   if (!/^SPF_(HICP|CORE|GDP|UNEMP|WAGE)_TARGET_(2026|2027|2028|LT)$/.test(series)) {
     throw new Error(`Not a calendar-year SPF result series: ${series}`);
+  }
+  if (isFreshReleaseFetch()) {
+    if (!releaseHistoryRequest) {
+      releaseHistoryRequest = loadCalendarYearHistory().finally(() => { releaseHistoryRequest = null; });
+    }
+    const history = await releaseHistoryRequest;
+    const points = history[series] ?? [];
+    if (!points.length) throw new Error(`ECB SPF archive returned no ${series} observations`);
+    return points;
   }
   if (!calendarYearHistoryCache || calendarYearHistoryCache.expiresAt <= Date.now()) {
     calendarYearHistoryCache = { expiresAt: Date.now() + 5 * 60_000, promise: loadCalendarYearHistory() };
@@ -127,7 +139,11 @@ async function loadCalendarYearHistory(): Promise<Record<string, RawPoint[]>> {
     components.flatMap((component) => targets.map((target) => [`SPF_${component}_TARGET_${target}`, []]))
   );
   const origin = new URL(SPF_ARCHIVE_URL);
-  for (const round of rounds) {
+  // Release polling needs the current survey only. Fetching every archived
+  // round before checking the latest one delays publication by minutes and
+  // allows unrelated historical-page failures to block today's release.
+  const requestedRounds = isFreshReleaseFetch() ? rounds.slice(-1) : rounds;
+  for (const round of requestedRounds) {
     const match = round.match(/^(\d{4})q([1-4])$/)!;
     const year = Number(match[1]);
     const quarter = Number(match[2]);
@@ -176,16 +192,16 @@ async function loadCalendarYearHistory(): Promise<Record<string, RawPoint[]>> {
   // pages. Use it to fill earlier quarterly vintages for the four published
   // forecast components; never overwrite a value parsed from the newer SPF
   // comparison table.
-  for (const round of rounds) {
+  for (const round of requestedRounds) {
     await fillFromDetailedRound(round, origin, output);
   }
-  for (const round of rounds.filter((id) => Number(id.slice(0, 4)) >= 2015)) {
+  for (const round of requestedRounds.filter((id) => Number(id.slice(0, 4)) >= 2015)) {
     await fillWagesFromAnnex(round, origin, output);
   }
   const firstAnnexWageDate = output.SPF_WAGE_TARGET_LT!
     .map((point) => point.date)
     .sort()[0];
-  if (firstAnnexWageDate) {
+  if (firstAnnexWageDate && !isFreshReleaseFetch()) {
     const historicalLongTermLabourCosts = await fetchEcbSpfSeries("SPF_ASSU_LAB_LT");
     output.SPF_WAGE_TARGET_LT!.push(
       ...historicalLongTermLabourCosts.filter((point) => point.date < firstAnnexWageDate)

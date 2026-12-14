@@ -643,9 +643,27 @@ def fetch_negotiated_wages():
     return min(candidates, key=lambda item: item["next_release_at"])
 
 
+def wage_tracker_verified_announcement(now=None):
+    """ECB's explicitly announced exceptional December date (no clock time)."""
+    now = now or datetime.now(timezone.utc)
+    if now.date().isoformat() > '2026-12-18':
+        return None
+    return {"success": True, "next_release": "2026-12-18", "next_release_at": None,
+            "release_title": "ECB Wage Tracker", "status": "success", "source_checked": True,
+            "release_time_kind": "unknown", "update_type": "scheduled_statistical_release",
+            "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261104~caf181d7ac.en.html",
+            "official_evidence": "The ECB November 4 2026 Wage Tracker press release explicitly announces an exceptional publication date of December 18 2026 following the December Governing Council meeting. Verified 2026-12-10; no clock time confirmed.",
+            "error": None}
+
+
+def fetch_wage_tracker_with_announcements():
+    calendar = fetch_wage_tracker()
+    return calendar if calendar.get('next_release') else wage_tracker_verified_announcement() or calendar
+
+
 def fetch_all_family_dates():
     return {
-        "WAGE_TRACKER": fetch_wage_tracker(),
+        "WAGE_TRACKER": fetch_wage_tracker_with_announcements(),
         "SPF": fetch_spf(),
         "CES": fetch_ces(),
         "SAFE": fetch_safe(),
