@@ -649,7 +649,7 @@ function CalendarDiary({ groups, onSelect, emptyText }: {
 }) {
   if (!groups.length) return <div className="economic-calendar-list release-diary"><div className="economic-calendar-empty">{emptyText}</div></div>;
   return <div className="economic-calendar-list release-diary">
-    <div className="release-diary-head" aria-hidden="true"><span>Date &amp; time</span><span>Release</span><span>Previous</span><span>Forecast</span><span>Actual</span><span>Status</span></div>
+    <div className="release-diary-head" aria-hidden="true"><span>Date &amp; time</span><span>Release</span><span>Previous<br />change</span><span>Forecast<br />change</span><span>Actual<br />change</span><span>Status</span></div>
     {groups.map((group, groupIndex) => <section className="release-diary-group" key={`${group.date}-${groupIndex}`}>
       <h3>{group.date}</h3>
       {group.events.map((event, index) => {

@@ -1,15 +1,10 @@
 import { NextResponse } from "next/server";
 import { runIngest } from "@/ingest/pipeline";
+import { DAILY_FRED_METRIC_IDS } from "@/ingest/daily-market-metrics";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 export const maxDuration = 120;
-
-const DAILY_FRED_METRIC_IDS = [
-  "us-breakeven-5y", // T5YIE
-  "us-breakeven-10y", // T10YIE
-  "us-5y5y-forward", // T5YIFR
-];
 
 export async function GET(request: Request) {
   const secret = process.env.CRON_SECRET;
@@ -21,7 +16,7 @@ export async function GET(request: Request) {
   try {
     // FRED updates these daily Interest Rate Spreads at 4:03 p.m. Central.
     // The 22:17 UTC weekday cron runs after that update in both CST and CDT.
-    const result = await runIngest("refresh", { metricIds: DAILY_FRED_METRIC_IDS });
+    const result = await runIngest("refresh", { metricIds: [...DAILY_FRED_METRIC_IDS] });
     const ok = result.metricsProcessed === DAILY_FRED_METRIC_IDS.length && result.failures.length === 0;
     return NextResponse.json(
       { ok, ...result },

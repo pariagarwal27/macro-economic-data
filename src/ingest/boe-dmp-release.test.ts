@@ -39,7 +39,7 @@ test('an older workbook linked by a December placeholder cannot hide the Novembe
   };
   try {
     await withFreshReleaseFetch(() => fetchBoeDmpWages('DMP_WAGE_EXPECTED_3M'));
-    assert.equal(downloaded, 'https://www.bankofengland.co.uk/monthly-dmp-data-november-2026.xlsx');
+    assert.equal(downloaded, 'https://www.bankofengland.co.uk/-/media/boe/files/decision-maker-panel-survey/2026/monthly-dmp-data-november-2026.xlsx');
   } finally { globalThis.fetch = original; }
 });
 
@@ -52,7 +52,7 @@ test('December release discovers the official workbook on the November survey pa
   const workbookUrl = 'https://www.bankofengland.co.uk/monthly-dmp-data-october-2026.xlsx';
   const payload = officialLayoutWorkbook();
   globalThis.fetch = async input => {
-    if (String(input) === workbookUrl) return new Response(Uint8Array.from(payload).buffer);
+    if (String(input).endsWith('.xlsx')) return new Response(Uint8Array.from(payload).buffer);
     return new Response(String(input) === page ? `<a href="${workbookUrl}">Data</a>` : 'No workbook');
   };
   try {
@@ -194,6 +194,8 @@ test('all six DMP metrics retry October, persist November, and deduplicate a rep
       const stale = await processFetchedRelease({ metricId, scheduledAt, result: dmpResult });
       assert.equal(stale.updated, false, metricId);
       assert.equal(stale.reason, 'unexpected-release-period', metricId);
+      const premature = await getClient().execute("SELECT COUNT(*) AS n FROM releases WHERE period_date='2026-11-01'");
+      assert.equal(premature.rows[0].n, 0, 'stale October values cannot become a November release');
     }
     published = true;
     for (const metricId of ids) {

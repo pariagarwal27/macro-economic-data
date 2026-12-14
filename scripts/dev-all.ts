@@ -54,10 +54,14 @@ async function main() {
   const next = spawn(npm, ["run", "dev:next"], spawnOptions);
   const releases = spawn(npm, ["run", "release:worker"], spawnOptions);
   const calendar = spawn(npm, ["run", "calendar:worker"], spawnOptions);
-  children.push(next, releases, calendar);
+  const fetchAudit = spawn(npm, ["run", "fetch:audit"], spawnOptions);
+  const dailyMarket = spawn(npm, ["run", "market:daily"], spawnOptions);
+  children.push(next, releases, calendar, fetchAudit, dailyMarket);
   pipeChildOutput(next, "next");
   pipeChildOutput(releases, "release-worker");
   pipeChildOutput(calendar, "calendar-worker");
+  pipeChildOutput(fetchAudit, "fetch-audit-worker");
+  pipeChildOutput(dailyMarket, "daily-market-refresh-worker");
 
   if (process.env.LSEG_WORKER_AUTOSTART === "1") {
     const lseg = spawn(npm, ["run", "release:lseg"], spawnOptions);

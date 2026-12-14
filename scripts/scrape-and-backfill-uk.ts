@@ -436,7 +436,7 @@ async function backfillSingleFile(file: string) {
 
     log(`  ${file}: ${candidatesByKey.size} mapped (metric, period) candidates found`);
 
-    const statements: Array<{ sql: string; args: any[] }> = [];
+    const statements: Array<{ sql: string; args: import("@libsql/core/api").InArgs }> = [];
     const capturedAt = new Date().toISOString();
 
     for (const vintage of vintages) {

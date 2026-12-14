@@ -4,14 +4,14 @@ import type { ChildProcess } from "node:child_process";
 import { sanitizeErrorMessage } from "../src/lib/sanitize-error";
 
 const logPath = path.join(process.cwd(), "data", "fetch-logs.md");
-const retentionMs = 5 * 24 * 60 * 60 * 1000;
-const maxLogBytes = 32 * 1024 * 1024;
+const retentionMs = 7 * 24 * 60 * 60 * 1000;
+const maxLogBytes = 64 * 1024 * 1024;
 const maxLineChars = 64 * 1024;
 const header = [
   "# Local dashboard fetch logs",
   "",
   "Combined stdout and stderr from the local dashboard and its background workers.",
-  "Entries are timestamped when received and older than five days are removed.",
+  "Entries are timestamped when received and older than seven days are removed.",
   "",
 ];
 const headerText = `${header.join("\n")}\n`;
